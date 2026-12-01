@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMBeef</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMBeef</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryBeefM</module>
+        <module>../TempBaseJavaLibraryBeefM</module>
+        
+        <module>../../allbinary_src/LogBeefM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcBeefM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryBeefM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryBeefM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryBeefM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryBeefM</module>
+
+        <module>../ExceptionHTMLJavaLibraryBeefM</module>
+        <module>../J2MEExceptionLibraryBeefM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryBeefM</module>
+        <module>../J2MEUtilJavaLibraryBeefM</module>
+        <module>../J2MEColorJavaLibraryBeefM</module>
+        <module>../EventJ2MELibraryBeefM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryBeefM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryBeefM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryBeefM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryBeefM</module>-->
+        <module>../logging/LoggingNoneBeefM</module>
+        <module>../logging/LoggingJ2MEAllBeefM</module>
+        <module>../logging/LoggingJ2MEExceptionBeefM</module>
+        <!--<module>../logging/LoggingAndroidAllBeefM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionBeefM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryBeefM</module>
+        
+        <module>../lib/BaseMathLibraryBeefM</module>
+        <module>../lib/BasicMathLibraryBeefM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryBeefM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryBeefM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryBeefM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryBeefM</module>
+        <module>../time/TimeJavaLibraryBeefM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryBeefM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryBeefM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryBeefM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryBeefM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryBeefM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOBeefM</module>
+
+        <module>../lib/TrigBaseLibraryBeefM</module>
+
+    </modules>
+
+</project>
+

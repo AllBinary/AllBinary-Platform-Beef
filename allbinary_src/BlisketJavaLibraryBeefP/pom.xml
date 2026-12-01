@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPBeef</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPBeef</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryBeefP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryBeefM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryBeefM</module>        
+
+        <module>../data/DataTableInterfacesBeefM</module>
+        
+        <module>../QueueJavaLibraryBeefM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryBeefM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryBeefM</module>
+
+        <module>../JavaUtilLibraryBeefM</module>
+        <module>../NullInitInfoJavaLibraryBeefM</module>        
+        <module>../InitInfoJavaLibraryBeefM</module>
+        <module>../PreLoaderHttpJavaLibraryBeefM</module>
+        
+        <module>../TagsBaseJavaLibraryBeefM</module>
+        <module>../CustomLoaderJavaLibraryBeefM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryBeefM</module>
+        <module>../logic/data/file/FileJavaLibraryBeefM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryBeefM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryBeefM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryBeefM</module>
+
+        <module>../VisualStyleJavaLibraryBeefM</module>
+
+        <module>../ConfigurationJavaLibraryBeefM</module>
+
+        <module>../VisualTransformBaseJavaLibraryBeefM</module>
+
+        <module>../CategoryBaseJavaLibraryBeefM</module>
+        <module>../CategoryJavaLibraryBeefM</module>
+
+        <module>../UserJavaLibraryBeefM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryBeefM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryBeefM</module>
+        <module>../PaymentGatewayJavaLibraryBeefM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryBeefM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryBeefM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryBeefM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryBeefM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryBeefM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryBeefM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryBeefM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryBeefM</module>
+        <module>../data/EntityVisualTransformJavaLibraryBeefM</module>
+        <module>../data/EntityUserJavaLibraryBeefM</module>
+        <module>../data/EntityWorkflowJavaLibraryBeefM</module>
+
+        <module>../SMTPConfigurationJavaLibraryBeefM</module>
+        <module>../SMTPBaseJavaLibraryBeefM</module>
+
+        <module>../VisualTransformJavaLibraryBeefM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryBeefM</module>
+        <module>../GatewayJavaLibraryBeefM</module>
+        
+        <module>../WorkflowBaseJavaLibraryBeefM</module>
+        <module>../WorkflowJavaLibraryBeefM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryBeefM</module>
+        <module>../BlisketPreVOJavaLibraryBeefM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryBeefM</module>
+
+        <module>../UserCommerceJavaLibraryBeefM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryBeefM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryBeefM</module>
+        <module>../BlisketBaseJavaLibraryBeefM</module>
+
+        <module>../logging/LoggingGAEAllBeefM</module>
+        <module>../BlisketJavaLibraryBeefM</module>
+        
+    </modules>
+
+</project>
+

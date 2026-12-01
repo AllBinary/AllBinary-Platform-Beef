@@ -1,0 +1,49 @@
+// Generated Code Do Not Modify
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+namespace AllBinary
+{
+
+    public class CssPropertiesValidationFactory
+    {
+    
+
+        public this()
+        {
+        }
+    
+
+        public static BasicArrayList getInstance(NodeList nodeList)
+        {
+        BasicArrayList propertiesVector = new BasicArrayListD();
+        for (int32 index = 0; index < nodeList.getLength(); index++)
+        {
+            Node node = nodeList.item(index);
+            if (node.getNodeName().compareTo(CssPropertyData.getInstance().NAME) == 0)
+            {
+                ValidationInterface cssPropertyValidationInterface = ((ValidationInterface)(CssPropertyValidationFactory.getInstance(node)));
+                propertiesVector.add(cssPropertyValidationInterface);
+            }
+        }
+        return propertiesVector;
+        }
+    
+
+        public static BasicArrayList getInstance(HashMap hashMap)
+        {
+        BasicArrayList styles = new BasicArrayListD();
+        return styles;
+        }
+    }
+}
+

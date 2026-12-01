@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMBeef</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMBeef</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryBeefM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryBeefM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryBeefM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryBeefM</module>
+                <module>../../games/GameScoresLocalLibraryBeefM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryBeefM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryBeefM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryBeefM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryBeefM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryBeefM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryBeefM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryBeefM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryBeefM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryBeefM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workbeef/j2me/media/graphics/FormJMEJavaLibraryBeefM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workbeef/j2me/media/graphics/FormJSEJavaLibraryBeefM</module>
+        -->
+
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryBeefM</module>
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryBeefM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryBeefM</module>-->
+
+        <!--
+                <module>../../../../workbeef/j2me/ScreenCaptureAndroidJavaLibraryBeefM</module>
+        -->
+    </modules>
+
+</project>
+

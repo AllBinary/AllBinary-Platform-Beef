@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMBeef</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMBeef</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryBeefM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryBeefM</module>
+        <!--
+        <module>../../../../working_thirdpartybeef/security/BouncyCastleDESJavaLibraryBeefM</module>
+        <module>../../../../working_thirdpartybeef/communication/XmlRpc/XmlRpcJavaLibraryBeefM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryBeefM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryBeefM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryBeefM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryBeefM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryBeefM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryBeefM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryBeefM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryBeefM</module>
+
+        <module>../../DebugJavaLibraryBeefM</module>             
+        <module>../../ResourceLibraryBeefM</module>
+        <module>../../ResourceJ2MEJavaLibraryBeefM</module>
+        <!--<module>../../AndroidResourceLibraryBeefM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryBeefM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryBeefM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryBeefM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryBeefM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryBeefM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryBeefM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryBeefM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryBeefM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryBeefM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryBeefM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryBeefM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryBeefM</module>
+
+        <module>../../games/GameInputLibraryBeefM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryBeefM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryBeefM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryBeefM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryBeefM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryBeefM</module>   
+        <module>../../games/GameConfigurationJavaLibraryBeefM</module>
+
+        <module>../../games/GameIntermissionLibraryBeefM</module>
+
+        <module>../../GroupLibraryBeefM</module>
+
+        <module>../../input/NoSensorJavaLibraryBeefM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryBeefM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryBeefM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryBeefM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryBeefM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryBeefM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryBeefM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryBeefM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryBeefM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryBeefM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryBeefM</module>
+        <module>../../input/MotionGestureJavaLibraryBeefM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryBeefM</module>
+
+        <module>../../games/GameInputPersistanceLibraryBeefM</module>
+        <module>../../games/GameInputNoPersistanceLibraryBeefM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryBeefM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryBeefM</module>
+        <module>../../input/NoGyroSensorJavaLibraryBeefM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryBeefM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryBeefM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryBeefM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryBeefM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryBeefM</module>
+        <module>../../media/sound/SoundJ2MELibraryBeefM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryBeefM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryBeefM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryBeefM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryBeefM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryBeefM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryBeefM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryBeefM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryBeefM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryBeefM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryBeefM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryBeefM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryBeefM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryBeefM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryBeefM</module>
+        <module>../../games/GameResourceJavaLibraryBeefM</module>
+        <module>../../games/GameSoundsJavaLibraryBeefM</module>
+
+        <module>../../input/TouchInputLibraryBeefP</module>
+
+        <module>../../media/MediaDataBeefM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryBeefM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryBeefM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryBeefM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryBeefM</module>
+
+        <module>../../FullScreenNoneJavaLibraryBeefM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryBeefM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryBeefM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryBeefM</module>
+
+        <module>../../lib/TrigJ2MELibraryBeefM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryBeefM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryBeefM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryBeefM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryBeefM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryBeefM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryBeefM</module>
+
+        <module>../GameNotificationJavaLibraryBeefM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryBeefM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryBeefM</module>
+        <module>../SWTJavaLibraryBeefM</module>
+        <module>../GameJ2MELibraryBeefM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOBeefM</module>
+        -->
+    
+    </modules>
+
+</project>
+

@@ -1,0 +1,47 @@
+// Generated Code Do Not Modify
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+namespace AllBinary
+{
+
+    public class OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer : LayerProcessor
+    {
+    
+
+        public this() : base(new OptimizedArtificialIntelligenceLayerManager())
+        {
+        
+        }
+    
+
+        public override void processAt(AllBinaryLayerManager allBinaryLayerManager, AllBinaryLayer layerInterface, int32 index)
+        {
+        CollidableCompositeLayer artificialIntelligenceCompositeInterface = ((CollidableCompositeLayer)(layerInterface));
+        artificialIntelligenceCompositeInterface.getArtificialIntelligenceInterface().processAI(allBinaryLayerManager);
+        }
+    
+
+        public override bool isProcessorLayer(AllBinaryLayer layerInterface)
+        {
+        if (layerInterface.implmentsArtificialIntelligenceCompositeInterface())
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+        }
+    }
+}
+

@@ -1,0 +1,45 @@
+// Generated Code Do Not Modify
+// 
+// AllBinary Open License Version 1 
+// Copyright (c) 2003 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
+namespace AllBinary
+{
+
+    public class NullRTSGameLayerPositionFinder : LayerPositionFinderInterface
+    {
+        public static NullRTSGameLayerPositionFinder instance;
+
+        static this()
+        {
+            NullRTSGameLayerPositionFinder.instance = new NullRTSGameLayerPositionFinder();
+        }
+    
+
+        public static NullRTSGameLayerPositionFinder getInstance()
+        {
+        return NullRTSGameLayerPositionFinder.instance;
+        }
+    
+
+        public this()
+        {
+        }
+    
+
+        public virtual AllBinaryLayer getLayerInterface(GeographicMapCellPosition geographicMapCellPosition)
+        {
+        AllBinaryLayer layerInterface = DropCellPositionHistory.getInstance().getLayerInterface(geographicMapCellPosition);
+        return layerInterface;
+        }
+    }
+}
+

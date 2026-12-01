@@ -1,0 +1,37 @@
+// Generated Code Do Not Modify
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+namespace AllBinary
+{
+
+    public class SoundThreadPool
+    {
+        public static ThreadPool instance;
+
+        static this()
+        {
+            SoundThreadPool.instance = new ThreadPool("Sound", 1, ThreadPool.NORMAL_PRIORITY);
+        }
+
+        public this()
+        {
+        }
+    
+
+        public static ThreadPool getInstance()
+        {
+        return SoundThreadPool.instance;
+        }
+    }
+}
+

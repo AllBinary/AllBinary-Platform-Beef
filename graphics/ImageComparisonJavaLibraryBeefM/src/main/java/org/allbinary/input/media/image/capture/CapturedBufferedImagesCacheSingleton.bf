@@ -1,0 +1,62 @@
+// Generated Code Do Not Modify
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+namespace AllBinary
+{
+
+    public class CapturedBufferedImagesCacheSingleton
+    {
+        public LogUtil logUtil;
+        public static AutomaticCacheInterface cacheInterface;
+
+        static this()
+        {
+            CapturedBufferedImagesCacheSingleton.cacheInterface = null;
+            {
+        LogUtil logUtil = LogUtil.getInstance();
+        CommonStrings commonStrings = CommonStrings.getInstance();
+        String STATIC_BLOCK = "Static Block";
+        String instance = "CapturedBufferedImagesCacheSingleton";
+        {
+            logUtil.putF(commonStrings.START, instance, STATIC_BLOCK);
+            CapturedBufferedImagesCacheSingleton.cacheInterface = ((AutomaticCacheInterface)(CacheInterfaceFactory.getInstance((CacheTypeFactory.getInstance().SET), (CachePolicyFactory.getInstance().ONE_MINUTE_FIVE_MAX))));
+            logUtil.putF(commonStrings.END, instance, STATIC_BLOCK);
+        }
+        if (JR.jcatching)
+        {
+            JException e = (JException)(JR.jcaught);
+            logUtil.put(commonStrings.EXCEPTION, instance, STATIC_BLOCK, e);
+        }
+            }
+        }
+
+        public void jfields_CapturedBufferedImagesCacheSingleton()
+        {
+            this.logUtil = LogUtil.getInstance();
+        }
+    
+
+        public this()
+        {
+            this.jfields_CapturedBufferedImagesCacheSingleton();
+        }
+    
+
+        public static CacheInterface getInstance()
+        {
+        return CapturedBufferedImagesCacheSingleton.cacheInterface;
+        }
+    
+    }
+}
+

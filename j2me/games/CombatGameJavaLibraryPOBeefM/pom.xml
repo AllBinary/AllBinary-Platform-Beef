@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMBeef</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMBeef</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryBeefM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryBeefM</module>
+
+        <module>../../../physics/MovementJavaLibraryBeefM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryBeefM</module>
+        <module>../../games/PickupGameJavaLibraryBeefM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryBeefM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryBeefM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryBeefM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryBeefM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryBeefM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryBeefM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryBeefM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryBeefM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryBeefM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryBeefM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryBeefM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryBeefM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryBeefM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryBeefM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryBeefM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryBeefM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryBeefM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryBeefM</module>
+        <module>../../games/CollisionLibraryBeefM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryBeefM</module>
+
+        <module>../../games/PickupLayerJavaLibraryBeefM</module>
+
+        <module>../../games/DamageGameJavaLibraryBeefM</module>
+        <module>../../games/DropJavaLibraryBeefM</module>
+        <module>../../games/WeaponLayerJavaLibraryBeefM</module>
+
+        <module>../../games/CombatGameJavaLibraryBeefM</module>
+        <module>../../games/LifeJavaLibraryBeefM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryBeefM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryBeefM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryBeefM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryBeefM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryBeefM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryBeefM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryBeefM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryBeefM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackBeefP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workbeef/j2me/games/strategy/rts/RTSGameJavaLibraryBeefP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryBeefP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryBeefM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryBeefM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryBeefM</module>
+
+        <module>../../input/TrackingEventJavaLibraryBeefM</module>
+        <module>../../../game/behavior/BehaviorLibraryBeefP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryBeefP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryBeefM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryBeefM</module>
+        <module>../../input/AllBinaryMagneticFieldSensorJavaLibraryBeefM</module>
+        <!--<module>../../android/VirtualKeyboardJavaLibraryBeefM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

@@ -1,0 +1,72 @@
+// Generated Code Do Not Modify
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+namespace AllBinary
+{
+
+    public class SpecialAnimation : IndexedAnimation, SpecialAnimationInterface
+    {
+        public static SpecialAnimation NULL_SPECIAL_ANIMATION;
+
+        static this()
+        {
+            SpecialAnimation.NULL_SPECIAL_ANIMATION = new SpecialAnimation(new IndexedAnimationBehavior(1, 250));
+        }
+    
+
+        public static SpecialAnimation getInstance()
+        {
+        return SpecialAnimation.NULL_SPECIAL_ANIMATION;
+        }
+    
+
+        public this(AnimationBehavior animationBehavior) : base(animationBehavior)
+        {
+        
+        }
+    
+
+        public override void nextFrame()
+        {
+        IndexedAnimationBehavior indexedAnimationBehavior = (((IndexedAnimationBehavior)(this.animationBehaviorP)));
+        indexedAnimationBehavior.loopIndex++;
+        }
+    
+
+        public virtual void setLastFrame()
+        {
+        }
+    
+
+        public virtual bool isComplete()
+        {
+        return false;
+        }
+    
+
+        public virtual void open()
+        {
+        }
+    
+
+        public virtual void close()
+        {
+        }
+    
+
+        public virtual void process()
+        {
+        }
+    }
+}
+

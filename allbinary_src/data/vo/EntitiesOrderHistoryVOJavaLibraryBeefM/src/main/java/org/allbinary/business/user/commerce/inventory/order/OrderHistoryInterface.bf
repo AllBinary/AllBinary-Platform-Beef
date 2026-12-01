@@ -1,0 +1,48 @@
+// Generated Code Do Not Modify
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+namespace AllBinary
+{
+
+    public interface OrderHistoryInterface
+    {
+        void setUserName(String value);
+        void setDefaultShippingAddress(StreetAddress shippingAddress);
+        void setBillingAddress(StreetAddress billingAddress);
+        void setPaymentInfo(Payment payment);
+        void setShipDate(String value);
+        void setOrderDate(String value);
+        void setTransDate(String value);
+        void setCancelDate(String value);
+        void setStatus(String value);
+        void setSubTotal(Money value);
+        void setShippingCost(Money value);
+        void setTaxes(Money value);
+        void setTotal(Money value);
+        String getUserName();
+        StreetAddress getShippingAddress();
+        StreetAddress getBillingAddress();
+        Payment getPaymentInfo();
+        String getShipDate();
+        String getOrderDate();
+        String getTransDate();
+        String getCancelDate();
+        String getStatus();
+        Money getSubTotal();
+        Money getShippingCost();
+        Money getTaxes();
+        Money getTotal();
+        String getPaymentMethod();
+    }
+}
+

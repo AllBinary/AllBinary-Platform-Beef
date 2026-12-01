@@ -1,0 +1,61 @@
+// Generated Code Do Not Modify
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+namespace AllBinary
+{
+
+    public class URLGLOBALS
+    {
+        public static UrlGlobalsInterface urlGlobalsInterface;
+
+        static this()
+        {
+            URLGLOBALS.urlGlobalsInterface = AppUrlGlobals.NULL_APP_URL_GLOBALS;
+        }
+
+        public this()
+        {
+        }
+    
+
+        public static void init(UrlGlobalsInterface urlGlobalsInterface)
+        {
+        URLGLOBALS.urlGlobalsInterface = urlGlobalsInterface;
+        }
+    
+
+        public static bool isTestingMode()
+        {
+        return URLGLOBALS.urlGlobalsInterface.isTestingMode();
+        }
+    
+
+        public static String getWebappPath()
+        {
+        return URLGLOBALS.urlGlobalsInterface.getWebappPath();
+        }
+    
+
+        public static String getTestHtmlPath()
+        {
+        return URLGLOBALS.urlGlobalsInterface.getTestHtmlPath();
+        }
+    
+
+        public static String getMainPath()
+        {
+        return URLGLOBALS.urlGlobalsInterface.getMainPath();
+        }
+    }
+}
+
