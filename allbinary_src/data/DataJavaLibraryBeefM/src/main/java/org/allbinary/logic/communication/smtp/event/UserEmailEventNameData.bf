@@ -99,7 +99,7 @@ namespace AllBinary
 
         public static UserEmailEventNameData getInstance(String userEmailEventNameString)
         {
-        UserEmailEventNameData userEmailEventNameData = ((UserEmailEventNameData)(UserEmailEventNameData.userNameEvenNameHashMap.get(userEmailEventNameString)));
+        UserEmailEventNameData userEmailEventNameData = ((UserEmailEventNameData)(Object)(UserEmailEventNameData.userNameEvenNameHashMap.get(userEmailEventNameString)));
         if (userEmailEventNameData == null)
         {
             { JR.Throw(new JException()); return default; }

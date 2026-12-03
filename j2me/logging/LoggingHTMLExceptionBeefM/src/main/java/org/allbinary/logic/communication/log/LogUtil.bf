@@ -87,7 +87,7 @@ namespace AllBinary
         String message = this.logFormatUtil.get(className, functionName, specialMessage, exception);
         if (exception != null)
         {
-            PlayN.log().error(JR.cat(JR.str(this.LOG_SUCCESS), JR.str(message)), ((JThrowable)(exception)));
+            PlayN.log().error(JR.cat(JR.str(this.LOG_SUCCESS), JR.str(message)), ((JThrowable)(Object)(exception)));
         }
         else
         {

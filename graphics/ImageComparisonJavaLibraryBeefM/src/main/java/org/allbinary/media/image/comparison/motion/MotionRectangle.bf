@@ -53,8 +53,8 @@ namespace AllBinary
 
         public virtual Object clone()
         {
-        MotionRectangle motionRectangle = new MotionRectangle(((Rectangle)(this.getRectangle().clone())));
-        motionRectangle.setPixelDeltaVector(((BasicArrayList)(this.getPixelDeltaVector().clone())));
+        MotionRectangle motionRectangle = new MotionRectangle(((Rectangle)(Object)(this.getRectangle().clone())));
+        motionRectangle.setPixelDeltaVector(((BasicArrayList)(Object)(this.getPixelDeltaVector().clone())));
         return motionRectangle;
         }
     }

@@ -32,7 +32,7 @@ namespace AllBinary
         {
             this.jfields_OrderView();
         
-        this.request = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        this.request = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         this.getFormData();
         }
     
@@ -72,7 +72,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

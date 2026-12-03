@@ -43,7 +43,7 @@ namespace AllBinary
 
         public virtual String get(String resourceName)
         {
-        String resourceName2 = ((String)(this.hashtable.get(resourceName)));
+        String resourceName2 = ((String)(Object)(this.hashtable.get(resourceName)));
         if (resourceName2 != null)
         {
             return resourceName2;

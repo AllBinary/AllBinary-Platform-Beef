@@ -40,7 +40,7 @@ namespace AllBinary
         {
             Features.SINGLETON = new Features();
         }
-        return ((Features)(Features.SINGLETON));
+        return ((Features)(Object)(Features.SINGLETON));
         }
     
 

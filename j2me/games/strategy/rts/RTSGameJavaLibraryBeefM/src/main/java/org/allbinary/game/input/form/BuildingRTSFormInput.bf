@@ -56,7 +56,7 @@ namespace AllBinary
         public override void setAllBinaryGameLayerManager(AllBinaryGameLayerManager allBinaryGameLayerManager)
         {
         base.setAllBinaryGameLayerManager(allBinaryGameLayerManager);
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(allBinaryGameLayerManager));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(allBinaryGameLayerManager));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         this.buildOnPathGameNotificationEvent.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
         this.spotTakenGameNotificationEvent.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
@@ -85,8 +85,8 @@ namespace AllBinary
 
         public bool isDemoLocked(ABCustomItem item)
         {
-        LayerInterfaceFactoryImageItem factoryItem = ((LayerInterfaceFactoryImageItem)(item));
-        DemoLockedWithCostLayerInterfaceFactoryInterface layerInterfaceFactoryInterface = ((DemoLockedWithCostLayerInterfaceFactoryInterface)(factoryItem.getLayerInterfaceFactoryInterface()));
+        LayerInterfaceFactoryImageItem factoryItem = ((LayerInterfaceFactoryImageItem)(Object)(item));
+        DemoLockedWithCostLayerInterfaceFactoryInterface layerInterfaceFactoryInterface = ((DemoLockedWithCostLayerInterfaceFactoryInterface)(Object)(factoryItem.getLayerInterfaceFactoryInterface()));
         if (LockedUtil.getInstance().isLocked() && layerInterfaceFactoryInterface.isDemoLocked())
         {
             return true;
@@ -106,7 +106,7 @@ namespace AllBinary
         {
             { JR.Throw(new JRuntimeException()); return; }
         }
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(layerManager));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(layerManager));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         if (this.isDemoLocked(item))
         {
@@ -120,7 +120,7 @@ namespace AllBinary
             if (!(this.isPositionBlocked()))
             {
                 GeographicMapCellType geographicMapCellType = geographicMapInterface.getCellTypeAt(geographicMapCellPosition);
-                RaceTrackGeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(geographicMapInterface.getGeographicMapCellTypeFactory()));
+                RaceTrackGeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(Object)(geographicMapInterface.getGeographicMapCellTypeFactory()));
                 if (!(raceTrackGeographicMapCellTypeFactory.isPath(geographicMapCellType)))
                 {
                     if (this.newUnconstructedRTSLayerInterfaceArray[itemIndex] == CollidableDestroyableDamageableLayer.getNullInstance())
@@ -129,12 +129,12 @@ namespace AllBinary
                     }
                     else
                     {
-                        RTSLayer positionedLayer = ((RTSLayer)(this.newUnconstructedRTSLayerInterfaceArray[itemIndex]));
+                        RTSLayer positionedLayer = ((RTSLayer)(Object)(this.newUnconstructedRTSLayerInterfaceArray[itemIndex]));
                         GPoint cellPoint = geographicMapCellPosition.getPoint();
                         positionedLayer.setPosition(cellPoint.getX(), cellPoint.getY(), cellPoint.getZ());
                         positionedLayer.geographicMapCellPositionAreaBase.update(geographicMapInterface);
                     }
-                    RTSLayer rtsLayer = ((RTSLayer)(this.newUnconstructedRTSLayerInterfaceArray[itemIndex]));
+                    RTSLayer rtsLayer = ((RTSLayer)(Object)(this.newUnconstructedRTSLayerInterfaceArray[itemIndex]));
                     this.attemptBuild(rtsPlayerLayerInterface, layerManager, rtsLayer, itemIndex);
                 }
                 else
@@ -178,10 +178,10 @@ namespace AllBinary
         GeographicMapCellType geographicMapCellType = null;
         for (int32 index = occupyList.size() - 1; index >= 0; index--)
         {
-            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(layerManager));
+            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(layerManager));
             BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
-            geographicMapCellType = geographicMapInterface.getCellTypeAt(((GeographicMapCellPosition)(occupyList.get(index))));
-            RaceTrackGeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(geographicMapInterface.getGeographicMapCellTypeFactory()));
+            geographicMapCellType = geographicMapInterface.getCellTypeAt(((GeographicMapCellPosition)(Object)(occupyList.get(index))));
+            RaceTrackGeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(Object)(geographicMapInterface.getGeographicMapCellTypeFactory()));
             if (raceTrackGeographicMapCellTypeFactory.isPath(geographicMapCellType))
             {
                 rtsPlayerLayerInterface.add(ErrorSound.getInstance());
@@ -265,7 +265,7 @@ namespace AllBinary
         GeographicMapCellPositionAreaBase geographicMapCellPositionArea = layerInterface.geographicMapCellPositionAreaBase;
         BasicArrayList occupyList = geographicMapCellPositionArea.getOccupyingGeographicMapCellPositionList();
         this.dropCellPositionHistory.addAll(occupyList, layerInterface);
-        RTSPlayerGameInput rtsPlayerGameInput = ((RTSPlayerGameInput)(rtsPlayerLayerInterface.getPlayerGameInput()));
+        RTSPlayerGameInput rtsPlayerGameInput = ((RTSPlayerGameInput)(Object)(rtsPlayerLayerInterface.getPlayerGameInput()));
         rtsPlayerGameInput.setSelectedRTSLayer(layerInterface, this.getSelectedGeographicCellPosition());
         layerManager.append_(layerInterface);
         rtsPlayerLayerInterface.add(BuildingSound.getInstance());

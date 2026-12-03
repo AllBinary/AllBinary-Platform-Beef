@@ -35,7 +35,7 @@ namespace AllBinary
         public static AllBinaryAndroidImageRotationAnimationFactory createFactoryU(Image image, AnimationBehaviorFactory animationBehaviorFactory)
         {
         AllBinaryAndroidImageRotationAnimationFactory androidImageRotationAnimationFactory = new AllBinaryAndroidImageRotationAnimationFactory(image, image.getWidth(), image.getHeight(), ((int16)((AngleFactory.getInstance().TOTAL_ANGLE / GameConfigurationCentral.getInstance().getGameControlFidelity()))), animationBehaviorFactory, false);
-        androidImageRotationAnimationFactory.init(-((image.getWidth() >> 2)), -((image.getHeight() >> 2)));
+        androidImageRotationAnimationFactory.init(-(((image.getWidth() >> 2))), -(((image.getHeight() >> 2))));
         return androidImageRotationAnimationFactory;
         }
     

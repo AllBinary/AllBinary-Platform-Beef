@@ -38,7 +38,7 @@ namespace AllBinary
         ArtificialIntelligenceInterface artificialIntelligenceInterface = this.getSelectedArtificialIntelligenceInterface();
         if (artificialIntelligenceInterface.getId() == ArtificialIntelligence.AI_ID)
         {
-            ArtificialIntelligenceTransitionInterface artificialIntelligenceTransitionInterface = ((ArtificialIntelligenceTransitionInterface)(artificialIntelligenceInterface));
+            ArtificialIntelligenceTransitionInterface artificialIntelligenceTransitionInterface = ((ArtificialIntelligenceTransitionInterface)(Object)(artificialIntelligenceInterface));
             artificialIntelligenceTransitionInterface.transition();
         }
         }

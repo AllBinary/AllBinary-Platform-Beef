@@ -34,7 +34,7 @@ namespace AllBinary
         {
         if (this.items.containsKey(id))
         {
-            String oldNumStr = JString.newString(((String)(this.items.get(id))));
+            String oldNumStr = JString.newString(((String)(Object)(this.items.get(id))));
             Object oldNumInt = JInteger.valueOf(oldNumStr);
             Object numInt = JInteger.valueOf(num);
             Object newNumInt = JR.boxInteger(JR.intValue(oldNumInt) + JR.intValue(numInt));
@@ -79,7 +79,7 @@ namespace AllBinary
             int32 size = ((int32)itemArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                product = JString.newString(((String)(itemArray[index])));
+                product = JString.newString(((String)(Object)(itemArray[index])));
                 weightFloat = JR.boxFloat(new InventoryEntity().getWeight(product));
                 weightFloat = JR.boxFloat(JR.floatValue(this.getNumberOf(product)) * JR.floatValue(weightFloat));
                 totalWeight.add(JR.toString(weightFloat));
@@ -110,7 +110,7 @@ namespace AllBinary
 
         public virtual Object getNumberOf(String product)
         {
-        String numStr = ((String)(this.items.get(product)));
+        String numStr = ((String)(Object)(this.items.get(product)));
         return JInteger.valueOf(numStr);
         }
     
@@ -123,12 +123,12 @@ namespace AllBinary
         {
             Set items = itemsAndNumberInBasket.keySet();
             InventoryEntityFactory inventoryEntityFactory = InventoryEntityFactory.getInstance();
-            InventoryEntity inventoryEntity = ((InventoryEntity)(inventoryEntityFactory.getInventoryEntityInstance()));
+            InventoryEntity inventoryEntity = ((InventoryEntity)(Object)(inventoryEntityFactory.getInventoryEntityInstance()));
             Object[] itemArray = items.toArray();
             int32 size = ((int32)itemArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                String product = JString.newString(((String)(itemArray[index])));
+                String product = JString.newString(((String)(Object)(itemArray[index])));
                 ItemInterface itemInterface = inventoryEntity.getItem(product);
                 Money productTotal = itemInterface.getPrice();
                 productTotal.multiply(JR.intValue(this.getNumberOf(product)));

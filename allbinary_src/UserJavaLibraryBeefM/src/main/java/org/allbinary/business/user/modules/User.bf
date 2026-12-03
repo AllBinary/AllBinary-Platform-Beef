@@ -75,42 +75,42 @@ namespace AllBinary
         {
         this.userName = new UserName(userHashMap).get();
         StringUtil stringUtil = StringUtil.getInstance();
-        String passwordString = stringUtil.getNonNull(((String)(userHashMap.get(UserData.PASSWORD))));
+        String passwordString = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.PASSWORD))));
         StringValidationUtil stringValidationUtil = StringValidationUtil.getInstance();
         if (stringValidationUtil.isEmpty(this.userName) && stringValidationUtil.isEmpty(passwordString))
         {
-            this.userName = stringUtil.getNonNull(((String)(userHashMap.get(WeblisketSessionData.REMOVABLEUSERNAME))));
-            passwordString = stringUtil.getNonNull(((String)(userHashMap.get(WeblisketSessionData.REMOVABLEPASSWORD))));
+            this.userName = stringUtil.getNonNull(((String)(Object)(userHashMap.get(WeblisketSessionData.REMOVABLEUSERNAME))));
+            passwordString = stringUtil.getNonNull(((String)(Object)(userHashMap.get(WeblisketSessionData.REMOVABLEPASSWORD))));
         }
-        String encryption = stringUtil.getNonNull(((String)(userHashMap.get(EntryData.getInstance().ENCRYPTION))));
-        String secret = stringUtil.getNonNull(((String)(userHashMap.get(UserData.SECRET))));
+        String encryption = stringUtil.getNonNull(((String)(Object)(userHashMap.get(EntryData.getInstance().ENCRYPTION))));
+        String secret = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.SECRET))));
         this.password = new Password(passwordString);
-        this.prefixName = stringUtil.getNonNull(((String)(userHashMap.get(UserData.PREFIXNAME))));
-        this.firstName = stringUtil.getNonNull(((String)(userHashMap.get(UserData.FIRSTNAME))));
-        this.lastName = stringUtil.getNonNull(((String)(userHashMap.get(UserData.LASTNAME))));
-        this.middleName = stringUtil.getNonNull(((String)(userHashMap.get(UserData.MIDDLENAME))));
-        this.suffixName = stringUtil.getNonNull(((String)(userHashMap.get(UserData.SUFFIXNAME))));
-        this.company = stringUtil.getNonNull(((String)(userHashMap.get(UserData.COMPANY))));
-        this.positionAtCompany = stringUtil.getNonNull(((String)(userHashMap.get(UserData.POSITIONATCOMPANY))));
-        this.mainEmail = stringUtil.getNonNull(((String)(userHashMap.get(UserData.MAINEMAIL))));
-        this.secondaryEmail = stringUtil.getNonNull(((String)(userHashMap.get(UserData.SECONDARYEMAIL))));
-        this.homePhone = stringUtil.getNonNull(((String)(userHashMap.get(UserData.HOMEPHONE))));
-        this.cellPhone = stringUtil.getNonNull(((String)(userHashMap.get(UserData.CELLPHONE))));
-        this.workPhone = stringUtil.getNonNull(((String)(userHashMap.get(UserData.WORKPHONE))));
-        this.otherContact = stringUtil.getNonNull(((String)(userHashMap.get(UserData.OTHERCONTACT))));
-        this.electronicDevice = stringUtil.getNonNull(((String)(userHashMap.get(UserData.ELECTRONICDEVICE))));
-        this.fax = stringUtil.getNonNull(((String)(userHashMap.get(UserData.FAX))));
-        this.role = UserRoleB.getRole(((String)(userHashMap.get(JString.toString(UserRoleData.NAME)))));
-        this.permissions = stringUtil.getNonNull(((String)(userHashMap.get(UserData.PERMISSIONS))));
+        this.prefixName = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.PREFIXNAME))));
+        this.firstName = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.FIRSTNAME))));
+        this.lastName = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.LASTNAME))));
+        this.middleName = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.MIDDLENAME))));
+        this.suffixName = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.SUFFIXNAME))));
+        this.company = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.COMPANY))));
+        this.positionAtCompany = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.POSITIONATCOMPANY))));
+        this.mainEmail = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.MAINEMAIL))));
+        this.secondaryEmail = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.SECONDARYEMAIL))));
+        this.homePhone = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.HOMEPHONE))));
+        this.cellPhone = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.CELLPHONE))));
+        this.workPhone = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.WORKPHONE))));
+        this.otherContact = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.OTHERCONTACT))));
+        this.electronicDevice = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.ELECTRONICDEVICE))));
+        this.fax = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.FAX))));
+        this.role = UserRoleB.getRole(((String)(Object)(userHashMap.get(JString.toString(UserRoleData.NAME)))));
+        this.permissions = stringUtil.getNonNull(((String)(Object)(userHashMap.get(UserData.PERMISSIONS))));
         if ((!(stringValidationUtil.isEmpty(this.permissions))) && (JString.compareTo(this.permissions, StoreFrontData.getInstance().NAME) == 0))
         {
-            this.permissions = stringUtil.getNonNull(((String)(userHashMap.get(StoreFrontData.getInstance().NAME))));
+            this.permissions = stringUtil.getNonNull(((String)(Object)(userHashMap.get(StoreFrontData.getInstance().NAME))));
         }
         else if (this.permissions == null)
         {
             this.permissions = "No Permissions";
         }
-        this.enable = stringUtil.getNonNull(((String)(userHashMap.get(EntryData.getInstance().ENABLE))));
+        this.enable = stringUtil.getNonNull(((String)(Object)(userHashMap.get(EntryData.getInstance().ENABLE))));
         }
     
 

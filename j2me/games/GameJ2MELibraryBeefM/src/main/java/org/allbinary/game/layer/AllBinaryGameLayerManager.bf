@@ -41,7 +41,7 @@ namespace AllBinary
         {
             AllBinaryGameLayerManager.NULL_ALLBINARY_LAYER_MANAGER = new AllBinaryGameLayerManager(BasicColorFactory.getInstance().BLACK, BasicColorFactory.getInstance().WHITE, GameInfo.NONE);
         }
-        return ((AllBinaryGameLayerManager)(AllBinaryGameLayerManager.NULL_ALLBINARY_LAYER_MANAGER));
+        return ((AllBinaryGameLayerManager)(Object)(AllBinaryGameLayerManager.NULL_ALLBINARY_LAYER_MANAGER));
         }
     
 
@@ -112,7 +112,7 @@ namespace AllBinary
         int32 size = ((int32)layerProcessorInterfaceArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            layerProcessorInterfaceArray[index] = ((LayerProcessor)(list.objectArray[index]));
+            layerProcessorInterfaceArray[index] = ((LayerProcessor)(Object)(list.objectArray[index]));
         }
         this.setLayerProcessorArray(layerProcessorInterfaceArray);
         }

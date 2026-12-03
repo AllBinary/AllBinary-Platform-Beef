@@ -35,7 +35,7 @@ namespace AllBinary
         public override void setAllBinaryGameLayerManager(AllBinaryGameLayerManager allBinaryGameLayerManager)
         {
         base.setAllBinaryGameLayerManager(allBinaryGameLayerManager);
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(allBinaryGameLayerManager));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(allBinaryGameLayerManager));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         int32 size = ((int32)this.rtsFormInputArray.Count);
         for (int32 index = 0; index < size; index++)

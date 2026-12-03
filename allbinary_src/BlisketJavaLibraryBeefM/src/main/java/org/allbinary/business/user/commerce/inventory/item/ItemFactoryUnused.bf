@@ -25,13 +25,13 @@ namespace AllBinary
 
         public static TableMappingInterface getInstance(HashMap hashMap)
         {
-        return ((TableMappingInterface)(new Item(hashMap)));
+        return ((TableMappingInterface)(Object)(new Item(hashMap)));
         }
     
 
         public static TableMappingInterface getInstance(HttpServletRequest request)
         {
-        return ((TableMappingInterface)(new Item(new RequestParams(request).toHashMap())));
+        return ((TableMappingInterface)(Object)(new Item(new RequestParams(request).toHashMap())));
         }
     }
 }

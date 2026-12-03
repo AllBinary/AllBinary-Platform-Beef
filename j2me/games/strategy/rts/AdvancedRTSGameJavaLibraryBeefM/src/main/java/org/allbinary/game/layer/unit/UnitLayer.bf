@@ -65,7 +65,7 @@ namespace AllBinary
             this.cellPositionFactory = CellPositionFactory.getInstance();
             this.accelerationBasicDecimal = new BasicDecimal(1600);
             this.decelerationBasicDecimal = new BasicDecimal(-1000);
-            this.resourceAnimation = ((IndexedAnimation)(NullIndexedAnimationFactory.getFactoryInstance().getInstance(0)));
+            this.resourceAnimation = ((IndexedAnimation)(Object)(NullIndexedAnimationFactory.getFactoryInstance().getInstance(0)));
             this.pathAnimation = NullAnimationFactory.getFactoryInstance().getInstance(0);
             this.captionAnimationHelper = new CaptionAnimationHelper(FeaturedAnimationInterfaceFactoryInterfaceFactory.getInstance().get(LayerCaptionResources.getInstance().RESOURCE).getInstance(0), -23, -25, 6, 0);
             this.resourceLoad = 0;
@@ -97,17 +97,17 @@ namespace AllBinary
         }
         if (Features.getInstance().isFeature(GameFeatureFactory.getInstance().HEALTH_BARS))
         {
-            this.healthBar = new HealthBar(this, this.getHealthInterface(), new HealthBarTwodAnimation(((AllBinaryLayer)(this)), BasicHudFactory.getInstance().BOTTOMLEFT), -1);
+            this.healthBar = new HealthBar(this, this.getHealthInterface(), new HealthBarTwodAnimation(((AllBinaryLayer)(Object)(this)), BasicHudFactory.getInstance().BOTTOMLEFT), -1);
         }
         else
         {
             this.healthBar = NullPaintable.getInstance();
         }
-        this.decalAnimation = ((RotationAnimation)(decalAnimationInterfaceFactoryInterface.getInstance(0)));
-        this.initResourceAnimation = ((RotationAnimation)(resourceAnimationInterfaceFactoryInterface.getInstance(0)));
+        this.decalAnimation = ((RotationAnimation)(Object)(decalAnimationInterfaceFactoryInterface.getInstance(0)));
+        this.initResourceAnimation = ((RotationAnimation)(Object)(resourceAnimationInterfaceFactoryInterface.getInstance(0)));
         this.initResourceAnimation.setFrameByDirection(direction);
         this.decalAnimation.setFrameByDirection(direction);
-        this.rotationAnimationInterfaceP = ((RotationAnimation)(this.indexedButShouldBeRotationAnimationInterface));
+        this.rotationAnimationInterfaceP = ((RotationAnimation)(Object)(this.indexedButShouldBeRotationAnimationInterface));
         this.rotationAnimationInterfaceP.setFrameByDirection(direction);
         this.setMaxLevel(12);
         this.vehicleProperties = vehicleProperties;
@@ -129,7 +129,7 @@ namespace AllBinary
         hashtable.put(this.groupCommonFactory.ID, this.getGroupInterface());
         hashtable.put(Layer.ID, this);
         hashtable.put(AllBinaryGameLayerManager.ID, this.allBinaryGameLayerManagerP);
-        this.setWaypointBehavior(new UnitWaypointBehavior2(this, ((AdvancedRTSGameLayer)(this.waypointLayerInterfaceFactoryInterface.getNextInstance(hashtable, this.x, this.y, this.z)))));
+        this.setWaypointBehavior(new UnitWaypointBehavior2(this, ((AdvancedRTSGameLayer)(Object)(this.waypointLayerInterfaceFactoryInterface.getNextInstance(hashtable, this.x, this.y, this.z)))));
         Features features = Features.getInstance();
         WaypointBase waypoint = ((J2MEUtil.isHTML()) ? (new MultipassNoCacheWaypoint(this, AttackSound.getInstance())) : (new NoCacheWaypoint(this, AttackSound.getInstance())));
         this.getWaypointBehavior().setWaypoint(waypoint);
@@ -158,7 +158,7 @@ namespace AllBinary
             this.sensorGeographicMapCellPositionList.clear();
             this.sensorGeographicMapCellPositionList.add(currentGeographicMapCellPosition);
             int32 sensorRange = this.weaponRange * UnitLayer.SENSOR_RANGE_MULTIPLIER;
-            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.allBinaryGameLayerManagerP));
+            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.allBinaryGameLayerManagerP));
             BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
             AllBinaryTiledLayer tiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
             int32 totalCells = (sensorRange / tiledLayer.getCellHeight()) / 2;
@@ -250,8 +250,8 @@ namespace AllBinary
         int32 currentDistance = JInteger.MAX_VALUE;
         for (int32 index = pathsList.size() - 1; index >= 0; index--)
         {
-            BasicArrayList geographicMapCellPositionBasicArrayList = ((BasicArrayList)(pathsList.get(index)));
-            GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(geographicMapCellPositionBasicArrayList.get(geographicMapCellPositionBasicArrayList.size() - 1)));
+            BasicArrayList geographicMapCellPositionBasicArrayList = ((BasicArrayList)(Object)(pathsList.get(index)));
+            GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(geographicMapCellPositionBasicArrayList.get(geographicMapCellPositionBasicArrayList.size() - 1)));
             currentDistance = this.layerDistanceUtil.getDistanceAt(this, geographicMapCellPosition.getMidPoint());
             if (currentDistance < shortestDistance)
             {
@@ -261,8 +261,8 @@ namespace AllBinary
         }
         if (closestIndex >= 0)
         {
-            BasicArrayList geographicMapCellPositionBasicArrayList = ((BasicArrayList)(pathsList.get(closestIndex)));
-            GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(geographicMapCellPositionBasicArrayList.get(0)));
+            BasicArrayList geographicMapCellPositionBasicArrayList = ((BasicArrayList)(Object)(pathsList.get(closestIndex)));
+            GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(geographicMapCellPositionBasicArrayList.get(0)));
             this.teleportTo(geographicMapCellPosition);
         }
         }
@@ -277,7 +277,7 @@ namespace AllBinary
         public override void onMovement(TrackingEvent trackingEvent)
         {
         {
-            AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(trackingEvent.getLayerInterface()));
+            AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(Object)(trackingEvent.getLayerInterface()));
             if (layerInterface.getGroupInterface()[0] != this.getGroupInterface()[0])
             {
                 this.getUnitWaypointBehavior().getPossibleTargetList().add(layerInterface);
@@ -294,7 +294,7 @@ namespace AllBinary
 
         public override void onMovementFound(TrackingEvent trackingEvent)
         {
-        AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(trackingEvent.getLayerInterface()));
+        AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(Object)(trackingEvent.getLayerInterface()));
         if (layerInterface.getGroupInterface()[0] != this.getGroupInterface()[0])
         {
             this.getUnitWaypointBehavior().getPossibleTargetList().add(layerInterface);
@@ -304,7 +304,7 @@ namespace AllBinary
 
         public virtual void initRangeHack()
         {
-        BasicWeaponPart basicWeaponPart = ((BasicWeaponPart)(this.getPartInterfaceArray()[0]));
+        BasicWeaponPart basicWeaponPart = ((BasicWeaponPart)(Object)(this.getPartInterfaceArray()[0]));
         WeaponProperties weaponProperties = basicWeaponPart.getWeaponProperties();
         this.weaponRange = weaponProperties.getRange();
         this.initRangeAnimation = AdjustedCircleAnimation.createW(this.weaponRange, this.weaponRange, this.getWidth(), this.basicColorFactory.GREEN);
@@ -362,10 +362,10 @@ namespace AllBinary
 
         public override GeographicMapCellPosition getCurrentGeographicMapCellPosition()
         {
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.allBinaryGameLayerManagerP));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.allBinaryGameLayerManagerP));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         GeographicMapCellPosition geographicMapCellPosition = geographicMapInterface.getCellPositionAtXY(this.x + this.getHalfWidth(), this.y + this.getHalfHeight());
-        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(geographicMapInterface));
+        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(Object)(geographicMapInterface));
         if (!(raceTrackGeographicMap.isValid(geographicMapCellPosition)))
         {
             { JR.Throw(new JException(JR.cat("Position is not really on the map: ", JR.str(geographicMapCellPosition)))); return default; }
@@ -462,7 +462,7 @@ namespace AllBinary
         AngleInfo angleInfo = this.rotationAnimationInterfaceP.getAngleInfoP();
         int32 angle = ((int32)((angleInfo.getAngle() + this.slightAngle)));
         this.hashtable.put(SmallIntegerSingletonFactory.getInstance().getAt(1), SmallIntegerSingletonFactory.getInstance().getAt(((int32)(AngleFactory.getInstance().getAt(angle).getValue()))));
-        SalvoInterface salvoInterface = ((SalvoInterface)(this.getPartInterfaceArray()[0]));
+        SalvoInterface salvoInterface = ((SalvoInterface)(Object)(this.getPartInterfaceArray()[0]));
         salvoInterface.process(layerManager, ((int16)(angle)), ((int16)(90)));
         }
     
@@ -492,7 +492,7 @@ namespace AllBinary
 
         public override void trackTo(String reason)
         {
-        WaypointBehaviorBase waypointBehaviorBase = ((WaypointBehaviorBase)(this.waypointBehaviorBase));
+        WaypointBehaviorBase waypointBehaviorBase = ((WaypointBehaviorBase)(Object)(this.waypointBehaviorBase));
         GeographicMapCellPosition nextUnvisitedPathGeographicMapCellPosition = waypointBehaviorBase.getNextUnvisitedPathGeographicMapCellPosition();
         GPoint point = nextUnvisitedPathGeographicMapCellPosition.getMidPoint();
         int32 dx = (this.getXP() + this.getHalfWidth()) - point.getX();
@@ -512,7 +512,7 @@ namespace AllBinary
         public bool turnTo(int32 dx, int32 dy, int32 targetAngle)
         {
             var targetAngle = targetAngle;
-        WaypointBehaviorBase waypointBehaviorBase = ((WaypointBehaviorBase)(this.waypointBehaviorBase));
+        WaypointBehaviorBase waypointBehaviorBase = ((WaypointBehaviorBase)(Object)(this.waypointBehaviorBase));
         GeographicMapCellPosition nextUnvisitedPathGeographicMapCellPosition = waypointBehaviorBase.getNextUnvisitedPathGeographicMapCellPosition();
         bool evading = false;
         if (JR.same(this.getUnitWaypointBehavior().getSensorAction(), SensorActionFactory.getInstance().EVADE))
@@ -606,7 +606,7 @@ namespace AllBinary
 
         public void handleDeltalX(int32 dx, int32 dy)
         {
-        WaypointBehaviorBase waypointBehaviorBase = ((WaypointBehaviorBase)(this.waypointBehaviorBase));
+        WaypointBehaviorBase waypointBehaviorBase = ((WaypointBehaviorBase)(Object)(this.waypointBehaviorBase));
         GeographicMapCellPosition nextUnvisitedPathGeographicMapCellPosition = waypointBehaviorBase.getNextUnvisitedPathGeographicMapCellPosition();
         if (dx > 0)
         {
@@ -624,7 +624,7 @@ namespace AllBinary
 
         public void handleDeltalY(int32 dx, int32 dy)
         {
-        WaypointBehaviorBase waypointBehaviorBase = ((WaypointBehaviorBase)(this.waypointBehaviorBase));
+        WaypointBehaviorBase waypointBehaviorBase = ((WaypointBehaviorBase)(Object)(this.waypointBehaviorBase));
         GeographicMapCellPosition nextUnvisitedPathGeographicMapCellPosition = waypointBehaviorBase.getNextUnvisitedPathGeographicMapCellPosition();
         if (dy > 0)
         {
@@ -647,7 +647,7 @@ namespace AllBinary
         {
             for (int32 index = list.size() - 1; index >= 0; index--)
             {
-                SteeringVisitor steeringVisitor = ((SteeringVisitor)(list.get(index)));
+                SteeringVisitor steeringVisitor = ((SteeringVisitor)(Object)(list.get(index)));
                 Object anyType = steeringVisitor.visit(this);
                 if (anyType == null)
                 {
@@ -696,10 +696,10 @@ namespace AllBinary
             if ((velocityXScaled != 0L) || (velocityYScaled != 0L))
             {
                 this.getUnitWaypointBehavior().setMoving(true);
-                GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.allBinaryGameLayerManagerP));
+                GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.allBinaryGameLayerManagerP));
                 BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
                 this.layerPartialCellPositionsUtil.getAllDXY(geographicMapInterface, this, ((int32)(velocityXScaled)), ((int32)(velocityYScaled)), UnitLayer.getPartialpositionlist());
-                GeographicMapCellPosition cellPosition = ((GeographicMapCellPosition)(DropCellPositionHistory.getInstance().getCellPositionWithDrop(UnitLayer.getPartialpositionlist())));
+                GeographicMapCellPosition cellPosition = ((GeographicMapCellPosition)(Object)(DropCellPositionHistory.getInstance().getCellPositionWithDrop(UnitLayer.getPartialpositionlist())));
                 if (JR.same(cellPosition, this.cellPositionFactory.NONE))
                 {
                     AllBinaryTiledLayer tiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
@@ -768,7 +768,7 @@ namespace AllBinary
 
         public virtual void onBuildingEvent(RTSLayerEvent event)
         {
-        BuildingLayer buildingLayer = ((BuildingLayer)(event.getRtsLayer()));
+        BuildingLayer buildingLayer = ((BuildingLayer)(Object)(event.getRtsLayer()));
         this.getUnitWaypointBehavior().moveAwayFromBuilding(buildingLayer);
         }
     
@@ -840,7 +840,7 @@ namespace AllBinary
 
         public virtual void clearResourceAnimation()
         {
-        this.resourceAnimation = ((IndexedAnimation)(NullIndexedAnimationFactory.getFactoryInstance().getInstance(0)));
+        this.resourceAnimation = ((IndexedAnimation)(Object)(NullIndexedAnimationFactory.getFactoryInstance().getInstance(0)));
         }
     
 
@@ -905,7 +905,7 @@ namespace AllBinary
 
         public virtual UnitWaypointBehavior getUnitWaypointBehavior()
         {
-        return ((UnitWaypointBehavior)(this.getWaypointBehavior()));
+        return ((UnitWaypointBehavior)(Object)(this.getWaypointBehavior()));
         }
     
 

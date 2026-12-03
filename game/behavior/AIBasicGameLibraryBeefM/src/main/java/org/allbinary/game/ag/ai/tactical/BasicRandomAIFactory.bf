@@ -24,12 +24,12 @@ namespace AllBinary
 
         public virtual ArtificialIntelligenceInterface getInstance(ABHashtable hashtable, AllBinaryLayer ownerLayerInterface, GameInput gameInput)
         {
-        Visitor visitor = ((Visitor)(hashtable.get(((Object)(BasicAI.AI_VISITOR)))));
+        Visitor visitor = ((Visitor)(Object)(hashtable.get(((Object)(BasicAI.AI_VISITOR)))));
         if (visitor == null)
         {
             { JR.Throw(new JException("No Visitor Provided")); return default; }
         }
-        InputProbability inputProbability = ((InputProbability)(hashtable.get(((Object)(InputProbability.INPUT_PROBABILITY)))));
+        InputProbability inputProbability = ((InputProbability)(Object)(hashtable.get(((Object)(InputProbability.INPUT_PROBABILITY)))));
         return new BasicRandomAI(ownerLayerInterface, gameInput, inputProbability, visitor);
         }
     }

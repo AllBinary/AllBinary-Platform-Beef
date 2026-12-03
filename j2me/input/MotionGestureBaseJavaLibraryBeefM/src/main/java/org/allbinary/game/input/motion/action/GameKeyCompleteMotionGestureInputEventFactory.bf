@@ -54,7 +54,7 @@ namespace AllBinary
         this.logUtil.putF(JR.toString(new StringMaker().append_(CommonLabels.getInstance().START_LABEL).appendint(this.eventList.size())), this, "updateAll");
         for (int32 index = this.eventList.size() - 1; index >= 0; index--)
         {
-            GameKeyCompleteMotionGestureInputEvent gameKeyCompleteMotionGestureInputEvent = ((GameKeyCompleteMotionGestureInputEvent)(this.eventList.objectArray[index]));
+            GameKeyCompleteMotionGestureInputEvent gameKeyCompleteMotionGestureInputEvent = ((GameKeyCompleteMotionGestureInputEvent)(Object)(this.eventList.objectArray[index]));
             gameKeyCompleteMotionGestureInputEvent.update();
         }
         }

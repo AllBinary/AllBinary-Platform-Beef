@@ -67,7 +67,7 @@ namespace AllBinary
         {
             BasicTouchInputFactory.instance = new BasicTouchInputFactory();
         }
-        return ((BasicTouchInputFactory)(BasicTouchInputFactory.instance));
+        return ((BasicTouchInputFactory)(Object)(BasicTouchInputFactory.instance));
         }
     
 
@@ -102,7 +102,7 @@ namespace AllBinary
         this.logUtil.putF(JR.toString(new StringMaker().append_(CommonLabels.getInstance().START).appendint(list.size())), this, "updateAll");
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            TouchButtonInput touchButtonInput = ((TouchButtonInput)(list.get(index)));
+            TouchButtonInput touchButtonInput = ((TouchButtonInput)(Object)(list.get(index)));
             touchButtonInput.update(inputToGameKeyMapping);
         }
         }

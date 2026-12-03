@@ -56,8 +56,8 @@ namespace AllBinary
 
         public virtual void getFormData(HashMap hashMap)
         {
-        this.logoFileItem = ((FileItem)(hashMap.get(LogoData.getInstance().IMAGE)));
-        this.logoAbPath = new AbPath(((String)(hashMap.get(LogoData.getInstance().IMAGEPATH))), StringUtil.getInstance().EMPTY_STRING);
+        this.logoFileItem = ((FileItem)(Object)(hashMap.get(LogoData.getInstance().IMAGE)));
+        this.logoAbPath = new AbPath(((String)(Object)(hashMap.get(LogoData.getInstance().IMAGEPATH))), StringUtil.getInstance().EMPTY_STRING);
         if (this.logoFileItem != null)
         {
             this.logoFile = HttpRequestUtil.getInstance().generateFileName(this.logoFileItem.getName());

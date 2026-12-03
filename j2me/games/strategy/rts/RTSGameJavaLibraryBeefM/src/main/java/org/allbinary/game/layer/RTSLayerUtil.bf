@@ -69,7 +69,7 @@ namespace AllBinary
         BasicWeaponPart partInterface = null;
         for (int32 index = size; (--index) >= 0; )
         {
-            partInterface = ((BasicWeaponPart)(partInterfaceArray[index]));
+            partInterface = ((BasicWeaponPart)(Object)(partInterfaceArray[index]));
             partInterface.setWeaponProperties(this.createWeaponProperties(partInterface.getWeaponProperties(), rtsLayer.getLevel(), rtsLayer.getLevel() + 1));
         }
         rtsLayer.select();
@@ -84,7 +84,7 @@ namespace AllBinary
         BasicWeaponPart partInterface = null;
         for (int32 index = size; (--index) >= 0; )
         {
-            partInterface = ((BasicWeaponPart)(partInterfaceArray[index]));
+            partInterface = ((BasicWeaponPart)(Object)(partInterfaceArray[index]));
             partInterface.setWeaponProperties(this.createWeaponProperties(partInterface.getWeaponProperties(), rtsLayer.getLevel(), rtsLayer.getLevel() - 1));
         }
         rtsLayer.select();
@@ -114,7 +114,7 @@ namespace AllBinary
         WeaponProperties weaponProperties = null;
         for (int32 index = size - 1; index >= 0; index--)
         {
-            partInterface = ((BasicWeaponPart)(partInterfaceArray[index]));
+            partInterface = ((BasicWeaponPart)(Object)(partInterfaceArray[index]));
             weaponProperties = partInterface.getWeaponProperties();
             total += this.getWeaponPropertiesCost(weaponProperties);
         }
@@ -133,7 +133,7 @@ namespace AllBinary
         int32 currentWeaponCost = 0;
         for (int32 index = size - 1; index >= 0; index--)
         {
-            partInterface = ((BasicWeaponPart)(partInterfaceArray[index]));
+            partInterface = ((BasicWeaponPart)(Object)(partInterfaceArray[index]));
             weaponProperties = partInterface.getWeaponProperties();
             downgradeWeaponCost = this.getWeaponPropertiesCost(this.createWeaponProperties(weaponProperties, rtsLayer.getLevel() - 1, rtsLayer.getLevel()));
             currentWeaponCost = this.getWeaponPropertiesCost(weaponProperties);
@@ -156,7 +156,7 @@ namespace AllBinary
         int32 currentWeaponCost = 0;
         for (int32 index = size - 1; index >= 0; index--)
         {
-            partInterface = ((BasicWeaponPart)(partInterfaceArray[index]));
+            partInterface = ((BasicWeaponPart)(Object)(partInterfaceArray[index]));
             weaponProperties = partInterface.getWeaponProperties();
             upgradedWeaponCost = this.getWeaponPropertiesCost(this.createWeaponProperties(weaponProperties, rtsLayer.getLevel() + 1, rtsLayer.getLevel()));
             currentWeaponCost = this.getWeaponPropertiesCost(weaponProperties);
@@ -172,7 +172,7 @@ namespace AllBinary
         RTSLayer rtsLayer = null;
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            rtsLayer = ((RTSLayer)(list.get(index)));
+            rtsLayer = ((RTSLayer)(Object)(list.get(index)));
             rtsLayer.setDestroyed(true);
         }
         list.clear();

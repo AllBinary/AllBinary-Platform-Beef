@@ -56,7 +56,7 @@ namespace AllBinary
         {
             this.logUtil.putF(this.commonStrings.START, this, this.commonStrings.GET_INSTANCE);
         }
-        UserEmailEventHandler userEmailEventHandler = ((UserEmailEventHandler)(this.userEmailEventHandlerHashMap.get(userEmailEventNameData)));
+        UserEmailEventHandler userEmailEventHandler = ((UserEmailEventHandler)(Object)(this.userEmailEventHandlerHashMap.get(userEmailEventNameData)));
         if (userEmailEventHandler == null)
         {
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().EMAILLOGGING))

@@ -25,7 +25,7 @@ namespace AllBinary
 
         public static TransformDocumentInterface getInstance()
         {
-        return ((TransformDocumentInterface)(new TransformDocument()));
+        return ((TransformDocumentInterface)(Object)(new TransformDocument()));
         }
     }
 }

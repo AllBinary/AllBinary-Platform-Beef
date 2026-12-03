@@ -30,7 +30,7 @@ namespace AllBinary
         
         if (!JR.same(allBinaryLayerInterface, TrackingEventHandler.getInstance()))
         {
-            this.setLayerInterface(((AllBinaryLayer)(allBinaryLayerInterface)));
+            this.setLayerInterface(((AllBinaryLayer)(Object)(allBinaryLayerInterface)));
         }
         }
     

@@ -25,7 +25,7 @@ namespace AllBinary
 
         public virtual Object visit(Object anyType)
         {
-        return ((Object)(this.visit(((AbFile)(anyType)))));
+        return ((Object)(this.visit(((AbFile)(Object)(anyType)))));
         }
     
 

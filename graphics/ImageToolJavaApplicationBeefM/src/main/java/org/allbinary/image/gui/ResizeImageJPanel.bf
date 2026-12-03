@@ -171,7 +171,7 @@ namespace AllBinary
                 LogUtil logUtil = LogUtil.getInstance();
                 {
                     ImageUtil imageUtil = ImageUtil.getInstance();
-                    Object percent = JInteger.valueOf(((String)(this.jouter.jComboBox1.getSelectedItem())));
+                    Object percent = JInteger.valueOf(((String)(Object)(this.jouter.jComboBox1.getSelectedItem())));
                     Object percentAsFloat = JFloat.parseFloat(this.jouter.floatPercentJTextField.getText());
                     ImageProcessorInput imageProcessorInput = this.jouter.getImageProcessorInput();
                     File[] files = imageProcessorInput.getFiles();
@@ -186,8 +186,8 @@ namespace AllBinary
                     }
                     else
                     {
-                        Object width = JInteger.valueOf(((String)(this.jouter.jTextField1.getText())));
-                        Object height = JInteger.valueOf(((String)(this.jouter.jTextField2.getText())));
+                        Object width = JInteger.valueOf(((String)(Object)(this.jouter.jTextField1.getText())));
+                        Object height = JInteger.valueOf(((String)(Object)(this.jouter.jTextField2.getText())));
                         generatedBufferedImageArray = imageUtil.createBufferedImage3(imageProcessorInput.getBufferedImageArray(), width, height, true);
                     }
                     Raster araster = generatedBufferedImageArray[0].getAlphaRaster();

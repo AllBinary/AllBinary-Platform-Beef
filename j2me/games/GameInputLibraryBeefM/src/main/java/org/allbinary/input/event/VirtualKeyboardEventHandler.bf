@@ -46,8 +46,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        VirtualKeyboardEventListenerInterface virtualKeyboardEventListenerInterface = ((VirtualKeyboardEventListenerInterface)(eventListenerInterface));
-        virtualKeyboardEventListenerInterface.onVirtualKeyboardEvent(((VirtualKeyboardEvent)(eventObject)));
+        VirtualKeyboardEventListenerInterface virtualKeyboardEventListenerInterface = ((VirtualKeyboardEventListenerInterface)(Object)(eventListenerInterface));
+        virtualKeyboardEventListenerInterface.onVirtualKeyboardEvent(((VirtualKeyboardEvent)(Object)(eventObject)));
         }
     
 

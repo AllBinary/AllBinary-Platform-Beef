@@ -26,7 +26,7 @@ namespace AllBinary
 
         public override void processAt(AllBinaryLayerManager allBinaryLayerManager, AllBinaryLayer layerInterface, int32 index)
         {
-        ArtificialIntelligenceCompositeInterface artificialIntelligenceCompositeInterface = ((ArtificialIntelligenceCompositeInterface)(layerInterface));
+        ArtificialIntelligenceCompositeInterface artificialIntelligenceCompositeInterface = ((ArtificialIntelligenceCompositeInterface)(Object)(layerInterface));
         artificialIntelligenceCompositeInterface.getArtificialIntelligenceInterface().processAI(allBinaryLayerManager);
         }
     

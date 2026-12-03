@@ -24,7 +24,7 @@ namespace AllBinary
 
         public virtual void visit(AllBinaryTiledLayer tiledLayer, GeographicMapCellPosition cellPosition)
         {
-        GeologicalGeographicMapCellPosition geologicalGeographicMapCellPosition = (((GeologicalGeographicMapCellPosition)(cellPosition)));
+        GeologicalGeographicMapCellPosition geologicalGeographicMapCellPosition = (((GeologicalGeographicMapCellPosition)(Object)(cellPosition)));
         geologicalGeographicMapCellPosition.getGeologicalResource().init();
         }
     }

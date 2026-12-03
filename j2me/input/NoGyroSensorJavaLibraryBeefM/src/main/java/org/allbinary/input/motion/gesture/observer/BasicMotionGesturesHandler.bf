@@ -37,8 +37,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        BaseMotionGestureEventListener baseMotionGestureEventListener = ((BaseMotionGestureEventListener)(eventListenerInterface));
-        baseMotionGestureEventListener.onMotionGestureEvent(((MotionGestureEvent)(eventObject)));
+        BaseMotionGestureEventListener baseMotionGestureEventListener = ((BaseMotionGestureEventListener)(Object)(eventListenerInterface));
+        baseMotionGestureEventListener.onMotionGestureEvent(((MotionGestureEvent)(Object)(eventObject)));
         }
     }
 }

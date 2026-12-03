@@ -39,7 +39,7 @@ namespace AllBinary
         PaintableInterface paintableInterface = null;
         for (int32 index = ((int32)this.paintableArray.Count); (--index) >= 0; )
         {
-            paintableInterface = ((PaintableInterface)(this.paintableArray[index]));
+            paintableInterface = ((PaintableInterface)(Object)(this.paintableArray[index]));
             paintableInterface.paintThreed(graphics);
         }
         }

@@ -81,7 +81,7 @@ namespace AllBinary
         {
             this.jfields_RootStoreCategoryProperties();
         this.transformInfoInterface = transformInfoInterface;
-        String categoryPath = JString.newString(((String)(categoryPropertiesHashMap.get(CategoryData.getInstance().NAME))));
+        String categoryPath = JString.newString(((String)(Object)(categoryPropertiesHashMap.get(CategoryData.getInstance().NAME))));
         this.abPath = new AbPath(categoryPath, StringUtil.getInstance().EMPTY_STRING);
         this.category = this.pathData.getNameFromPath(categoryPath);
         if (StringValidationUtil.getInstance().isEmpty(this.category))
@@ -96,10 +96,10 @@ namespace AllBinary
 
         public virtual void initPath()
         {
-        TransformInfoHttpInterface transformInfoHttpStoreInterface = ((TransformInfoHttpInterface)(this.transformInfoInterface));
+        TransformInfoHttpInterface transformInfoHttpStoreInterface = ((TransformInfoHttpInterface)(Object)(this.transformInfoInterface));
         StoreFrontInterface storeFrontInterface = StoreFrontFactory.getInstance(transformInfoHttpStoreInterface.getStoreName());
         String postPath = JR.cat(JR.str(storeFrontInterface.getCurrentHostNamePath()), JR.str(storeFrontInterface.getCategoryPath()));
-        HttpServletRequest httpServletRequest = ((HttpServletRequest)(transformInfoHttpStoreInterface.getPageContext().getRequest()));
+        HttpServletRequest httpServletRequest = ((HttpServletRequest)(Object)(transformInfoHttpStoreInterface.getPageContext().getRequest()));
         this.webAppAbPath = new AbPath(JR.cat(JR.str(httpServletRequest.getContextPath()), JR.str(postPath)), StringUtil.getInstance().EMPTY_STRING);
         this.setRootFilePath(new AbPath(JR.cat(JR.str(URLGLOBALS.getMainPath()), JR.str(postPath)), StringUtil.getInstance().EMPTY_STRING));
         }

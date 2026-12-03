@@ -73,7 +73,7 @@ namespace AllBinary
         int32 width = item.getMinimumWidth();
         int32 height = item.getMinimumHeight();
         int32 adjustedBorder = 3;
-        int32 offset = -((this.halfBorder + adjustedBorder));
+        int32 offset = -(((this.halfBorder + adjustedBorder)));
         int32 rectWidth = (width + this.border) - adjustedBorder;
         int32 rectHeight = (height + this.border) - adjustedBorder;
         if (J2MEUtil.isJ2ME() || J2MEUtil.isHTML())
@@ -114,12 +114,12 @@ namespace AllBinary
         int32 width = item.getMinimumWidth();
         int32 height = item.getMinimumHeight();
         int32 adjustedBorder = 3;
-        int32 offset = -((this.halfBorder + adjustedBorder));
+        int32 offset = -(((this.halfBorder + adjustedBorder)));
         int32 rectWidth = (width + this.border) - adjustedBorder;
         int32 rectHeight = (height + this.border) - adjustedBorder;
         if (J2MEUtil.isJ2ME() || J2MEUtil.isHTML())
         {
-            RectangleAdjustedAnimation rectangleAdjustedAnimation = ((RectangleAdjustedAnimation)(this.selectedAnimationArray[index]));
+            RectangleAdjustedAnimation rectangleAdjustedAnimation = ((RectangleAdjustedAnimation)(Object)(this.selectedAnimationArray[index]));
             rectangleAdjustedAnimation.setWidth(rectWidth);
             rectangleAdjustedAnimation.setHeight(rectHeight);
             rectangleAdjustedAnimation.setOffsetX(offset);
@@ -128,7 +128,7 @@ namespace AllBinary
         }
         else
         {
-            RectangleFilledAdjustedAnimation rectangleAdjustedAnimation = ((RectangleFilledAdjustedAnimation)(this.selectedAnimationArray[index]));
+            RectangleFilledAdjustedAnimation rectangleAdjustedAnimation = ((RectangleFilledAdjustedAnimation)(Object)(this.selectedAnimationArray[index]));
             rectangleAdjustedAnimation.setWidth(rectWidth);
             rectangleAdjustedAnimation.setHeight(rectHeight);
             rectangleAdjustedAnimation.setOffsetX(offset);
@@ -138,7 +138,7 @@ namespace AllBinary
         adjustedBorder = 4;
         if (J2MEUtil.isJ2ME() || J2MEUtil.isHTML())
         {
-            RectangleAdjustedAnimation rectangleAdjustedAnimation = ((RectangleAdjustedAnimation)(this.unSelectedAnimationArray[index]));
+            RectangleAdjustedAnimation rectangleAdjustedAnimation = ((RectangleAdjustedAnimation)(Object)(this.unSelectedAnimationArray[index]));
             rectangleAdjustedAnimation.setWidth(rectWidth);
             rectangleAdjustedAnimation.setHeight(rectHeight);
             rectangleAdjustedAnimation.setOffsetX(offset);
@@ -147,7 +147,7 @@ namespace AllBinary
         }
         else
         {
-            RectangleFilledAdjustedAnimation rectangleAdjustedAnimation = ((RectangleFilledAdjustedAnimation)(this.unSelectedAnimationArray[index]));
+            RectangleFilledAdjustedAnimation rectangleAdjustedAnimation = ((RectangleFilledAdjustedAnimation)(Object)(this.unSelectedAnimationArray[index]));
             rectangleAdjustedAnimation.setWidth(rectWidth);
             rectangleAdjustedAnimation.setHeight(rectHeight);
             rectangleAdjustedAnimation.setOffsetX(offset);
@@ -160,7 +160,7 @@ namespace AllBinary
         public virtual Command getSelectedCommand()
         {
         int32 index = base.getSelectedIndex();
-        CommandTextItem commandTextItem = ((CommandTextItem)(this.get(index)));
+        CommandTextItem commandTextItem = ((CommandTextItem)(Object)(this.get(index)));
         return commandTextItem.getCommand();
         }
     

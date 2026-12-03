@@ -68,7 +68,7 @@ namespace AllBinary
 
         public override GeographicMapCellPosition getNextSurroundingGeographicMapCellPosition()
         {
-        GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(this.surroundingGeographicMapCellPositionList.get(this.surroundingCircularIndexUtil.getIndex())));
+        GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(this.surroundingGeographicMapCellPositionList.get(this.surroundingCircularIndexUtil.getIndex())));
         this.surroundingCircularIndexUtil.next();
         return geographicMapCellPosition;
         }

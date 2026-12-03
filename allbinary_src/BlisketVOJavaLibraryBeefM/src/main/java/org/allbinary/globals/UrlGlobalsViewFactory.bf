@@ -27,7 +27,7 @@ namespace AllBinary
         {
         LogUtil logUtil = LogUtil.getInstance();
         {
-            return ((DomNodeInterface)(new UrlGlobalsView()));
+            return ((DomNodeInterface)(Object)(new UrlGlobalsView()));
         }
         if (JR.jcatching)
         {

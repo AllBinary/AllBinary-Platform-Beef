@@ -39,7 +39,7 @@ namespace AllBinary
 
         public override void init()
         {
-        AdminConfigurationInterface adminConfigurationInterface = ((AdminConfigurationInterface)(new AdminConfiguration()));
+        AdminConfigurationInterface adminConfigurationInterface = ((AdminConfigurationInterface)(Object)(new AdminConfiguration()));
         ContextConfigurationInterface contextConfigurationInterface = adminConfigurationInterface.getContextConfigurationInterface();
         EmailServerConfigurationInterface emailServerConfigurationInterface = contextConfigurationInterface.getEmailServerConfigurationInterface();
         this.setEmailServerConfigurationInterface(emailServerConfigurationInterface);

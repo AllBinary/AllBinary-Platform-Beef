@@ -87,7 +87,7 @@ namespace AllBinary
         {
             this.logUtil.putF(JR.cat("Name: ", JR.str(this.getName())), this, this.commonStrings.INIT);
             this.logUtil.putF(JR.cat("ClassName: ", JR.str(this.className)), this, this.commonStrings.INIT);
-            this.setInputAutomationModuleInterface(((InputAutomationModuleFactoryInterface)(AbeFactory.getInstance().getInstance(abeClientInformation, this.getClassName()))));
+            this.setInputAutomationModuleInterface(((InputAutomationModuleFactoryInterface)(Object)(AbeFactory.getInstance().getInstance(abeClientInformation, this.getClassName()))));
         }
         if (JR.jcatching)
         {

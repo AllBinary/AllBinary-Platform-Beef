@@ -34,7 +34,7 @@ namespace AllBinary
             this.logUtil.putF(JR.cat("View Name: ", JR.str(transformInfoInterface.getName())), this, this.commonStrings.CONSTRUCTOR);
         }
         HashMap requestHashMap = new RequestParams(this.getPageContext()).toHashMap();
-        this.viewName = ((String)(requestHashMap.get(TransformInfoData.getInstance().NAME)));
+        this.viewName = ((String)(Object)(requestHashMap.get(TransformInfoData.getInstance().NAME)));
         }
     
 
@@ -65,7 +65,7 @@ namespace AllBinary
                 }
                 for (int32 index = 0; index < size; index++)
                 {
-                    TransformInfo transformInfo = ((TransformInfo)(componentVector.get(index)));
+                    TransformInfo transformInfo = ((TransformInfo)(Object)(componentVector.get(index)));
                     String transformInfoName = transformInfo.getName();
                     if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
                     {

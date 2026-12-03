@@ -29,7 +29,7 @@ namespace AllBinary
         {
             this.jfields_AdvertisementAreaView();
         
-        this.advertisementAreaName = ((String)(this.getPropertiesHashMap().get(AdvertisementAreaData.getInstance().NAME)));
+        this.advertisementAreaName = ((String)(Object)(this.getPropertiesHashMap().get(AdvertisementAreaData.getInstance().NAME)));
         }
     
 
@@ -54,7 +54,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

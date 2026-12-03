@@ -90,7 +90,7 @@ namespace AllBinary
             keysAndValues.put(WorkFlowData.getInstance().NAME, name);
             keysAndValues.put(StoreFrontData.getInstance().NAME, storeName);
             HashMap hashMap = base.getRow(keysAndValues);
-            return ((WorkFlowInterface)(DbWorkFlowFactory.getInstance().getInstance(this.abeClientInformation, hashMap)));
+            return ((WorkFlowInterface)(Object)(DbWorkFlowFactory.getInstance().getInstance(this.abeClientInformation, hashMap)));
         }
         if (JR.jcatching)
         {
@@ -123,7 +123,7 @@ namespace AllBinary
             int32 size = hashMapVector.size();
             for (int32 i = 0; i < size; i++)
             {
-                HashMap workFlowHashMap = ((HashMap)(hashMapVector.get(i)));
+                HashMap workFlowHashMap = ((HashMap)(Object)(hashMapVector.get(i)));
                 if (workFlowHashMap != null)
                 {
                     workFlowsVector.add(DbWorkFlowFactory.getInstance().getInstance(this.abeClientInformation, workFlowHashMap));
@@ -147,8 +147,8 @@ namespace AllBinary
         {
         {
             HashMap wherekeysAndValues = StdUtil.getInstance().createHashMap();
-            wherekeysAndValues.put(WorkFlowData.getInstance().NAME, ((String)(updatedValues.get(WorkFlowData.getInstance().NAME))));
-            wherekeysAndValues.put(StoreFrontData.getInstance().NAME, ((String)(updatedValues.get(StoreFrontData.getInstance().NAME))));
+            wherekeysAndValues.put(WorkFlowData.getInstance().NAME, ((String)(Object)(updatedValues.get(WorkFlowData.getInstance().NAME))));
+            wherekeysAndValues.put(StoreFrontData.getInstance().NAME, ((String)(Object)(updatedValues.get(StoreFrontData.getInstance().NAME))));
             base.updateWhere(wherekeysAndValues, updatedValues);
         }
         if (JR.jcatching)

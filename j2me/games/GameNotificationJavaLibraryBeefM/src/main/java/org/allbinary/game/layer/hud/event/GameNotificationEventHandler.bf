@@ -42,7 +42,7 @@ namespace AllBinary
         BasicArrayList list = this.eventListenerInterfaceList;
         if (list.size() > 0)
         {
-            eventListenerInterface = ((EventListenerInterface)(list.objectArray[0]));
+            eventListenerInterface = ((EventListenerInterface)(Object)(list.objectArray[0]));
         }
         base.removeAllListeners();
         if (!JR.same(eventListenerInterface, NullEventListener.NULL_EVENT_LISTENER))
@@ -64,8 +64,8 @@ namespace AllBinary
         {
             return;
         }
-        GameNotificationListenerInterface gameNotificationListenerInterface = ((GameNotificationListenerInterface)(eventListenerInterface));
-        gameNotificationListenerInterface.onGameNotificationEvent(((GameNotificationEvent)(eventObject)));
+        GameNotificationListenerInterface gameNotificationListenerInterface = ((GameNotificationListenerInterface)(Object)(eventListenerInterface));
+        gameNotificationListenerInterface.onGameNotificationEvent(((GameNotificationEvent)(Object)(eventObject)));
         }
     }
 }

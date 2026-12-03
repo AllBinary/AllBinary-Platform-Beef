@@ -73,7 +73,7 @@ namespace AllBinary
             int32 size = this.domNodeInterfaceVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                DomNodeInterface domNodeInterface = ((DomNodeInterface)(this.domNodeInterfaceVector.get(index)));
+                DomNodeInterface domNodeInterface = ((DomNodeInterface)(Object)(this.domNodeInterfaceVector.get(index)));
                 this.transformDocumentInterface.getBaseNode().appendChild(domNodeInterface.toXmlNode(this.transformDocumentInterface.getDoc()));
             }
             return this.getTransformDocumentInterface().getDoc();

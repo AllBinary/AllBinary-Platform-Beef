@@ -45,7 +45,7 @@ namespace AllBinary
         int32 size = cssPropertyNodeVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            Node cssPropertyValueNode = ((Node)(cssPropertyNodeVector.get(index)));
+            Node cssPropertyValueNode = ((Node)(Object)(cssPropertyNodeVector.get(index)));
             Node valueNode = DomSearchHelper.getNode(DomData.VALUE, cssPropertyValueNode.getChildNodes());
             String propertyValue = DomNodeHelper.getTextNodeValue(valueNode);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().STYLE))
@@ -60,7 +60,7 @@ namespace AllBinary
         for (int32 index = 0; index < size2; index++)
         {
             Object indexInt = JR.boxInteger(index);
-            String propertyValue = ((String)(indexPropertyValueHashMap.get(JR.toString(indexInt))));
+            String propertyValue = ((String)(Object)(indexPropertyValueHashMap.get(JR.toString(indexInt))));
             this.propertyValueVector.add(propertyValue);
         }
         }
@@ -75,7 +75,7 @@ namespace AllBinary
         int32 size = this.propertyValueVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            String value = ((String)(this.propertyValueVector.get(index)));
+            String value = ((String)(Object)(this.propertyValueVector.get(index)));
             stringBuffer.delete_(0, stringBuffer.length());
             stringBuffer.append_(cssPropertyValueData.NAME);
             stringBuffer.append_(commonSeps.BRACKET_OPEN);

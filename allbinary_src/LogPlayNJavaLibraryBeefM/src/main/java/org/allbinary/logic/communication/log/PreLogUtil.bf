@@ -46,7 +46,7 @@ namespace AllBinary
         }
         className = JR.toString(new StringMaker().append_(className).append_(CommonSeps.getInstance().FORWARD_SLASH).append_(StringUtil.getInstance().toString(anyType)));
         String message = LogFormatUtil.getInstance().get(className, functionName, specialMessage, exception);
-        PlayN.log().error(JR.cat(JR.str(PreLogUtil.LOG_SUCCESS), JR.str(message)), ((JThrowable)(exception)));
+        PlayN.log().error(JR.cat(JR.str(PreLogUtil.LOG_SUCCESS), JR.str(message)), ((JThrowable)(Object)(exception)));
         }
     
 
@@ -60,7 +60,7 @@ namespace AllBinary
         public static void putSE(String specialMessage, String className, String functionName, Object exception)
         {
         String message = LogFormatUtil.getInstance().get(className, functionName, specialMessage, exception);
-        PlayN.log().error(JR.cat(JR.str(PreLogUtil.LOG_SUCCESS), JR.str(message)), ((JThrowable)(exception)));
+        PlayN.log().error(JR.cat(JR.str(PreLogUtil.LOG_SUCCESS), JR.str(message)), ((JThrowable)(Object)(exception)));
         }
     
 

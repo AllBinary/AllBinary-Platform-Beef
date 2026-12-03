@@ -56,7 +56,7 @@ namespace AllBinary
         this.totalCharArray = this.getPrimitiveLongUtil().getCharArray(size);
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            RTSLayer rtsLayer = ((RTSLayer)(list.get(index)));
+            RTSLayer rtsLayer = ((RTSLayer)(Object)(list.get(index)));
             if (!(this.rootNameList.contains(rtsLayer.getRootName())))
             {
                 this.rootNameList.add(rtsLayer.getRootName());
@@ -66,7 +66,7 @@ namespace AllBinary
         StringMaker stringBuffer = new StringMaker();
         for (int32 index = this.rootNameList.size() - 1; index >= 0; index--)
         {
-            String rootName = ((String)(this.rootNameList.get(index)));
+            String rootName = ((String)(Object)(this.rootNameList.get(index)));
             stringBuffer.append_(rootName);
             if (index != 0)
             {

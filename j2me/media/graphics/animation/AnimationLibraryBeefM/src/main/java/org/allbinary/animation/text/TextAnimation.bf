@@ -48,7 +48,7 @@ namespace AllBinary
         {
         Font font = graphics.getFont();
         this.fontHeight = font.getHeight();
-        int32 adjustedFontHeight = JR.d2i(-((this.fontHeight * 2.00)));
+        int32 adjustedFontHeight = JR.d2i(-(((this.fontHeight * 2.00))));
         this.offsetY = ((SWTJOGLProcessor.getInstance().isJOGL()) ? (adjustedFontHeight) : (0));
         this.textChangeListener.onMeasure();
         this.textChangeListener = TextChangeListener.getInstance();
@@ -117,7 +117,7 @@ namespace AllBinary
             int32 size = list.size();
             for (int32 index = 0; index < size; index++)
             {
-                textArray[index] = ((String)(list.get(index)));
+                textArray[index] = ((String)(Object)(list.get(index)));
             }
             this.textArrayP = textArray;
         }

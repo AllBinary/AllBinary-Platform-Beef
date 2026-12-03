@@ -90,7 +90,7 @@ namespace AllBinary
         {
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            CellPosition cellPosition = ((CellPosition)(list.get(index)));
+            CellPosition cellPosition = ((CellPosition)(Object)(list.get(index)));
             this.stationaryVisibleCellPositions[cellPosition.getRow()][cellPosition.getColumn()]++;
         }
         }
@@ -100,7 +100,7 @@ namespace AllBinary
         {
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            CellPosition cellPosition = ((CellPosition)(list.get(index)));
+            CellPosition cellPosition = ((CellPosition)(Object)(list.get(index)));
             this.stationaryVisibleCellPositions[cellPosition.getRow()][cellPosition.getColumn()]--;
         }
         }
@@ -146,7 +146,7 @@ namespace AllBinary
         {
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            CellPosition cellPosition = ((CellPosition)(list.get(index)));
+            CellPosition cellPosition = ((CellPosition)(Object)(list.get(index)));
             this.visibleCellPositions[cellPosition.getRow()][cellPosition.getColumn()]++;
         }
         }

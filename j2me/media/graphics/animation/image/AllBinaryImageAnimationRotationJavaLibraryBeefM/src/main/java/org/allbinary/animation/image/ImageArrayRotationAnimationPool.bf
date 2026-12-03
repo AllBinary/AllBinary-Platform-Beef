@@ -39,8 +39,8 @@ namespace AllBinary
         public override CacheableInterface remove(Object key)
         {
         CacheableInterface cacheableInterface = base.remove(key);
-        ImageArrayRotationAnimationInfo allBinaryImageRotationAnimationInfo = ((ImageArrayRotationAnimationInfo)(key));
-        ImageArrayRotationAnimationCacheable imageArrayRotationAnimationCacheable = (((ImageArrayRotationAnimationCacheable)(cacheableInterface)));
+        ImageArrayRotationAnimationInfo allBinaryImageRotationAnimationInfo = ((ImageArrayRotationAnimationInfo)(Object)(key));
+        ImageArrayRotationAnimationCacheable imageArrayRotationAnimationCacheable = (((ImageArrayRotationAnimationCacheable)(Object)(cacheableInterface)));
         imageArrayRotationAnimationCacheable.setImageArray(allBinaryImageRotationAnimationInfo.getImageArray());
         return cacheableInterface;
         }

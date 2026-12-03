@@ -101,7 +101,7 @@ namespace AllBinary
         {
         for (int32 index = this.songList.size(); (--index) >= 0; )
         {
-            Sound sound = ((Sound)(this.songList.get(index)));
+            Sound sound = ((Sound)(Object)(this.songList.get(index)));
             int64 duration = ((int64)(sound.getDuration()));
             PreLogUtil.put(JR.toString(new StringMaker().append_(this.PLAY).append_(sound.getResource()).append_(this.FOR).appendlong(duration)), this, this.commonStrings.PROCESS);
         }
@@ -114,7 +114,7 @@ namespace AllBinary
             this.resourceUtil.getContext().stopService(this.currentIntent);
             if (JR.same(this.nextSongSound, NoSound.getInstance()))
             {
-                this.currentSongSound = ((Sound)(this.basicArrayListUtil.getRandom(this.songList)));
+                this.currentSongSound = ((Sound)(Object)(this.basicArrayListUtil.getRandom(this.songList)));
             }
             else
             {
@@ -151,7 +151,7 @@ namespace AllBinary
         public static void pause(Activity activity, String musicServiceClass)
         {
         CommonStateStrings commonStateStrings = CommonStateStrings.getInstance();
-        Intent musicPauseIntent = new Intent(((Context)(activity)), musicServiceClass);
+        Intent musicPauseIntent = new Intent(((Context)(Object)(activity)), musicServiceClass);
         musicPauseIntent.putExtra(commonStateStrings.ON_START_COMMAND, 1);
         activity.startService(musicPauseIntent);
         }

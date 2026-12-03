@@ -47,7 +47,7 @@ namespace AllBinary
         {
             return key;
         }
-        return ((String)(this.MAP.get(((Object)(key)))));
+        return ((String)(Object)(this.MAP.get(((Object)(key)))));
         }
     }
 }

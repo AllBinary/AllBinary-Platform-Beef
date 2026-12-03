@@ -240,7 +240,7 @@ namespace AllBinary
             this.getSelectedGenericProfile().setGenericProfileActions(new GenericProfileActions(genericProfileActionsJPanel, profileNameString));
             genericProfileActionsJPanel.setGenericProfileActions(this.getSelectedGenericProfile().getGenericProfileActions());
             genericProfileActionsJPanel.selectFirstElement();
-            GroupLayout layout = ((GroupLayout)(this.getBlankGenericProfileActionsJPanel().getLayout()));
+            GroupLayout layout = ((GroupLayout)(Object)(this.getBlankGenericProfileActionsJPanel().getLayout()));
             layout.setHorizontalGroup(layout.createParallelGroup(GroupLayout.Alignment.LEADING).addGap(0, 395, JShort.MAX_VALUE).addComponent(genericProfileActionsJPanel, GroupLayout.PREFERRED_SIZE, GroupLayout.DEFAULT_SIZE, GroupLayout.PREFERRED_SIZE));
             layout.setVerticalGroup(layout.createParallelGroup(GroupLayout.Alignment.LEADING).addGap(0, 256, JShort.MAX_VALUE).addComponent(genericProfileActionsJPanel, GroupLayout.PREFERRED_SIZE, GroupLayout.DEFAULT_SIZE, GroupLayout.PREFERRED_SIZE));
             this.updateProfileOptions();
@@ -259,7 +259,7 @@ namespace AllBinary
         if (this.genericProfilesJList.getModel().getSize() > 0)
         {
             this.genericProfilesJList.setSelectedValue(this.genericProfilesJList.getModel().getElementAt(0), true);
-            this.updateProfileUI(((String)(this.genericProfilesJList.getModel().getElementAt(0))));
+            this.updateProfileUI(((String)(Object)(this.genericProfilesJList.getModel().getElementAt(0))));
         }
         }
     
@@ -276,7 +276,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            GenericProfileDataWorkerType genericProfileDataWorkerType = ((GenericProfileDataWorkerType)(vector.get(index)));
+            GenericProfileDataWorkerType genericProfileDataWorkerType = ((GenericProfileDataWorkerType)(Object)(vector.get(index)));
             this.logUtil.putF(JR.cat(JR.cat(JR.str(genericProfile.getName()), " has GenericProfileDataWorkerType: "), JR.str(JR.toString(genericProfileDataWorkerType))), this, "updateProfileOptions");
             if (JR.same(genericProfileDataWorkerType, GenericProfileDataWorkerType.SCREEN_CAPTURE))
             {
@@ -347,7 +347,7 @@ namespace AllBinary
         public void genericProfilesJListValueChanged(ListSelectionEvent evt)
         {
         {
-            String profileNameString = ((String)(this.genericProfilesJList.getSelectedValue()));
+            String profileNameString = ((String)(Object)(this.genericProfilesJList.getSelectedValue()));
             this.updateProfileUI(profileNameString);
         }
         if (JR.jcatching)
@@ -364,7 +364,7 @@ namespace AllBinary
             Object[] anyType = this.genericProfilesJList.getSelectedValues();
             for (int32 index = 0; index < ((int32)anyType.Count); index++)
             {
-                String nextSelectedValueString = ((String)(anyType[index]));
+                String nextSelectedValueString = ((String)(Object)(anyType[index]));
                 this.getGenericProfiles().remove(nextSelectedValueString);
             }
             this.selectFirstElement();

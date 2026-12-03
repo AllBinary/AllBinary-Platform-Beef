@@ -35,7 +35,7 @@ namespace AllBinary
         LogUtil logUtil = LogUtil.getInstance();
         {
             OrderHistoryEntity orderHistoryEntityInterface = new OrderHistoryEntity();
-            return ((OrderHistory)(orderHistoryEntityInterface.getOrder(id)));
+            return ((OrderHistory)(Object)(orderHistoryEntityInterface.getOrder(id)));
         }
         if (JR.jcatching)
         {

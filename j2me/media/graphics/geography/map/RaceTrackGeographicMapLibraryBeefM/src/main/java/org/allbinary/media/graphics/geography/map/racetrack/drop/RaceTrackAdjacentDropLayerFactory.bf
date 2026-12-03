@@ -58,7 +58,7 @@ namespace AllBinary
 
         public virtual LayerInterfaceFactoryInterface getRandomInstance()
         {
-        return ((LayerInterfaceFactoryInterface)(this.basicArrayListUtil.getRandom(this.list)));
+        return ((LayerInterfaceFactoryInterface)(Object)(this.basicArrayListUtil.getRandom(this.list)));
         }
     
 

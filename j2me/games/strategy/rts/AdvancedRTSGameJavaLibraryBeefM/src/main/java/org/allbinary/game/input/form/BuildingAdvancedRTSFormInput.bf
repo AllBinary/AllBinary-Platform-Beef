@@ -36,7 +36,7 @@ namespace AllBinary
         public override void setAllBinaryGameLayerManager(AllBinaryGameLayerManager allBinaryGameLayerManager)
         {
         base.setAllBinaryGameLayerManager(allBinaryGameLayerManager);
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(allBinaryGameLayerManager));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(allBinaryGameLayerManager));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         this.atLeastOneHouseGameNotificationEvent.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
         }
@@ -57,7 +57,7 @@ namespace AllBinary
 
         public override bool isBuildAttemptValid(RTSPlayerLayerInterface rtsPlayerLayerInterface, RTSLayer layerInterface)
         {
-        AdvancedRTSPlayerLayerInterface advancedRTSPlayerLayerInterface = ((AdvancedRTSPlayerLayerInterface)(rtsPlayerLayerInterface));
+        AdvancedRTSPlayerLayerInterface advancedRTSPlayerLayerInterface = ((AdvancedRTSPlayerLayerInterface)(Object)(rtsPlayerLayerInterface));
         AdvancedPlayerOwnedRTSLayers advancedPlayerOwnedRTSLayers = advancedRTSPlayerLayerInterface.getAdvancedPlayerOwnedRTSLayers();
         int32 totalHouses = advancedPlayerOwnedRTSLayers.getHouseList().size();
         if ((totalHouses < 1) && (JString.indexOf(layerInterface.getName(), " House") < 0))
@@ -77,7 +77,7 @@ namespace AllBinary
         {
         this.BUILD_BUILDING_RTS_LAYER_EVENT.setRtsLayer(layerInterface);
         BuildingEventHandler.getInstance().fireEvent(this.BUILD_BUILDING_RTS_LAYER_EVENT);
-        if ((((AdvancedRTSPlayerLayerInterface)(rtsPlayerLayerInterface))).isLocalPlayer())
+        if ((((AdvancedRTSPlayerLayerInterface)(Object)(rtsPlayerLayerInterface))).isLocalPlayer())
         {
             LocalPlayerBuildingEventHandler.getInstance().fireEvent(this.BUILD_BUILDING_RTS_LAYER_EVENT);
         }

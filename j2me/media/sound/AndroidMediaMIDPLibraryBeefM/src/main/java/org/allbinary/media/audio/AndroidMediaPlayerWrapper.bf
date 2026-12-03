@@ -168,7 +168,7 @@ namespace AllBinary
         int32 size = this.listenersList.size();
         for (int32 index = 0; index < size; index++)
         {
-            PlayerListener listener = ((PlayerListener)(this.listenersList.objectArray[index]));
+            PlayerListener listener = ((PlayerListener)(Object)(this.listenersList.objectArray[index]));
             listener.playerUpdate(this, event, NullUtil.getInstance().NULL_OBJECT);
         }
         }

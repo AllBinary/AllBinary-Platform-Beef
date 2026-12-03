@@ -40,11 +40,11 @@ namespace AllBinary
         Input input = inputFactory.getInstanceById(MotionEventFactory.index++);
         if (JR.same(input, inputFactory.NO_INPUT))
         {
-            return new MotionGestureEvent(this.source, this.id, ((MotionGestureInput)(TouchMotionGestureFactory.getInstance().NO_MOTION)));
+            return new MotionGestureEvent(this.source, this.id, ((MotionGestureInput)(Object)(TouchMotionGestureFactory.getInstance().NO_MOTION)));
         }
         else
         {
-            return new MotionGestureEvent(this.source, this.id, ((MotionGestureInput)(input)));
+            return new MotionGestureEvent(this.source, this.id, ((MotionGestureInput)(Object)(input)));
         }
         }
     }

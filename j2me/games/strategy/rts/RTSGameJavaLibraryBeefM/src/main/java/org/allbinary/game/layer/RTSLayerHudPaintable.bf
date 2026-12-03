@@ -67,7 +67,7 @@ namespace AllBinary
         public override void updateSelectionInfo()
         {
         this.setName(this.getRtsLayer().getName());
-        BasicWeaponPart partInterface = ((BasicWeaponPart)(this.getRtsLayer().getPartInterfaceArray()[0]));
+        BasicWeaponPart partInterface = ((BasicWeaponPart)(Object)(this.getRtsLayer().getPartInterfaceArray()[0]));
         this.weaponProperties = partInterface.getWeaponProperties().toStringArray();
         this.myFontProcessor = this.updateMyFontProcessor;
         }

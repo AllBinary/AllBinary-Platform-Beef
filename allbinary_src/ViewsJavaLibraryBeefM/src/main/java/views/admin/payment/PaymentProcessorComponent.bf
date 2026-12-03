@@ -35,9 +35,9 @@ namespace AllBinary
         {
         PaymentProcessorInterface paymentProcessorInterface = PaymentProcessorInterfaceFactory.getInstance().getInstance(this.getTransformInfoInterface());
         paymentProcessorInterface.process();
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
         httpTransformInfoInterface.getWeblisketSession().removeBasket();
-        this.addDomNodeInterface(((DomNodeInterface)(paymentProcessorInterface)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(paymentProcessorInterface)));
         }
     
 

@@ -47,7 +47,7 @@ namespace AllBinary
 
         public virtual void onEvent(AllBinaryEventObject allBinaryEventObject)
         {
-        this.onImageComparisonResultsEvent(((ImageComparisonResultsEvent)(allBinaryEventObject)));
+        this.onImageComparisonResultsEvent(((ImageComparisonResultsEvent)(Object)(allBinaryEventObject)));
         }
     
 
@@ -70,7 +70,7 @@ namespace AllBinary
             this.setRunning(true);
             TimeDelayHelper timeHelper = new TimeDelayHelper(1000);
             timeHelper.setStartTimeTNT();
-            ImageComparisonResult imageComparisonInfo = ((ImageComparisonResult)(this.imageComparisonInfoVector.get(0)));
+            ImageComparisonResult imageComparisonInfo = ((ImageComparisonResult)(Object)(this.imageComparisonInfoVector.get(0)));
             this.logUtil.putF(JR.toString(imageComparisonInfo), this, this.commonStrings.RUN);
             BufferedImage latestBufferedImage = imageComparisonInfo.getBufferedImages()[1];
             this.imageComparisonInfoVector.remove(imageComparisonInfo);

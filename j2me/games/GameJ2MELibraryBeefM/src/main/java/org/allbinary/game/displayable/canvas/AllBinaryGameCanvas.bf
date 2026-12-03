@@ -204,11 +204,11 @@ namespace AllBinary
             this.fontHeightP = font.getHeight();
             this.myFormUtil.updateMeasurement(graphics);
             Rectangle popupMenuRectangle = this.myFormUtil.getPopupMenuRectangle();
-            BasicPopupMenuPaintable basicPopupMenuPaintable = (((BasicPopupMenuPaintable)(this.getOpenMenuPaintable())));
+            BasicPopupMenuPaintable basicPopupMenuPaintable = (((BasicPopupMenuPaintable)(Object)(this.getOpenMenuPaintable())));
             basicPopupMenuPaintable.init(popupMenuRectangle);
             if (!JR.same(this.getPopupMenuInputProcessor(), NoMenuInputProcessor.getInstance()))
             {
-                PopupMenuInputProcessor popupMenuInputProcessor = (((PopupMenuInputProcessor)(this.getPopupMenuInputProcessor())));
+                PopupMenuInputProcessor popupMenuInputProcessor = (((PopupMenuInputProcessor)(Object)(this.getPopupMenuInputProcessor())));
                 popupMenuInputProcessor.init(popupMenuRectangle);
             }
             this.myFontProcessor = MyFontProcessor.getInstance();
@@ -335,7 +335,7 @@ namespace AllBinary
         Features features = Features.getInstance();
         if (features.isFeature(this.touchFeatureFactory.TOUCH_ENABLED))
         {
-            this.mainMenuInputProcessor = new PopupCommandFormInputProcessor(new BasicArrayListD(), -1, this, scrollSelectionForm, ((PopupMenuInputProcessor)(this.getPopupMenuInputProcessor())));
+            this.mainMenuInputProcessor = new PopupCommandFormInputProcessor(new BasicArrayListD(), -1, this, scrollSelectionForm, ((PopupMenuInputProcessor)(Object)(this.getPopupMenuInputProcessor())));
         }
         else
         {
@@ -698,11 +698,11 @@ namespace AllBinary
                 GameFeatureUtil gameFeatureUtil = GameFeatureUtil.getInstance();
                 if (gameFeatureUtil.isExclusive(itemLabel))
                 {
-                    gameFeatureUtil.updateExclusiveForChoiceGroup(((ChoiceGroup)(item)));
+                    gameFeatureUtil.updateExclusiveForChoiceGroup(((ChoiceGroup)(Object)(item)));
                 }
                 else
                 {
-                    gameFeatureUtil.updateMultiple(((ChoiceGroup)(item)));
+                    gameFeatureUtil.updateMultiple(((ChoiceGroup)(Object)(item)));
                 }
             }
             this.sensorGameUpdateProcessor.process(this.gameLayerManager);
@@ -854,7 +854,7 @@ namespace AllBinary
         this.logUtil.putF("Remove PlayerInput Listeners", this, "removeAllGameKeyInputListeners");
         for (int32 index = this.localPlayerGameInputList.size() - 1; index >= 0; index--)
         {
-            PlayerGameInput playerGameInput = ((PlayerGameInput)(this.localPlayerGameInputList.get(index)));
+            PlayerGameInput playerGameInput = ((PlayerGameInput)(Object)(this.localPlayerGameInputList.get(index)));
             this.removeKeyInputListener(playerGameInput);
             playerGameInput.removeNonAIInputGameKeyEvents();
         }
@@ -982,7 +982,7 @@ namespace AllBinary
         PlayerGameInput playerGameInput = null;
         for (int32 index = this.localPlayerGameInputList.size() - 1; index >= 0; index--)
         {
-            playerGameInput = ((PlayerGameInput)(this.localPlayerGameInputList.get(index)));
+            playerGameInput = ((PlayerGameInput)(Object)(this.localPlayerGameInputList.get(index)));
             PreLogUtil.put(JR.toString(new StringMaker().append_(this.gameInputStrings.ENABLE_PLAYER_GAME_INPUT).append_(JR.toString(playerGameInput))), this, this.BUILD_GAME);
             playerGameInput.removeNonAIInputGameKeyEvents();
             this.addKeyInputListener(playerGameInput);
@@ -1008,7 +1008,7 @@ namespace AllBinary
         ABHashtable hashtable = this.getLoadStateHashtable();
         if ((hashtable != null) && (hashtable.size() > 0))
         {
-            String levelAsString = ((String)(hashtable.get(((Object)(GameInfo.LEVEL_NAME)))));
+            String levelAsString = ((String)(Object)(hashtable.get(((Object)(GameInfo.LEVEL_NAME)))));
             int32 level = JInteger.valueOf(levelAsString).intValue();
             GameInfo gameInfo = this.gameLayerManager.getGameInfo();
             gameInfo.setCurrentLevel(level);
@@ -1070,7 +1070,7 @@ namespace AllBinary
         }
     
 
-        public override void paintThreed(Graphics graphics)
+        public virtual void paintThreed(Graphics graphics)
         {
         }
     
@@ -1483,7 +1483,7 @@ namespace AllBinary
         PlayerGameInput playerGameInput = null;
         for (int32 index = this.localPlayerGameInputList.size() - 1; index >= 0; index--)
         {
-            playerGameInput = ((PlayerGameInput)(this.localPlayerGameInputList.get(index)));
+            playerGameInput = ((PlayerGameInput)(Object)(this.localPlayerGameInputList.get(index)));
             this.gameKeyEventHandler.removeListener(playerGameInput);
         }
         this.localPlayerGameInputList.clear();

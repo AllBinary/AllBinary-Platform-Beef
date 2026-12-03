@@ -34,7 +34,7 @@ namespace AllBinary
         {
             this.jfields_OrderHistoryView();
         
-        this.request = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        this.request = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         this.preprocessing = this.request.getParameter(OrderHistoryData.PREPROCESSINGNAME);
         this.shipped = this.request.getParameter(OrderHistoryData.SHIPPEDNAME);
         this.partiallyShipped = this.request.getParameter(OrderHistoryData.PARTIALLYSHIPPEDNAME);
@@ -52,7 +52,7 @@ namespace AllBinary
             int32 size = orderReviewVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                OrderHistory orderHistory = ((OrderHistory)(orderReviewVector.get(index)));
+                OrderHistory orderHistory = ((OrderHistory)(Object)(orderReviewVector.get(index)));
                 Node orderHistoryNode = orderHistory.toXmlNode(document);
                 Node orderNode = document.createElement(orderHistory.getPaymentMethod());
                 node.appendChild(orderHistory.toXmlNode(document));
@@ -83,7 +83,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

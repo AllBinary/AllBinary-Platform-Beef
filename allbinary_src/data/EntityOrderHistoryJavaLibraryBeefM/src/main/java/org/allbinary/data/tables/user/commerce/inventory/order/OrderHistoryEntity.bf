@@ -227,7 +227,7 @@ namespace AllBinary
         int32 size = orderHashMapVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            HashMap orderReviewHashMap = ((HashMap)(orderHashMapVector.get(i)));
+            HashMap orderReviewHashMap = ((HashMap)(Object)(orderHashMapVector.get(i)));
             OrderHistory orderReview = new OrderHistory(new Basket(), orderReviewHashMap);
             orderReviewVector.add(orderReview);
         }
@@ -244,7 +244,7 @@ namespace AllBinary
         int32 size = orderHashMapVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap orderReviewHashMap = ((HashMap)(orderHashMapVector.get(index)));
+            HashMap orderReviewHashMap = ((HashMap)(Object)(orderHashMapVector.get(index)));
             OrderHistory orderReview = new OrderHistory(new Basket(), orderReviewHashMap);
             orderReviewVector.add(orderReview);
         }
@@ -261,7 +261,7 @@ namespace AllBinary
         int32 size = orderHashMapVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap orderReviewHashMap = ((HashMap)(orderHashMapVector.get(index)));
+            HashMap orderReviewHashMap = ((HashMap)(Object)(orderHashMapVector.get(index)));
             OrderHistory orderReview = new OrderHistory(new Basket(), orderReviewHashMap);
             orderReviewVector.add(orderReview);
         }
@@ -276,7 +276,7 @@ namespace AllBinary
         int32 size = orderHashMapVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap orderReviewHashMap = ((HashMap)(orderHashMapVector.get(index)));
+            HashMap orderReviewHashMap = ((HashMap)(Object)(orderHashMapVector.get(index)));
             OrderHistory orderReview = new OrderHistory(new Basket(), orderReviewHashMap);
             orderReviewVector.add(orderReview);
         }

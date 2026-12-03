@@ -34,7 +34,7 @@ namespace AllBinary
         {
             TrackballMotionGestureFactory.instance = new TrackballMotionGestureFactory();
         }
-        return ((TrackballMotionGestureFactory)(TrackballMotionGestureFactory.instance));
+        return ((TrackballMotionGestureFactory)(Object)(TrackballMotionGestureFactory.instance));
         }
     
 

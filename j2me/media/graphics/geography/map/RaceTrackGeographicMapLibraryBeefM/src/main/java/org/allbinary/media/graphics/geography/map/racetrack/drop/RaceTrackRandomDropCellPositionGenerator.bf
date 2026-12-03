@@ -63,7 +63,7 @@ namespace AllBinary
 
         public override void drop(AllBinaryLayerManager allBinaryLayerManager, int32 index)
         {
-        GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(this.list.get(index)));
+        GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(this.list.get(index)));
         GPoint point = geographicMapCellPosition.getPoint();
         int32 randomCell = this.myRandomFactory.getAbsoluteNextInt(this.totalCells);
         int32 row = this.rowArray[randomCell];
@@ -72,7 +72,7 @@ namespace AllBinary
         int32 y = point.getY() + (column * this.cellHeight);
         PickedUpLayerInterfaceFactoryInterface pickedUpLayerInterfaceFactory = DropLayerFactory.getInstance().getRandomInstance();
         AllBinaryTiledLayer tiledLayer = this.raceTrackGeographicMap.getAllBinaryTiledLayer();
-        RaceTrackPickupLayer pickupLayer = ((RaceTrackPickupLayer)(PickupLayerCircularStaticPool.getInstance().getInstanceXYZ(pickedUpLayerInterfaceFactory, x, y, tiledLayer.getZP() + 3)));
+        RaceTrackPickupLayer pickupLayer = ((RaceTrackPickupLayer)(Object)(PickupLayerCircularStaticPool.getInstance().getInstanceXYZ(pickedUpLayerInterfaceFactory, x, y, tiledLayer.getZP() + 3)));
         pickupLayer.setTiledLayer(tiledLayer);
         allBinaryLayerManager.append_(pickupLayer);
         }

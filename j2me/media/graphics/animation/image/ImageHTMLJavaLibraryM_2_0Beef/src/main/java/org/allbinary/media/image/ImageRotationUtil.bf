@@ -46,8 +46,8 @@ namespace AllBinary
         {
         if (image.isMutable())
         {
-            PlaynMutableImage htmlImage = ((PlaynMutableImage)(image));
-            ImageImpl canvasImage = ((ImageImpl)(htmlImage.getImage()));
+            PlaynMutableImage htmlImage = ((PlaynMutableImage)(Object)(image));
+            ImageImpl canvasImage = ((ImageImpl)(Object)(htmlImage.getImage()));
             Canvas canvas = this.playnUtil.getCanvas(canvasImage);
             canvas.save();
             canvas.clear();
@@ -68,7 +68,7 @@ namespace AllBinary
         {
         if (image.isMutable())
         {
-            canvasSurface.translate((-(originalImage.getWidth())) / 2, (-(originalImage.getHeight())) / 2);
+            canvasSurface.translate((-((originalImage.getWidth()))) / 2, (-((originalImage.getHeight()))) / 2);
             canvasSurface.clear();
             canvasSurface.translate(originalImage.getWidth() / 2, originalImage.getHeight() / 2);
             return this.rotateImageCanvasSurface(originalImage, image, canvasSurface, totalAngle);
@@ -99,15 +99,15 @@ namespace AllBinary
         CoreImage originalPlayNImage = null;
         if (originalImage.isMutable())
         {
-            PlaynMutableImage originalHTMLImage = ((PlaynMutableImage)(originalImage));
-            originalPlayNImage = ((CoreImage)(originalHTMLImage.getImage()));
+            PlaynMutableImage originalHTMLImage = ((PlaynMutableImage)(Object)(originalImage));
+            originalPlayNImage = ((CoreImage)(Object)(originalHTMLImage.getImage()));
         }
         else
         {
-            PlaynImmutableImage originalHTMLImage = ((PlaynImmutableImage)(originalImage));
-            originalPlayNImage = ((CoreImage)(originalHTMLImage.getImage()));
+            PlaynImmutableImage originalHTMLImage = ((PlaynImmutableImage)(Object)(originalImage));
+            originalPlayNImage = ((CoreImage)(Object)(originalHTMLImage.getImage()));
         }
-        canvasSurface.draw(originalPlayNImage, (-(originalImage.getWidth())) / 2, (-(originalImage.getHeight())) / 2);
+        canvasSurface.draw(originalPlayNImage, (-((originalImage.getWidth()))) / 2, (-((originalImage.getHeight()))) / 2);
         }
     
 

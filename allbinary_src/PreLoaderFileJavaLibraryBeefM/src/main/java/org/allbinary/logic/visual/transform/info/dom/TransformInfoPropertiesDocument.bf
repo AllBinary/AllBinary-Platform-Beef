@@ -49,7 +49,7 @@ namespace AllBinary
             TransformInfoProperties transformInfoProperties = null;
             for (int32 index = 0; index < size; index++)
             {
-                node = ((Node)(transformInfoNodeVector.get(index)));
+                node = ((Node)(Object)(transformInfoNodeVector.get(index)));
                 transformInfoProperties = TransformInfoPropertiesFactory.getInstance().getInstance(node);
                 transformInfoPropertiesHashMap.put(transformInfoProperties.getName(), transformInfoProperties);
             }

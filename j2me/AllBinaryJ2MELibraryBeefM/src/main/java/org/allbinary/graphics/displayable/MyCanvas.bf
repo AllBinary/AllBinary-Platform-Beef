@@ -110,7 +110,7 @@ namespace AllBinary
         int32 size = this.commandStack.size();
         for (int32 index = 0; index < size; index++)
         {
-            base.removeCommand(((Command)(this.commandStack.pop())));
+            base.removeCommand(((Command)(Object)(this.commandStack.pop())));
         }
         }
     
@@ -169,7 +169,7 @@ namespace AllBinary
         }
     
 
-        public override void draw(Graphics graphics)
+        public virtual void draw(Graphics graphics)
         {
         }
     

@@ -48,7 +48,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            AbFile file = ((AbFile)(vector.get(index)));
+            AbFile file = ((AbFile)(Object)(vector.get(index)));
             FileLock fileLock = this.getLock(file);
             if (fileLock != null)
             {

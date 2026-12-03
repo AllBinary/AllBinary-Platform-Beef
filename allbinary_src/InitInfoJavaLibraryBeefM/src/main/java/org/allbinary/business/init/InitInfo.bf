@@ -94,9 +94,9 @@ namespace AllBinary
         public virtual void set(HashMap hashMap)
         {
         {
-            this.testing = ((String)(hashMap.get(this.TESTING)));
-            this.mainPath = new AbPath(((String)(hashMap.get(this.MAINPATH))), StringUtil.getInstance().EMPTY_STRING);
-            this.testHtmlPath = new AbPath(((String)(hashMap.get(this.TESTHTMLPATH))), StringUtil.getInstance().EMPTY_STRING);
+            this.testing = ((String)(Object)(hashMap.get(this.TESTING)));
+            this.mainPath = new AbPath(((String)(Object)(hashMap.get(this.MAINPATH))), StringUtil.getInstance().EMPTY_STRING);
+            this.testHtmlPath = new AbPath(((String)(Object)(hashMap.get(this.TESTHTMLPATH))), StringUtil.getInstance().EMPTY_STRING);
         }
         if (JR.jcatching)
         {

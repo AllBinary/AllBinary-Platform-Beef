@@ -111,7 +111,7 @@ namespace AllBinary
 
         public override void set(GL gl)
         {
-        OpenGLSurfaceChangedInterface openGLSurfaceChangedInterface = ((OpenGLSurfaceChangedInterface)(this.animationInterface));
+        OpenGLSurfaceChangedInterface openGLSurfaceChangedInterface = ((OpenGLSurfaceChangedInterface)(Object)(this.animationInterface));
         openGLSurfaceChangedInterface.set(gl);
         }
     }

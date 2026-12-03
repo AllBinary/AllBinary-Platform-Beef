@@ -126,7 +126,7 @@ namespace AllBinary
             filePath = JR.toString(new StringMaker().append_(JString.substring(filePath, 0, extensionIndex)).append_(CommonSeps.getInstance().UNDERSCORE).append_(name).append_(this.imageStrings.PNG_EXTENSION));
             file = new File(filePath);
         }
-        bool isWritten = ImageIO.write(((RenderedImage)(this.result)), this.imageStrings.PNG, file);
+        bool isWritten = ImageIO.write(((RenderedImage)(Object)(this.result)), this.imageStrings.PNG, file);
         this.logUtil.putF(JR.cat(JR.cat(JR.cat("File: ", JR.str(file)), " Wrote: "), JR.str(isWritten)), this, this.commonStrings.RUN);
         }
     }
@@ -144,7 +144,7 @@ namespace AllBinary
         {
                 LogUtil logUtil = LogUtil.getInstance();
                 {
-                    String angleAsString = ((String)(this.jouter.totalAngleJComboBox.getSelectedItem()));
+                    String angleAsString = ((String)(Object)(this.jouter.totalAngleJComboBox.getSelectedItem()));
                     ImageArrayRotationUtil.getInstance().process(this.jouter.getImageProcessorInput(), angleAsString, this.jouter);
                 }
                 if (JR.jcatching)

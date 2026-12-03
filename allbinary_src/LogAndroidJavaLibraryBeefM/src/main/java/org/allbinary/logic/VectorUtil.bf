@@ -36,14 +36,14 @@ namespace AllBinary
 
         public virtual int32 getSize(Object anyType)
         {
-        Vector vector = ((Vector)(anyType));
+        Vector vector = ((Vector)(Object)(anyType));
         return vector.size();
         }
     
 
         public virtual Object elementAt(Object anyType, int32 index)
         {
-        Vector vector = ((Vector)(anyType));
+        Vector vector = ((Vector)(Object)(anyType));
         return vector.elementAt(index);
         }
     }

@@ -50,7 +50,7 @@ namespace AllBinary
             }
             BlisketServletUtil.getInstance().init(request);
             this.requestHashMap = new MultipartRequestParams(request).toHashMap();
-            String filePath = ((String)(this.requestHashMap.get(FileUploadData.getInstance().UPLOAD_TO_FILE_PATH)));
+            String filePath = ((String)(Object)(this.requestHashMap.get(FileUploadData.getInstance().UPLOAD_TO_FILE_PATH)));
             if (filePath == null)
             {
                 isError = true;
@@ -58,7 +58,7 @@ namespace AllBinary
                 return;
             }
             HashMap hashMap = StdUtil.getInstance().createHashMap();
-            AuthenticationHelper authenticationHelper = ((AuthenticationHelper)(new AuthenticationHelperFactory().getInstance(hashMap, request)));
+            AuthenticationHelper authenticationHelper = ((AuthenticationHelper)(Object)(new AuthenticationHelperFactory().getInstance(hashMap, request)));
             if (authenticationHelper.isAuthenticated())
             {
                 if (AuthenticationHelperUtil.getInstance().isAuthorized(authenticationHelper, filePath))
@@ -104,7 +104,7 @@ namespace AllBinary
                 fileOutputStream.close();
             }
             }
-            FileItem fileItem = ((FileItem)(this.requestHashMap.get(FileUploadData.getInstance().FILE_DATA)));
+            FileItem fileItem = ((FileItem)(Object)(this.requestHashMap.get(FileUploadData.getInstance().FILE_DATA)));
             if ((fileItem != null) && (fileItem.getSize() > 1))
             {
                 this.fileName = HttpRequestUtil.getInstance().generateFileName(fileItem.getName());

@@ -54,7 +54,7 @@ namespace AllBinary
                 ServiceReference serviceReference = serviceReferences[index];
                 if (serviceReference != null)
                 {
-                    OSGIServiceInterface osgiServiceInterface = ((OSGIServiceInterface)(bundleContext.getService(serviceReference)));
+                    OSGIServiceInterface osgiServiceInterface = ((OSGIServiceInterface)(Object)(bundleContext.getService(serviceReference)));
                     if (osgiServiceInterface == null)
                     {
                         { JR.Throw(new JException("No Service For Reference")); return default; }

@@ -71,7 +71,7 @@ namespace AllBinary
 
         public virtual void getFormData(HashMap hashMap)
         {
-        this.title = ((String)(hashMap.get(TitleData.getInstance().TEXT)));
+        this.title = ((String)(Object)(hashMap.get(TitleData.getInstance().TEXT)));
         if (StringValidationUtil.getInstance().isEmpty(this.title))
         {
             this.title = TitleView.NAME;

@@ -70,7 +70,7 @@ namespace AllBinary
 
         public virtual Image createImage(ImageCache imageCache, Image originalImage, float scaleX, float scaleY, bool cached)
         {
-        AndroidImageInterface originalAndroidImage = ((AndroidImageInterface)(originalImage));
+        AndroidImageInterface originalAndroidImage = ((AndroidImageInterface)(Object)(originalImage));
         Bitmap originalBitmap = originalAndroidImage.getBitmap();
         int32 width = JR.d2i((originalBitmap.getWidth() * scaleX));
         int32 height = JR.d2i((originalBitmap.getHeight() * scaleY));
@@ -89,7 +89,7 @@ namespace AllBinary
         }
         if (alreadyAvailable)
         {
-            return ((Image)(this.scaledImageBasicArrayList.get(index)));
+            return ((Image)(Object)(this.scaledImageBasicArrayList.get(index)));
         }
         else
         {
@@ -131,7 +131,7 @@ namespace AllBinary
         public void scale(Image image, Matrix matrix, float scaleX, float scaleY)
         {
         matrix.setScale(scaleX, scaleY);
-        Canvas canvas = (((AndroidImageInterface)(image))).getCanvas();
+        Canvas canvas = (((AndroidImageInterface)(Object)(image))).getCanvas();
         canvas.concat(matrix);
         }
     }

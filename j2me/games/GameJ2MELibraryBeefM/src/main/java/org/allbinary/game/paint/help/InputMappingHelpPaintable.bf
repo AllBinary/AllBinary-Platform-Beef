@@ -101,7 +101,7 @@ namespace AllBinary
             updateMyFontProperties.sepWidthArray[index] = new int32[size2];
             for (int32 index2 = 0; index2 < size2; index2++)
             {
-                input = ((Input)(list.objectArray[index2]));
+                input = ((Input)(Object)(list.objectArray[index2]));
                 updateMyFontProperties.inputDeltaXArray[index][index2] = font.stringWidth(input.getName());
                 updateMyFontProperties.sepArray[index][index2] = this.EMPTY_STRING;
                 if ((index2 + 1) < list.size())
@@ -192,7 +192,7 @@ namespace AllBinary
         int32 size = keyList.size();
         for (int32 index = 0; index < size; index++)
         {
-            key = ((Input)(keyList.objectArray[index]));
+            key = ((Input)(Object)(keyList.objectArray[index]));
             stringBuffer.append_(key.getName());
             if ((index + 1) < keyList.size())
             {
@@ -246,7 +246,7 @@ namespace AllBinary
             deltaX += this.updateMyFontProperties.actionStringDeltaXArray[index];
             for (int32 index2 = 0; index2 < size2; index2++)
             {
-                input = ((Input)(list.objectArray[index2]));
+                input = ((Input)(Object)(list.objectArray[index2]));
                 graphics.setColor(this.inputBasicColorArray[index][index2].intValue());
                 graphics.drawString(input.getName(), (halfWidth - beginWidth) + deltaX, y, this.anchor);
                 deltaX += this.updateMyFontProperties.inputDeltaXArray[index][index2];

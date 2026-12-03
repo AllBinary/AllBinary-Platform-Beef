@@ -43,7 +43,7 @@ namespace AllBinary
         int32 size = this.logEntryVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            Log log = ((Log)(this.logEntryVector.get(index)));
+            Log log = ((Log)(Object)(this.logEntryVector.get(index)));
             this.logUtil.putL(log);
         }
         }

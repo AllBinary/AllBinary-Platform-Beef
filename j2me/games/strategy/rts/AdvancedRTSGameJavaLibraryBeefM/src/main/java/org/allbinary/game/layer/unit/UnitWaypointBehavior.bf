@@ -80,7 +80,7 @@ namespace AllBinary
 
         public virtual void onWaypointEvent(RTSLayerEvent event)
         {
-        AdvancedRTSGameLayer advancedRTSGameLayer = ((AdvancedRTSGameLayer)(event.getRtsLayer()));
+        AdvancedRTSGameLayer advancedRTSGameLayer = ((AdvancedRTSGameLayer)(Object)(event.getRtsLayer()));
         this.associatedAdvancedRTSGameLayer.waypointLogHelperP.onWaypointEvent(this.associatedAdvancedRTSGameLayer, advancedRTSGameLayer);
         if (this.associatedAdvancedRTSGameLayer.isSelected())
         {
@@ -159,7 +159,7 @@ namespace AllBinary
         this.associatedAdvancedRTSGameLayer.waypointLogHelperP.setRandomGeographicMapCellHistoryList(this.associatedAdvancedRTSGameLayer, pathsList);
         if (size > 0)
         {
-            BasicArrayList geographicMapCellPositionBasicArrayList = ((BasicArrayList)(BasicArrayListUtil.getInstance().getRandom(pathsList)));
+            BasicArrayList geographicMapCellPositionBasicArrayList = ((BasicArrayList)(Object)(BasicArrayListUtil.getInstance().getRandom(pathsList)));
             this.setGeographicMapCellHistoryPath(geographicMapCellPositionBasicArrayList);
         }
         }
@@ -209,7 +209,7 @@ namespace AllBinary
             if (this.insertWaypoint(0, this.FAKE_WAYPOINT_LAYER))
             {
                 this.associatedAdvancedRTSGameLayer.waypointLogHelperP.moveAwayFromBuilding(this.associatedAdvancedRTSGameLayer);
-                this.setCurrentTargetLayerInterface(((CollidableDestroyableDamageableLayer)(this.FAKE_WAYPOINT_LAYER)));
+                this.setCurrentTargetLayerInterface(((CollidableDestroyableDamageableLayer)(Object)(this.FAKE_WAYPOINT_LAYER)));
                 BasicArrayList pathsList = buildingLayer.getMoveOutOfBuildAreaPath(geographicMapCellPosition);
                 this.associatedAdvancedRTSGameLayer.setClosestGeographicMapCellHistory(pathsList);
             }

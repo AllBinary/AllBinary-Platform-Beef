@@ -76,8 +76,8 @@ namespace AllBinary
             int32 size = ((int32)keyArray.Count);
             for (int32 i = 0; i < size; i++)
             {
-                String key = ((String)(keyArray[i]));
-                String[] values = ((String[])(this.map.get(key)));
+                String key = ((String)(Object)(keyArray[i]));
+                String[] values = ((String[])(Object)(this.map.get(key)));
                 stringBuffer.delete_(0, stringBuffer.length());
                 stringBuffer.append_(this.KEY);
                 stringBuffer.append_(key);
@@ -106,8 +106,8 @@ namespace AllBinary
         StringMaker stringBuffer = new StringMaker();
         for (int32 i = 0; i < size; i++)
         {
-            String key = ((String)(keyArray[i]));
-            String[] values = ((String[])(this.map.get(key)));
+            String key = ((String)(Object)(keyArray[i]));
+            String[] values = ((String[])(Object)(this.map.get(key)));
             hashMap.put(JString.newString(key), JString.newString(values[0]));
         }
         stringBuffer.delete_(0, stringBuffer.length());

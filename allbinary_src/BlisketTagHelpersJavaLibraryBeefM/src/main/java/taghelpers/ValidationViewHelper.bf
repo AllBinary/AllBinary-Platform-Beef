@@ -29,7 +29,7 @@ namespace AllBinary
         {
             this.jfields_ValidationViewHelper();
         
-        this.viewInterface = ((ValidationComponentInterface)(this.getViewObject()));
+        this.viewInterface = ((ValidationComponentInterface)(Object)(this.getViewObject()));
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPER))
         {
             this.logUtil.putF(this.commonStrings.START, this, this.commonStrings.CONSTRUCTOR);

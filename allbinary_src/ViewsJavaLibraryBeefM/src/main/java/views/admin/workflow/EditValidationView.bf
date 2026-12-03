@@ -29,7 +29,7 @@ namespace AllBinary
         {
             this.jfields_EditValidationView();
         
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
         this.workFlowName = httpTransformInfoInterface.getPageContext().getRequest().getParameter(WorkFlowData.getInstance().NAME);
         }
     

@@ -72,7 +72,7 @@ namespace AllBinary
         {
             String addressHelperClass = JR.getClass(this.getHelper());
             Method method = addressHelperClass.getMethod("validationInfo", null);
-            String result = ((String)(method.invoke(this.getHelper(), null)));
+            String result = ((String)(Object)(method.invoke(this.getHelper(), null)));
             return result;
         }
         if (JR.jcatching)
@@ -93,7 +93,7 @@ namespace AllBinary
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().JSPTAG))
             {
                 StringMaker stringBuffer = new StringMaker();
-                HttpServletRequest request = ((HttpServletRequest)(this.pageContext.getRequest()));
+                HttpServletRequest request = ((HttpServletRequest)(Object)(this.pageContext.getRequest()));
                 stringBuffer.append_("ValidationViewTag Start For: ");
                 stringBuffer.append_(this.getName());
                 stringBuffer.append_("\nView FIle: ");

@@ -99,7 +99,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(StoreFrontData.getInstance().NAME, ((String)(updatedValues.get(StoreFrontData.getInstance().NAME))), updatedValues);
+        base.updateWhere(StoreFrontData.getInstance().NAME, ((String)(Object)(updatedValues.get(StoreFrontData.getInstance().NAME))), updatedValues);
         }
     
 

@@ -28,7 +28,7 @@ namespace AllBinary
         AnalogLocationInput analogLocationInput = null;
         for (int32 index = analogLocationInputList.size() - 1; index >= 0; index--)
         {
-            analogLocationInput = ((AnalogLocationInput)(analogLocationInputList.get(index)));
+            analogLocationInput = ((AnalogLocationInput)(Object)(analogLocationInputList.get(index)));
             analogLocationInputProcessor.process(allbinaryLayerManager, analogLocationInput);
         }
         }

@@ -125,7 +125,7 @@ namespace AllBinary
             this.setGenericProfileActionJPanel(new GenericProfileActionJPanel());
             this.getGenericProfileActionJPanel().setGenericProfileAction(genericProfileAction);
             this.getGenericProfileActionJPanel().updateProfileActionUI();
-            GroupLayout layout = ((GroupLayout)(this.blankGenericProfileActionJPanel.getLayout()));
+            GroupLayout layout = ((GroupLayout)(Object)(this.blankGenericProfileActionJPanel.getLayout()));
             layout.setHorizontalGroup(layout.createParallelGroup(GroupLayout.Alignment.LEADING).addGap(0, 395, JShort.MAX_VALUE).addComponent(this.getGenericProfileActionJPanel(), GroupLayout.PREFERRED_SIZE, GroupLayout.DEFAULT_SIZE, GroupLayout.PREFERRED_SIZE));
             layout.setVerticalGroup(layout.createParallelGroup(GroupLayout.Alignment.LEADING).addGap(0, 256, JShort.MAX_VALUE).addComponent(this.getGenericProfileActionJPanel(), GroupLayout.PREFERRED_SIZE, GroupLayout.DEFAULT_SIZE, GroupLayout.PREFERRED_SIZE));
             this.logUtil.putF("Setting Configuration Profile Actions JPanel", this, "genericProfileActionsJListValueChanged");
@@ -136,7 +136,7 @@ namespace AllBinary
         public void genericProfileActionsJListValueChanged(ListSelectionEvent evt)
         {
         {
-            String profileActionNameString = ((String)(this.genericProfileActionsJList.getSelectedValue()));
+            String profileActionNameString = ((String)(Object)(this.genericProfileActionsJList.getSelectedValue()));
             this.updateProfileActionUI(profileActionNameString);
         }
         if (JR.jcatching)
@@ -171,7 +171,7 @@ namespace AllBinary
             Object[] anyType = this.genericProfileActionsJList.getSelectedValues();
             for (int32 index = 0; index < ((int32)anyType.Count); index++)
             {
-                String nextSelectedValueString = ((String)(anyType[index]));
+                String nextSelectedValueString = ((String)(Object)(anyType[index]));
                 this.getGenericProfileActions().remove(nextSelectedValueString);
             }
             this.selectFirstElement();
@@ -190,7 +190,7 @@ namespace AllBinary
         if (this.genericProfileActionsJList.getModel().getSize() > 0)
         {
             this.genericProfileActionsJList.setSelectedValue(this.genericProfileActionsJList.getModel().getElementAt(0), true);
-            this.updateProfileActionUI(((String)(this.genericProfileActionsJList.getModel().getElementAt(0))));
+            this.updateProfileActionUI(((String)(Object)(this.genericProfileActionsJList.getModel().getElementAt(0))));
         }
         else
         {

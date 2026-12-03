@@ -21,8 +21,8 @@ namespace AllBinary
         public this(AbeClientInformationInterface abeClientInformation, TransformInfoInterface transformInfoInterface) : base(abeClientInformation, transformInfoInterface)
         {
         
-        TransformInfoObjectConfigInterface transformInfoObjectConfigInterface = ((TransformInfoObjectConfigInterface)(TransformInfoObjectConfigAndManipulatorFactory.getInstance().getInstance(abeClientInformation, transformInfoInterface)));
-        this.setURIResolver(((URIResolver)(new CustomUriResolver(transformInfoObjectConfigInterface.getImportUriPath(), ((BasicUriResolver)(this.getURIResolver()))))));
+        TransformInfoObjectConfigInterface transformInfoObjectConfigInterface = ((TransformInfoObjectConfigInterface)(Object)(TransformInfoObjectConfigAndManipulatorFactory.getInstance().getInstance(abeClientInformation, transformInfoInterface)));
+        this.setURIResolver(((URIResolver)(Object)(new CustomUriResolver(transformInfoObjectConfigInterface.getImportUriPath(), ((BasicUriResolver)(Object)(this.getURIResolver()))))));
         }
     }
 }

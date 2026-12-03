@@ -85,7 +85,7 @@ namespace AllBinary
             int32 size = ((int32)graphicItemArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                MutableTreeNode graphicItemTreeNode = ((MutableTreeNode)(graphicItemArray[index]));
+                MutableTreeNode graphicItemTreeNode = ((MutableTreeNode)(Object)(graphicItemArray[index]));
                 this.canvasTreeNode.add(graphicItemTreeNode);
             }
             this.repaint();
@@ -221,8 +221,8 @@ namespace AllBinary
         int32 size = ((int32)graphicItemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            MutableTreeNode graphicItemNode = ((MutableTreeNode)(graphicItemArray[index]));
-            GraphicItemInterface graphicItem = ((GraphicItemInterface)(this.getGraphicItemHashMap().get(graphicItemNode)));
+            MutableTreeNode graphicItemNode = ((MutableTreeNode)(Object)(graphicItemArray[index]));
+            GraphicItemInterface graphicItem = ((GraphicItemInterface)(Object)(this.getGraphicItemHashMap().get(graphicItemNode)));
             if (JR.sameString(graphicItem.getName(), LinesGraphicItem.getStaticName()))
             {
                 while (graphicItem.getPointsInterface().getSize() > 2)
@@ -242,7 +242,7 @@ namespace AllBinary
         int32 size2 = newPoints.size();
         for (int32 index = 0; index < size2; index++)
         {
-            GraphicItemInterface newGraphicItem = ((GraphicItemInterface)(newPoints.get(index)));
+            GraphicItemInterface newGraphicItem = ((GraphicItemInterface)(Object)(newPoints.get(index)));
             this.canvasTreeNode.add(newGraphicItem.getTreeNode());
             this.getGraphicItemHashMap().put(newGraphicItem.getTreeNode(), newGraphicItem);
         }
@@ -258,7 +258,7 @@ namespace AllBinary
         int32 size = ((int32)graphicItemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            GraphicItemInterface item = ((GraphicItemInterface)(this.getGraphicItemHashMap().get(graphicItemArray[index])));
+            GraphicItemInterface item = ((GraphicItemInterface)(Object)(this.getGraphicItemHashMap().get(graphicItemArray[index])));
             BasicArrayList basicArrayList = VectorExplosionGenerator.getInstance().createList(item.getPointsInterface().getPoints(), howMuch, VectorExplosionGenerator.getInstance().RANDOM);
             Points newPoints = new Points();
             newPoints.addPoints(basicArrayList);
@@ -277,7 +277,7 @@ namespace AllBinary
         int32 size = ((int32)graphicItemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            GraphicItemInterface item = ((GraphicItemInterface)(this.getGraphicItemHashMap().get(graphicItemArray[index])));
+            GraphicItemInterface item = ((GraphicItemInterface)(Object)(this.getGraphicItemHashMap().get(graphicItemArray[index])));
             BasicArrayList basicArrayList = VectorMirrorGenerator.getInstance().getInstance(item.getPointsInterface().getPoints(), width);
             Points newPoints = new Points();
             newPoints.addPoints(basicArrayList);
@@ -328,8 +328,8 @@ namespace AllBinary
         int32 size = ((int32)mutableTreeNodeArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            MutableTreeNode treeNode = ((MutableTreeNode)(mutableTreeNodeArray[index]));
-            GraphicItemInterface graphicItem = ((GraphicItemInterface)(hashMap.get(treeNode)));
+            MutableTreeNode treeNode = ((MutableTreeNode)(Object)(mutableTreeNodeArray[index]));
+            GraphicItemInterface graphicItem = ((GraphicItemInterface)(Object)(hashMap.get(treeNode)));
             this.duplicateGraphicItem(graphicItem);
         }
         }
@@ -382,7 +382,7 @@ namespace AllBinary
         int32 size = ((int32)graphicItemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            GraphicItemInterface item = ((GraphicItemInterface)(this.getGraphicItemHashMap().get(graphicItemArray[index])));
+            GraphicItemInterface item = ((GraphicItemInterface)(Object)(this.getGraphicItemHashMap().get(graphicItemArray[index])));
             item.paint(graphics, angleDouble, this.getCanvasDimension(), this.getXPixelsPerWorkAreaPixel(), this.getYPixelsPerWorkAreaPixel());
         }
         }
@@ -567,7 +567,7 @@ namespace AllBinary
             int32 size = ((int32)graphicItemArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                GraphicItemInterface graphicItemInterface = ((GraphicItemInterface)(this.graphicItemHashMap.get(graphicItemArray[index])));
+                GraphicItemInterface graphicItemInterface = ((GraphicItemInterface)(Object)(this.graphicItemHashMap.get(graphicItemArray[index])));
                 int32 keyCode = keyEvent.getKeyCode();
                 if (graphicItemInterface.isActive())
                 {
@@ -632,7 +632,7 @@ namespace AllBinary
 
         public virtual void deselect(MyGraphicItemEvent evt)
         {
-        GraphicItemInterface graphicItemInterface = ((GraphicItemInterface)(this.getGraphicItemHashMap().get(evt.getTreeNode())));
+        GraphicItemInterface graphicItemInterface = ((GraphicItemInterface)(Object)(this.getGraphicItemHashMap().get(evt.getTreeNode())));
         if (graphicItemInterface != null)
         {
             graphicItemInterface.setColor(Color.WHITE);
@@ -644,7 +644,7 @@ namespace AllBinary
 
         public virtual void highlight(MyGraphicItemEvent evt)
         {
-        GraphicItemInterface graphicItemInterface = ((GraphicItemInterface)(this.getGraphicItemHashMap().get(evt.getTreeNode())));
+        GraphicItemInterface graphicItemInterface = ((GraphicItemInterface)(Object)(this.getGraphicItemHashMap().get(evt.getTreeNode())));
         if (graphicItemInterface != null)
         {
             graphicItemInterface.setColor(Color.YELLOW);
@@ -670,7 +670,7 @@ namespace AllBinary
         public virtual void duplicate(MyGraphicItemEvent event)
         {
         MutableTreeNode treeNode = event.getTreeNode();
-        GraphicItemInterface graphicItem = ((GraphicItemInterface)(this.getGraphicItemHashMap().get(treeNode)));
+        GraphicItemInterface graphicItem = ((GraphicItemInterface)(Object)(this.getGraphicItemHashMap().get(treeNode)));
         if (graphicItem != null)
         {
             this.duplicateGraphicItem(graphicItem);
@@ -684,7 +684,7 @@ namespace AllBinary
         public virtual void rotate(MyGraphicItemEvent event)
         {
         MutableTreeNode treeNode = event.getTreeNode();
-        GraphicItemInterface graphicItem = ((GraphicItemInterface)(this.getGraphicItemHashMap().get(treeNode)));
+        GraphicItemInterface graphicItem = ((GraphicItemInterface)(Object)(this.getGraphicItemHashMap().get(treeNode)));
         if (graphicItem != null)
         {
             graphicItem.addAngle(event.getAngle());

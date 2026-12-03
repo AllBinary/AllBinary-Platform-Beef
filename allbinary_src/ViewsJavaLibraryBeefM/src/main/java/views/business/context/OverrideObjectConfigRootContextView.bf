@@ -42,7 +42,7 @@ namespace AllBinary
             {
                 this.logUtil.putF(JR.cat("View Name: ", JR.str(this.getTransformInfoInterface().getName())), this, "view()");
             }
-            TransformInfoInterface rootTransformInfoInterface = ((TransformInfoInterface)(new TransformInfoHttp(((TransformInfoHttp)(this.getTransformInfoInterface())))));
+            TransformInfoInterface rootTransformInfoInterface = ((TransformInfoInterface)(Object)(new TransformInfoHttp(((TransformInfoHttp)(Object)(this.getTransformInfoInterface())))));
             StringMaker stringBuffer = new StringMaker();
             stringBuffer.append_(this.getTransformInfoInterface().getStoreName());
             stringBuffer.append_(CommonSeps.getInstance().SPACE);
@@ -66,7 +66,7 @@ namespace AllBinary
             }
             TransformFactory transformFactory = TransformFactory.getInstance();
             TransformInterface rootComponentInterface = transformFactory.getInstance(this.abeClientInformation, rootTransformInfoInterface.getName(), rootTransformInfoInterface);
-            TransformTemplateInterface transformTemplateInterface = ((TransformTemplateInterface)(rootComponentInterface));
+            TransformTemplateInterface transformTemplateInterface = ((TransformTemplateInterface)(Object)(rootComponentInterface));
             TransformInterface componentInterface = transformFactory.getInstance(this.abeClientInformation, transformTemplateInterface.getName(), rootComponentInterface.getTransformInfoInterface());
             TransformInfoObjectConfigInterface transformInfoObjectConfigInterface = TransformInfoObjectConfigAndManipulatorFactory.getInstance().getInstance(this.abeClientInformation, componentInterface.getTransformInfoInterface(), overrideObjectConfigDocument);
             componentInterface.getTransformInfoInterface().setObjectConfigInterface(transformInfoObjectConfigInterface);

@@ -37,11 +37,11 @@ namespace AllBinary
             Object isValid = true;
             CategoryFactoryInterface categoryFactoryInterface = new StoreThemeCategoryFactory(this.getTransformInfoInterface());
             CategoryLoaderInterface categoryLoaderInterface = CategoryLoaderFactory.getInstance(categoryFactoryInterface);
-            StoreThemeCategoryInterface rootStoreThemeCategoryInterface = ((StoreThemeCategoryInterface)(categoryFactoryInterface.getRootInstance()));
-            StoreThemeCategoryInterface storeThemeCategoryInterface = ((StoreThemeCategoryInterface)(categoryLoaderInterface.getAll(((CategoryInterface)(rootStoreThemeCategoryInterface)))));
-            this.validationInterface = new StoreThemeCategoryPathValidationView(((StoreThemeCategoryInterface)(storeThemeCategoryInterface)));
+            StoreThemeCategoryInterface rootStoreThemeCategoryInterface = ((StoreThemeCategoryInterface)(Object)(categoryFactoryInterface.getRootInstance()));
+            StoreThemeCategoryInterface storeThemeCategoryInterface = ((StoreThemeCategoryInterface)(Object)(categoryLoaderInterface.getAll(((CategoryInterface)(Object)(rootStoreThemeCategoryInterface)))));
+            this.validationInterface = new StoreThemeCategoryPathValidationView(((StoreThemeCategoryInterface)(Object)(storeThemeCategoryInterface)));
             isValid = this.validationInterface.isValid();
-            DomNodeInterface domNodeInterface = ((DomNodeInterface)(this.validationInterface));
+            DomNodeInterface domNodeInterface = ((DomNodeInterface)(Object)(this.validationInterface));
             Document document = DomDocumentHelper.create();
             document.appendChild(domNodeInterface.toXmlNode(document));
             String documentString = XmlDocumentHelper.toString(document);

@@ -77,7 +77,7 @@ namespace AllBinary
         {
             return NullAnimationFactory.NULL_NOT_FOR_USE_ANIMATION_FACTORY;
         }
-        return ((BasicAnimationInterfaceFactoryInterface)(basicAnimationInterfaceFactoryInterfaceCanBeNull));
+        return ((BasicAnimationInterfaceFactoryInterface)(Object)(basicAnimationInterfaceFactoryInterfaceCanBeNull));
         }
     
 
@@ -88,7 +88,7 @@ namespace AllBinary
         {
             return RectangleFactory.SINGLETON;
         }
-        return ((Rectangle)(rectangleCanBeNull));
+        return ((Rectangle)(Object)(rectangleCanBeNull));
         }
     
 
@@ -103,7 +103,7 @@ namespace AllBinary
         Object valueCanBeNull = this.rectangleArrayOfArraysHashtable.get(resource);
         if (valueCanBeNull != null)
         {
-            Rectangle[][] rectangleArrayOfArrays = ((Rectangle[][])(valueCanBeNull));
+            Rectangle[][] rectangleArrayOfArrays = ((Rectangle[][])(Object)(valueCanBeNull));
             return rectangleArrayOfArrays;
         }
         else

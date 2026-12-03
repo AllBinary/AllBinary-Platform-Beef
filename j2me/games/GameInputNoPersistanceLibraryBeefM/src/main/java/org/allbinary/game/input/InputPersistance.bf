@@ -63,11 +63,11 @@ namespace AllBinary
         int32 size = ((int32)inputObjectArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            gameActionInput = ((Input)(inputObjectArray[index]));
-            list = ((BasicArrayList)(hashtable.get(inputObjectArray[index])));
+            gameActionInput = ((Input)(Object)(inputObjectArray[index]));
+            list = ((BasicArrayList)(Object)(hashtable.get(inputObjectArray[index])));
             for (int32 index2 = 0; index2 < list.size(); index2++)
             {
-                input = ((Input)(list.get(index2)));
+                input = ((Input)(Object)(list.get(index2)));
             }
         }
         recordStore.closeRecordStore();

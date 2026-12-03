@@ -65,7 +65,7 @@ namespace AllBinary
 
         public virtual Intent getIntent(Command command)
         {
-        String url = ((String)(this.hashtable.get(command)));
+        String url = ((String)(Object)(this.hashtable.get(command)));
         return this.intent;
         }
     }

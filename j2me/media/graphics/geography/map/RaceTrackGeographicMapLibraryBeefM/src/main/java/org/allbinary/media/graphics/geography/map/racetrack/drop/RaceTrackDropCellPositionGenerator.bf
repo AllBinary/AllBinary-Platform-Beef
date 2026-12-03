@@ -48,8 +48,8 @@ namespace AllBinary
 
         public override bool isDropAllowedAt(GeographicMapCellPosition geographicMapCellPosition)
         {
-        RaceTrackGeographicMapCellType raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(this.raceTrackGeographicMap.getCellTypeAt(geographicMapCellPosition)));
-        RaceTrackGeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(this.raceTrackGeographicMapCellTypeFactory));
+        RaceTrackGeographicMapCellType raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(Object)(this.raceTrackGeographicMap.getCellTypeAt(geographicMapCellPosition)));
+        RaceTrackGeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(Object)(this.raceTrackGeographicMapCellTypeFactory));
         if ((JR.same(raceTrackGeographicMapCellType, raceTrackGeographicMapCellTypeFactory.HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE)) || (JR.same(raceTrackGeographicMapCellType, raceTrackGeographicMapCellTypeFactory.VERTICAL_STRAIGHT_ROAD_CELL_TYPE)))
         {
             return true;
@@ -61,9 +61,9 @@ namespace AllBinary
         public override void update(AllBinaryGameLayerManager allBinaryGameLayerManager, BasicGeographicMap geographicMapInterface)
         {
         this.init();
-        BaseRaceTrackGeographicMap baseRaceTrackGeographicMap = ((BaseRaceTrackGeographicMap)(geographicMapInterface));
+        BaseRaceTrackGeographicMap baseRaceTrackGeographicMap = ((BaseRaceTrackGeographicMap)(Object)(geographicMapInterface));
         this.raceTrackGeographicMap = baseRaceTrackGeographicMap;
-        this.raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(baseRaceTrackGeographicMap.getGeographicMapCellTypeFactory()));
+        this.raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(Object)(baseRaceTrackGeographicMap.getGeographicMapCellTypeFactory()));
         GeographicMapCellHistory roadGeographicMapCellHistory = RaceTrackRoadsGeographicMapCellHistoryFactory.getInstance();
         BasicArrayList trackedList = roadGeographicMapCellHistory.getTracked();
         GeographicMapCellPosition geographicMapCellPosition = null;
@@ -72,10 +72,10 @@ namespace AllBinary
         int32 ahead = 0;
         for (int32 index = lastIndex; index > 0; index--)
         {
-            geographicMapCellPosition = ((GeographicMapCellPosition)(trackedList.get(index)));
+            geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(trackedList.get(index)));
             total = 0;
             ahead = index;
-            while (this.isDropAllowedAt(((GeographicMapCellPosition)(trackedList.get(ahead)))))
+            while (this.isDropAllowedAt(((GeographicMapCellPosition)(Object)(trackedList.get(ahead)))))
             {
                 total++;
                 if (total > this.STRAIGHTAWAY)

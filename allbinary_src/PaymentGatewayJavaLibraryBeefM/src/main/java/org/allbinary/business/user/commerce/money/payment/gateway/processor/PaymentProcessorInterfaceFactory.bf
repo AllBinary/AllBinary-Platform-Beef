@@ -51,7 +51,7 @@ namespace AllBinary
             {
                 PaymentType paymentType = PaymentTypeUtil.getInstance().get(gatewayName);
                 PaymentProcessorInterfaceFactoryInterface paymentProcessorInterfaceFactoryInterface = paymentType.getPaymentProcessorInterfaceFactoryInterface();
-                return ((PaymentProcessorInterface)(paymentProcessorInterfaceFactoryInterface.getInstance(transformInfoInterface, paymentTransactionInterface)));
+                return ((PaymentProcessorInterface)(Object)(paymentProcessorInterfaceFactoryInterface.getInstance(transformInfoInterface, paymentTransactionInterface)));
             }
             { JR.Throw(new JException("Error Getting PaymentProcessorInterface")); return default; }
         }

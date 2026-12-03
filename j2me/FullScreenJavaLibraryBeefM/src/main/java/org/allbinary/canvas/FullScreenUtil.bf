@@ -36,7 +36,7 @@ namespace AllBinary
 
         public void initOnRun(Canvas fullScreenInterface, CommandListener commandListener)
         {
-        (((RunnableCanvas)(fullScreenInterface))).waitOnNotify(0);
+        (((RunnableCanvas)(Object)(fullScreenInterface))).waitOnNotify(0);
         if (commandListener != null)
         {
             this.init(fullScreenInterface);

@@ -44,7 +44,7 @@ namespace AllBinary
 
         public virtual TransformInfoObjectConfigGenerator getInstance(TransformInfoInterface transformInfoInterface)
         {
-        String type = ((String)(transformInfoInterface.getObjectConfigInterface().getOutputTypeName()));
+        String type = ((String)(Object)(transformInfoInterface.getObjectConfigInterface().getOutputTypeName()));
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
         {
             CommonStrings commonStrings = CommonStrings.getInstance();

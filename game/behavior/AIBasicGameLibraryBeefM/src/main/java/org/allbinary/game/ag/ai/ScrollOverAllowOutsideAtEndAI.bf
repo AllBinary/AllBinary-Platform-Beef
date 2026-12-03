@@ -34,17 +34,17 @@ namespace AllBinary
         DisplayInfoSingleton displayInfo = DisplayInfoSingleton.getInstance();
         if (x > displayInfo.getLastWidth())
         {
-            ownerLayerInterface.setPosition(-(width), y, ownerLayerInterface.getZP());
+            ownerLayerInterface.setPosition(-((width)), y, ownerLayerInterface.getZP());
         }
         if (y > displayInfo.getLastHeight())
         {
-            ownerLayerInterface.setPosition(x, -(height), ownerLayerInterface.getZP());
+            ownerLayerInterface.setPosition(x, -((height)), ownerLayerInterface.getZP());
         }
-        if (x < (-(width)))
+        if (x < (-((width))))
         {
             ownerLayerInterface.setPosition(displayInfo.getLastWidth() + width, y, ownerLayerInterface.getZP());
         }
-        if (y < (-(height)))
+        if (y < (-((height))))
         {
             ownerLayerInterface.setPosition(x, displayInfo.getLastHeight() + height, ownerLayerInterface.getZP());
         }

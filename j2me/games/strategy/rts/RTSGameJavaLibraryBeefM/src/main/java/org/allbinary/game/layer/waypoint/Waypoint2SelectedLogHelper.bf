@@ -77,7 +77,7 @@ namespace AllBinary
 
         public override void processPossibleTarget(PathFindingLayerInterface associatedAdvancedRTSGameLayer, WaypointBehaviorBase waypointBehaviorBase, PathFindingLayerInterface layerInterface, int32 anotherTargetDistance, bool isShorterThanCurrentTargetDistance, bool isCurrentTargetDestroyed)
         {
-        if (waypointBehaviorBase.isWaypointListEmptyOrOnlyTargets() && waypointBehaviorBase.isInSensorRange(((CollidableDestroyableDamageableLayer)(layerInterface)), anotherTargetDistance))
+        if (waypointBehaviorBase.isWaypointListEmptyOrOnlyTargets() && waypointBehaviorBase.isInSensorRange(((CollidableDestroyableDamageableLayer)(Object)(layerInterface)), anotherTargetDistance))
         {
             StringMaker stringBuffer = new StringMaker();
             stringBuffer.append_(associatedAdvancedRTSGameLayer.getName());

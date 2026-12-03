@@ -29,7 +29,7 @@ namespace AllBinary
         int32 size = userVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            UserInterface userInterface = ((UserInterface)(userVector.get(index)));
+            UserInterface userInterface = ((UserInterface)(Object)(userVector.get(index)));
             UserRole nextUserRole = userInterface.getRole();
             Object currentNumberOfUsersForRole = this.getNewTotal(nextUserRole);
             this.totalUsersByRoleHashMap.put(nextUserRole, currentNumberOfUsersForRole);
@@ -71,7 +71,7 @@ namespace AllBinary
         int32 size = ((int32)userRoleArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            nextUserRole = ((UserRole)(userRoleArray[index]));
+            nextUserRole = ((UserRole)(Object)(userRoleArray[index]));
             Object totalForRole = ((Object)(this.totalUsersByRoleHashMap.get(nextUserRole)));
             hashMap.put(JR.toString(nextUserRole), JR.toString(totalForRole));
         }

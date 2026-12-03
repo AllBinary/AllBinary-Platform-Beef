@@ -81,7 +81,7 @@ namespace AllBinary
         int32 size = transformInfoObjectConfigComponentVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            TransformInfoDomNode transformInfoObjectConfigComponent = ((TransformInfoDomNode)(transformInfoObjectConfigComponentVector.get(index)));
+            TransformInfoDomNode transformInfoObjectConfigComponent = ((TransformInfoDomNode)(Object)(transformInfoObjectConfigComponentVector.get(index)));
             TransformGeneratorUtil.getInstance().generate(abeClientInformation, transformInfoObjectConfigComponent, transformInfoInterface);
         }
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))

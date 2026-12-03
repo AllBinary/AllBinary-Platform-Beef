@@ -30,7 +30,7 @@ namespace AllBinary
         
         if (!JR.same(this.lastImage, NullImage.NULL_IMAGE))
         {
-            AndroidImageInterface androidImageInterface = ((AndroidImageInterface)(this.lastImage));
+            AndroidImageInterface androidImageInterface = ((AndroidImageInterface)(Object)(this.lastImage));
             androidImageInterface.getBitmap().recycle();
         }
         float scale = ScreenRelationalUtil.getInstance().getScaleImage(image);

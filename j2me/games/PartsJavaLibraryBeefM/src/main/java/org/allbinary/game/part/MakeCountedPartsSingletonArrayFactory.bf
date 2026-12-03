@@ -55,7 +55,7 @@ namespace AllBinary
         int32 size = countedBasicArrayList.size();
         for (int32 index = 0; index < size; index++)
         {
-            layerInterfaceFactoryInterface = ((CountedPickedUpLayerInterfaceFactory)(countedBasicArrayList.objectArray[index]));
+            layerInterfaceFactoryInterface = ((CountedPickedUpLayerInterfaceFactory)(Object)(countedBasicArrayList.objectArray[index]));
             this.list.add(new CountedLayerInterfaceFactoryPart(0, layerInterfaceFactoryInterface));
         }
         StringMaker stringBuffer = new StringMaker();
@@ -69,7 +69,7 @@ namespace AllBinary
         int32 newSize = ((int32)newPartInterfaceArray.Count);
         for (int32 index = 0; index < newSize; index++)
         {
-            newPartInterfaceArray[index] = ((PartInterface)(this.list.get(index)));
+            newPartInterfaceArray[index] = ((PartInterface)(Object)(this.list.get(index)));
         }
         return newPartInterfaceArray;
         }

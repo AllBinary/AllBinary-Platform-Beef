@@ -49,7 +49,7 @@ namespace AllBinary
             int32 itemsSize = ((int32)itemsArray.Count);
             for (int32 i = 0; i < itemsSize; i++)
             {
-                String item = ((String)(itemsArray[i]));
+                String item = ((String)(Object)(itemsArray[i]));
                 ItemInterface itemInterface = inventoryEntity.getItem(item);
                 vector = new BasicArrayListD();
                 vector.add(new OrderItemIdGenerator().getNext());
@@ -141,7 +141,7 @@ namespace AllBinary
             int32 size = itemStatusVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                String status = ((String)(itemStatusVector.get(index)));
+                String status = ((String)(Object)(itemStatusVector.get(index)));
                 if (JString.compareTo(status, OrderHistoryData.SHIPPED) != 0)
                 {
                     return false;
@@ -176,7 +176,7 @@ namespace AllBinary
                 int32 itemsSize = ((int32)itemsArray.Count);
                 for (int32 i = 0; i < itemsSize; i++)
                 {
-                    HashMap itemHashMap = ((HashMap)(itemsArray[i]));
+                    HashMap itemHashMap = ((HashMap)(Object)(itemsArray[i]));
                     itemHashMap.put(this.basicItemData.INBASKETS, EMPTY_STRING);
                     itemHashMap.put(entryData.ENABLE, EMPTY_STRING);
                     itemHashMap.put(entryData.TIMECREATED, EMPTY_STRING);

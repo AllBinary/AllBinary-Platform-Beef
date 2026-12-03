@@ -25,7 +25,7 @@ namespace AllBinary
         String server = DomNodeHelper.getTextNodeValue(EmailServerConfigurationData.SERVER, childNodeList);
         String accountName = DomNodeHelper.getTextNodeValue(EmailServerConfigurationData.ACCOUNT, childNodeList);
         String password = DomNodeHelper.getTextNodeValue(EmailServerConfigurationData.PASSWORD, childNodeList);
-        this.emailServerConfigurationInterface = ((EmailServerConfigurationInterface)(new EmailServerConfiguration(accountName, password, server)));
+        this.emailServerConfigurationInterface = ((EmailServerConfigurationInterface)(Object)(new EmailServerConfiguration(accountName, password, server)));
         }
     
 

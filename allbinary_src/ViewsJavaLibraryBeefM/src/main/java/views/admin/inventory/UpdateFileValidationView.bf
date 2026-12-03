@@ -40,7 +40,7 @@ namespace AllBinary
         public virtual Object isValid()
         {
         {
-            String command = ((String)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
+            String command = ((String)(Object)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
             if ((command == null) || (JString.compareTo(command, UpdateFileValidationView.UPDATEPRODUCT) != 0))
             {
                 if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
@@ -80,7 +80,7 @@ namespace AllBinary
             Object anyType = this.getRequestHashMap().get(this.basicItemData.IMAGE);
             if (HttpFileUploadUtil.getInstance().isValid(anyType))
             {
-                FileItem fileItem = ((FileItem)(anyType));
+                FileItem fileItem = ((FileItem)(Object)(anyType));
                 int64 size = fileItem.getSize();
                 String fileName = fileItem.getName();
                 HttpFileUploadUtil.log(fileItem);
@@ -118,14 +118,14 @@ namespace AllBinary
         public virtual String validationInfo()
         {
         StringMaker stringBuffer = new StringMaker();
-        String command = ((String)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
+        String command = ((String)(Object)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
         if ((command == null) || (JString.compareTo(command, UpdateFileValidationView.UPDATEPRODUCT) != 0))
         {
             return CommonSeps.getInstance().SPACE;
         }
         stringBuffer.append_(new BasicItemValidation(this.itemInterface).validationInfo());
         StoreFrontInterface storeFrontInterface = StoreFrontFactory.getInstance(this.getWeblisketSession().getStoreName());
-        String fullCategory = JR.cat(JR.cat(JR.str(((String)(URLGLOBALS.getWebappPath()))), JR.str(storeFrontInterface.getCurrentHostNamePath())), JR.str(this.itemInterface.getCategory()));
+        String fullCategory = JR.cat(JR.cat(JR.str(((String)(Object)(URLGLOBALS.getWebappPath()))), JR.str(storeFrontInterface.getCurrentHostNamePath())), JR.str(this.itemInterface.getCategory()));
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
         {
             this.logUtil.putF(JR.cat("Category: ", JR.str(fullCategory)), this, "validationInfo()");
@@ -147,7 +147,7 @@ namespace AllBinary
         Object anyType = this.getRequestHashMap().get(this.basicItemData.IMAGE);
         if (HttpFileUploadUtil.getInstance().isValid(anyType))
         {
-            FileItem fileItem = ((FileItem)(anyType));
+            FileItem fileItem = ((FileItem)(Object)(anyType));
             int64 size = fileItem.getSize();
             String fileName = fileItem.getName();
             String fileItemFieldName = fileItem.getFieldName();

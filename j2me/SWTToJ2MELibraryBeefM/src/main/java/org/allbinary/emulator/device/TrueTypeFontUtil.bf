@@ -68,21 +68,21 @@ namespace AllBinary
                     String FONT_ATLAS_1024 = "/font_1024.png";
                     Image image = Image.createImageFromInputStream(ResourceUtil.getInstance().getResourceAsStream(FONT_ATLAS_1024));
                     image.setName(canvasStrings.FONT_ATLAS);
-                    this.fontImage = ((OpenGLESImage)(this.preResourceImageUtil.encapsulate(image)));
+                    this.fontImage = ((OpenGLESImage)(Object)(this.preResourceImageUtil.encapsulate(image)));
                 }
                 else if (openGLCapabilities.isTextureSizeValid(512))
                 {
                     String FONT_ATLAS_512 = "/font_512.png";
                     Image image = Image.createImageFromInputStream(ResourceUtil.getInstance().getResourceAsStream(FONT_ATLAS_512));
                     image.setName(canvasStrings.FONT_ATLAS);
-                    this.fontImage = ((OpenGLESImage)(this.preResourceImageUtil.encapsulate(image)));
+                    this.fontImage = ((OpenGLESImage)(Object)(this.preResourceImageUtil.encapsulate(image)));
                 }
                 else
                 {
                     String FONT_ATLAS_512 = "/font_512.png";
                     Image image = Image.createImageFromInputStream(ResourceUtil.getInstance().getResourceAsStream(FONT_ATLAS_512));
                     image.setName(canvasStrings.FONT_ATLAS);
-                    this.fontImage = ((OpenGLESImage)(this.preResourceImageUtil.encapsulate(image)));
+                    this.fontImage = ((OpenGLESImage)(Object)(this.preResourceImageUtil.encapsulate(image)));
                 }
                 return this.fontImage;
             }
@@ -150,7 +150,7 @@ namespace AllBinary
             x = (index % this.CELLS_PER_ROW) * cellSize;
             x += (cellSize >> 1);
             x -= (this._characterWidth[index] >> 1);
-            y = -((cellSize >> 1));
+            y = -(((cellSize >> 1)));
             if (index >= this.CELLS_PER_ROW)
             {
                 y += cellSize;

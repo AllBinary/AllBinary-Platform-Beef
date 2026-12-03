@@ -45,8 +45,8 @@ namespace AllBinary
         int32 size = ((int32)keyArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String key = ((String)(keyArray[index]));
-            String[] values = ((String[])(map.get(key)));
+            String key = ((String)(Object)(keyArray[index]));
+            String[] values = ((String[])(Object)(map.get(key)));
             hashMap.put(JString.newString(key), JString.newString(values[0]));
             stringBuffer.delete_(0, stringBuffer.length());
             stringBuffer.append_("key: ");
@@ -70,12 +70,12 @@ namespace AllBinary
         {
         {
             InitializerData initializerData = InitializerData.getInstance();
-            this.setAdminDbUserName(((String)(hashMap.get(initializerData.DBUSER))));
-            this.setAdminDbPassword(((String)(hashMap.get(initializerData.DBPASSWORD))));
-            this.setAdminJdbcDriver(((String)(hashMap.get(initializerData.ADMINJDBCDRIVER))));
-            this.setAdminSchema(((String)(hashMap.get(initializerData.ADMINSCHEMA))));
-            this.setAdminServer(((String)(hashMap.get(initializerData.ADMINSERVER))));
-            this.setAdminPort(((String)(hashMap.get(initializerData.ADMINPORT))));
+            this.setAdminDbUserName(((String)(Object)(hashMap.get(initializerData.DBUSER))));
+            this.setAdminDbPassword(((String)(Object)(hashMap.get(initializerData.DBPASSWORD))));
+            this.setAdminJdbcDriver(((String)(Object)(hashMap.get(initializerData.ADMINJDBCDRIVER))));
+            this.setAdminSchema(((String)(Object)(hashMap.get(initializerData.ADMINSCHEMA))));
+            this.setAdminServer(((String)(Object)(hashMap.get(initializerData.ADMINSERVER))));
+            this.setAdminPort(((String)(Object)(hashMap.get(initializerData.ADMINPORT))));
             DbConnectionInfo dbConnectionInfo = new DbConnectionInfo();
             String adminDbName = StringUtil.getInstance().EMPTY_STRING;
             dbConnectionInfo.setJdbcDriver(this.getAdminJdbcDriver());
@@ -85,7 +85,7 @@ namespace AllBinary
             dbConnectionInfo.setSchema(this.getAdminSchema());
             dbConnectionInfo.setServer(this.getAdminServer());
             dbConnectionInfo.setPort(this.getAdminPort());
-            this.initDb = new DynamicInitDb(abeClientInformation, ((DatabaseConnectionInfoInterface)(dbConnectionInfo)));
+            this.initDb = new DynamicInitDb(abeClientInformation, ((DatabaseConnectionInfoInterface)(Object)(dbConnectionInfo)));
         }
         if (JR.jcatching)
         {

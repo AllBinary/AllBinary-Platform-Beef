@@ -43,17 +43,17 @@ namespace AllBinary
             int32 size = this.customizersVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                String viewName = ((String)(this.customizersVector.get(index)));
+                String viewName = ((String)(Object)(this.customizersVector.get(index)));
                 if ((((JString.indexOf(viewName, CustomizerTransformInfoData.NAME) > 0) && (JString.indexOf(viewName, GLOBALS2.EDIT) > 0)) && (JString.indexOf(viewName, BodyData.getInstance().VIEWNAMEKEY) > 0)) && (JString.indexOf(viewName, TitleData.getInstance().VIEWNAMEKEY) > 0))
                 {
                     unsortedCustomizerViewVector.add(viewName);
                 }
             }
-            Object[] objectArray = ((Object[])(unsortedCustomizerViewVector.toArray()));
+            Object[] objectArray = ((Object[])(Object)(unsortedCustomizerViewVector.toArray()));
             Arrays.sort(objectArray, new StringComparator());
             for (int32 index = 0; index < ((int32)objectArray.Count); index++)
             {
-                String viewName = ((String)(objectArray[index]));
+                String viewName = ((String)(Object)(objectArray[index]));
                 Node viewNameNode = ModDomHelper.createNameValueNodes(document, TransformTemplateCustomizerData.NAME, viewName, TransformTemplateCustomizerUtil.getInstance().getPageNameHack(viewName, this.getWeblisketSession().getStoreName()));
                 node.appendChild(viewNameNode);
             }
@@ -73,7 +73,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

@@ -33,7 +33,7 @@ namespace AllBinary
         int32 size = this.vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            String moduleName = ((String)(this.vector.get(index)));
+            String moduleName = ((String)(Object)(this.vector.get(index)));
             this.defaultListModel.addElement(moduleName);
         }
         }
@@ -41,7 +41,7 @@ namespace AllBinary
 
         public virtual ListModel getListModel()
         {
-        return ((ListModel)(this.defaultListModel));
+        return ((ListModel)(Object)(this.defaultListModel));
         }
     
 

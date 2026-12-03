@@ -49,13 +49,13 @@ namespace AllBinary
 
         public virtual String get(int32 index)
         {
-        return ((String)(this.candidateVector.get(index)));
+        return ((String)(Object)(this.candidateVector.get(index)));
         }
     
 
         public virtual String getTagName(int32 index)
         {
-        return ((String)(this.tagNameVector.get(index)));
+        return ((String)(Object)(this.tagNameVector.get(index)));
         }
     
 

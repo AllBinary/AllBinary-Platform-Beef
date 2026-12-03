@@ -52,7 +52,7 @@ namespace AllBinary
         int32 size = nameSpaceWithPropertiesVector.size();
         while (index < size)
         {
-            String nameSpaceWithProperties = ((String)(nameSpaceWithPropertiesVector.get(index++)));
+            String nameSpaceWithProperties = ((String)(Object)(nameSpaceWithPropertiesVector.get(index++)));
             list.clear();
             BasicArrayList nameSpaceAndPropertiesVector = nameSpaceAndPropertiesTokenizer.getTokensFromString(nameSpaceWithProperties, list);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().HTTPREQUEST))
@@ -61,7 +61,7 @@ namespace AllBinary
             }
             if (nameSpaceAndPropertiesVector.size() > 0)
             {
-                String packageName = ((String)(nameSpaceAndPropertiesVector.get(0)));
+                String packageName = ((String)(Object)(nameSpaceAndPropertiesVector.get(0)));
                 if (packageName == null)
                 {
                     { JR.Throw(new JException("Package Name Is Null")); return; }
@@ -69,7 +69,7 @@ namespace AllBinary
                 this.nameSpaceVector.add(packageName);
                 if (nameSpaceAndPropertiesVector.size() > 1)
                 {
-                    String properties = ((String)(nameSpaceAndPropertiesVector.get(1)));
+                    String properties = ((String)(Object)(nameSpaceAndPropertiesVector.get(1)));
                     HashMap packagePropertiesHashMap = this.generatePackagePropertiesHashMap(properties);
                     this.nameSpacePropertiesHashMap.put(JInteger.toString(packageIndex), packagePropertiesHashMap);
                 }
@@ -95,7 +95,7 @@ namespace AllBinary
 
         public virtual HashMap getPackageProperties(int32 packageIndex)
         {
-        HashMap packagePropertiesHashMap = ((HashMap)(this.nameSpacePropertiesHashMap.get(JInteger.toString(packageIndex))));
+        HashMap packagePropertiesHashMap = ((HashMap)(Object)(this.nameSpacePropertiesHashMap.get(JInteger.toString(packageIndex))));
         if (packagePropertiesHashMap == null)
         {
             packagePropertiesHashMap = StdUtil.getInstance().createHashMap();
@@ -129,16 +129,16 @@ namespace AllBinary
         int32 size = propertyVector.size();
         while (index < size)
         {
-            String property = ((String)(propertyVector.get(index)));
+            String property = ((String)(Object)(propertyVector.get(index)));
             list.clear();
             BasicArrayList propertyNameValueVector = propertyTokenizer.getTokensFromString(property, list);
             int32 index2 = 0;
             while (index2 < propertyNameValueVector.size())
             {
-                String propertyName = ((String)(propertyNameValueVector.get(index2++)));
+                String propertyName = ((String)(Object)(propertyNameValueVector.get(index2++)));
                 if (propertyNameValueVector.size() > 1)
                 {
-                    String propertyValue = ((String)(propertyNameValueVector.get(index2++)));
+                    String propertyValue = ((String)(Object)(propertyNameValueVector.get(index2++)));
                     if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().HTTPREQUEST))
                     {
                         this.logUtil.putF(JR.cat(JR.cat(JR.cat("\nProperty Name: ", JR.str(propertyName)), "\nProperty Value: "), JR.str(propertyValue)), this, "generatePackagePropertiesHashMap()");

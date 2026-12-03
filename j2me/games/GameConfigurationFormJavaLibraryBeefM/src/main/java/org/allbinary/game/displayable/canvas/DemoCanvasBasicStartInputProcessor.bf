@@ -31,7 +31,7 @@ namespace AllBinary
         GameKeyEvent gameKeyEvent = null;
         for (int32 index = 0; index < size; index++)
         {
-            gameKeyEvent = ((GameKeyEvent)(list.objectArray[index]));
+            gameKeyEvent = ((GameKeyEvent)(Object)(list.objectArray[index]));
             this.logUtil.putF(JR.toString(new StringMaker().append_("Start GameKey: ").append_(StringUtil.getInstance().toString(gameKeyEvent))), this, GameInputStrings.getInstance().PROCESS_INPUT);
         }
         this.getCanvas().getCustomCommandListener().commandAction(GameCommandsFactory.getInstance().START_COMMAND, NullCanvas.NULL_CANVAS);

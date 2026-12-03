@@ -35,10 +35,10 @@ namespace AllBinary
         public this(HashMap propertiesHashMap, PageContext pageContext)
         {
             this.jfields_InventoryHelper();
-        this.response = ((HttpServletResponse)(pageContext.getResponse()));
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
-        String storeName = ((String)(propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
-        String xslFile = ((String)(propertiesHashMap.get(TransformInfoData.getInstance().TEMPLATEFILENAME)));
+        this.response = ((HttpServletResponse)(Object)(pageContext.getResponse()));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
+        String storeName = ((String)(Object)(propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
+        String xslFile = ((String)(Object)(propertiesHashMap.get(TransformInfoData.getInstance().TEMPLATEFILENAME)));
         if (storeName != null)
         {
             StoreFrontInterface storeFrontInterface = StoreFrontFactory.getInstance(storeName);
@@ -84,7 +84,7 @@ namespace AllBinary
         {
         {
             StringUtil stringUtil = StringUtil.getInstance();
-            String keywords = ((String)(this.searchRequest.getParams().get().get(this.basicItemData.KEYWORDS)));
+            String keywords = ((String)(Object)(this.searchRequest.getParams().get().get(this.basicItemData.KEYWORDS)));
             if ((keywords == null) || (JString.compareTo(keywords, stringUtil.EMPTY_STRING) == 0))
             {
                 return "Please enter a keyword in the search field above the Search button.";

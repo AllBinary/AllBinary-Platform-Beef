@@ -40,7 +40,7 @@ namespace AllBinary
         {
             MineWeaponResources.instance = new MineWeaponResources();
         }
-        return ((MineWeaponResources)(MineWeaponResources.instance));
+        return ((MineWeaponResources)(Object)(MineWeaponResources.instance));
         }
     
 

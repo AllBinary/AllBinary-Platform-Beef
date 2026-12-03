@@ -103,14 +103,14 @@ namespace AllBinary
         public this(HashMap address)
         {
             this.jfields_StreetAddress();
-        this.id = ((String)(address.get(StreetAddressData.ID)));
-        this.name = ((String)(address.get(StreetAddressData.NAME)));
-        this.street = ((String)(address.get(StreetAddressData.STREET)));
-        this.city = ((String)(address.get(StreetAddressData.CITY)));
-        this.state = ((String)(address.get(StreetAddressData.STATE)));
-        this.code = ((String)(address.get(StreetAddressData.CODE)));
-        this.country = ((String)(address.get(StreetAddressData.COUNTRY)));
-        String def = ((String)(address.get(StreetAddressData.DEFAULT)));
+        this.id = ((String)(Object)(address.get(StreetAddressData.ID)));
+        this.name = ((String)(Object)(address.get(StreetAddressData.NAME)));
+        this.street = ((String)(Object)(address.get(StreetAddressData.STREET)));
+        this.city = ((String)(Object)(address.get(StreetAddressData.CITY)));
+        this.state = ((String)(Object)(address.get(StreetAddressData.STATE)));
+        this.code = ((String)(Object)(address.get(StreetAddressData.CODE)));
+        this.country = ((String)(Object)(address.get(StreetAddressData.COUNTRY)));
+        String def = ((String)(Object)(address.get(StreetAddressData.DEFAULT)));
         if ((def != null) && (JString.compareTo(def, StreetAddressData.DEFAULT) == 0))
         {
             this.isDefault = true;
@@ -333,8 +333,8 @@ namespace AllBinary
         Node node = document.createElement(StreetAddressData.ADDRESS);
         for (int32 i = 0; i < size; i++)
         {
-            String name = ((String)(keyArray[i]));
-            String value = stringUtil.getNonNull(((String)(hashMap.get(name))));
+            String name = ((String)(Object)(keyArray[i]));
+            String value = stringUtil.getNonNull(((String)(Object)(hashMap.get(name))));
             node.appendChild(ModDomHelper.createNameValueNodes(document, name, value));
         }
         return node;

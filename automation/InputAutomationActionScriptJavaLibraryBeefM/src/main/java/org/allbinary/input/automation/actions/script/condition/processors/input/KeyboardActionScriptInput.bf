@@ -69,7 +69,7 @@ namespace AllBinary
                     { JR.Throw(new JException("Action Script Input Unknown Node")); return; }
                 }
             }
-            this.setKeyArray(((Object[])(vector.toArrayType(new Object[vector.size()]))));
+            this.setKeyArray(((Object[])(Object)(vector.toArrayType(new Object[vector.size()]))));
         }
         else
         {
@@ -230,7 +230,7 @@ namespace AllBinary
             vector.add(KeySingletonFactory.getHashtable().get(JString.valueOf(aChar)));
             index++;
         }
-        Object[] integerArray = ((Object[])(vector.toArrayType(new Object[vector.size()])));
+        Object[] integerArray = ((Object[])(Object)(vector.toArrayType(new Object[vector.size()])));
         return integerArray;
         }
     

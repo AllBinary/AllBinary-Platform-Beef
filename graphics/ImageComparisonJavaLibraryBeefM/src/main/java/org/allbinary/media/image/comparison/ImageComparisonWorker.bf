@@ -64,7 +64,7 @@ namespace AllBinary
 
         public virtual void onEvent(AllBinaryEventObject allBinaryEventObject)
         {
-        this.onCaptureEvent(((CapturedImageWorkerResultsEvent)(allBinaryEventObject)));
+        this.onCaptureEvent(((CapturedImageWorkerResultsEvent)(Object)(allBinaryEventObject)));
         }
     
 
@@ -78,8 +78,8 @@ namespace AllBinary
             if (this.imageComparatorConstraintsInterface.isFrameAllowed(this.index2))
             {
                 CapturedImageWorkerResultsEvent[] capturedImageWorkerResultsEvent = new CapturedImageWorkerResultsEvent[2];
-                capturedImageWorkerResultsEvent[0] = ((CapturedImageWorkerResultsEvent)(this.bufferedImageVector.get(0)));
-                capturedImageWorkerResultsEvent[1] = ((CapturedImageWorkerResultsEvent)(this.bufferedImageVector.get(1)));
+                capturedImageWorkerResultsEvent[0] = ((CapturedImageWorkerResultsEvent)(Object)(this.bufferedImageVector.get(0)));
+                capturedImageWorkerResultsEvent[1] = ((CapturedImageWorkerResultsEvent)(Object)(this.bufferedImageVector.get(1)));
                 if (this.imageComparatorConstraintsInterface.isImageValid(capturedImageWorkerResultsEvent[0].getBufferedImage()) && this.imageComparatorConstraintsInterface.isImageValid(capturedImageWorkerResultsEvent[1].getBufferedImage()))
                 {
                     ImageComparisonResult imageComparisonResult = this.imageComparator.compare(capturedImageWorkerResultsEvent[0].getBufferedImage(), capturedImageWorkerResultsEvent[1].getBufferedImage(), capturedImageWorkerResultsEvent[0].getFrame(), capturedImageWorkerResultsEvent[1].getFrame(), 0);

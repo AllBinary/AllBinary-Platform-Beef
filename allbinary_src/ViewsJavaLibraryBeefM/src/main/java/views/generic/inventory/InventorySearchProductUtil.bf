@@ -55,7 +55,7 @@ namespace AllBinary
                 TransformDocumentInterface viewDocumentInterface = TransformStoreDocumentFactory.getInstance(searchRequest);
                 viewDocumentInterface.getBaseNode().appendChild(new BasicItemView(itemInterface, new BasicArrayListD()).toXmlNode(viewDocumentInterface.getDoc()));
                 String success = XmlDocumentHelper.toString(viewDocumentInterface.getDoc());
-                String outputStr = new StoreTransformer(abeClientInformation, ((TransformInfoInterface)(new TransformInfoHttpSearch(searchRequest)))).translate(success);
+                String outputStr = new StoreTransformer(abeClientInformation, ((TransformInfoInterface)(Object)(new TransformInfoHttpSearch(searchRequest)))).translate(success);
                 return outputStr;
             }
             else

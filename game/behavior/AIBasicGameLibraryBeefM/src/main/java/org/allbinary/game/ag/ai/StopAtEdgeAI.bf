@@ -27,7 +27,7 @@ namespace AllBinary
         public override void processAI(AllBinaryLayerManager allBinaryLayerManager)
         {
         AllBinaryLayer ownerLayerInterface = this.getOwnerLayerInterface();
-        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = (((VelocityInterfaceCompositeInterface)(ownerLayerInterface)));
+        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = (((VelocityInterfaceCompositeInterface)(Object)(ownerLayerInterface)));
         BasicVelocityProperties velocityProperties = velocityInterfaceCompositeInterface.getVelocityProperties();
         int32 x = ownerLayerInterface.getXP();
         int32 y = ownerLayerInterface.getYP();

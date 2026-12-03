@@ -70,11 +70,11 @@ namespace AllBinary
         reusableList.clear();
         for (int32 index = occupyList.size() - 1; index >= 0; index--)
         {
-            GeographicMapCellPosition layerGeographicMapCellPosition = ((GeographicMapCellPosition)(occupyList.get(index)));
+            GeographicMapCellPosition layerGeographicMapCellPosition = ((GeographicMapCellPosition)(Object)(occupyList.get(index)));
             BasicArrayList surroundingGeographicMapCellPositionList = this.getAllSurroundingAt(geographicMapInterface, layerGeographicMapCellPosition, this.reusableSingleThreadedSurroundingList);
             for (int32 index2 = surroundingGeographicMapCellPositionList.size() - 1; index2 >= 0; index2--)
             {
-                GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(surroundingGeographicMapCellPositionList.get(index2)));
+                GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(surroundingGeographicMapCellPositionList.get(index2)));
                 if ((!(reusableList.contains(geographicMapCellPosition))) && (!(occupyList.contains(geographicMapCellPosition))))
                 {
                     reusableList.add(geographicMapCellPosition);

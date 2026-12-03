@@ -60,7 +60,7 @@ namespace AllBinary
         {
             if ((type == DemoCanvas.TYPE) || (type == AllBinaryGameCanvas.TYPE))
             {
-                RunnableCanvasSingleThreadStartRunnable demoGameSingleThreadStartRunnable = new RunnableCanvasSingleThreadStartRunnable(((RunnableCanvas)(runnable)));
+                RunnableCanvasSingleThreadStartRunnable demoGameSingleThreadStartRunnable = new RunnableCanvasSingleThreadStartRunnable(((RunnableCanvas)(Object)(runnable)));
                 PreLogUtil.put(JR.toString(new StringMaker().append_("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ").append_(StringUtil.getInstance().toString(runnable))), this, commonStrings.CONSTRUCTOR);
                 ThreadPool primaryThreadPool = PrimaryThreadPool.getInstance();
                 primaryThreadPool.runTask(demoGameSingleThreadStartRunnable);

@@ -40,7 +40,7 @@ namespace AllBinary
 
         public virtual PathFindingNode getParentP()
         {
-        return ((PathFindingNode)(this.parent));
+        return ((PathFindingNode)(Object)(this.parent));
         }
     
 

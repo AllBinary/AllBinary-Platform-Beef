@@ -59,7 +59,7 @@ namespace AllBinary
         {
             BasicGroupFactory.instance = new BasicGroupFactory();
         }
-        return ((BasicGroupFactory)(BasicGroupFactory.instance));
+        return ((BasicGroupFactory)(Object)(BasicGroupFactory.instance));
         }
     }
 }

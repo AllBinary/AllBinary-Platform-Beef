@@ -50,7 +50,7 @@ namespace AllBinary
         int32 size = list.size();
         for (int32 index = 0; index < size; index++)
         {
-            TerrainEvent terrainEvent = ((TerrainEvent)(list.removeAt(index)));
+            TerrainEvent terrainEvent = ((TerrainEvent)(Object)(list.removeAt(index)));
             BasicTerrainInfo basicTerrainInfo = terrainEvent.getBasicTerrainInfo();
             Angle angle = basicTerrainInfo.getAngle();
             if (JR.same(angle, this.DOWN))

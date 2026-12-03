@@ -44,7 +44,7 @@ namespace AllBinary
         {
             GameKeyEventFactory.instance = new GameKeyEventFactory();
         }
-        return ((GameKeyEventFactory)(GameKeyEventFactory.instance));
+        return ((GameKeyEventFactory)(Object)(GameKeyEventFactory.instance));
         }
     
 

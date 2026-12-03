@@ -22,7 +22,7 @@ namespace AllBinary
         public this(TransformInfoInterface transformInfoInterface) : base(transformInfoInterface)
         {
         
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
         this.value = httpTransformInfoInterface.getPageContext().getRequest().getParameter(StreetAddressData.ID);
         }
     

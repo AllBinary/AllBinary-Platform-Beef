@@ -33,7 +33,7 @@ namespace AllBinary
                 StoreFrontInterface storeFrontInterface = StoreFrontFactory.getInstance(weblisketSession.getStoreName());
                 if (storeFrontInterface != null)
                 {
-                    return ((TransformInfoInterface)(new TransformInfoHttpStore(storeFrontInterface, propertiesHashMap, pageContext)));
+                    return ((TransformInfoInterface)(Object)(new TransformInfoHttpStore(storeFrontInterface, propertiesHashMap, pageContext)));
                 }
                 else
                 {
@@ -42,7 +42,7 @@ namespace AllBinary
             }
             else
             {
-                return ((TransformInfoInterface)(new TransformInfoHttpContext(propertiesHashMap, pageContext)));
+                return ((TransformInfoInterface)(Object)(new TransformInfoHttpContext(propertiesHashMap, pageContext)));
             }
         }
         if (JR.jcatching)

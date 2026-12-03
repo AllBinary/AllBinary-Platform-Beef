@@ -56,7 +56,7 @@ namespace AllBinary
         CommonStrings commonStrings = CommonStrings.getInstance();
         this.logUtil.putF(JR.toString(new StringMaker().append_(this.HASHTABLE_LABEL).append_(StringUtil.getInstance().toString(hashtable))), this, commonStrings.GET_INSTANCE);
         Object typeInteger = ((Object)(hashtable.get(((Object)(Layer.ID)))));
-        LayerInterfaceFactoryInterface layerInterfaceFactoryInterface = ((LayerInterfaceFactoryInterface)(this.list.objectArray[JR.intValue(typeInteger) - 1]));
+        LayerInterfaceFactoryInterface layerInterfaceFactoryInterface = ((LayerInterfaceFactoryInterface)(Object)(this.list.objectArray[JR.intValue(typeInteger) - 1]));
         return layerInterfaceFactoryInterface.getNextInstance(hashtable, x, y, z);
         }
     

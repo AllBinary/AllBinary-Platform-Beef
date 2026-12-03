@@ -54,13 +54,13 @@ namespace AllBinary
         int32 beamY = 0;
         WeaponLayer weaponLayer = null;
         int32 increment = reducedWidth / (this.total - 1);
-        int32 next = -(halfWidth);
+        int32 next = -((halfWidth));
         for (int32 index = 0; index < this.total; index++)
         {
             sine = (next * this.noDecimalTrigTable.sin(((int32)(angle))));
             beamX = ((int32)((sine / this.noDecimalTrigTable.SCALE)));
             cosine = (next * this.noDecimalTrigTable.cos(((int32)(angle))));
-            beamY = -(((int32)((cosine / this.noDecimalTrigTable.SCALE))));
+            beamY = -((((int32)((cosine / this.noDecimalTrigTable.SCALE)))));
             weaponLayer = this.weaponLayerCircularStaticPool.getInstanceWeaponLayer(sourceLayerInterface, x + beamX, y + beamY, 0, ((int32)(angle)), ((int32)(otherAngle)), weaponProperties, scoreableInterface);
             allbinaryLayerManager.append_(weaponLayer);
             next += increment;

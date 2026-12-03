@@ -39,7 +39,7 @@ namespace AllBinary
         public override void setAllBinaryGameLayerManager(AllBinaryGameLayerManager allBinaryGameLayerManager)
         {
         base.setAllBinaryGameLayerManager(allBinaryGameLayerManager);
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(allBinaryGameLayerManager));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(allBinaryGameLayerManager));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         this.noMoneyGameNotificationEvent.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
         this.newUnitGameNotificationEvent.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
@@ -49,11 +49,11 @@ namespace AllBinary
         public override void processGameSpecific(CollidableDestroyableDamageableLayer associatedRtsLayer, RTSPlayerLayerInterface rtsPlayerLayerInterface, AllBinaryLayerManager layerManager, ABCustomItem item, int32 itemIndex)
         {
         base.process(layerManager);
-        RTSLayer associatedRtsLayer2 = ((RTSLayer)(associatedRtsLayer));
+        RTSLayer associatedRtsLayer2 = ((RTSLayer)(Object)(associatedRtsLayer));
         GeographicMapCellPositionAreaBase geographicMapCellPositionArea = associatedRtsLayer2.geographicMapCellPositionAreaBase;
         GeographicMapCellPosition geographicMapCellPosition = geographicMapCellPositionArea.getNextSurroundingGeographicMapCellPosition();
         this.getHashtable().put(Layer.ID, associatedRtsLayer);
-        this.getHashtable().put(UnitRTSFormInput.DECAL_ID, (((AdvancedRTSPlayerLayerInterface)(rtsPlayerLayerInterface))).getDecalBasicColor());
+        this.getHashtable().put(UnitRTSFormInput.DECAL_ID, (((AdvancedRTSPlayerLayerInterface)(Object)(rtsPlayerLayerInterface))).getDecalBasicColor());
         if (this.newUnconstructedRTSLayerInterfaceArray[itemIndex] == CollidableDestroyableDamageableLayer.getNullInstance())
         {
             this.newUnconstructedRTSLayerInterfaceArray[itemIndex] = this.getInstance(layerManager, item, geographicMapCellPosition);
@@ -61,16 +61,16 @@ namespace AllBinary
         else
         {
             GPoint selectedCellPoint = geographicMapCellPosition.getPoint();
-            RTSLayer positionedLayer = ((RTSLayer)(this.newUnconstructedRTSLayerInterfaceArray[itemIndex]));
+            RTSLayer positionedLayer = ((RTSLayer)(Object)(this.newUnconstructedRTSLayerInterfaceArray[itemIndex]));
             positionedLayer.setPosition(selectedCellPoint.getX(), selectedCellPoint.getY(), positionedLayer.getZP());
-            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(positionedLayer.allBinaryGameLayerManagerP));
+            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(positionedLayer.allBinaryGameLayerManagerP));
             BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
             positionedLayer.geographicMapCellPositionAreaBase.update(geographicMapInterface);
         }
         GPoint cellPoint = geographicMapCellPosition.getMidPoint();
-        RTSLayer rtsLayer = ((RTSLayer)(this.newUnconstructedRTSLayerInterfaceArray[itemIndex]));
+        RTSLayer rtsLayer = ((RTSLayer)(Object)(this.newUnconstructedRTSLayerInterfaceArray[itemIndex]));
         rtsLayer.setPosition(cellPoint.getX() - rtsLayer.getHalfWidth(), cellPoint.getY() - rtsLayer.getHalfHeight(), rtsLayer.getZP());
-        this.attemptBuild(associatedRtsLayer2, rtsPlayerLayerInterface, layerManager, ((RTSLayer)(rtsLayer)), itemIndex);
+        this.attemptBuild(associatedRtsLayer2, rtsPlayerLayerInterface, layerManager, ((RTSLayer)(Object)(rtsLayer)), itemIndex);
         }
     
 
@@ -92,9 +92,9 @@ namespace AllBinary
             this.newUnconstructedRTSLayerInterfaceArray[itemIndex] = CollidableDestroyableDamageableLayer.getNullInstance();
             rtsPlayerLayerInterface.add(BuildingSound.getInstance());
             capital.removeMoney(cost);
-            AssignWaypointsUtil.getInstance().set(((UnitLayer)(layerInterface)), ((AdvancedRTSGameLayer)(associatedRtsLayer)));
+            AssignWaypointsUtil.getInstance().set(((UnitLayer)(Object)(layerInterface)), ((AdvancedRTSGameLayer)(Object)(associatedRtsLayer)));
             layerManager.appendAt(layerInterface, PlayersSingletonFactory.total);
-            AdvancedRTSPlayerLayerInterface advancedRTSPlayerLayerInterface = ((AdvancedRTSPlayerLayerInterface)(rtsPlayerLayerInterface));
+            AdvancedRTSPlayerLayerInterface advancedRTSPlayerLayerInterface = ((AdvancedRTSPlayerLayerInterface)(Object)(rtsPlayerLayerInterface));
             AdvancedPlayerOwnedRTSLayers advancedPlayerOwnedRTSLayers = advancedRTSPlayerLayerInterface.getAdvancedPlayerOwnedRTSLayers();
             advancedPlayerOwnedRTSLayers.addUnit(layerInterface);
             if (!(rtsPlayerLayerInterface.implmentsArtificialIntelligenceCompositeInterface()))

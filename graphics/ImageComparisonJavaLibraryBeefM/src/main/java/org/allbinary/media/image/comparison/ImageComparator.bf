@@ -34,10 +34,10 @@ namespace AllBinary
             int32 rgb2 = imageComparisonInfo.getBufferedImages()[1].getRGB(point.getX(), point.getY());
             AutomaticCacheInterface automaticCacheInterface = ColorCacheFactory.getInstance();
             Object colorInteger = JInteger.valueOf(rgb1);
-            ColorCacheable colorCacheable = ((ColorCacheable)(automaticCacheInterface.get(colorInteger)));
+            ColorCacheable colorCacheable = ((ColorCacheable)(Object)(automaticCacheInterface.get(colorInteger)));
             Color color = colorCacheable.getColor();
             Object colorInteger2 = JInteger.valueOf(rgb2);
-            ColorCacheable colorCacheable2 = ((ColorCacheable)(automaticCacheInterface.get(colorInteger)));
+            ColorCacheable colorCacheable2 = ((ColorCacheable)(Object)(automaticCacheInterface.get(colorInteger)));
             Color color2 = colorCacheable.getColor();
             if (this.imageComparatorConstraintsInterface.isColorAllowed(0, point, color) || this.imageComparatorConstraintsInterface.isColorAllowed(1, point, color2))
             {

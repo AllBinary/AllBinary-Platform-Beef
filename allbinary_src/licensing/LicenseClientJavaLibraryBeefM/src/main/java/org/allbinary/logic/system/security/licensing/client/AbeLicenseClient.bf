@@ -39,7 +39,7 @@ namespace AllBinary
         {
             this.logUtil.putF(this.commonStrings.START, this, this.commonStrings.GET);
             XmlRpcAbeClient xmlRpcAbeLicenseClient = new XmlRpcAbeLicenseRetrievalClient(abeClientInformation);
-            AbeLicenseInterface abeLicenseInterface = ((AbeLicenseInterface)(xmlRpcAbeLicenseClient.get(null)));
+            AbeLicenseInterface abeLicenseInterface = ((AbeLicenseInterface)(Object)(xmlRpcAbeLicenseClient.get(null)));
             String licenseId = abeLicenseInterface.getLicenseId();
             BasicArrayList servers = abeLicenseInterface.getServers();
             bool isNewLicenseId = false;

@@ -24,7 +24,7 @@ namespace AllBinary
 
         public static void repaint(Displayable displayable)
         {
-        Canvas canvas = ((Canvas)(displayable));
+        Canvas canvas = ((Canvas)(Object)(displayable));
         canvas.repaint();
         }
     }

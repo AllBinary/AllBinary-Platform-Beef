@@ -56,7 +56,7 @@ namespace AllBinary
 
         public virtual void setAllBinaryGameLayerManager(AllBinaryGameLayerManager allBinaryGameLayerManager)
         {
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(allBinaryGameLayerManager));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(allBinaryGameLayerManager));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         this.upgradeGameNotificationEvent.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
         this.noMoneyGameNotificationEvent.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
@@ -82,7 +82,7 @@ namespace AllBinary
         bool anyChanged = false;
         for (int32 index = this.selectedRTSLayersList.size() - 1; index >= 0; index--)
         {
-            RTSLayer rtsLayer = ((RTSLayer)(this.selectedRTSLayersList.get(index)));
+            RTSLayer rtsLayer = ((RTSLayer)(Object)(this.selectedRTSLayersList.get(index)));
             if (rtsLayer.isUpgradeable())
             {
                 Capital capital = this.rtsPlayerLayerInterface.getCapital();
@@ -110,7 +110,7 @@ namespace AllBinary
         }
         if (anyChanged)
         {
-            RTSPlayerGameInput rtsPlayerGameInput = (((RTSPlayerGameInput)(this.rtsPlayerLayerInterface.getPlayerGameInput())));
+            RTSPlayerGameInput rtsPlayerGameInput = (((RTSPlayerGameInput)(Object)(this.rtsPlayerLayerInterface.getPlayerGameInput())));
             rtsPlayerGameInput.updatePaintable();
         }
         }
@@ -121,7 +121,7 @@ namespace AllBinary
         bool anyChanged = false;
         for (int32 index = this.selectedRTSLayersList.size(); (--index) >= 0; )
         {
-            RTSLayer rtsLayer = ((RTSLayer)(this.selectedRTSLayersList.get(index)));
+            RTSLayer rtsLayer = ((RTSLayer)(Object)(this.selectedRTSLayersList.get(index)));
             if (rtsLayer.isDowngradeable())
             {
                 anyChanged = true;
@@ -138,7 +138,7 @@ namespace AllBinary
         }
         if (anyChanged)
         {
-            RTSPlayerGameInput rtsPlayerGameInput = (((RTSPlayerGameInput)(this.rtsPlayerLayerInterface.getPlayerGameInput())));
+            RTSPlayerGameInput rtsPlayerGameInput = (((RTSPlayerGameInput)(Object)(this.rtsPlayerLayerInterface.getPlayerGameInput())));
             rtsPlayerGameInput.updatePaintable();
         }
         }
@@ -168,7 +168,7 @@ namespace AllBinary
             int32 key = 0;
             for (int32 index = 0; index < size; index++)
             {
-                GameKeyEvent gameKeyEvent = ((GameKeyEvent)(this.list.get(index)));
+                GameKeyEvent gameKeyEvent = ((GameKeyEvent)(Object)(this.list.get(index)));
                 key = gameKeyEvent.getKey();
                 this.processInputKey(key);
             }
@@ -246,7 +246,7 @@ namespace AllBinary
         {
         if (this.isAnyRTSLayerSelected())
         {
-            return ((CollidableDestroyableDamageableLayer)(this.selectedRTSLayersList.get(this.selectedRTSLayersList.size() - 1)));
+            return ((CollidableDestroyableDamageableLayer)(Object)(this.selectedRTSLayersList.get(this.selectedRTSLayersList.size() - 1)));
         }
         else
         {
@@ -263,7 +263,7 @@ namespace AllBinary
         this.logUtil.putF(JR.toString(stringBuffer), this, "selectAllPreselected");
         for (int32 index = this.preSelectedRTSLayersList.size() - 1; index >= 0; index--)
         {
-            RTSLayer rtsLayer = ((RTSLayer)(this.preSelectedRTSLayersList.get(index)));
+            RTSLayer rtsLayer = ((RTSLayer)(Object)(this.preSelectedRTSLayersList.get(index)));
             rtsLayer.select();
         }
         }
@@ -277,7 +277,7 @@ namespace AllBinary
         this.logUtil.putF(JR.toString(stringBuffer), this, "deselectAllPreselected");
         for (int32 index = this.preSelectedRTSLayersList.size() - 1; index >= 0; index--)
         {
-            RTSLayer rtsLayer = ((RTSLayer)(this.preSelectedRTSLayersList.get(index)));
+            RTSLayer rtsLayer = ((RTSLayer)(Object)(this.preSelectedRTSLayersList.get(index)));
             rtsLayer.deselect();
         }
         this.preSelectedRTSLayersList.clear();
@@ -288,7 +288,7 @@ namespace AllBinary
         {
         for (int32 index = this.selectedRTSLayersList.size() - 1; index >= 0; index--)
         {
-            RTSLayer rtsLayer = ((RTSLayer)(this.selectedRTSLayersList.get(index)));
+            RTSLayer rtsLayer = ((RTSLayer)(Object)(this.selectedRTSLayersList.get(index)));
             rtsLayer.deselect();
         }
         }

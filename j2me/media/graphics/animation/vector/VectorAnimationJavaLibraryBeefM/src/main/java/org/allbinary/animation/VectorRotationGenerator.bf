@@ -88,7 +88,7 @@ namespace AllBinary
         {
         BasicGraphicsPipeline graphicsPipe = new BasicGraphicsPipeline(pointBasicArrayList);
         graphicsPipe.createMatrix();
-        graphicsPipe.translate(-((width >> 1)), -((height >> 1)));
+        graphicsPipe.translate(-(((width >> 1))), -(((height >> 1))));
         graphicsPipe.rotateToAngle(angle);
         graphicsPipe.translate((width >> 1), (height >> 1));
         return graphicsPipe.getMatrix();

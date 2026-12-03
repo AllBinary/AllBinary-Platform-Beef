@@ -37,8 +37,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        GameFeatureListenerInterface gameFeatureListenerInterface = (((GameFeatureListenerInterface)(eventListenerInterface)));
-        gameFeatureListenerInterface.onGameFeatureChange(((GameFeatureEvent)(eventObject)));
+        GameFeatureListenerInterface gameFeatureListenerInterface = (((GameFeatureListenerInterface)(Object)(eventListenerInterface)));
+        gameFeatureListenerInterface.onGameFeatureChange(((GameFeatureEvent)(Object)(eventObject)));
         }
     }
 }

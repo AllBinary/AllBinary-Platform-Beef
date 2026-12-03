@@ -65,8 +65,8 @@ namespace AllBinary
         int32 size = ((int32)propertyKeySetArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String propertyName = ((String)(propertyKeySetArray[index]));
-            String propertyValue = ((String)(packagePropertiesHashMap.get(propertyName)));
+            String propertyName = ((String)(Object)(propertyKeySetArray[index]));
+            String propertyValue = ((String)(Object)(packagePropertiesHashMap.get(propertyName)));
             Node propertyNode = ModDomHelper.createTextNode(document, propertyName, propertyValue);
             node.appendChild(propertyNode);
         }
@@ -80,7 +80,7 @@ namespace AllBinary
         String indexValue = JString.substring(packageName, beginIndex + 1, JString.length(packageName) - 1);
         String multiElementPackage = JString.substring(packageName, 0, beginIndex);
         String selectedValue = nameSpaceRequestParam.getValue();
-        String propertyValue = ((String)(packagePropertiesHashMap.get(DomData.VALUE)));
+        String propertyValue = ((String)(Object)(packagePropertiesHashMap.get(DomData.VALUE)));
         if (JString.compareTo(propertyValue, NameSpaceRequestParamData.VALUE) != 0)
         {
             selectedValue = propertyValue;
@@ -135,8 +135,8 @@ namespace AllBinary
         int32 size = ((int32)propertyNameSetArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String nextPropertyName = ((String)(propertyNameSetArray[index]));
-            String propertyValue = StringUtil.getInstance().getNonNull(((String)(nextPackagePropertiesHashMap.get(nextPropertyName))));
+            String nextPropertyName = ((String)(Object)(propertyNameSetArray[index]));
+            String propertyValue = StringUtil.getInstance().getNonNull(((String)(Object)(nextPackagePropertiesHashMap.get(nextPropertyName))));
             Node valueNode = DomSearchHelper.getNodeNoThrow(nextPropertyName, node.getChildNodes());
             if (valueNode != null)
             {
@@ -174,7 +174,7 @@ namespace AllBinary
         {
             this.logUtil.putF(JR.cat(JR.cat(JR.cat("\nComparing the value property in: ", JR.str(JR.toString(nextPackagePropertiesHashMap))), "\nto node child leaves of node: "), JR.str(node.getNodeName())), this, "isElementValueTextNodeEqual");
         }
-        String propertyValue = ((String)(nextPackagePropertiesHashMap.get(DomData.VALUE)));
+        String propertyValue = ((String)(Object)(nextPackagePropertiesHashMap.get(DomData.VALUE)));
         Node valueNode = DomSearchHelper.getNodeNoThrow(DomData.VALUE, node.getChildNodes());
         if (valueNode != null)
         {
@@ -205,7 +205,7 @@ namespace AllBinary
         int32 size = elementNodeVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            Node existingElementNode = ((Node)(elementNodeVector.get(index)));
+            Node existingElementNode = ((Node)(Object)(elementNodeVector.get(index)));
             if (this.isElementValueTextNodeEqual(nextPackagePropertiesHashMap, existingElementNode))
             {
                 return index;
@@ -222,7 +222,7 @@ namespace AllBinary
         int32 size = packageVector.size();
         for (int32 index = 1; index < size; index++)
         {
-            String nextPackageName = ((String)(packageVector.get(index)));
+            String nextPackageName = ((String)(Object)(packageVector.get(index)));
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().HTTPREQUEST))
             {
                 this.logUtil.putF(JR.toString(new StringMaker().append_("\nTrying to Add Child to Node: ").append_(node.getNodeName()).append_("\nwith new PackageName: ").append_(nextPackageName)), this, "addChildren");
@@ -265,7 +265,7 @@ namespace AllBinary
                 {
                     this.logUtil.putF("Value Node already exists: Now compare (properties to leaf nodes)", this, "addChildren");
                 }
-                Node nodeNameDuplicateNode = ((Node)(elementNodeVector.get(isElementValueTextNodeUniqueIndex)));
+                Node nodeNameDuplicateNode = ((Node)(Object)(elementNodeVector.get(isElementValueTextNodeUniqueIndex)));
                 node = this.addNewProperties(document, nodeNameDuplicateNode, nextPackagePropertiesHashMap);
                 if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().HTTPREQUEST))
                 {
@@ -288,12 +288,12 @@ namespace AllBinary
         int32 size = packageVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            String packageName = ((String)(packageVector.get(index)));
+            String packageName = ((String)(Object)(packageVector.get(index)));
             HashMap packagePropertiesHashMap = nameSpaceRequestParam.getPackageProperties(packageVector.indexOf(packageName));
             Node rootNode = this.getRootNode(packageName, packagePropertiesHashMap, document);
             if (index < (size - 1))
             {
-                return this.addChildren(document, ((Node)(rootNode)), nameSpaceRequestParam);
+                return this.addChildren(document, ((Node)(Object)(rootNode)), nameSpaceRequestParam);
             }
         }
         return document;
@@ -313,16 +313,16 @@ namespace AllBinary
         }
         for (int32 i = 0; i < keySize; i++)
         {
-            String key = ((String)(keyArray[i]));
+            String key = ((String)(Object)(keyArray[i]));
             Object anyType = this.getMap().get(key);
-            String className = ((String)(JR.getClass(anyType)));
+            String className = ((String)(Object)(JR.getClass(anyType)));
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().HTTPREQUEST))
             {
                 this.logUtil.putF(JR.cat("Request Param Class: ", JR.str(className)), this, "toHashMap");
             }
             if ((this.getMap().get(key) is String))
             {
-                String value = ((String)(this.getMap().get(key)));
+                String value = ((String)(Object)(this.getMap().get(key)));
                 if (JString.indexOf(key, NameSpaceRequestParamData.NAME) < 0)
                 {
                     if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().HTTPREQUEST))
@@ -338,7 +338,7 @@ namespace AllBinary
             }
             else if ((this.getMap().get(key) is String[]))
             {
-                String[] values = ((String[])(this.getMap().get(key)));
+                String[] values = ((String[])(Object)(this.getMap().get(key)));
                 if (JString.indexOf(key, NameSpaceRequestParamData.NAME) < 0)
                 {
                     if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().HTTPREQUEST))

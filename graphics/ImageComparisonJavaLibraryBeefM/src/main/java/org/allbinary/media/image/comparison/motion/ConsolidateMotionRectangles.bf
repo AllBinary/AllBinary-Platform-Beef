@@ -33,7 +33,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            MotionRectangle motionRectangle = ((MotionRectangle)(vector.get(index)));
+            MotionRectangle motionRectangle = ((MotionRectangle)(Object)(vector.get(index)));
             vector.add(motionRectangle.clone());
         }
         this.consolidateMotionRectangles();
@@ -48,10 +48,10 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            MotionRectangle motionRectangle = ((MotionRectangle)(vector.get(index)));
+            MotionRectangle motionRectangle = ((MotionRectangle)(Object)(vector.get(index)));
             for (int32 i = index + 1; i < vector.size(); i++)
             {
-                MotionRectangle motionRectangle2 = ((MotionRectangle)(vector.get(i)));
+                MotionRectangle motionRectangle2 = ((MotionRectangle)(Object)(vector.get(i)));
                 Rectangle rectangle = motionRectangle.getRectangle();
                 Rectangle rectangle2 = motionRectangle2.getRectangle();
                 int32 x2 = rectangle.x + rectangle.width;

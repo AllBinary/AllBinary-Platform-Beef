@@ -78,7 +78,7 @@ namespace AllBinary
 
         public virtual void getFormData(HashMap hashMap)
         {
-        this.body = ((String)(hashMap.get(BodyData.getInstance().NAME)));
+        this.body = ((String)(Object)(hashMap.get(BodyData.getInstance().NAME)));
         this.titleValidation = new TitleNotRequiredValidation(hashMap);
         }
     

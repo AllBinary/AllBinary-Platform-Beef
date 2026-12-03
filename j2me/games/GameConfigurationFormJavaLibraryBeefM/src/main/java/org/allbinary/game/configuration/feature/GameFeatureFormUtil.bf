@@ -47,14 +47,14 @@ namespace AllBinary
         {
         StringMaker stringMaker = new StringMaker();
         ChoiceGroup choiceGroup = new ChoiceGroup(name, option, StringUtil.getInstance().getArrayInstance(), NullImage.NULL_IMAGE_ARRAY);
-        BasicArrayList list = ((BasicArrayList)(hashtable.get(((Object)(name)))));
+        BasicArrayList list = ((BasicArrayList)(Object)(hashtable.get(((Object)(name)))));
         Features features = Features.getInstance();
         String ADD_CHOICE = ": Adding Choice: ";
         String GET_CHOICE_GROUP = "getChoiceGroup";
         int32 size = list.size();
         for (int32 index = 0; index < size; index++)
         {
-            Feature gameFeature = ((Feature)(list.objectArray[index]));
+            Feature gameFeature = ((Feature)(Object)(list.objectArray[index]));
             stringMaker.delete_(0, stringMaker.length());
             this.logUtil.putF(JR.toString(stringMaker.append_(name).append_(ADD_CHOICE).append_(JR.toString(gameFeature))), this, GET_CHOICE_GROUP);
             choiceGroup.append_(JR.toString(gameFeature), NullImage.NULL_IMAGE);
@@ -77,7 +77,7 @@ namespace AllBinary
         String name = null;
         for (int32 index = 0; index < size; index++)
         {
-            name = ((String)(objectArray[index]));
+            name = ((String)(Object)(objectArray[index]));
             stringMaker.delete_(0, stringMaker.length());
             this.logUtil.putF(JR.toString(stringMaker.append_(ADDING_CHOICE_GROUP).append_(name)), this, ADD_CHOICE_GROUP);
             this.meUtil.appendItem(form, this.getChoiceGroup(hashtable, name, option));
@@ -93,11 +93,11 @@ namespace AllBinary
             LcduiItem item = form.get(index);
             if ((item is GameConfigurationGauge))
             {
-                GameConfigurationUtil.getInstance().setDefault(((GameConfigurationGauge)(item)));
+                GameConfigurationUtil.getInstance().setDefault(((GameConfigurationGauge)(Object)(item)));
             }
             else if ((item is ChoiceGroup))
             {
-                GameFeatureUtil.getInstance().setDefault(((ChoiceGroup)(item)));
+                GameFeatureUtil.getInstance().setDefault(((ChoiceGroup)(Object)(item)));
             }
         }
         }

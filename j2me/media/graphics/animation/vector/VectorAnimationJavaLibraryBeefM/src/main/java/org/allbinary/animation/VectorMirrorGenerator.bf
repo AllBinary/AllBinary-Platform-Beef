@@ -66,7 +66,7 @@ namespace AllBinary
             }
             for (int32 index = 0; index < ((int32)points.Count); index++)
             {
-                pointsBasicArrayList.add(this.getInstance(((BasicArrayList)(pointsBasicArrayList.objectArray[index])), width));
+                pointsBasicArrayList.add(this.getInstance(((BasicArrayList)(Object)(pointsBasicArrayList.objectArray[index])), width));
             }
             int32[][][] newPoints = this.vectorAnimationUtil.toAnimationArrayFromListOfPointList(pointsBasicArrayList);
             return newPoints;

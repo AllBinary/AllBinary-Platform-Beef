@@ -76,7 +76,7 @@ namespace AllBinary
             TouchButton touchButton = null;
             for (int32 index = list.size() - 1; index >= 0; index--)
             {
-                touchButton = ((TouchButton)(list.objectArray[index]));
+                touchButton = ((TouchButton)(Object)(list.objectArray[index]));
                 rectangle = touchButton.getRectangle();
                 point = rectangle.getPoint();
                 if (this.rectangleCollisionUtil.isInside(point.getX(), point.getY(), rectangle.getMaxX(), rectangle.getMaxY(), x, y))
@@ -101,7 +101,7 @@ namespace AllBinary
         GameKeyEvent gameKeyEvent = null;
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            touchButton = ((TouchButton)(list.objectArray[index]));
+            touchButton = ((TouchButton)(Object)(list.objectArray[index]));
             rectangle = touchButton.getRectangle();
             point = rectangle.getPoint();
             if (this.rectangleCollisionUtil.isInside(point.getX(), point.getY(), rectangle.getMaxX(), rectangle.getMaxY(), x, y))

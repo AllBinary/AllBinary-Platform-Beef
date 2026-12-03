@@ -29,7 +29,7 @@ namespace AllBinary
         {
             PlatformKeyFactory.instance = new PlatformKeyFactory();
         }
-        return ((PlatformKeyFactory)(PlatformKeyFactory.instance));
+        return ((PlatformKeyFactory)(Object)(PlatformKeyFactory.instance));
         }
     
 

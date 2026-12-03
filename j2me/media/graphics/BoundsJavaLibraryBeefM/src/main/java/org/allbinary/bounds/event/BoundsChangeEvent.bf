@@ -26,7 +26,7 @@ namespace AllBinary
 
         public virtual Rectangle getRectangle()
         {
-        return ((Rectangle)(this.getSource()));
+        return ((Rectangle)(Object)(this.getSource()));
         }
     }
 }

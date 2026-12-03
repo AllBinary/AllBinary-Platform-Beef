@@ -43,7 +43,7 @@ namespace AllBinary
         Object[] urlArray = JavaHelpSetNotifier.vector.toArray();
         for (int32 i = 0; i < size; i++)
         {
-            URL nextURL = ((URL)(urlArray[i]));
+            URL nextURL = ((URL)(Object)(urlArray[i]));
             if (JString.compareTo(JR.toString(url), JR.toString(nextURL)) == 0)
             {
                 isNotified = true;

@@ -47,7 +47,7 @@ namespace AllBinary
             {
                 String helperClass = JR.getClass(anyType);
                 Method method = helperClass.getMethod("setOrderStatus", null);
-                String result = ((String)(method.invoke(anyType, null)));
+                String result = ((String)(Object)(method.invoke(anyType, null)));
                 return result;
             }
             else
@@ -56,7 +56,7 @@ namespace AllBinary
                 String[] methodParams = new String[] (JR.getClass(this.status));
                 Method method = helperClass.getMethod("setOrderStatus", methodParams);
                 Object[] methodArgs = new Object[] (this.status);
-                String result = ((String)(method.invoke(anyType, methodArgs)));
+                String result = ((String)(Object)(method.invoke(anyType, methodArgs)));
                 return result;
             }
         }

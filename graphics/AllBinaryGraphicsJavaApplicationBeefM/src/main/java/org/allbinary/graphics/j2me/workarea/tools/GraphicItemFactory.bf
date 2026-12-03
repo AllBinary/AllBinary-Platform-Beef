@@ -47,7 +47,7 @@ namespace AllBinary
 
         public virtual GraphicsItemInterfaceFactoryInterface getInstance(String itemName)
         {
-        GraphicsItemInterfaceFactoryInterface graphicsItemInterfaceFactoryInterface = ((GraphicsItemInterfaceFactoryInterface)(this.graphicItems.get(itemName)));
+        GraphicsItemInterfaceFactoryInterface graphicsItemInterfaceFactoryInterface = ((GraphicsItemInterfaceFactoryInterface)(Object)(this.graphicItems.get(itemName)));
         if (graphicsItemInterfaceFactoryInterface == null)
         {
             graphicsItemInterfaceFactoryInterface = this.DEFAULT;
@@ -65,7 +65,7 @@ namespace AllBinary
         }
         for (int32 index = 0; index < numberOfItems; index++)
         {
-            GraphicItemInterface graphicItem = GraphicItemBuilder.getInstance(((Node)(graphicItemNodeList.get(index))));
+            GraphicItemInterface graphicItem = GraphicItemBuilder.getInstance(((Node)(Object)(graphicItemNodeList.get(index))));
             graphicItemHashMap.put(graphicItem.getTreeNode(), graphicItem);
         }
         return graphicItemHashMap;

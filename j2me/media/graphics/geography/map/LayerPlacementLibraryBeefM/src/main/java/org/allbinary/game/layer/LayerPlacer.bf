@@ -40,7 +40,7 @@ namespace AllBinary
         LayerPlacementInterface layerPlacementInterface = null;
         for (int32 index = 0; index < size; index++)
         {
-            layerPlacementInterface = ((LayerPlacementInterface)(list.objectArray[index]));
+            layerPlacementInterface = ((LayerPlacementInterface)(Object)(list.objectArray[index]));
             this.process(layerPlacementInterface);
         }
         }
@@ -60,8 +60,8 @@ namespace AllBinary
         AllBinaryLayer layerInterface = null;
         while (this.enumerationUtil.hasMoreElements(enumeration))
         {
-            point = ((GPoint)(this.enumerationUtil.nextElement(enumeration)));
-            layerHashtable = ((ABHashtable)(hashtable.get(point)));
+            point = ((GPoint)(Object)(this.enumerationUtil.nextElement(enumeration)));
+            layerHashtable = ((ABHashtable)(Object)(hashtable.get(point)));
             x = point.getX() + relativePoint.getX();
             y = point.getY() + relativePoint.getY();
             z = point.getZ() + relativePoint.getZ();
@@ -88,7 +88,7 @@ namespace AllBinary
             int32 width = layerPlacementInterface.getWidth();
             int32 height = layerPlacementInterface.getHeight();
             int32 x = ((this.dimension.getX() - width) / 2);
-            int32 y = -(height);
+            int32 y = -((height));
             return pointFactory.createXY(x, y);
         }
         else

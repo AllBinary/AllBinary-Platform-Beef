@@ -37,7 +37,7 @@ namespace AllBinary
         {
         base.process(layer);
         this.gravityUtil.process(this.getVelocityProperties(), this.customGravity);
-        VelocityProperties velocityProperties = ((VelocityProperties)(this.getVelocityProperties()));
+        VelocityProperties velocityProperties = ((VelocityProperties)(Object)(this.getVelocityProperties()));
         velocityProperties.limitMaxYForwardVelocity();
         }
     }

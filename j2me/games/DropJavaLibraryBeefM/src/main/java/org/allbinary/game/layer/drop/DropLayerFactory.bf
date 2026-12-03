@@ -58,7 +58,7 @@ namespace AllBinary
 
         public virtual PickedUpLayerInterfaceFactoryInterface getRandomInstance()
         {
-        return ((PickedUpLayerInterfaceFactoryInterface)(this.basicArrayListUtil.getRandom(this.list)));
+        return ((PickedUpLayerInterfaceFactoryInterface)(Object)(this.basicArrayListUtil.getRandom(this.list)));
         }
     
 

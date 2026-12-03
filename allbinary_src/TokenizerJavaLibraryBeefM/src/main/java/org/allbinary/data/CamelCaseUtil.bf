@@ -52,7 +52,7 @@ namespace AllBinary
         String word = null;
         for (int32 i = 0; i < size; i++)
         {
-            word = ((String)(list.get(i)));
+            word = ((String)(Object)(list.get(i)));
             word = ((stringValidationUtil.isEmpty(word)) ? (word) : (JR.toString(new StringMaker().appendchar(JCharacter.toUpperCase(JString.charAt(word, 0))).append_(JString.toLowerCase(JString.substring(word, 1))))));
             stringBuilder.append_(word);
         }

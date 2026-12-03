@@ -89,7 +89,7 @@ namespace AllBinary
         public void updateInputType()
         {
         ComboBoxModel comboBoxModel = this.inputAutomationTypeJComboBox.getModel();
-        String selectedItem = ((String)(comboBoxModel.getSelectedItem()));
+        String selectedItem = ((String)(Object)(comboBoxModel.getSelectedItem()));
         if (!(StringValidationUtil.getInstance().isEmpty(selectedItem)))
         {
             this.mouseActionScriptInputInterface.setInputRobotInterface(InputRobotFactory.getInstance().get(selectedItem));

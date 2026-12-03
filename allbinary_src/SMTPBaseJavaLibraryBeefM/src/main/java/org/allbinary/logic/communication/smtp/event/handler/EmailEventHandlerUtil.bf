@@ -57,7 +57,7 @@ namespace AllBinary
         int32 size = userVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            UserInterface userInterface = ((UserInterface)(userVector.get(index)));
+            UserInterface userInterface = ((UserInterface)(Object)(userVector.get(index)));
             BasicArrayList vector = EmailEventHandlerUtil.getUserEmailEventListenerVector(abeClientInformation, userEmailEventNameData, userInterface);
             userEmailEventHandler.addListener(vector);
         }

@@ -43,7 +43,7 @@ namespace AllBinary
             StoreFrontInterface storeFront = this.searchRequest.getStoreFront();
             SearchParams searchParams = this.searchRequest.getParams();
             HashMap columnValueHashMap = searchParams.get();
-            String file = new StaticPagesEntity().getFile(storeFront.getName(), new Replace("-", CommonSeps.getInstance().SPACE).all(((String)(columnValueHashMap.get(this.basicItemData.KEYWORDS)))));
+            String file = new StaticPagesEntity().getFile(storeFront.getName(), new Replace("-", CommonSeps.getInstance().SPACE).all(((String)(Object)(columnValueHashMap.get(this.basicItemData.KEYWORDS)))));
             if (StringValidationUtil.getInstance().isEmpty(file))
             {
                 return null;

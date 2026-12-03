@@ -42,7 +42,7 @@ namespace AllBinary
         {
             this.jfields_InventoryItemView();
         
-        this.request = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        this.request = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         this.getFormData();
         }
     
@@ -51,7 +51,7 @@ namespace AllBinary
         {
             this.jfields_InventoryItemView();
         
-        this.request = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        this.request = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         }
     
 
@@ -67,7 +67,7 @@ namespace AllBinary
         Object imageFileItemObject = this.getRequestHashMap().get(this.basicItemData.IMAGE);
         if (HttpFileUploadUtil.getInstance().isValid(imageFileItemObject))
         {
-            FileItem fileItem = ((FileItem)(imageFileItemObject));
+            FileItem fileItem = ((FileItem)(Object)(imageFileItemObject));
             if ((fileItem != null) && (fileItem.getSize() > 1))
             {
                 this.imageFileName = HttpRequestUtil.getInstance().generateFileName(fileItem.getName());
@@ -86,7 +86,7 @@ namespace AllBinary
                 }
             }
         }
-        this.itemInterface = ((ItemInterface)(new BasicItem(this.getRequestHashMap())));
+        this.itemInterface = ((ItemInterface)(Object)(new BasicItem(this.getRequestHashMap())));
         }
     
 
@@ -97,7 +97,7 @@ namespace AllBinary
         int32 size = this.downloadableItemVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            downloadableItem = ((DownloadableItem)(this.downloadableItemVector.get(index)));
+            downloadableItem = ((DownloadableItem)(Object)(this.downloadableItemVector.get(index)));
             vector.add(new DownloadableItemView(downloadableItem));
         }
         this.addDomNodeInterface(new BasicItemView(this.itemInterface, vector));
@@ -135,12 +135,12 @@ namespace AllBinary
         int32 size = ((int32)fieldNameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String fieldName = ((String)(fieldNameArray[index]));
+            String fieldName = ((String)(Object)(fieldNameArray[index]));
             if (JString.compareTo(fieldName, this.basicItemData.IMAGE) == 0)
             {
                 StoreFrontInterface storeFrontInterface = StoreFrontFactory.getInstance(this.getWeblisketSession().getStoreName());
                 InventoryUploadMediaUtil inventoryUploadMediaUtil = new InventoryUploadMediaUtil(storeFrontInterface, this.itemInterface);
-                FileItem fileItem = ((FileItem)(this.getRequestHashMap().get(this.basicItemData.IMAGE)));
+                FileItem fileItem = ((FileItem)(Object)(this.getRequestHashMap().get(this.basicItemData.IMAGE)));
                 this.itemInterface = inventoryUploadMediaUtil.saveFiles(fileItem.get(), this.imageFileName, this.mediaData);
             }
         }

@@ -68,7 +68,7 @@ namespace AllBinary
                 AbFile nextFile = null;
                 for (int32 index = start; index < end; index++)
                 {
-                    nextFile = ((AbFile)(fileBasicArrayList.get(index)));
+                    nextFile = ((AbFile)(Object)(fileBasicArrayList.get(index)));
                     if (nextFile.isDirectory())
                     {
                     }

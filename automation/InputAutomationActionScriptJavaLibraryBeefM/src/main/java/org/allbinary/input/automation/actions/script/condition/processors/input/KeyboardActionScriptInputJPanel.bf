@@ -97,7 +97,7 @@ namespace AllBinary
         public void updateInputType()
         {
         ComboBoxModel comboBoxModel = this.inputAutomationTypeJComboBox.getModel();
-        String selectedItem = ((String)(comboBoxModel.getSelectedItem()));
+        String selectedItem = ((String)(Object)(comboBoxModel.getSelectedItem()));
         if (!(StringValidationUtil.getInstance().isEmpty(selectedItem)))
         {
             this.keyActionScriptInputInterface.setInputRobotInterface(InputRobotFactory.getInstance().get(selectedItem));
@@ -108,7 +108,7 @@ namespace AllBinary
         public Object getSelectedKey()
         {
         ComboBoxModel comboBoxModel = this.keyNameJComboBox.getModel();
-        String selectedItem = ((String)(comboBoxModel.getSelectedItem()));
+        String selectedItem = ((String)(Object)(comboBoxModel.getSelectedItem()));
         if (!(StringValidationUtil.getInstance().isEmpty(selectedItem)))
         {
             return ((Object)(KeySingletonFactory.getHashtable().get(selectedItem)));

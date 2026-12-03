@@ -70,7 +70,7 @@ namespace AllBinary
                 return;
             }
             HashMap hashMap = StdUtil.getInstance().createHashMap();
-            AuthenticationHelper authenticationHelper = ((AuthenticationHelper)(new AuthenticationHelperFactory().getInstance(hashMap, request)));
+            AuthenticationHelper authenticationHelper = ((AuthenticationHelper)(Object)(new AuthenticationHelperFactory().getInstance(hashMap, request)));
             if (authenticationHelper.isAuthenticated())
             {
                 if (AuthenticationHelperUtil.getInstance().isAuthorized(authenticationHelper, filePath))

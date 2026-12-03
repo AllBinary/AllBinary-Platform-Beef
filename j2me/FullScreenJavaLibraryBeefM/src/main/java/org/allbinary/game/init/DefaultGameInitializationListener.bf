@@ -33,7 +33,7 @@ namespace AllBinary
             this.jfields_DefaultGameInitializationListener();
         GameInitializedEventHandler gameInitializedEventHandler = GameInitializedEventHandler.getInstance();
         gameInitializedEventHandler.removeAllListeners();
-        gameInitializedEventHandler.addListenerInterface(((GameInitializedListenerInterface)(this)));
+        gameInitializedEventHandler.addListenerInterface(((GameInitializedListenerInterface)(Object)(this)));
         }
     
 

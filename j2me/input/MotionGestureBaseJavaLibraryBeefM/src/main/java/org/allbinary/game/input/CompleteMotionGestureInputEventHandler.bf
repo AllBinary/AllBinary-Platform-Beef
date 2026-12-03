@@ -70,8 +70,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                CompleteMotionGestureInputEventListener completeMotionGestureInputEventListener = ((CompleteMotionGestureInputEventListener)(this.list.objectArray[index]));
-                completeMotionGestureInputEventListener.onCompleteMotionGestureInputEvent(((CompleteMotionGestureInputEvent)(eventObject)));
+                CompleteMotionGestureInputEventListener completeMotionGestureInputEventListener = ((CompleteMotionGestureInputEventListener)(Object)(this.list.objectArray[index]));
+                completeMotionGestureInputEventListener.onCompleteMotionGestureInputEvent(((CompleteMotionGestureInputEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -85,8 +85,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        CompleteMotionGestureInputEventListenerInterface completeMotionGestureInputEventListenerInterface = ((CompleteMotionGestureInputEventListenerInterface)(eventListenerInterface));
-        completeMotionGestureInputEventListenerInterface.onCompleteMotionGestureInputEvent(((CompleteMotionGestureInputEvent)(eventObject)));
+        CompleteMotionGestureInputEventListenerInterface completeMotionGestureInputEventListenerInterface = ((CompleteMotionGestureInputEventListenerInterface)(Object)(eventListenerInterface));
+        completeMotionGestureInputEventListenerInterface.onCompleteMotionGestureInputEvent(((CompleteMotionGestureInputEvent)(Object)(eventObject)));
         }
     }
 }

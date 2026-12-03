@@ -54,7 +54,7 @@ namespace AllBinary
             }
             String emailSubject = JR.cat("New Password For User: ", JR.str(this.userInterface.getUserName()));
             String emailBody = JR.cat("New Password: ", JR.str(this.newPassword));
-            BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(new AdminEmailInfo(emailSubject, emailBody)));
+            BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(Object)(new AdminEmailInfo(emailSubject, emailBody)));
             EmailInfo emailInfo = new EmailInfo(basicEmailInfo);
             UserEmailEventHandler adminUserEmailEventHandler = AdminUserEmailEventHandlerSingletons.getInstance().getInstance(this.abeClientInformation, UserEmailEventNameData.NEWPASSWORD);
             adminUserEmailEventHandler.receiveEmailInfo(UserEmailEventNameData.NEWPASSWORD, emailInfo);
@@ -79,7 +79,7 @@ namespace AllBinary
             }
             String subject = "New Password";
             String body = JR.cat("New Password: ", JR.str(this.newPassword));
-            BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(new AdminEmailInfo(subject, body)));
+            BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(Object)(new AdminEmailInfo(subject, body)));
             EmailInfo emailInfo = new EmailInfo(basicEmailInfo);
             UserEmailEventHandler userEmailEventHandler = UserEmailEventHandlerSingletons.getInstance().getInstance(this.abeClientInformation, UserEmailEventNameData.NEWPASSWORD, this.userInterface);
             userEmailEventHandler.receiveEmailInfo(UserEmailEventNameData.NEWPASSWORD, emailInfo);

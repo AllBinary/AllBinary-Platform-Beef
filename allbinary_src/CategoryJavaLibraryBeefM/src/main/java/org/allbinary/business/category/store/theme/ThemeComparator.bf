@@ -25,8 +25,8 @@ namespace AllBinary
 
         public virtual int32 compare(Object anyType, Object object2)
         {
-        String string_ = ((String)(anyType));
-        String string2 = ((String)(object2));
+        String string_ = ((String)(Object)(anyType));
+        String string2 = ((String)(Object)(object2));
         return JString.compareTo(string_, string2);
         }
     }

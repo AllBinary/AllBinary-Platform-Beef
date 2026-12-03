@@ -60,7 +60,7 @@ namespace AllBinary
 
         public override void set(GL gl)
         {
-        GL10 gl10 = ((GL10)(gl));
+        GL10 gl10 = ((GL10)(Object)(gl));
         if (base.initTexture(gl10))
         {
             this.textureFactory.load(gl10, GL10.JStatic.GL_TEXTURE_2D, 0, this, 0, true);

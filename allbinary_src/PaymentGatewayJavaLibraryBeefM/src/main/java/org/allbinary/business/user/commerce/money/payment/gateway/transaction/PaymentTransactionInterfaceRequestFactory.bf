@@ -47,9 +47,9 @@ namespace AllBinary
         public virtual PaymentTransactionInterface getInstance(TransformInfoInterface transformInfoInterface)
         {
         {
-            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(transformInfoInterface));
+            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(transformInfoInterface));
             PageContext pageContext = httpTransformInfoInterface.getPageContext();
-            HttpServletRequest httpServletRequest = ((HttpServletRequest)(pageContext.getRequest()));
+            HttpServletRequest httpServletRequest = ((HttpServletRequest)(Object)(pageContext.getRequest()));
             String command = httpServletRequest.getParameter(GLOBALS2.ADMINCOMMAND);
             if ((command != null) && (JString.compareTo(command, GLOBALS2.AUTHORIZEFORMEVALBODYONERROR) == 0))
             {
@@ -91,13 +91,13 @@ namespace AllBinary
         public PaymentTransactionInterface generateFromTestData(TransformInfoInterface transformInfoInterface)
         {
         {
-            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(transformInfoInterface));
+            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(transformInfoInterface));
             HashMap propertiesHashMap = httpTransformInfoInterface.getPropertiesHashMap();
             PageContext pageContext = httpTransformInfoInterface.getPageContext();
             WeblisketSession weblisketSession = new WeblisketSession(propertiesHashMap, pageContext);
             StoreFrontInterface storeFrontInterface = StoreFrontFactory.getInstance(weblisketSession.getStoreName());
-            HttpServletRequest httpServletRequest = ((HttpServletRequest)(pageContext.getRequest()));
-            String gatewayName = ((String)(weblisketSession.getPaymentMethod()));
+            HttpServletRequest httpServletRequest = ((HttpServletRequest)(Object)(pageContext.getRequest()));
+            String gatewayName = ((String)(Object)(weblisketSession.getPaymentMethod()));
             if (StringValidationUtil.getInstance().isEmpty(gatewayName))
             {
                 gatewayName = httpServletRequest.getParameter(JR.toString(PaymentGatewayData.NAME));

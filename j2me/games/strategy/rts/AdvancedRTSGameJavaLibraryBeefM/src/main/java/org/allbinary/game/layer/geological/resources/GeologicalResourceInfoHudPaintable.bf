@@ -44,12 +44,12 @@ namespace AllBinary
         public override void updateSelectionInfo()
         {
         base.updateSelectionInfo();
-        RTSLayer rtsLayer = ((RTSLayer)(this.rtsLayerP));
+        RTSLayer rtsLayer = ((RTSLayer)(Object)(this.rtsLayerP));
         BasicArrayList list = rtsLayer.geographicMapCellPositionAreaBase.getOccupyingGeographicMapCellPositionList();
         int32 total = 0;
         for (int32 index = list.size(); (--index) >= 0; )
         {
-            GeologicalGeographicMapCellPosition geographicMapCellPosition = ((GeologicalGeographicMapCellPosition)(list.get(index)));
+            GeologicalGeographicMapCellPosition geographicMapCellPosition = ((GeologicalGeographicMapCellPosition)(Object)(list.get(index)));
             total += geographicMapCellPosition.getGeologicalResource().getTotal();
         }
         this.keyvalueDrawString.update(this.getPrimitiveLongUtil().getCharArray(total), this.getPrimitiveLongUtil().getCurrentTotalDigits());

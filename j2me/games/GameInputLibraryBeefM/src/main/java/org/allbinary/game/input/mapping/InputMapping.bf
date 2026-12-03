@@ -126,7 +126,7 @@ namespace AllBinary
             this.hashtable.put(id, list);
             return list;
         }
-        return ((BasicArrayList)(mappingInputCanBeNullList));
+        return ((BasicArrayList)(Object)(mappingInputCanBeNullList));
         }
     
 

@@ -73,12 +73,12 @@ namespace AllBinary
         stringBuffer.append_(JR.toString(this.getPathFindingNodeCostInfo()));
         stringBuffer.append_(" Path: ");
         stringBuffer.append_(JR.toString(this.geographicMapCellPosition));
-        PathFindingNode pathFindingNode = ((PathFindingNode)(this.parent));
+        PathFindingNode pathFindingNode = ((PathFindingNode)(Object)(this.parent));
         while (pathFindingNode != null)
         {
             stringBuffer.append_(JR.toString(pathFindingNode.geographicMapCellPosition));
             stringBuffer.append_(this.commonSeps.SPACE);
-            pathFindingNode = ((PathFindingNode)(pathFindingNode.parent));
+            pathFindingNode = ((PathFindingNode)(Object)(pathFindingNode.parent));
         }
         return JR.toString(stringBuffer);
         }

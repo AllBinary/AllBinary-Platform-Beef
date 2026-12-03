@@ -30,13 +30,13 @@ namespace AllBinary
 
         public override Animation[] createArray(int32 size)
         {
-        return new RotationAnimation[size];
+        return ((Animation[])(Object)(new RotationAnimation[size]));
         }
     
 
         public override Animation createAnimation(Animation[] animationInterfaceArray)
         {
-        return new CompoundRotationAnimation(((RotationAnimation[])(animationInterfaceArray)), this.animationBehaviorFactory.getOrCreateInstance());
+        return new CompoundRotationAnimation(((RotationAnimation[])(Object)(animationInterfaceArray)), this.animationBehaviorFactory.getOrCreateInstance());
         }
     }
 }

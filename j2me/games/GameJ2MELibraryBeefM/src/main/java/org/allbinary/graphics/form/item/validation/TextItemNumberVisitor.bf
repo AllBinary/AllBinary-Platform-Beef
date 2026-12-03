@@ -32,7 +32,7 @@ namespace AllBinary
 
         public override Object visit(Object anyType)
         {
-        String value = ((String)(anyType));
+        String value = ((String)(Object)(anyType));
         if (JString.length(value) < 2)
         {
             StringValidationUtil stringValidationUtil = StringValidationUtil.getInstance();

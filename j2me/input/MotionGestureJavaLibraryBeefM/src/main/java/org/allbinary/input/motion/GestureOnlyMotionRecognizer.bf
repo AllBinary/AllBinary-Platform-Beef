@@ -37,7 +37,7 @@ namespace AllBinary
 
         public override void processStartMotionEvent(int32 x, int32 y, int32 deviceId, int32 modifiers)
         {
-        CustomGPoint point = ((CustomGPoint)(GestureOnlyMotionRecognizer.pointCircularPool.getNextInstance()));
+        CustomGPoint point = ((CustomGPoint)(Object)(GestureOnlyMotionRecognizer.pointCircularPool.getNextInstance()));
         point.setX(x);
         point.setY(y);
         this.motionGestureRecognizer.processPressedMotionEvent(point, deviceId, modifiers);
@@ -46,7 +46,7 @@ namespace AllBinary
 
         public override void processEndMotionEvent(int32 x, int32 y, int32 deviceId, int32 modifiers)
         {
-        CustomGPoint point = ((CustomGPoint)(GestureOnlyMotionRecognizer.pointCircularPool.getNextInstance()));
+        CustomGPoint point = ((CustomGPoint)(Object)(GestureOnlyMotionRecognizer.pointCircularPool.getNextInstance()));
         point.setX(x);
         point.setY(y);
         this.motionGestureRecognizer.processReleasedMotionEvent(point, deviceId, modifiers);
@@ -55,7 +55,7 @@ namespace AllBinary
 
         public override void processDraggedMotionEvent(int32 x, int32 y, int32 deviceId, int32 modifiers)
         {
-        CustomGPoint point = ((CustomGPoint)(GestureOnlyMotionRecognizer.pointCircularPool.getNextInstance()));
+        CustomGPoint point = ((CustomGPoint)(Object)(GestureOnlyMotionRecognizer.pointCircularPool.getNextInstance()));
         point.setX(x);
         point.setY(y);
         this.motionGestureRecognizer.processDraggedMotionEvent(point, deviceId, modifiers);

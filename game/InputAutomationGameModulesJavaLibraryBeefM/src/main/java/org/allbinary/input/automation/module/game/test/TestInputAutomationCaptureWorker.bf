@@ -44,7 +44,7 @@ namespace AllBinary
 
         public virtual void processDataWorkerResults()
         {
-        J2SECacheInterface cacheInterface = ((J2SECacheInterface)(CapturedBufferedImagesCacheSingleton.getInstance()));
+        J2SECacheInterface cacheInterface = ((J2SECacheInterface)(Object)(CapturedBufferedImagesCacheSingleton.getInstance()));
         if (cacheInterface.keySet().size() > 0)
         {
             this.logUtil.putF(this.IMAGE_AVAILABLE_SO_PROCESSING, this, this.PROCESS_DATA_WORKER_RESULTS);
@@ -55,8 +55,8 @@ namespace AllBinary
             int32 size = ((int32)actionNameArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                String actionNameString = ((String)(actionNameArray[index]));
-                GenericProfileAction genericProfileAction = ((GenericProfileAction)(hashMap.get(actionNameString)));
+                String actionNameString = ((String)(Object)(actionNameArray[index]));
+                GenericProfileAction genericProfileAction = ((GenericProfileAction)(Object)(hashMap.get(actionNameString)));
                 GenericProfileActionScript genericProfileActionScript = genericProfileAction.getGenericProfileActionScript();
                 BasicArrayList vector = genericProfileActionScript.getProfileActionConditionInterfaceVector();
             }

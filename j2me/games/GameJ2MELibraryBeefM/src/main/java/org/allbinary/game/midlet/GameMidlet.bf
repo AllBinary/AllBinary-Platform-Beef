@@ -266,15 +266,15 @@ namespace AllBinary
             {
                 if ((!JR.same(this.getDisplay().getCurrent(), gameCanvasRunnableInterface)) && (allbinaryGameCanvasRunnableInterface.getType() != NullGameCanvasRunnable.NULL_GAME_CANVAS_RUNNABLE.getType()))
                 {
-                    this.setDisplay(((Displayable)(gameCanvasRunnableInterface)));
+                    this.setDisplay(((Displayable)(Object)(gameCanvasRunnableInterface)));
                 }
                 this.unPauseAppBackground(false);
             }
             else if (JR.same(command, gameCommandsFactory.CLOSE_AND_SHOW_GAME_CANVAS))
             {
-                MenuListener menuListener = ((MenuListener)(displayable));
+                MenuListener menuListener = ((MenuListener)(Object)(displayable));
                 menuListener.close();
-                this.setDisplay(((Displayable)(gameCanvasRunnableInterface)));
+                this.setDisplay(((Displayable)(Object)(gameCanvasRunnableInterface)));
                 this.unPauseAppBackground(false);
             }
             else if (JR.same(command, gameCommandsFactory.EXIT_COMMAND))
@@ -320,7 +320,7 @@ namespace AllBinary
             {
                 InApplicationPurchaseFactory inApplicationPurchaseFactory = InApplicationPurchaseFactory.getInstance();
                 BasicArrayList list = LockableFeatureFactory.getInstance().getList();
-                LockableFeature lockableFeature = ((LockableFeature)(list.get(0)));
+                LockableFeature lockableFeature = ((LockableFeature)(Object)(list.get(0)));
                 if ((list.size() > 0) && (!(inApplicationPurchaseFactory.isPurchased(lockableFeature))))
                 {
                     inApplicationPurchaseFactory.purchase(lockableFeature);
@@ -336,7 +336,7 @@ namespace AllBinary
                 {
                     if ((displayable is HighScoreTextBox))
                     {
-                        MenuListener menuListener = ((MenuListener)(displayable));
+                        MenuListener menuListener = ((MenuListener)(Object)(displayable));
                         menuListener.close();
                     }
                     this.stopGameCanvasRunnableInterface();
@@ -360,14 +360,14 @@ namespace AllBinary
             else if (JR.same(command, gameCommandsFactory.SET_MENU_DISPLAYABLE))
             {
                 this.pauseAppBackground(false);
-                MenuListener menuListener = ((MenuListener)(displayable));
+                MenuListener menuListener = ((MenuListener)(Object)(displayable));
                 menuListener.open();
                 this.setDisplay(displayable);
             }
             else if (JR.same(command, gameCommandsFactory.START_TRACE))
             {
                 this.debugInterface.start();
-                AllBinaryGameCanvas gameCanvas = ((AllBinaryGameCanvas)(allbinaryGameCanvasRunnableInterface));
+                AllBinaryGameCanvas gameCanvas = ((AllBinaryGameCanvas)(Object)(allbinaryGameCanvasRunnableInterface));
                 gameCanvas.addCommand(gameCommandsFactory.STOP_TRACE);
                 gameCanvas.removeCommand(gameCommandsFactory.START_TRACE);
             }
@@ -376,7 +376,7 @@ namespace AllBinary
                 this.pauseAppBackground(false);
                 this.debugInterface.stop();
                 this.unPauseAppBackground(false);
-                AllBinaryGameCanvas gameCanvas = ((AllBinaryGameCanvas)(allbinaryGameCanvasRunnableInterface));
+                AllBinaryGameCanvas gameCanvas = ((AllBinaryGameCanvas)(Object)(allbinaryGameCanvasRunnableInterface));
                 gameCanvas.addCommand(gameCommandsFactory.START_TRACE);
                 gameCanvas.removeCommand(gameCommandsFactory.STOP_TRACE);
             }
@@ -385,7 +385,7 @@ namespace AllBinary
                 Displayable tempDisplayable = displayable;
                 if ((tempDisplayable is GameOptionsForm))
                 {
-                    GameFeatureFormUtil.getInstance().setDefault(((CommandForm)(tempDisplayable)));
+                    GameFeatureFormUtil.getInstance().setDefault(((CommandForm)(Object)(tempDisplayable)));
                 }
             }
             else if (JR.same(command, GameInputMappingInstructionsCanvas.DISPLAY))
@@ -393,7 +393,7 @@ namespace AllBinary
                 Displayable tempDisplayable = displayable;
                 if ((tempDisplayable is GameInputMappingCanvas))
                 {
-                    GameInputMappingCanvas gameInputMappingCanvas = ((GameInputMappingCanvas)(tempDisplayable));
+                    GameInputMappingCanvas gameInputMappingCanvas = ((GameInputMappingCanvas)(Object)(tempDisplayable));
                     gameInputMappingCanvas.update();
                 }
                 this.commandAction(gameCommandsFactory.SET_MENU_DISPLAYABLE, this.getInputMappingInstructionsCanvas());
@@ -403,7 +403,7 @@ namespace AllBinary
                 Displayable tempDisplayable = displayable;
                 if ((tempDisplayable is HighScoresCanvas))
                 {
-                    HighScoresCanvas highScoresCanvas = ((HighScoresCanvas)(tempDisplayable));
+                    HighScoresCanvas highScoresCanvas = ((HighScoresCanvas)(Object)(tempDisplayable));
                     highScoresCanvas.updateCommand(command);
                 }
             }
@@ -413,7 +413,7 @@ namespace AllBinary
             }
             else if (JR.same(command, GameInputMappingInstructionsCanvas.CLOSE))
             {
-                MenuListener menuListener = ((MenuListener)(displayable));
+                MenuListener menuListener = ((MenuListener)(Object)(displayable));
                 menuListener.close();
                 this.commandAction(GameInputMappingCanvas.DISPLAY, NullCanvas.NULL_CANVAS);
             }
@@ -430,7 +430,7 @@ namespace AllBinary
                 Displayable tempDisplayable = displayable;
                 if ((tempDisplayable is GameInputMappingCanvas))
                 {
-                    GameInputMappingCanvas gameInputMappingCanvas = ((GameInputMappingCanvas)(tempDisplayable));
+                    GameInputMappingCanvas gameInputMappingCanvas = ((GameInputMappingCanvas)(Object)(tempDisplayable));
                     gameInputMappingCanvas.setDefault();
                 }
             }
@@ -448,7 +448,7 @@ namespace AllBinary
             }
             else if (JR.same(command, InGameOptionsForm.DEFAULT))
             {
-                InGameOptionsForm inGameOptionsForm = ((InGameOptionsForm)(InGameOptionsFormFactory.getInstance().get()));
+                InGameOptionsForm inGameOptionsForm = ((InGameOptionsForm)(Object)(InGameOptionsFormFactory.getInstance().get()));
                 GameFeatureFormUtil.getInstance().setDefault(inGameOptionsForm);
             }
             else if (JR.same(command, gameCommandsFactory.DISPLAY_OPTIONS))
@@ -497,7 +497,7 @@ namespace AllBinary
             }
             else if (JR.same(command, gameCommandsFactory.LOAD_FILE))
             {
-                LoadGameForm loadGameForm = ((LoadGameForm)(this.getLoadGameForm()));
+                LoadGameForm loadGameForm = ((LoadGameForm)(Object)(this.getLoadGameForm()));
                 int32 index = loadGameForm.getSelectedId();
                 if (index != (-1))
                 {
@@ -512,7 +512,7 @@ namespace AllBinary
             }
             else if (JR.same(command, gameCommandsFactory.DELETE_FILE))
             {
-                LoadGameForm loadGameForm = ((LoadGameForm)(this.getLoadGameForm()));
+                LoadGameForm loadGameForm = ((LoadGameForm)(Object)(this.getLoadGameForm()));
                 int32 index = loadGameForm.getSelectedText();
                 if (index != (-1))
                 {
@@ -535,7 +535,7 @@ namespace AllBinary
                 this.logUtil.putF("Submitted Score", this, this.COMMAND_ACTION);
                 if ((displayable is HighScoreTextBox))
                 {
-                    HighScoreTextBox highScoreTextBox = ((HighScoreTextBox)(displayable));
+                    HighScoreTextBox highScoreTextBox = ((HighScoreTextBox)(Object)(displayable));
                     highScoreTextBox.submitted = true;
                 }
                 allbinaryGameCanvasRunnableInterface.setHighScoreSubmitted(true);
@@ -588,7 +588,7 @@ namespace AllBinary
         Displayable displayable = this.getDisplay().getCurrent();
         if ((displayable is Canvas))
         {
-            Canvas canvas = ((Canvas)(displayable));
+            Canvas canvas = ((Canvas)(Object)(displayable));
             canvas.setFullScreenMode(isFullScreen);
         }
         }
@@ -735,13 +735,13 @@ namespace AllBinary
         }
     
 
-        public override void setResized(bool resized)
+        public virtual void setResized(bool resized)
         {
         this.resized = resized;
         }
     
 
-        public override bool isResized()
+        public virtual bool isResized()
         {
         return this.resized;
         }
@@ -756,7 +756,7 @@ namespace AllBinary
         Displayable displayable = this.getDisplay().getCurrent();
         if ((displayable is DemoCanvas))
         {
-            DemoCanvas demoCanvas = ((DemoCanvas)(displayable));
+            DemoCanvas demoCanvas = ((DemoCanvas)(Object)(displayable));
             if (demoCanvas.isDemoLoading())
             {
                 return true;

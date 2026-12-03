@@ -32,8 +32,8 @@ namespace AllBinary
         {
         GeographicMapCellType geographicMapCellType = geographicMapInterface.getCellTypeAt(comingFromGeographicMapCellPosition);
         GeographicMapCellType geographicMapCellType2 = geographicMapInterface.getCellTypeAt(geographicMapCellPosition);
-        RaceTrackGeographicMapCellType raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(geographicMapCellType));
-        RaceTrackGeographicMapCellType raceTrackGeographicMapCellType2 = ((RaceTrackGeographicMapCellType)(geographicMapCellType2));
+        RaceTrackGeographicMapCellType raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(Object)(geographicMapCellType));
+        RaceTrackGeographicMapCellType raceTrackGeographicMapCellType2 = ((RaceTrackGeographicMapCellType)(Object)(geographicMapCellType2));
         return (((int64)(raceTrackGeographicMapCellType.getTravelCost()))) + raceTrackGeographicMapCellType2.getTravelCost();
         }
     }

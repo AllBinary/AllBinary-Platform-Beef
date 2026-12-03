@@ -22,8 +22,8 @@ namespace AllBinary
 
         public this(Activity midletActivity, ProgressCanvas progressCanvas)
         {
-        MidletActivityBase midletActivity2 = ((MidletActivityBase)(midletActivity));
-        this.midletActivity = ((SimpleProgressActivityInterface)(midletActivity2));
+        MidletActivityBase midletActivity2 = ((MidletActivityBase)(Object)(midletActivity));
+        this.midletActivity = ((SimpleProgressActivityInterface)(Object)(midletActivity2));
         this.progressCanvas = progressCanvas;
         }
     

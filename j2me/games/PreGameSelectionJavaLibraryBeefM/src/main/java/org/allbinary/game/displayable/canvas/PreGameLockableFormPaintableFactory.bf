@@ -27,7 +27,7 @@ namespace AllBinary
 
         public override ItemPaintable getInstanceItemPaintable(PaintableForm paintableForm)
         {
-        return new PreGameLockablePaintable(((ScrollCurrentSelectionForm)(paintableForm)), this.lockedIndex);
+        return new PreGameLockablePaintable(((ScrollCurrentSelectionForm)(Object)(paintableForm)), this.lockedIndex);
         }
     }
 }

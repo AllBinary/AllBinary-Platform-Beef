@@ -65,7 +65,7 @@ namespace AllBinary
         int32 size = keyList.size();
         for (int32 index = 0; index < size; index++)
         {
-            key = ((Input)(keyList.objectArray[index]));
+            key = ((Input)(Object)(keyList.objectArray[index]));
             stringBuffer.append_(key.getName());
             if ((index + 1) < keyList.size())
             {

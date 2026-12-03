@@ -65,7 +65,7 @@ namespace AllBinary
         {
         int64 currentTime = this.systemWrapper.currentTimeMillis();
         int64 totalTimeElapsed = currentTime - this.lastFrameStartTime;
-        IndexedAnimationBehavior indexedAnimationBehavior = ((IndexedAnimationBehavior)(this.getAnimationBehavior()));
+        IndexedAnimationBehavior indexedAnimationBehavior = ((IndexedAnimationBehavior)(Object)(this.getAnimationBehavior()));
         if (totalTimeElapsed > indexedAnimationBehavior.frameDelayTime)
         {
             this.previousFrame();
@@ -80,7 +80,7 @@ namespace AllBinary
 
         public override bool isComplete()
         {
-        IndexedAnimationBehavior indexedAnimationBehavior = ((IndexedAnimationBehavior)(this.getAnimationBehavior()));
+        IndexedAnimationBehavior indexedAnimationBehavior = ((IndexedAnimationBehavior)(Object)(this.getAnimationBehavior()));
         if (((indexedAnimationBehavior.loopTotal == (-1)) || (indexedAnimationBehavior.loopIndex < indexedAnimationBehavior.loopTotal)) || (this.getFrame() != 0))
         {
             return false;
@@ -133,7 +133,7 @@ namespace AllBinary
         public override void reset()
         {
         this.setLastFrame();
-        IndexedAnimationBehavior indexedAnimationBehavior = (((IndexedAnimationBehavior)(this.getAnimationBehavior())));
+        IndexedAnimationBehavior indexedAnimationBehavior = (((IndexedAnimationBehavior)(Object)(this.getAnimationBehavior())));
         indexedAnimationBehavior.reset();
         }
     

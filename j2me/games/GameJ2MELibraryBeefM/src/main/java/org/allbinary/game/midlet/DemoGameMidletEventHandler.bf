@@ -37,8 +37,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        DemoGameMidletEventListener demoGameMidletEventListener = ((DemoGameMidletEventListener)(eventListenerInterface));
-        demoGameMidletEventListener.onDemoGameMidletEvent(((DemoGameMidletEvent)(eventObject)));
+        DemoGameMidletEventListener demoGameMidletEventListener = ((DemoGameMidletEventListener)(Object)(eventListenerInterface));
+        demoGameMidletEventListener.onDemoGameMidletEvent(((DemoGameMidletEvent)(Object)(eventObject)));
         }
     }
 }

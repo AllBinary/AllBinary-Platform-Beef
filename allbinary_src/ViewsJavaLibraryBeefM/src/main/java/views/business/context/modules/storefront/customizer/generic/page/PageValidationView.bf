@@ -53,7 +53,7 @@ namespace AllBinary
             int32 size = allViewsToBeModifiedVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                TransformInfo transformInfoInterface = ((TransformInfo)(allViewsToBeModifiedVector.get(index)));
+                TransformInfo transformInfoInterface = ((TransformInfo)(Object)(allViewsToBeModifiedVector.get(index)));
                 String viewNameOfViewToBeModified = transformInfoInterface.getName();
                 if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
                 {
@@ -63,7 +63,7 @@ namespace AllBinary
                     stringBuffer.append_(viewNameOfViewToBeModified);
                     this.logUtil.putF(JR.toString(stringBuffer), this, "insert()");
                 }
-                TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
+                TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
                 TransformInfoInterface specifiedTransformInfoInterface = transformInfoEntityInterface.get(viewNameOfViewToBeModified, httpTransformInfoInterface.getPropertiesHashMap(), httpTransformInfoInterface.getPageContext());
                 if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
                 {
@@ -126,12 +126,12 @@ namespace AllBinary
             StringMaker stringBuffer = new StringMaker();
             TransformInfoEntity transformInfoEntityInterface = TransformInfoEntityBuilder.getInstance();
             TransformInfoObjectConfigInterface objectConfig = this.getTransformInfoInterface().getObjectConfigInterface();
-            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
+            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
             BasicArrayList allViewsToBeModifiedVector = objectConfig.getGroupTransforms();
             int32 size = allViewsToBeModifiedVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                TransformInfo transformInfoInterface = ((TransformInfo)(allViewsToBeModifiedVector.get(index)));
+                TransformInfo transformInfoInterface = ((TransformInfo)(Object)(allViewsToBeModifiedVector.get(index)));
                 String viewNameOfViewToBeModified = transformInfoInterface.getName();
                 TransformInfoInterface specifiedTransformInfoInterface = transformInfoEntityInterface.get(viewNameOfViewToBeModified, httpTransformInfoInterface.getPropertiesHashMap(), httpTransformInfoInterface.getPageContext());
                 HashMap hashMap = StdUtil.getInstance().createHashMap();

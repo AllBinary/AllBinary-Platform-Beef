@@ -45,21 +45,21 @@ namespace AllBinary
         public virtual WorkFlowInterface getInstance(AbeClientInformationInterface abeClientInformation, HashMap propertiesHashMap, PageContext pageContext)
         {
         {
-            String workFlowClassName = ((String)(propertiesHashMap.get(DynamicObjectData.NAME)));
+            String workFlowClassName = ((String)(Object)(propertiesHashMap.get(DynamicObjectData.NAME)));
             Object[] params_ = new Object[2];
             String[] classes = new String[2];
             classes[0] = JR.getClass(propertiesHashMap);
             classes[1] = AbeFactory.getInstance().getClass(abeClientInformation, "javax.servlet.jsp.PageContext");
             params_[0] = ((Object)(propertiesHashMap));
             params_[1] = ((Object)(pageContext));
-            return ((WorkFlowInterface)(AbeFactory.getInstance().getInstance(abeClientInformation, workFlowClassName, classes, params_)));
+            return ((WorkFlowInterface)(Object)(AbeFactory.getInstance().getInstance(abeClientInformation, workFlowClassName, classes, params_)));
         }
         if (JR.jcatching)
         {
             LicensingException e = (LicensingException)(JR.jcaught);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPERFACTORYERROR))
             {
-                String workFlowClassName = ((String)(propertiesHashMap.get(DynamicObjectData.NAME)));
+                String workFlowClassName = ((String)(Object)(propertiesHashMap.get(DynamicObjectData.NAME)));
                 StringMaker stringBuffer = new StringMaker();
                 stringBuffer.append_("Failed To Get Instance: ");
                 stringBuffer.append_(workFlowClassName);
@@ -75,7 +75,7 @@ namespace AllBinary
             JException e = (JException)(JR.jcaught);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPERFACTORYERROR))
             {
-                String workFlowClassName = ((String)(propertiesHashMap.get(DynamicObjectData.NAME)));
+                String workFlowClassName = ((String)(Object)(propertiesHashMap.get(DynamicObjectData.NAME)));
                 StringMaker stringBuffer = new StringMaker();
                 stringBuffer.append_("Failed To Get Instance: ");
                 stringBuffer.append_(workFlowClassName);

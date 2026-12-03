@@ -26,7 +26,7 @@ namespace AllBinary
         {
         String LABEL = "Screen Buttons";
         OrientationData orientationData = OrientationData.getInstance();
-        BasicArrayList exclusiveOrientationSensorVector = ((BasicArrayList)(GameFeatureChoiceGroups.getExclusiveInstance().get().get(((Object)(orientationData.ORIENTATION_SENSOR_INPUT)))));
+        BasicArrayList exclusiveOrientationSensorVector = ((BasicArrayList)(Object)(GameFeatureChoiceGroups.getExclusiveInstance().get().get(((Object)(orientationData.ORIENTATION_SENSOR_INPUT)))));
         InGameFeatureChoiceGroups inGameFeatureChoiceGroups = InGameFeatureChoiceGroups.getExclusiveInstance();
         if (exclusiveOrientationSensorVector != null)
         {
@@ -37,7 +37,7 @@ namespace AllBinary
             }
             else
             {
-                BasicArrayList inGameExclusiveOrientationSensorVector = ((BasicArrayList)(inGameExclusiveOrientationSensorVectorCanBeNull));
+                BasicArrayList inGameExclusiveOrientationSensorVector = ((BasicArrayList)(Object)(inGameExclusiveOrientationSensorVectorCanBeNull));
                 if (inGameExclusiveOrientationSensorVector.size() == 0)
                 {
                     this.addToInGameMenu();
@@ -75,7 +75,7 @@ namespace AllBinary
         {
             return true;
         }
-        BasicArrayList exclusiveOrientationSensorVector = ((BasicArrayList)(GameFeatureChoiceGroups.getExclusiveInstance().get().get(((Object)(OrientationData.getInstance().ORIENTATION_SENSOR_INPUT)))));
+        BasicArrayList exclusiveOrientationSensorVector = ((BasicArrayList)(Object)(GameFeatureChoiceGroups.getExclusiveInstance().get().get(((Object)(OrientationData.getInstance().ORIENTATION_SENSOR_INPUT)))));
         if (exclusiveOrientationSensorVector != null)
         {
             return true;

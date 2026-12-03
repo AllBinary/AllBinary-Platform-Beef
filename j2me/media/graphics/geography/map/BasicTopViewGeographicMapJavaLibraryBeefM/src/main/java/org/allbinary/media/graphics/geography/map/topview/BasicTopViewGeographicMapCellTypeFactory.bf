@@ -56,8 +56,8 @@ namespace AllBinary
         BasicTopViewGeographicMapCellType basicPlatormGeographicMapCellType = null;
         for (int32 index = 0; index < size; index++)
         {
-            key = ((String)(keyArray[index]));
-            idsWithTypeList = ((BasicArrayList)(tileTypeToTileIdsMap.get(key)));
+            key = ((String)(Object)(keyArray[index]));
+            idsWithTypeList = ((BasicArrayList)(Object)(tileTypeToTileIdsMap.get(key)));
             if (JString.equals(key, basicTopViewGeographicMapStrings.WALL))
             {
                 basicPlatormGeographicMapCellType = new BasicTopViewGeographicMapCellType(basicTopViewGeographicMapStrings.WALL, idsWithTypeList, 1000);

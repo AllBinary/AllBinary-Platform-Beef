@@ -25,7 +25,7 @@ namespace AllBinary
 
         public virtual CacheableInterface getInstance(Object key)
         {
-        return new BufferedImageCacheable(((BufferedImageInfo)(key)));
+        return new BufferedImageCacheable(((BufferedImageInfo)(Object)(key)));
         }
     }
 }

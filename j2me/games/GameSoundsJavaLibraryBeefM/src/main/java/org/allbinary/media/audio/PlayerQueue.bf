@@ -58,7 +58,7 @@ namespace AllBinary
             bool played = false;
             if (this.list.size() > 0)
             {
-                sound = ((Sound)(this.list.removeAt(0)));
+                sound = ((Sound)(Object)(this.list.removeAt(0)));
                 if (sound != null)
                 {
                     sound.getPlayerP().start();

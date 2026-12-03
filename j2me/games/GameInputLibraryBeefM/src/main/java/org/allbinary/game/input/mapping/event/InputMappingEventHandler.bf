@@ -37,8 +37,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        InputMappingEventListenerInterface inputMappingEventListenerInterface = ((InputMappingEventListenerInterface)(eventListenerInterface));
-        inputMappingEventListenerInterface.onInputMappingEvent(((InputMappingEvent)(eventObject)));
+        InputMappingEventListenerInterface inputMappingEventListenerInterface = ((InputMappingEventListenerInterface)(Object)(eventListenerInterface));
+        inputMappingEventListenerInterface.onInputMappingEvent(((InputMappingEvent)(Object)(eventObject)));
         }
     }
 }

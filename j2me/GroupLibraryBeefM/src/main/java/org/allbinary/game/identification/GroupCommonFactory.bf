@@ -49,7 +49,7 @@ namespace AllBinary
         {
             GroupCommonFactory.instance = new GroupCommonFactory();
         }
-        return ((GroupCommonFactory)(GroupCommonFactory.instance));
+        return ((GroupCommonFactory)(Object)(GroupCommonFactory.instance));
         }
     }
 }

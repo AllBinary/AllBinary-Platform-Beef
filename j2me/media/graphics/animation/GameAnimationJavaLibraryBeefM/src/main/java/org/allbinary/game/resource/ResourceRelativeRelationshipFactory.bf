@@ -45,7 +45,7 @@ namespace AllBinary
         {
             return this.basicArrayListUtil.getImmutableInstance();
         }
-        return ((BasicArrayList)(listCanBeNull));
+        return ((BasicArrayList)(Object)(listCanBeNull));
         }
     
 

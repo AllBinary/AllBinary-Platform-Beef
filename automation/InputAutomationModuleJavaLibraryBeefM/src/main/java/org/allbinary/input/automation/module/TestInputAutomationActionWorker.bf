@@ -49,8 +49,8 @@ namespace AllBinary
         int32 size = ((int32)inputTypeNameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String inputTypeNameString = ((String)(inputTypeNameArray[index]));
-            InputRobotInterface robot = ((InputRobotInterface)(hashtable.get(inputTypeNameString)));
+            String inputTypeNameString = ((String)(Object)(inputTypeNameArray[index]));
+            InputRobotInterface robot = ((InputRobotInterface)(Object)(hashtable.get(inputTypeNameString)));
             if (this.sleep > 0)
             {
                 Thread.sleep(this.sleep);

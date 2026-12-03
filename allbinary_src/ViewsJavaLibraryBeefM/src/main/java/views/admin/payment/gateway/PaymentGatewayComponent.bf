@@ -37,7 +37,7 @@ namespace AllBinary
         {
         BasicPaymentType paymentType = BasicPaymentTypeUtil.getInstance().get(this.paymentGatewayInterface.getName());
         PaymentGatewayDomNodeFactoryInterface paymentGatewayDomNodeFactoryInterface = paymentType.getPaymentGatewayDomNodeFactoryInterface();
-        DomNodeInterface domNodeInterface = ((DomNodeInterface)(paymentGatewayDomNodeFactoryInterface.getInstance(this.paymentGatewayInterface)));
+        DomNodeInterface domNodeInterface = ((DomNodeInterface)(Object)(paymentGatewayDomNodeFactoryInterface.getInstance(this.paymentGatewayInterface)));
         this.addDomNodeInterface(domNodeInterface);
         }
     

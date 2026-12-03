@@ -68,7 +68,7 @@ namespace AllBinary
 
         public int32 processCommand()
         {
-        CommandCurrentSelectionForm commandCurrentSelectionForm = ((CommandCurrentSelectionForm)(this.form));
+        CommandCurrentSelectionForm commandCurrentSelectionForm = ((CommandCurrentSelectionForm)(Object)(this.form));
         Command command = commandCurrentSelectionForm.getSelectedCommand();
         this.logUtil.putF(JR.toString(command), this, this.PROCESS_COMMAND);
         Features features = Features.getInstance();
@@ -102,7 +102,7 @@ namespace AllBinary
             GameKeyEvent gameKeyEvent = null;
             for (int32 index = 0; index < size; index++)
             {
-                gameKeyEvent = ((GameKeyEvent)(list.objectArray[index]));
+                gameKeyEvent = ((GameKeyEvent)(Object)(list.objectArray[index]));
                 key = gameKeyEvent.getKey();
                 if (gameKeyEvent.getSourceId() != this.MOTION_GESTURE_SOURCE_ID)
                 {
@@ -136,7 +136,7 @@ namespace AllBinary
         int32 lastIndex = this.motionGestureEventList.size() - 1;
         if (lastIndex >= 0)
         {
-            MotionGestureEvent motionGestureEvent = ((MotionGestureEvent)(this.motionGestureEventList.objectArray[lastIndex]));
+            MotionGestureEvent motionGestureEvent = ((MotionGestureEvent)(Object)(this.motionGestureEventList.objectArray[lastIndex]));
             this.processMotionInput(motionGestureEvent);
         }
         this.motionGestureEventList.clear();

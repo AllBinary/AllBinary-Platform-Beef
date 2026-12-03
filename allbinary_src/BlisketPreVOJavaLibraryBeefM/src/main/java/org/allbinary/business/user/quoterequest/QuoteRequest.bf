@@ -39,11 +39,11 @@ namespace AllBinary
         QuoteRequestData quoteRequestData = QuoteRequestData.getInstance();
         this.id = new QuoteRequestIdGenerator().getNext();
         this.setUserName(userName);
-        this.setProjectInfo(((String)(request.getParameter(quoteRequestData.PROJECT_INFO))));
-        this.setUserComments(((String)(request.getParameter(quoteRequestData.CUSTOMER_COMMENTS))));
-        this.setBudget(((String)(request.getParameter(quoteRequestData.BUDGET))));
-        this.setTimeFrame(((String)(request.getParameter(quoteRequestData.TIMEFRAME))));
-        this.setComments(((String)(request.getParameter(quoteRequestData.COMMENTS))));
+        this.setProjectInfo(((String)(Object)(request.getParameter(quoteRequestData.PROJECT_INFO))));
+        this.setUserComments(((String)(Object)(request.getParameter(quoteRequestData.CUSTOMER_COMMENTS))));
+        this.setBudget(((String)(Object)(request.getParameter(quoteRequestData.BUDGET))));
+        this.setTimeFrame(((String)(Object)(request.getParameter(quoteRequestData.TIMEFRAME))));
+        this.setComments(((String)(Object)(request.getParameter(quoteRequestData.COMMENTS))));
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPER))
         {
             this.logUtil.putF(JR.cat("Created with: ", JR.str(this.toHashMap())), this, this.commonStrings.CONSTRUCTOR);
@@ -55,13 +55,13 @@ namespace AllBinary
         {
             this.jfields_QuoteRequest();
         QuoteRequestData quoteRequestData = QuoteRequestData.getInstance();
-        this.id = ((String)(hashMap.get(quoteRequestData.ID)));
-        this.setUserName(((String)(hashMap.get(UserData.USERNAME))));
-        this.setProjectInfo(((String)(hashMap.get(quoteRequestData.PROJECT_INFO))));
-        this.setUserComments(((String)(hashMap.get(quoteRequestData.CUSTOMER_COMMENTS))));
-        this.setBudget(((String)(hashMap.get(quoteRequestData.BUDGET))));
-        this.setTimeFrame(((String)(hashMap.get(quoteRequestData.TIMEFRAME))));
-        this.setComments(((String)(hashMap.get(quoteRequestData.COMMENTS))));
+        this.id = ((String)(Object)(hashMap.get(quoteRequestData.ID)));
+        this.setUserName(((String)(Object)(hashMap.get(UserData.USERNAME))));
+        this.setProjectInfo(((String)(Object)(hashMap.get(quoteRequestData.PROJECT_INFO))));
+        this.setUserComments(((String)(Object)(hashMap.get(quoteRequestData.CUSTOMER_COMMENTS))));
+        this.setBudget(((String)(Object)(hashMap.get(quoteRequestData.BUDGET))));
+        this.setTimeFrame(((String)(Object)(hashMap.get(quoteRequestData.TIMEFRAME))));
+        this.setComments(((String)(Object)(hashMap.get(quoteRequestData.COMMENTS))));
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPER))
         {
             this.logUtil.putF(JR.cat("Created with: ", JR.str(this.toHashMap())), this, this.commonStrings.CONSTRUCTOR);

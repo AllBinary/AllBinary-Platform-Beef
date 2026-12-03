@@ -45,7 +45,7 @@ namespace AllBinary
         {
             String helperClass = JR.getClass(this.anyType);
             Method method = helperClass.getMethod("getName", null);
-            String result = ((String)(method.invoke(this.anyType, null)));
+            String result = ((String)(Object)(method.invoke(this.anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -66,7 +66,7 @@ namespace AllBinary
         {
             String helperClass = JR.getClass(this.anyType);
             Method method = helperClass.getMethod("getStoreName", null);
-            String result = ((String)(method.invoke(this.anyType, null)));
+            String result = ((String)(Object)(method.invoke(this.anyType, null)));
             return result;
         }
         if (JR.jcatching)

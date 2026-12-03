@@ -25,7 +25,7 @@ namespace AllBinary
         public static GPoint get(BasicGeographicMap geographicMapInterface, PathFindingInfo pathFindingInfo, int32 index)
         {
         BasicArrayList list = pathFindingInfo.getStartPathFindingNodeList();
-        PathFindingNode startPathFindingNode = ((PathFindingNode)(list.get(index)));
+        PathFindingNode startPathFindingNode = ((PathFindingNode)(Object)(list.get(index)));
         GeographicMapCellPosition geographicMapCellPosition = startPathFindingNode.geographicMapCellPosition;
         GPoint point = geographicMapCellPosition.getPoint();
         return PointFactory.getInstance().createXY(point.getX(), point.getY() + geographicMapInterface.getAllBinaryTiledLayer().getHalfCellHeight());

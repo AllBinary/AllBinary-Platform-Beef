@@ -51,7 +51,7 @@ namespace AllBinary
 
         public virtual Object get(Object key)
         {
-        return this.serviceReference.getProperty(((String)(key)));
+        return this.serviceReference.getProperty(((String)(Object)(key)));
         }
     
 

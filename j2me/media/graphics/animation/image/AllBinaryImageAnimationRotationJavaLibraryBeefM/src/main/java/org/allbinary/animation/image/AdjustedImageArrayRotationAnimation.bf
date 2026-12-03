@@ -22,14 +22,14 @@ namespace AllBinary
 
         public static AdjustedImageArrayRotationAnimation createAdjustedImageArrayRotationAnimationInfo(Object anyType, AnimationBehavior animationBehavior)
         {
-        ImageArrayRotationAnimationInfo imageRotationAnimationInfo = ((ImageArrayRotationAnimationInfo)(anyType));
+        ImageArrayRotationAnimationInfo imageRotationAnimationInfo = ((ImageArrayRotationAnimationInfo)(Object)(anyType));
         return new AdjustedImageArrayRotationAnimation(imageRotationAnimationInfo.getImageArray(), imageRotationAnimationInfo.getAngleInfoP(), imageRotationAnimationInfo.getTotalAngle(), imageRotationAnimationInfo.getDx(), imageRotationAnimationInfo.getDy(), animationBehavior);
         }
     
 
         public static AdjustedImageArrayRotationAnimation createAnimation(Image[] imageArray, AngleInfo angleInfo, int32 totalAngle, AnimationBehavior animationBehavior)
         {
-        return new AdjustedImageArrayRotationAnimation(imageArray, angleInfo, totalAngle, -((imageArray[0].getWidth() >> 2)), -((imageArray[0].getHeight() >> 2)), animationBehavior);
+        return new AdjustedImageArrayRotationAnimation(imageArray, angleInfo, totalAngle, -(((imageArray[0].getWidth() >> 2))), -(((imageArray[0].getHeight() >> 2))), animationBehavior);
         }
     
 

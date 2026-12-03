@@ -46,7 +46,7 @@ namespace AllBinary
         GeographicMapCellPosition geographicMapCellPosition = null;
         for (int32 index = 0; index < size; index++)
         {
-            basicGeographicMapCellPosition = ((CellPosition)(pathList.get(index)));
+            basicGeographicMapCellPosition = ((CellPosition)(Object)(pathList.get(index)));
             geographicMapCellPosition = geographicMapCellPositionFactory.getAt(basicGeographicMapCellPosition.getColumn(), basicGeographicMapCellPosition.getRow());
             list.add(geographicMapCellPosition);
         }
@@ -72,7 +72,7 @@ namespace AllBinary
                 BasicArrayList pathList = null;
                 for (int32 index = 0; index < size; index++)
                 {
-                    pathList = this.getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList(geographicMapCellPositionFactory, ((BasicArrayList)(basicList.get(index))));
+                    pathList = this.getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList(geographicMapCellPositionFactory, ((BasicArrayList)(Object)(basicList.get(index))));
                     list.add(pathList);
                 }
                 pathCacheFactory.add(mapIdInteger, list);

@@ -30,14 +30,14 @@ namespace AllBinary
         {
             this.jfields_StoreFrontStatisticsComponent();
         
-        this.newStoreFrontInterface = ((StoreFrontInterface)(StoreFrontFactory.getInstance(transformInfoInterface.getStoreName())));
+        this.newStoreFrontInterface = ((StoreFrontInterface)(Object)(StoreFrontFactory.getInstance(transformInfoInterface.getStoreName())));
         this.domNodeInterface = new RealTimeStoreFrontStatisticsView(new RealTimeStoreFrontStatistics(this.newStoreFrontInterface), this.getWeblisketSession().getRole());
         }
     
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this.domNodeInterface)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this.domNodeInterface)));
         }
     
 

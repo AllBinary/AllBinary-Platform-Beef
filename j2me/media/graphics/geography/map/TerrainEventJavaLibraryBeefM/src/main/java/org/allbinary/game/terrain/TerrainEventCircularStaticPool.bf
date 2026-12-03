@@ -49,7 +49,7 @@ namespace AllBinary
 
         public virtual TerrainEvent getNext(BasicTerrainInfo basicTerrainInfo)
         {
-        TerrainEvent trackingEvent = ((TerrainEvent)(this.EVENT_POOL.getNextInstance()));
+        TerrainEvent trackingEvent = ((TerrainEvent)(Object)(this.EVENT_POOL.getNextInstance()));
         trackingEvent.setBasicTerrainInfoForCircularStaticPool(basicTerrainInfo);
         return trackingEvent;
         }

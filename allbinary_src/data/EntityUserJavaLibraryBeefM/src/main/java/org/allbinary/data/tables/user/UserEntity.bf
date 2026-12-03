@@ -84,7 +84,7 @@ namespace AllBinary
         int32 size = usersHashMapVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            HashMap userHashMap = ((HashMap)(usersHashMapVector.get(i)));
+            HashMap userHashMap = ((HashMap)(Object)(usersHashMapVector.get(i)));
             if (userHashMap != null)
             {
                 usersVector.add(new User(userHashMap));
@@ -109,7 +109,7 @@ namespace AllBinary
         int32 size = usersHashMapVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap userHashMap = ((HashMap)(usersHashMapVector.get(index)));
+            HashMap userHashMap = ((HashMap)(Object)(usersHashMapVector.get(index)));
             if (userHashMap != null)
             {
                 usersVector.add(new User(userHashMap));
@@ -128,7 +128,7 @@ namespace AllBinary
         int32 size = usersHashMapVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap userHashMap = ((HashMap)(usersHashMapVector.get(index)));
+            HashMap userHashMap = ((HashMap)(Object)(usersHashMapVector.get(index)));
             if (userHashMap != null)
             {
                 usersVector.add(new User(userHashMap));

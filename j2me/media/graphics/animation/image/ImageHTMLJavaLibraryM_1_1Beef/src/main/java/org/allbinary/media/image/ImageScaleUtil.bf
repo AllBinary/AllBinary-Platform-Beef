@@ -63,16 +63,16 @@ namespace AllBinary
             Image originalPlayNImage = null;
             if (originalImage.isMutable())
             {
-                PlaynMutableImage originalHTMLImage = ((PlaynMutableImage)(originalImage));
-                originalPlayNImage = ((Image)(originalHTMLImage.getImage()));
+                PlaynMutableImage originalHTMLImage = ((PlaynMutableImage)(Object)(originalImage));
+                originalPlayNImage = ((Image)(Object)(originalHTMLImage.getImage()));
             }
             else
             {
-                PlaynImmutableImage originalHTMLImage = ((PlaynImmutableImage)(originalImage));
-                originalPlayNImage = ((Image)(originalHTMLImage.getImage()));
+                PlaynImmutableImage originalHTMLImage = ((PlaynImmutableImage)(Object)(originalImage));
+                originalPlayNImage = ((Image)(Object)(originalHTMLImage.getImage()));
             }
-            PlaynMutableImage htmlImage = ((PlaynMutableImage)(image));
-            CanvasImage canvasImage = ((CanvasImage)(htmlImage.getImage()));
+            PlaynMutableImage htmlImage = ((PlaynMutableImage)(Object)(image));
+            CanvasImage canvasImage = ((CanvasImage)(Object)(htmlImage.getImage()));
             CanvasSurface canvasSurface = htmlImage.getCanvasSurface(canvasImage);
             canvasSurface.drawImage(originalPlayNImage, 0, 0, image.getWidth(), image.getHeight(), 0, 0, originalImage.getWidth(), originalImage.getHeight());
             return image;

@@ -50,8 +50,8 @@ namespace AllBinary
         public virtual String get()
         {
         String storeName = this.getTransformInfoInterface().getStoreName();
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
-        String templateNameOverride = StringUtil.getInstance().getNonNull(((String)(httpTransformInfoInterface.getPropertiesHashMap().get(TransformInfoData.getInstance().PARTIAL))));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
+        String templateNameOverride = StringUtil.getInstance().getNonNull(((String)(Object)(httpTransformInfoInterface.getPropertiesHashMap().get(TransformInfoData.getInstance().PARTIAL))));
         StringMaker stringBuffer = new StringMaker();
         stringBuffer.append_(storeName);
         stringBuffer.append_(templateNameOverride);
@@ -69,7 +69,7 @@ namespace AllBinary
         int32 size = viewVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            TransformInfoDomNode objectConfigTransformInfoDomNode = ((TransformInfoDomNode)(viewVector.get(index)));
+            TransformInfoDomNode objectConfigTransformInfoDomNode = ((TransformInfoDomNode)(Object)(viewVector.get(index)));
             String templateKey = objectConfigTransformInfoDomNode.getReplaceKey();
             TransformInterface componentInterface = TransformFactory.getInstance().getInstance(this.abeClientInformation, objectConfigTransformInfoDomNode.getTransformInfoInterface().getName(), this.getTransformInfoInterface());
             String replacementViewString = componentInterface.view();

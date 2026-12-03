@@ -47,7 +47,7 @@ namespace AllBinary
             stringBuffer.append_(URLGLOBALS.getMainPath());
             stringBuffer.append_(FREEBLISKET_PATH_GLOBALS.getInstance().XSLPATH);
             stringBuffer.append_(href);
-            AbPath abPath = ((AbPath)(new AbFilePath(JR.toString(stringBuffer))));
+            AbPath abPath = ((AbPath)(Object)(new AbFilePath(JR.toString(stringBuffer))));
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().XMLLOGGING))
             {
                 stringBuffer.delete_(0, stringBuffer.length());

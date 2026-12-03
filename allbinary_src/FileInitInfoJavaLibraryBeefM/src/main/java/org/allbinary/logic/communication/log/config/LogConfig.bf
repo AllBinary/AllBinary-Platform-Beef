@@ -130,7 +130,7 @@ namespace AllBinary
         int32 size = logConfigTypeNodeVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            Node node = ((Node)(logConfigTypeNodeVector.get(i)));
+            Node node = ((Node)(Object)(logConfigTypeNodeVector.get(i)));
             LogConfigType logType = LogConfigTypes.getInstance(node);
             logKeyVector.add(logType);
         }

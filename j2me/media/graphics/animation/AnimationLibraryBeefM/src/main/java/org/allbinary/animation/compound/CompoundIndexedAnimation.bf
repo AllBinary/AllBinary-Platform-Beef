@@ -30,28 +30,28 @@ namespace AllBinary
 
         public override void setFrame(int32 index)
         {
-        IndexedAnimation indexedAnimation = ((IndexedAnimation)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
+        IndexedAnimation indexedAnimation = ((IndexedAnimation)(Object)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
         indexedAnimation.setFrame(index);
         }
     
 
         public override int32 getFrame()
         {
-        IndexedAnimation indexedAnimation = ((IndexedAnimation)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
+        IndexedAnimation indexedAnimation = ((IndexedAnimation)(Object)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
         return indexedAnimation.getFrame();
         }
     
 
         public override int32 getSize()
         {
-        IndexedAnimation indexedAnimation = ((IndexedAnimation)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
+        IndexedAnimation indexedAnimation = ((IndexedAnimation)(Object)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
         return indexedAnimation.getSize();
         }
     
 
         public override void previousFrame()
         {
-        IndexedAnimation indexedAnimation = ((IndexedAnimation)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
+        IndexedAnimation indexedAnimation = ((IndexedAnimation)(Object)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
         indexedAnimation.previousFrame();
         }
     
@@ -87,7 +87,7 @@ namespace AllBinary
 
         public virtual IndexedAnimation getCurrentAnimation()
         {
-        return ((IndexedAnimation)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
+        return ((IndexedAnimation)(Object)(this.animationInterfaceArray[this.circularIndexUtil.getIndex()]));
         }
     
 

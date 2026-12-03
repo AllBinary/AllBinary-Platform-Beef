@@ -46,7 +46,7 @@ namespace AllBinary
         ServiceReference serviceReference = context.getServiceReference("InputAutomationConfigurationModuleChangeListener");
         if (serviceReference != null)
         {
-            InputAutomationConfigurationModuleChangeListener inputAutomationConfigurationModuleChangeListener = ((InputAutomationConfigurationModuleChangeListener)(context.getService(serviceReference)));
+            InputAutomationConfigurationModuleChangeListener inputAutomationConfigurationModuleChangeListener = ((InputAutomationConfigurationModuleChangeListener)(Object)(context.getService(serviceReference)));
             if (inputAutomationConfigurationModuleChangeListener == null)
             {
                 { JR.Throw(new JException("No Service For ServiceReference")); return default; }

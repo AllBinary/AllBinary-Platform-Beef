@@ -40,7 +40,7 @@ namespace AllBinary
             int32 size = paymentVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                Payment payment = ((Payment)(paymentVector.get(index)));
+                Payment payment = ((Payment)(Object)(paymentVector.get(index)));
                 paymentNode.appendChild(payment.toXmlNode(document));
             }
             return paymentNode;
@@ -59,7 +59,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

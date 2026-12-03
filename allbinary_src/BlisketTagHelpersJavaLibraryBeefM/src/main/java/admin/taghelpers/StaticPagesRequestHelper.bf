@@ -34,8 +34,8 @@ namespace AllBinary
         {
             this.jfields_StaticPagesRequestHelper();
         
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
-        this.xslFile = ((String)(propertiesHashMap.get(TransformInfoData.getInstance().TEMPLATEFILENAME)));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
+        this.xslFile = ((String)(Object)(propertiesHashMap.get(TransformInfoData.getInstance().TEMPLATEFILENAME)));
         this.getFormData();
         }
     
@@ -57,8 +57,8 @@ namespace AllBinary
             StoreFrontInterface storeFrontInterface = StoreFrontFactory.getInstance(this.storeName);
             String adminEmailSubject = "Generated Static Pages Email Notification";
             String adminEmailTextBody = JR.cat("Generated static pages for store: ", JR.str(this.storeName));
-            BasicEmailInfo adminBasicEmailInfo = ((BasicEmailInfo)(new AdminEmailInfo(adminEmailSubject, adminEmailTextBody)));
-            BasicEmailInfo storeAdminBasicEmailInfo = ((BasicEmailInfo)(new StoreEmailInfo(storeFrontInterface, adminEmailSubject, adminEmailTextBody)));
+            BasicEmailInfo adminBasicEmailInfo = ((BasicEmailInfo)(Object)(new AdminEmailInfo(adminEmailSubject, adminEmailTextBody)));
+            BasicEmailInfo storeAdminBasicEmailInfo = ((BasicEmailInfo)(Object)(new StoreEmailInfo(storeFrontInterface, adminEmailSubject, adminEmailTextBody)));
             EmailInfo storeAdminEmailInfo = new EmailInfo(storeAdminBasicEmailInfo);
             EmailInfo adminEmailInfo = new EmailInfo(adminBasicEmailInfo);
             UserEmailEventHandler adminUserEmailEventHandler = AdminUserEmailEventHandlerSingletons.getInstance().getInstance(this.abeClientInformation, UserEmailEventNameData.STOREGENERATINGSTATICPAGES);

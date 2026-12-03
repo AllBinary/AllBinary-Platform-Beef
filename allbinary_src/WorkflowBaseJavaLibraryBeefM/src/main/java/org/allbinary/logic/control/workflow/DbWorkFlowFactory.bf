@@ -45,13 +45,13 @@ namespace AllBinary
         public virtual WorkFlowInterface getInstance(AbeClientInformationInterface abeClientInformation, HashMap hashMap)
         {
         {
-            String className = ((String)(hashMap.get(DynamicObjectData.NAME)));
+            String className = ((String)(Object)(hashMap.get(DynamicObjectData.NAME)));
             Object[] params_ = new Object[1];
             String[] classes = new String[1];
             classes[0] = JR.getClass(hashMap);
             params_[0] = ((Object)(hashMap));
             Object anyType = AbeFactory.getInstance().getInstance(abeClientInformation, className, classes, params_);
-            return ((WorkFlowInterface)(new WorkFlowWrapper(anyType)));
+            return ((WorkFlowInterface)(Object)(new WorkFlowWrapper(anyType)));
         }
         if (JR.jcatching)
         {

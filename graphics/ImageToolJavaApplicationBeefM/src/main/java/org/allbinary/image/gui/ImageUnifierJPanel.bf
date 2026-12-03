@@ -102,7 +102,7 @@ namespace AllBinary
             BufferedImage[] tempBufferedImageArray = new BufferedImage[((int32)bufferedImageArray.Count)];
             for (int32 index = 0; index < ((int32)bufferedImageArray.Count); index++)
             {
-                ImageIconUnique indexedImageIcon = ((ImageIconUnique)(this.imageJList.getModel().getElementAt(index)));
+                ImageIconUnique indexedImageIcon = ((ImageIconUnique)(Object)(this.imageJList.getModel().getElementAt(index)));
                 BufferedImage bufferedImage = ImageUtil.getInstance().createBufferedImage(bufferedImageArray[indexedImageIcon.getId()], this.imageUnifierProperties.getImageUnifierCell().getWidth(), this.imageUnifierProperties.getImageUnifierCell().getHeight(), false);
                 tempBufferedImageArray[index] = bufferedImage;
             }
@@ -139,7 +139,7 @@ namespace AllBinary
             BufferedImage[] tempBufferedImageArray = new BufferedImage[((int32)bufferedImageArray.Count)];
             for (int32 index = 0; index < ((int32)bufferedImageArray.Count); index++)
             {
-                ImageIconUnique indexedImageIcon = ((ImageIconUnique)(this.imageJList.getModel().getElementAt(index)));
+                ImageIconUnique indexedImageIcon = ((ImageIconUnique)(Object)(this.imageJList.getModel().getElementAt(index)));
                 BufferedImage bufferedImage = ImageUtil.getInstance().createBufferedImage(bufferedImageArray[indexedImageIcon.getId()], this.imageUnifierProperties.getImageUnifierCell().getWidth(), this.imageUnifierProperties.getImageUnifierCell().getHeight(), false);
                 tempBufferedImageArray[index] = bufferedImage;
             }
@@ -331,10 +331,10 @@ namespace AllBinary
         public void downJButtonActionPerformed(ActionEvent evt)
         {
         int32 index = this.imageJList.getSelectedIndex();
-        DefaultListModel defaultListModel = ((DefaultListModel)(this.imageJList.getModel()));
+        DefaultListModel defaultListModel = ((DefaultListModel)(Object)(this.imageJList.getModel()));
         if ((index >= 0) && ((index + 1) < defaultListModel.size()))
         {
-            ImageIconUnique indexedImageIcon = ((ImageIconUnique)(defaultListModel.remove(index)));
+            ImageIconUnique indexedImageIcon = ((ImageIconUnique)(Object)(defaultListModel.remove(index)));
             defaultListModel.insertElementAt(indexedImageIcon, index + 1);
             this.imageJList.setSelectedIndex(index + 1);
             this.updateImage();
@@ -347,8 +347,8 @@ namespace AllBinary
         int32 index = this.imageJList.getSelectedIndex();
         if (index > 0)
         {
-            DefaultListModel defaultListModel = ((DefaultListModel)(this.imageJList.getModel()));
-            ImageIconUnique indexedImageIcon = ((ImageIconUnique)(defaultListModel.remove(index)));
+            DefaultListModel defaultListModel = ((DefaultListModel)(Object)(this.imageJList.getModel()));
+            ImageIconUnique indexedImageIcon = ((ImageIconUnique)(Object)(defaultListModel.remove(index)));
             defaultListModel.insertElementAt(indexedImageIcon, index - 1);
             this.imageJList.setSelectedIndex(index - 1);
             this.updateImage();
@@ -358,12 +358,12 @@ namespace AllBinary
 
         public void jButtonOrderActionPerformed(ActionEvent evt)
         {
-        DefaultListModel defaultListModel = ((DefaultListModel)(this.imageJList.getModel()));
+        DefaultListModel defaultListModel = ((DefaultListModel)(Object)(this.imageJList.getModel()));
         int32 size = defaultListModel.size();
         int32 last = size - 1;
         for (int32 index = last; index >= 0; index--)
         {
-            ImageIconUnique indexedImageIcon = ((ImageIconUnique)(defaultListModel.remove(last)));
+            ImageIconUnique indexedImageIcon = ((ImageIconUnique)(Object)(defaultListModel.remove(last)));
             defaultListModel.insertElementAt(indexedImageIcon, last - index);
         }
         if (size > 0)

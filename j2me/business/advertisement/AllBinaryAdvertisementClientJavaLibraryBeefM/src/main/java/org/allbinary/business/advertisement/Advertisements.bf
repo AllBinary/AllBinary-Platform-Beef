@@ -48,7 +48,7 @@ namespace AllBinary
         if (size > 0)
         {
             int32 random = this.myRandomFactory.getAbsoluteNextInt(size);
-            AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(this.pageList.objectArray[random]));
+            AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(Object)(this.pageList.objectArray[random]));
             advertisementProcessorInterface.start();
         }
         }
@@ -62,7 +62,7 @@ namespace AllBinary
             if (size > 0)
             {
                 int32 random = this.myRandomFactory.getAbsoluteNextInt(size);
-                AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(this.pageList.objectArray[random]));
+                AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(Object)(this.pageList.objectArray[random]));
                 advertisementProcessorInterface.process();
             }
         }
@@ -73,7 +73,7 @@ namespace AllBinary
         {
         for (int32 index = this.pageList.size(); (--index) >= 0; )
         {
-            AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(this.pageList.objectArray[index]));
+            AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(Object)(this.pageList.objectArray[index]));
             advertisementProcessorInterface.stop();
         }
         }
@@ -92,7 +92,7 @@ namespace AllBinary
         {
         for (int32 index = this.bannerList.size(); (--index) >= 0; )
         {
-            AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(this.bannerList.objectArray[index]));
+            AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(Object)(this.bannerList.objectArray[index]));
             advertisementProcessorInterface.start();
         }
         }
@@ -102,7 +102,7 @@ namespace AllBinary
         {
         for (int32 index = this.bannerList.size(); (--index) >= 0; )
         {
-            AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(this.bannerList.objectArray[index]));
+            AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(Object)(this.bannerList.objectArray[index]));
             advertisementProcessorInterface.stop();
         }
         }
@@ -110,7 +110,7 @@ namespace AllBinary
 
         public virtual AdvertisementProcessorInterface getBanner(int32 index)
         {
-        AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(this.bannerList.objectArray[index]));
+        AdvertisementProcessorInterface advertisementProcessorInterface = ((AdvertisementProcessorInterface)(Object)(this.bannerList.objectArray[index]));
         return advertisementProcessorInterface;
         }
     

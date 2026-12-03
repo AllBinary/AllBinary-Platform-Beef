@@ -48,7 +48,7 @@ namespace AllBinary
         Command command = null;
         for (int32 index = 0; index < size; index++)
         {
-            command = ((Command)(vectorUtil.elementAt(vector, index)));
+            command = ((Command)(Object)(vectorUtil.elementAt(vector, index)));
             if (command.getPriority() < priorityLimit)
             {
                 Object aBoolean = ((Object)(this.visitorInterface.visit(command)));
@@ -63,7 +63,7 @@ namespace AllBinary
         int32 size2 = ((int32)textItemArray.Count);
         for (int32 index = 0; index < size2; index++)
         {
-            textItemArray[index] = ((ABCustomItem)(this.list.objectArray[index]));
+            textItemArray[index] = ((ABCustomItem)(Object)(this.list.objectArray[index]));
         }
         return textItemArray;
         }

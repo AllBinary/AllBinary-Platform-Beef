@@ -30,7 +30,7 @@ namespace AllBinary
         {
             GeologicalGameResources.instance = new GeologicalGameResources();
         }
-        return ((GeologicalGameResources)(GeologicalGameResources.instance));
+        return ((GeologicalGameResources)(Object)(GeologicalGameResources.instance));
         }
     
 

@@ -52,7 +52,7 @@ namespace AllBinary
 
         public override void set(GL gl)
         {
-        GL10 gl10 = ((GL10)(gl));
+        GL10 gl10 = ((GL10)(Object)(gl));
         if (base.initTexture(gl10))
         {
             this.textureFactory.load(gl10, GL10.JStatic.GL_TEXTURE_2D, 0, this, 0, true);
@@ -120,10 +120,10 @@ namespace AllBinary
             this.regionTextureRectangleFloatArray[7] = this.regionTextureRectangleFloatArray[5];
             float u_center = (this.regionTextureRectangleFloatArray[0] + this.regionTextureRectangleFloatArray[2]) / 2.0f;
             float v_center = (this.regionTextureRectangleFloatArray[5] + this.regionTextureRectangleFloatArray[1]) / 2.0f;
-            this.glUtil.rotateUVs(this.regionTextureRectangleFloatArray, ((float)(-(this.openGLESImageProperties.angle))), u_center, v_center);
+            this.glUtil.rotateUVs(this.regionTextureRectangleFloatArray, ((float)(-((this.openGLESImageProperties.angle)))), u_center, v_center);
             gl.glPushMatrix();
             OpenGLESImageProcessor imageProcessor = this.jouter.imageProcessor;
-            this.jouter.openGLESImageTranslate.translate(gl, this.jouter, ((float)(x)), ((float)(-(y))));
+            this.jouter.openGLESImageTranslate.translate(gl, this.jouter, ((float)(x)), ((float)(-((y)))));
             imageProcessor.scale(gl, this.openGLESImageProperties.scaleX, this.openGLESImageProperties.scaleY);
             imageProcessor.colorMask(gl, this.openGLESImageProperties.redf, this.openGLESImageProperties.greenf, this.openGLESImageProperties.bluef, this.openGLESImageProperties.alphaf);
             this.jouter.openGLESImageTranslate.translate2(gl, this.jouter);
@@ -163,7 +163,7 @@ namespace AllBinary
             this.regionTextureRectangleFloatArray[6] = 1.0f;
             this.regionTextureRectangleFloatArray[7] = 0.0f;
             gl.glPushMatrix();
-            this.jouter.openGLESImageTranslate.translate(gl, this.jouter, ((float)(x)), ((float)(-(y))));
+            this.jouter.openGLESImageTranslate.translate(gl, this.jouter, ((float)(x)), ((float)(-((y)))));
             OpenGLESImageProcessor imageProcessor = this.jouter.imageProcessor;
             imageProcessor.scale(gl, this.openGLESImageProperties.scaleX, this.openGLESImageProperties.scaleY);
             imageProcessor.colorMask(gl, this.openGLESImageProperties.redf, this.openGLESImageProperties.greenf, this.openGLESImageProperties.bluef, this.openGLESImageProperties.alphaf);
@@ -175,7 +175,7 @@ namespace AllBinary
             gl.glEnable(GL10.JStatic.GL_TEXTURE_2D);
             gl.glBindTexture(GL10.JStatic.GL_TEXTURE_2D, this.openGLESImageProperties.textureID);
             gl.glEnableClientState(GL10.JStatic.GL_TEXTURE_COORD_ARRAY);
-            this.glUtil.rotateUVs(this.regionTextureRectangleFloatArray, ((float)(-(this.openGLESImageProperties.angle))), 0.5f, 0.5f);
+            this.glUtil.rotateUVs(this.regionTextureRectangleFloatArray, ((float)(-((this.openGLESImageProperties.angle)))), 0.5f, 0.5f);
             this.glUtil.position(this.textureVertexFloatBuffer, 0);
             this.textureVertexFloatBuffer.put(this.regionTextureRectangleFloatArray);
             this.glUtil.position(this.textureVertexFloatBuffer, 0);

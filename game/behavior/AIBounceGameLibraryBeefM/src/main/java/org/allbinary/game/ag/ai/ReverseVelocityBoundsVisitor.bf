@@ -30,8 +30,8 @@ namespace AllBinary
         {
             this.jfields_ReverseVelocityBoundsVisitor();
         this.layerInterface = layerInterface;
-        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(layerInterface));
-        this.velocityInterface = ((VelocityInterface)(velocityInterfaceCompositeInterface.getVelocityProperties()));
+        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(Object)(layerInterface));
+        this.velocityInterface = ((VelocityInterface)(Object)(velocityInterfaceCompositeInterface.getVelocityProperties()));
         }
     
 

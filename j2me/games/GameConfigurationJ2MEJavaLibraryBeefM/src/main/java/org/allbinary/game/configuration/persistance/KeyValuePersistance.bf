@@ -113,10 +113,10 @@ namespace AllBinary
             int32 size = ((int32)objectArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                outputStream.writeUTF(((String)(objectArray[index])));
+                outputStream.writeUTF(((String)(Object)(objectArray[index])));
                 outputStream.writeUTF(commonSeps.EQUALS);
                 anyType = ((Object)(objectArray[index]));
-                value = ((String)(hashtable.get(anyType)));
+                value = ((String)(Object)(hashtable.get(anyType)));
                 outputStream.writeUTF(value);
             }
             TsUtil tsUtil = TsUtil.getInstance();
@@ -133,7 +133,7 @@ namespace AllBinary
 
         public virtual ABHashtable get(int32 index)
         {
-        ABHashtable hashtable = ((ABHashtable)(this.valueList.objectArray[index]));
+        ABHashtable hashtable = ((ABHashtable)(Object)(this.valueList.objectArray[index]));
         return hashtable;
         }
     }

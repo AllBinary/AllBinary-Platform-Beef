@@ -55,7 +55,7 @@ namespace AllBinary
         {
         BasicArrayList tempPointVector = PointsUtil.getInstance().doTransforms(pointVector, JR.boxDouble(canvasDom.getAngle()), PointFactory.getInstance().createXY(canvasDom.getDimension().getWidth(), canvasDom.getDimension().getHeight()));
         Document document = WorkAreaJPanel.getDocument();
-        Node linesNode = ((Node)(document.createElement(this.LINES)));
+        Node linesNode = ((Node)(Object)(document.createElement(this.LINES)));
         int32 size2 = tempPointVector.size();
         int32 size = pointVector.size();
         GPoint firstPoint = null;
@@ -63,15 +63,15 @@ namespace AllBinary
         int32 index = 0;
         if ((index < size) && (index < size2))
         {
-            rotatedFirstPoint = ((GPoint)(tempPointVector.get(index)));
-            firstPoint = ((GPoint)(pointVector.get(index)));
+            rotatedFirstPoint = ((GPoint)(Object)(tempPointVector.get(index)));
+            firstPoint = ((GPoint)(Object)(pointVector.get(index)));
             index++;
         }
         while ((index < size) && (index < size2))
         {
-            Node lineNode = ((Node)(document.createElement(this.LINE)));
-            GPoint rotatedSecondPoint = ((GPoint)(tempPointVector.get(index)));
-            GPoint secondPoint = ((GPoint)(pointVector.get(index)));
+            Node lineNode = ((Node)(Object)(document.createElement(this.LINE)));
+            GPoint rotatedSecondPoint = ((GPoint)(Object)(tempPointVector.get(index)));
+            GPoint secondPoint = ((GPoint)(Object)(pointVector.get(index)));
             Node pointOneNode = this.getPointNode(firstPoint, this.POINTONE);
             Node pointTwoNode = this.getPointNode(secondPoint, this.POINTTWO);
             Node rotatedPointOneNode = this.getPointNode(rotatedFirstPoint, this.ROTATEDPOINTONE);
@@ -92,12 +92,12 @@ namespace AllBinary
         public Node getPointNode(GPoint point, String pointName)
         {
         Document document = WorkAreaJPanel.getDocument();
-        Node pointNode = ((Node)(document.createElement(pointName)));
-        Node xNode = ((Node)(document.createElement(PositionStrings.getInstance().X)));
-        Node xTextNode = ((Node)(document.createTextNode(JInteger.toString(point.getX()))));
+        Node pointNode = ((Node)(Object)(document.createElement(pointName)));
+        Node xNode = ((Node)(Object)(document.createElement(PositionStrings.getInstance().X)));
+        Node xTextNode = ((Node)(Object)(document.createTextNode(JInteger.toString(point.getX()))));
         xNode.appendChild(xTextNode);
-        Node yNode = ((Node)(document.createElement(PositionStrings.getInstance().Y)));
-        Node yTextNode = ((Node)(document.createTextNode(JInteger.toString(point.getY()))));
+        Node yNode = ((Node)(Object)(document.createElement(PositionStrings.getInstance().Y)));
+        Node yTextNode = ((Node)(Object)(document.createTextNode(JInteger.toString(point.getY()))));
         yNode.appendChild(yTextNode);
         pointNode.appendChild(xNode);
         pointNode.appendChild(yNode);

@@ -46,7 +46,7 @@ namespace AllBinary
 
         public virtual GeographicMapCellPosition getGeographicMapCellPosition()
         {
-        return ((GeographicMapCellPosition)(this.geographicMapCellPosition));
+        return ((GeographicMapCellPosition)(Object)(this.geographicMapCellPosition));
         }
     
 

@@ -40,7 +40,7 @@ namespace AllBinary
         {
             AllBinarySensorManager.instance = new AllBinarySensorManager();
         }
-        return ((AllBinarySensorManager)(AllBinarySensorManager.instance));
+        return ((AllBinarySensorManager)(Object)(AllBinarySensorManager.instance));
         }
     
 

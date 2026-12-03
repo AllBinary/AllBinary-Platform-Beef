@@ -83,13 +83,13 @@ namespace AllBinary
 
         public virtual TimeBase getTimeBase()
         {
-        return (((TimeBaseInterface)(this.player))).getTimeBase();
+        return (((TimeBaseInterface)(Object)(this.player))).getTimeBase();
         }
     
 
         public virtual void setTimeBase(TimeBase timeBase)
         {
-        (((TimeBaseInterface)(this.player))).setTimeBase(timeBase);
+        (((TimeBaseInterface)(Object)(this.player))).setTimeBase(timeBase);
         }
     
 
@@ -188,7 +188,7 @@ namespace AllBinary
 
         public virtual void setVolume(int32 leftVolume, int32 rightVolume)
         {
-        Controllable2 controllable2 = (((Controllable2)(this.player)));
+        Controllable2 controllable2 = (((Controllable2)(Object)(this.player)));
         controllable2.setVolume(leftVolume, rightVolume);
         }
     

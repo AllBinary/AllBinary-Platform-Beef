@@ -36,8 +36,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        BuildingEventListenerInterface buildingEventListenerInterface = (((BuildingEventListenerInterface)(eventListenerInterface)));
-        buildingEventListenerInterface.onBuildingEvent(((RTSLayerEvent)(eventObject)));
+        BuildingEventListenerInterface buildingEventListenerInterface = (((BuildingEventListenerInterface)(Object)(eventListenerInterface)));
+        buildingEventListenerInterface.onBuildingEvent(((RTSLayerEvent)(Object)(eventObject)));
         }
     }
 }

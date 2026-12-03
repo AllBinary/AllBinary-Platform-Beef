@@ -19,7 +19,7 @@ namespace AllBinary
         }
     
 
-        public override Image getImage()
+        public virtual Image getImage()
         {
         return NullImage.NULL_IMAGE;
         }

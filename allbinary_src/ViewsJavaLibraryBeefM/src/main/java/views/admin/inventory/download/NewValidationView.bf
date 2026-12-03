@@ -21,7 +21,7 @@ namespace AllBinary
         public this(TransformInfoInterface transformInfoInterface) : base(transformInfoInterface, StringUtil.getInstance().EMPTY_STRING)
         {
         
-        this.itemInterface = ((ItemInterface)(new BasicItem()));
+        this.itemInterface = ((ItemInterface)(Object)(new BasicItem()));
         this.downloadableItem = new DownloadableItem(this.itemInterface.getId());
         }
     

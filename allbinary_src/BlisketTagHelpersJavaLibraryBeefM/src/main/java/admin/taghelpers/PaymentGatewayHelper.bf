@@ -32,7 +32,7 @@ namespace AllBinary
             this.jfields_PaymentGatewayHelper();
         {
             this.weblisketSession = new WeblisketSession(hashMap, pageContext);
-            this.httpServletRequest = ((HttpServletRequest)(pageContext.getRequest()));
+            this.httpServletRequest = ((HttpServletRequest)(Object)(pageContext.getRequest()));
             this.portion = new Portion(hashMap);
         }
         if (JR.jcatching)

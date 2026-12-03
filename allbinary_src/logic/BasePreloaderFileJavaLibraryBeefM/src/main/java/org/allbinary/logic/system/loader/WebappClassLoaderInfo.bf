@@ -37,7 +37,7 @@ namespace AllBinary
 
         public static ClassLoader getLoader()
         {
-        return ((ClassLoader)(WebappClassLoaderInfo.classLoader));
+        return ((ClassLoader)(Object)(WebappClassLoaderInfo.classLoader));
         }
     }
 }

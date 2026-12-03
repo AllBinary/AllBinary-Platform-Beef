@@ -27,7 +27,7 @@ namespace AllBinary
         hashMap.put(UserEmailEventConfigurationData.NAME, name);
         String eventListenerClassPath = DomNodeHelper.getTextNodeValue(UserEmailEventConfigurationData.LISTENER_CLASSPATH, childNodeList);
         hashMap.put(UserEmailEventConfigurationData.LISTENER_CLASSPATH, eventListenerClassPath);
-        this.setUserEmailEventConfigurationInterface(((UserEmailEventConfigurationInterface)(new UserEmailEventConfiguration(hashMap))));
+        this.setUserEmailEventConfigurationInterface(((UserEmailEventConfigurationInterface)(Object)(new UserEmailEventConfiguration(hashMap))));
         }
     
 

@@ -51,7 +51,7 @@ namespace AllBinary
         GPoint secondPoint = null;
         for (int32 index = 0; index < size; index++)
         {
-            secondPoint = ((GPoint)(this.pointBasicArrayList.objectArray[index]));
+            secondPoint = ((GPoint)(Object)(this.pointBasicArrayList.objectArray[index]));
             if (secondPoint.getX() != 1000)
             {
                 newBasicArrayList.add(pointFactory.createXY(secondPoint.getX() + x, secondPoint.getY() + y));
@@ -85,7 +85,7 @@ namespace AllBinary
         int64 cos = 0L;
         for (int32 index = 0; index < size; index++)
         {
-            secondPoint = ((GPoint)(this.pointBasicArrayList.objectArray[index]));
+            secondPoint = ((GPoint)(Object)(this.pointBasicArrayList.objectArray[index]));
             if (secondPoint.getX() != 1000)
             {
                 sin = this.noDecimalTrigTable.sin(angle);
@@ -116,7 +116,7 @@ namespace AllBinary
         int32 size = this.pointBasicArrayList.size();
         for (int32 index = 0; index < size; index++)
         {
-            secondPoint = ((GPoint)(this.pointBasicArrayList.objectArray[index]));
+            secondPoint = ((GPoint)(Object)(this.pointBasicArrayList.objectArray[index]));
             if (secondPoint.getX() != 1000)
             {
                 newX = 0;

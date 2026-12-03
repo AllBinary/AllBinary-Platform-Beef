@@ -82,7 +82,7 @@ namespace AllBinary
         int32 size = this.vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            GenericProfileDataWorkerType genericProfileDataWorkerType = ((GenericProfileDataWorkerType)(this.vector.get(index)));
+            GenericProfileDataWorkerType genericProfileDataWorkerType = ((GenericProfileDataWorkerType)(Object)(this.vector.get(index)));
             node.appendChild(genericProfileDataWorkerType.toXmlNode(document));
         }
         return node;

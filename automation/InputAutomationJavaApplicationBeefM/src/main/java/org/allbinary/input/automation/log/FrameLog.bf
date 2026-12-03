@@ -55,7 +55,7 @@ namespace AllBinary
         int32 size = vectorOfStrings.size();
         for (int32 index = 0; index < size; index++)
         {
-            this.addAction(((String)(vectorOfStrings.get(index))));
+            this.addAction(((String)(Object)(vectorOfStrings.get(index))));
         }
         }
     

@@ -62,8 +62,8 @@ namespace AllBinary
 
         public virtual void setPriority()
         {
-        AllBinaryLayer pathFindingLayer = ((AllBinaryLayer)(this.pathFindingLayer));
-        AllBinaryLayer targetLayer = ((AllBinaryLayer)(this.targetPathFindingLayer));
+        AllBinaryLayer pathFindingLayer = ((AllBinaryLayer)(Object)(this.pathFindingLayer));
+        AllBinaryLayer targetLayer = ((AllBinaryLayer)(Object)(this.targetPathFindingLayer));
         if (targetLayer != null)
         {
             int32 distance = this.layerDistanceUtil.getDistance(targetLayer, pathFindingLayer);

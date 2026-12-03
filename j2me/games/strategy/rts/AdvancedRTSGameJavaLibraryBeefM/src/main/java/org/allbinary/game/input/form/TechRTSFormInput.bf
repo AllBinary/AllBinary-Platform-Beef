@@ -37,7 +37,7 @@ namespace AllBinary
         public override void setAllBinaryGameLayerManager(AllBinaryGameLayerManager allBinaryGameLayerManager)
         {
         base.setAllBinaryGameLayerManager(allBinaryGameLayerManager);
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(allBinaryGameLayerManager));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(allBinaryGameLayerManager));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         this.noMoneyGameNotificationEvent.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
         }
@@ -48,7 +48,7 @@ namespace AllBinary
         base.process(layerManager);
         CommonStrings commonStrings = CommonStrings.getInstance();
         StringMaker stringMaker = new StringMaker();
-        TechnologyRTSInterfaceImageItem technologyRTSInterfaceImageItem = ((TechnologyRTSInterfaceImageItem)(item));
+        TechnologyRTSInterfaceImageItem technologyRTSInterfaceImageItem = ((TechnologyRTSInterfaceImageItem)(Object)(item));
         RTSInterface rtsInterface = technologyRTSInterfaceImageItem.getRtsInterface();
         this.logUtil.putF(JR.toString(stringMaker.append_("isUpgradeable: ").appendboolean(rtsInterface.isUpgradeable())), this, commonStrings.PROCESS);
         if (rtsInterface.isUpgradeable())

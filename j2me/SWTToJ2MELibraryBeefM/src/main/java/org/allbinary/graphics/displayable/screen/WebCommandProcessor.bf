@@ -50,7 +50,7 @@ namespace AllBinary
         {
             if (Desktop.isDesktopSupported() && Desktop.getDesktop().isSupported(Desktop.Action.BROWSE))
             {
-                Desktop.getDesktop().browse(new URI(((String)(this.list.removeAt(0)))));
+                Desktop.getDesktop().browse(new URI(((String)(Object)(this.list.removeAt(0)))));
             }
         }
         if (JR.jcatching)

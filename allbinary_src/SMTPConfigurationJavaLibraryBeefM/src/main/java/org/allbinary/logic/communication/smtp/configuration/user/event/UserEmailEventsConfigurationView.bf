@@ -30,13 +30,13 @@ namespace AllBinary
         public this(Node node)
         {
             this.jfields_UserEmailEventsConfigurationView();
-        this.userEmailEventsConfigurationInterface = ((UserEmailEventsConfigurationInterface)(new UserEmailEventsConfiguration()));
+        this.userEmailEventsConfigurationInterface = ((UserEmailEventsConfigurationInterface)(Object)(new UserEmailEventsConfiguration()));
         NodeList childNodeList = node.getChildNodes();
         BasicArrayList emailEventConfigurationNodeVector = DomSearchHelper.getAllNodesNoThrow(UserEmailEventConfigurationData.NAME, childNodeList);
         int32 size = emailEventConfigurationNodeVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            Node userEmailConfigurationNode = ((Node)(emailEventConfigurationNodeVector.get(index)));
+            Node userEmailConfigurationNode = ((Node)(Object)(emailEventConfigurationNodeVector.get(index)));
             UserEmailEventConfigurationView userEmailEventConfigurationView = new UserEmailEventConfigurationView(userEmailConfigurationNode);
             this.userEmailEventsConfigurationInterface.addUserEmailEventConfiguration(userEmailEventConfigurationView.getUserEmailEventConfigurationInterface());
         }
@@ -70,8 +70,8 @@ namespace AllBinary
         int32 size = ((int32)eventNameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String eventName = ((String)(eventNameArray[index]));
-            UserEmailEventConfigurationInterface userEmailEventsConfigurationInterface = ((UserEmailEventConfigurationInterface)(emailEventHashMap.get(eventName)));
+            String eventName = ((String)(Object)(eventNameArray[index]));
+            UserEmailEventConfigurationInterface userEmailEventsConfigurationInterface = ((UserEmailEventConfigurationInterface)(Object)(emailEventHashMap.get(eventName)));
             UserEmailEventConfigurationView userEmailEventConfigurationView = new UserEmailEventConfigurationView(userEmailEventsConfigurationInterface);
             node.appendChild(userEmailEventConfigurationView.toXmlNode(document));
         }

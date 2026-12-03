@@ -176,7 +176,7 @@ namespace AllBinary
 
         public virtual void setVolume(int32 leftVolume, int32 rightVolume)
         {
-        Controllable2 controllable2 = (((Controllable2)(this.player)));
+        Controllable2 controllable2 = (((Controllable2)(Object)(this.player)));
         controllable2.setVolume(leftVolume, rightVolume);
         }
     

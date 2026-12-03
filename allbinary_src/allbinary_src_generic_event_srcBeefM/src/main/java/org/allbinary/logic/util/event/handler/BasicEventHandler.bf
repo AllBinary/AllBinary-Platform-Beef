@@ -44,7 +44,7 @@ namespace AllBinary
         while (index < this.eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(this.eventListenerInterfaceList.objectArray[index]));
+                eventListenerInterface = ((EventListenerInterface)(Object)(this.eventListenerInterfaceList.objectArray[index]));
                 stringBuffer.append_(LISTENER);
                 stringBuffer.append_(StringUtil.getInstance().toString(eventListenerInterface));
             }
@@ -103,7 +103,7 @@ namespace AllBinary
         while (index < this.eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(this.eventListenerInterfaceList.objectArray[index]));
+                eventListenerInterface = ((EventListenerInterface)(Object)(this.eventListenerInterfaceList.objectArray[index]));
                 this.process(eventObject, eventListenerInterface);
             }
             if (JR.jcatching)

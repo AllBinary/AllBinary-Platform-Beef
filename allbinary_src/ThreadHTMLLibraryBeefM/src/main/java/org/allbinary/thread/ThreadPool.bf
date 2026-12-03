@@ -59,7 +59,7 @@ namespace AllBinary
             {
                 return;
             }
-            this.currentPriorityRunnable = ((PriorityRunnable)(runnable));
+            this.currentPriorityRunnable = ((PriorityRunnable)(Object)(runnable));
             if (!((JR.same(this.currentPriorityRunnable, this.threadObjectUtil.NULL_PRIORITY_RUNNABLE))))
             {
                 this.currentPriorityRunnable.reset();
@@ -102,7 +102,7 @@ namespace AllBinary
             PriorityRunnable lowerPriorityRunnable = this.threadObjectUtil.NULL_PRIORITY_RUNNABLE;
             for (int32 index = 0; index < size; index++)
             {
-                runnable = ((PriorityRunnable)(this.taskQueue.get(index)));
+                runnable = ((PriorityRunnable)(Object)(this.taskQueue.get(index)));
                 if (runnable.getPriority() > task.getPriority())
                 {
                     lowerPriorityRunnable = runnable;
@@ -141,7 +141,7 @@ namespace AllBinary
         {
             return this.NULL_RUNNABLE;
         }
-        return ((Runnable)(this.taskQueue.removeAt(0)));
+        return ((Runnable)(Object)(this.taskQueue.removeAt(0)));
         }
     
 

@@ -34,7 +34,7 @@ namespace AllBinary
         public this(HashMap hashMap, PageContext pageContext)
         {
             this.jfields_ShippingAddressHelper();
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
         this.weblisketSession = new WeblisketSession(hashMap, pageContext);
         this.portion = new Portion(hashMap);
         this.getAddressForm();

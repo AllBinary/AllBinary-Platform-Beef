@@ -32,7 +32,7 @@ namespace AllBinary
         ABHashtable hashtable2 = new BasicProbabilityAIDataFactory().getInstance();
         hashtable2.put(BasicAI.AI_VISITOR, LastKeyAIVisitorFactory.getInstance());
         ArtificialIntelligenceInterface artificialIntelligenceInterface = new BasicRandomAIFactory().getInstance(hashtable2, ownerLayerInterface, gameInput);
-        return new DiveAndDirectionalTrackingAI(ownerLayerInterface, artificialIntelligenceInterface, gameInput, ((Visitor)(visitorCanBeNull)));
+        return new DiveAndDirectionalTrackingAI(ownerLayerInterface, artificialIntelligenceInterface, gameInput, ((Visitor)(Object)(visitorCanBeNull)));
         }
     }
 }

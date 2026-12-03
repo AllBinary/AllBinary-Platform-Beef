@@ -43,7 +43,7 @@ namespace AllBinary
         public this(HashMap categoryPropertiesHashMap)
         {
             this.jfields_CategoryProperties();
-        this.category = JString.newString(((String)(categoryPropertiesHashMap.get(CategoryData.getInstance().NAME))));
+        this.category = JString.newString(((String)(Object)(categoryPropertiesHashMap.get(CategoryData.getInstance().NAME))));
         }
     
 
@@ -112,7 +112,7 @@ namespace AllBinary
         int32 size = list.size();
         for (int32 index = 0; index < size; index++)
         {
-            pathStringBuffer.append_(((String)(list.get(index))));
+            pathStringBuffer.append_(((String)(Object)(list.get(index))));
         }
         pathStringBuffer.append_(abPathData.SEPARATOR);
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().CATEGORY))

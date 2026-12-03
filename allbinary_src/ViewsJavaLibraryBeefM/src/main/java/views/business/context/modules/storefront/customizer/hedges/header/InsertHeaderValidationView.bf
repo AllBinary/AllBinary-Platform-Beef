@@ -54,7 +54,7 @@ namespace AllBinary
             Object isValid = this.heading.isValid();
             if (JR.same(isValid, true))
             {
-                CustomizerUtil.getInstance().insert(this.getTransformInfoInterface(), ((DomNodeInterface)(this)));
+                CustomizerUtil.getInstance().insert(this.getTransformInfoInterface(), ((DomNodeInterface)(Object)(this)));
             }
             return isValid;
         }

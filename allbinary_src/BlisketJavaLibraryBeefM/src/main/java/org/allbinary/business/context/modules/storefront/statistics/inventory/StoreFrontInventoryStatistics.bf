@@ -28,7 +28,7 @@ namespace AllBinary
         int32 size = itemVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            ItemInterface itemInterface = ((ItemInterface)(itemVector.get(index)));
+            ItemInterface itemInterface = ((ItemInterface)(Object)(itemVector.get(index)));
             int32 numberInStock = JInteger.valueOf(itemInterface.getNumber()).intValue();
             this.totalNumberOfItems = this.totalNumberOfItems + numberInStock;
             Money itemPriceMoney = itemInterface.getPrice();

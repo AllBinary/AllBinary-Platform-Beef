@@ -26,7 +26,7 @@ namespace AllBinary
 
         public override void processAt(AllBinaryLayerManager allBinaryLayerManager, AllBinaryLayer layerInterface, int32 index)
         {
-        AllBinaryGameLayer gameInputInterface = ((AllBinaryGameLayer)(layerInterface));
+        AllBinaryGameLayer gameInputInterface = ((AllBinaryGameLayer)(Object)(layerInterface));
         gameInputInterface.processInput(allBinaryLayerManager);
         }
     

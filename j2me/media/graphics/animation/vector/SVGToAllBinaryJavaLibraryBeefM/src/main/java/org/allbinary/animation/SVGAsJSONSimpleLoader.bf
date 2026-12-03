@@ -92,7 +92,7 @@ namespace AllBinary
             int32 size = ((int32)objectArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                String key = ((String)(objectArray[index]));
+                String key = ((String)(Object)(objectArray[index]));
                 Object value = svg.opt(key);
                 if (JString.equals(this.shapeTypeFactory.KEY_LINE, key))
                 {
@@ -121,7 +121,7 @@ namespace AllBinary
         {
         if ((value is JSONArray))
         {
-            JSONArray array = ((JSONArray)(value));
+            JSONArray array = ((JSONArray)(Object)(value));
             int32 size = array.length();
             for (int32 index = 0; index < size; index++)
             {
@@ -241,7 +241,7 @@ namespace AllBinary
         }
         if ((value is String))
         {
-            return ((int32)(JMath.round(JDouble.parseDouble(((String)(value))))));
+            return ((int32)(JMath.round(JDouble.parseDouble(((String)(Object)(value))))));
         }
         { JR.Throw(new JIllegalArgumentException(JR.cat(JR.str(this.ERROR_INVALID_NUMBER_PREFIX), JR.str(key)))); return default; }
         }
@@ -251,7 +251,7 @@ namespace AllBinary
         {
         if ((value is JSONObject))
         {
-            return ((JSONObject)(value));
+            return ((JSONObject)(Object)(value));
         }
         { JR.Throw(new JIllegalArgumentException(JR.cat(JR.str(this.ERROR_EXPECTED_OBJECT_PREFIX), JR.str(name)))); return default; }
         }
@@ -266,7 +266,7 @@ namespace AllBinary
         int32[][] points = JR.newArray2<int32>(pointVector.size(), 2);
         for (int32 index = 0; index < pointVector.size(); index++)
         {
-            int32[] point = ((int32[])(pointVector.get(index)));
+            int32[] point = ((int32[])(Object)(pointVector.get(index)));
             points[index] = point;
         }
         return points;

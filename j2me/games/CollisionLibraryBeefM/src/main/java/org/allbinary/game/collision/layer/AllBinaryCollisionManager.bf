@@ -40,7 +40,7 @@ namespace AllBinary
         int32 size = layerManager.getSize();
         for (int32 index = startIndex + 1; index < size; index++)
         {
-            CollidableInterfaceCompositeInterface collidableInterfaceCompositeInterface2 = ((CollidableInterfaceCompositeInterface)(layerManager.getLayerAt(index)));
+            CollidableInterfaceCompositeInterface collidableInterfaceCompositeInterface2 = ((CollidableInterfaceCompositeInterface)(Object)(layerManager.getLayerAt(index)));
             this.collide(layerManager, collidableInterfaceCompositeInterface, collidableInterfaceCompositeInterface2);
         }
         }
@@ -50,12 +50,12 @@ namespace AllBinary
         {
         CollidableBaseBehavior collidableBase2 = collidableInterfaceCompositeInterface2.getCollidableInferface();
         CollidableBaseBehavior collidableBase = collidableInterfaceCompositeInterface.getCollidableInferface();
-        if (collidableBase2.isCollidable(((CollidableCompositeLayer)(collidableInterfaceCompositeInterface))))
+        if (collidableBase2.isCollidable(((CollidableCompositeLayer)(Object)(collidableInterfaceCompositeInterface))))
         {
-            if (collidableBase.isCollisionInterface(((CollidableCompositeLayer)(collidableInterfaceCompositeInterface)), collidableInterfaceCompositeInterface2))
+            if (collidableBase.isCollisionInterface(((CollidableCompositeLayer)(Object)(collidableInterfaceCompositeInterface)), collidableInterfaceCompositeInterface2))
             {
-                collidableBase.collideInterface(((CollidableCompositeLayer)(collidableInterfaceCompositeInterface)), collidableInterfaceCompositeInterface2);
-                collidableBase2.collideInterface(((CollidableCompositeLayer)(collidableInterfaceCompositeInterface)), collidableInterfaceCompositeInterface);
+                collidableBase.collideInterface(((CollidableCompositeLayer)(Object)(collidableInterfaceCompositeInterface)), collidableInterfaceCompositeInterface2);
+                collidableBase2.collideInterface(((CollidableCompositeLayer)(Object)(collidableInterfaceCompositeInterface)), collidableInterfaceCompositeInterface);
             }
         }
         }

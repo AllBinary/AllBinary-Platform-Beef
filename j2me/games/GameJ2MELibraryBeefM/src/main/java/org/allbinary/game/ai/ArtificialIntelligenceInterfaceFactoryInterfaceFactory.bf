@@ -51,7 +51,7 @@ namespace AllBinary
         {
         Object typeInteger = ((Object)(hashtable.get(((Object)(BasicAI.ID)))));
         int32 type = JR.intValue(typeInteger);
-        ArtificialIntelligenceInterfaceFactoryInterface artificialIntelligenceInterfaceFactoryInterface = ((ArtificialIntelligenceInterfaceFactoryInterface)(this.list.objectArray[type - 1]));
+        ArtificialIntelligenceInterfaceFactoryInterface artificialIntelligenceInterfaceFactoryInterface = ((ArtificialIntelligenceInterfaceFactoryInterface)(Object)(this.list.objectArray[type - 1]));
         return artificialIntelligenceInterfaceFactoryInterface;
         }
     

@@ -41,7 +41,7 @@ namespace AllBinary
         {
         {
             Object isValid = true;
-            CustomizerUtil.getInstance().insert(this.getTransformInfoInterface(), ((DomNodeInterface)(this)));
+            CustomizerUtil.getInstance().insert(this.getTransformInfoInterface(), ((DomNodeInterface)(Object)(this)));
             return isValid;
         }
         if (JR.jcatching)

@@ -28,8 +28,8 @@ namespace AllBinary
         {
             this.jfields_UsersValidationView();
         
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
-        String role = ((String)(httpTransformInfoInterface.getPropertiesHashMap().get(JString.toString(UserRoleData.NAME))));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
+        String role = ((String)(Object)(httpTransformInfoInterface.getPropertiesHashMap().get(JString.toString(UserRoleData.NAME))));
         UserRole userRole = UserRoleB.getRole(role);
         this.userVector = UserEntityFactory.getInstance().getUsersWithRole(userRole);
         }

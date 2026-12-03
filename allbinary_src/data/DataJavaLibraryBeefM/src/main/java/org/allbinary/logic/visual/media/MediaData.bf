@@ -72,7 +72,7 @@ namespace AllBinary
 
         public static MediaData get(String a_Name)
         {
-        MediaData mediaData = ((MediaData)(MediaData.hashMap.get(a_Name)));
+        MediaData mediaData = ((MediaData)(Object)(MediaData.hashMap.get(a_Name)));
         if (mediaData != null)
         {
             return mediaData;

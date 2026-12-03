@@ -31,8 +31,8 @@ namespace AllBinary
         ValidationInterface cssValidationInterface = null;
         for (int32 index = 0; index < size; index++)
         {
-            cssElementStyleNode = ((Node)(cssElementStyleNodeList.get(index)));
-            cssValidationInterface = ((ValidationInterface)(CssElementValidationFactory.getInstance(cssElementStyleNode)));
+            cssElementStyleNode = ((Node)(Object)(cssElementStyleNodeList.get(index)));
+            cssValidationInterface = ((ValidationInterface)(Object)(CssElementValidationFactory.getInstance(cssElementStyleNode)));
             styles.add(cssValidationInterface);
         }
         return styles;

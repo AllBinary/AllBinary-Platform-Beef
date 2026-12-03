@@ -64,7 +64,7 @@ namespace AllBinary
         LogUtil logUtil = LogUtil.getInstance();
         CommonStrings commonString = CommonStrings.getInstance();
         logUtil.putF(commonString.START, AllBinaryMediaManager.THIS, "creatPlayer(InputStream)");
-        return ((Player)(NoPlayer.NO_PLAYER));
+        return ((Player)(Object)(NoPlayer.NO_PLAYER));
         }
     
 
@@ -73,7 +73,7 @@ namespace AllBinary
         LogUtil logUtil = LogUtil.getInstance();
         CommonStrings commonString = CommonStrings.getInstance();
         logUtil.putF(commonString.START, AllBinaryMediaManager.THIS, "creatPlayer(locator)");
-        return ((Player)(NoPlayer.NO_PLAYER));
+        return ((Player)(Object)(NoPlayer.NO_PLAYER));
         }
     
 

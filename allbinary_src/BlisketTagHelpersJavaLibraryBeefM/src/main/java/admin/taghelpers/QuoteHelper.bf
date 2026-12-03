@@ -32,7 +32,7 @@ namespace AllBinary
         public this(HashMap hashMap, PageContext pageContext)
         {
             this.jfields_QuoteHelper();
-        String storeName = ((String)(hashMap.get(StoreFrontData.getInstance().NAME)));
+        String storeName = ((String)(Object)(hashMap.get(StoreFrontData.getInstance().NAME)));
         if (storeName != null)
         {
             this.storeFrontInterface = StoreFrontFactory.getInstance(storeName);
@@ -55,7 +55,7 @@ namespace AllBinary
         stringBuffer.append_("We usually respond to quote request within 24 hours.");
         stringBuffer.append_("\n\nThank You For Your Business.");
         String userEmailTextBody = JR.toString(stringBuffer);
-        BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(new StoreEmailInfo(this.storeFrontInterface, userEmailSubject, userEmailTextBody)));
+        BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(Object)(new StoreEmailInfo(this.storeFrontInterface, userEmailSubject, userEmailTextBody)));
         EmailInfo emailInfo = new EmailInfo(basicEmailInfo);
         UserEmailEventHandler userEmailEventHandler = UserEmailEventHandlerSingletons.getInstance().getInstance(this.abeClientInformation, UserEmailEventNameData.QUOTEREQUEST, user);
         userEmailEventHandler.receiveEmailInfo(UserEmailEventNameData.QUOTEREQUEST, emailInfo);
@@ -79,7 +79,7 @@ namespace AllBinary
         stringBuffer.append_("\nComments: \n");
         stringBuffer.append_(quoteRequest.getComments());
         String adminEmailTextBody = JR.toString(stringBuffer);
-        BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(new StoreEmailInfo(this.storeFrontInterface, adminEmailSubject, adminEmailTextBody)));
+        BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(Object)(new StoreEmailInfo(this.storeFrontInterface, adminEmailSubject, adminEmailTextBody)));
         EmailInfo emailInfo = new EmailInfo(basicEmailInfo);
         UserEmailEventHandler storeAdminUserEmailEventHandler = AdminUserEmailEventHandlerSingletons.getInstance().getInstance(this.abeClientInformation, UserEmailEventNameData.QUOTEREQUEST);
         UserEmailEventHandler adminUserEmailEventHandler = StoreAdminUserEmailEventHandlerSingletons.getInstance().getInstance(UserEmailEventNameData.QUOTEREQUEST, this.abeClientInformation, this.storeFrontInterface);

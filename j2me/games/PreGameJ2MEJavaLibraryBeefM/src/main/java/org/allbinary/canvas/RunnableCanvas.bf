@@ -199,7 +199,7 @@ namespace AllBinary
         }
     
 
-        public override void waitOnNotify(int64 wait)
+        public virtual void waitOnNotify(int64 wait)
         {
         if (!(this.notified))
         {

@@ -41,7 +41,7 @@ namespace AllBinary
         {
             LastFetchHighScoresFactory.instance = new LastFetchHighScoresFactory();
         }
-        return ((LastFetchHighScoresFactory)(LastFetchHighScoresFactory.instance));
+        return ((LastFetchHighScoresFactory)(Object)(LastFetchHighScoresFactory.instance));
         }
     }
 }

@@ -46,7 +46,7 @@ namespace AllBinary
             int32 size = this.list.size();
             for (int32 index = 0; index < size; index++)
             {
-                nextLayerInterface = ((AllBinaryLayer)(this.list.get(index)));
+                nextLayerInterface = ((AllBinaryLayer)(Object)(this.list.get(index)));
                 if (layerInterface.getZP() > nextLayerInterface.getZP())
                 {
                     this.list.addAt(index, layerInterface);
@@ -64,7 +64,7 @@ namespace AllBinary
         int32 size = this.list.size();
         for (int32 index = 0; index < size; index++)
         {
-            nextLayerInterface = ((AllBinaryLayer)(this.list.get(index)));
+            nextLayerInterface = ((AllBinaryLayer)(Object)(this.list.get(index)));
             if (layerInterface.getZP() > nextLayerInterface.getZP())
             {
                 this.appendAt(layerInterface, index);
@@ -101,7 +101,7 @@ namespace AllBinary
 
         public virtual Layer getLayerAt(int32 index)
         {
-        return ((Layer)(this.list.objectArray[index]));
+        return ((Layer)(Object)(this.list.objectArray[index]));
         }
     
 
@@ -128,7 +128,7 @@ namespace AllBinary
             Layer comp = null;
             for (int32 index = this.list.size(); (--index) >= 0; )
             {
-                comp = ((Layer)(this.list.objectArray[index]));
+                comp = ((Layer)(Object)(this.list.objectArray[index]));
                 if ((comp != null) && comp.isVisible())
                 {
                     comp.paint(g);

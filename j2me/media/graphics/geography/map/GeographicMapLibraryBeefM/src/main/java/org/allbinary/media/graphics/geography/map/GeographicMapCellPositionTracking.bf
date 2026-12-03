@@ -51,7 +51,7 @@ namespace AllBinary
         {
         if (!JR.same(gameCanvasInterface, SimpleGeographicMapCellPositionFactory.NULL_GEOGRAPHIC_MAP_CELL_POSITION))
         {
-            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(gameCanvasInterface.getLayerManager()));
+            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(gameCanvasInterface.getLayerManager()));
             BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
             this.newGeographicMapCellPosition = geographicMapInterface.getCellPositionAtXY(layer.getXP() + layer.getHalfWidth(), layer.getYP() + layer.getHalfHeight());
             if (!JR.same(this.newGeographicMapCellPosition, this.currentGeographicMapCellPosition))

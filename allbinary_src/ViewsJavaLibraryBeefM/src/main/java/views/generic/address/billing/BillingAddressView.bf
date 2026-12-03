@@ -30,7 +30,7 @@ namespace AllBinary
         {
             this.jfields_BillingAddressView();
         
-        this.request = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        this.request = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         }
     
 
@@ -61,8 +61,8 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
-        this.addDomNodeInterface(((DomNodeInterface)(new StatesView())));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(new StatesView())));
         }
     
 

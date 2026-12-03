@@ -12,7 +12,7 @@ namespace AllBinary
         }
     
 
-        public override void keyPressed(int32 keyCode)
+        public virtual void keyPressed(int32 keyCode)
         {
         }
     
@@ -22,7 +22,7 @@ namespace AllBinary
         }
     
 
-        public override ABStringComponent getLabelStringComponent()
+        public virtual ABStringComponent getLabelStringComponent()
         {
         return ABStringComponent.NULL_STRING_COMPONENT;
         }

@@ -50,11 +50,11 @@ namespace AllBinary
 
         public virtual Canvas getCanvasSurface(Image image)
         {
-        PlaynMutableImage htmlImage = ((PlaynMutableImage)(image));
-        ImageImpl canvasImage = ((ImageImpl)(htmlImage.getImage()));
+        PlaynMutableImage htmlImage = ((PlaynMutableImage)(Object)(image));
+        ImageImpl canvasImage = ((ImageImpl)(Object)(htmlImage.getImage()));
         PlayN playN = PlayN.getInstance();
-        HtmlGraphics htmlGraphics = ((HtmlGraphics)(playN.graphics()));
-        Canvas canvas = htmlGraphics.get(((HtmlImage)(canvasImage)));
+        HtmlGraphics htmlGraphics = ((HtmlGraphics)(Object)(playN.graphics()));
+        Canvas canvas = htmlGraphics.get(((HtmlImage)(Object)(canvasImage)));
         canvas.translate(this.originalImage.getWidth() / 2, this.originalImage.getHeight() / 2);
         return canvas;
         }

@@ -135,8 +135,8 @@ namespace AllBinary
             int32 size = ((int32)keyArray.Count);
             for (int32 i = 0; i < size; i++)
             {
-                String key = ((String)(keyArray[i]));
-                String value = JString.newString(((String)(keysAndValues.get(key))));
+                String key = ((String)(Object)(keyArray[i]));
+                String value = JString.newString(((String)(Object)(keysAndValues.get(key))));
                 stringBuffer.append_(key);
                 stringBuffer.append_(this.sqlStrings.EQUAL_QUOTE);
                 stringBuffer.append_(this.getValue(value));
@@ -202,7 +202,7 @@ namespace AllBinary
                 stringBuffer.append_(this.commonSeps.SPACE);
                 stringBuffer.append_(columnName);
                 stringBuffer.append_(this.EQUAL_QUOTE);
-                String columnValue = ((String)(updatedKeyValuePairs.get(columnName)));
+                String columnValue = ((String)(Object)(updatedKeyValuePairs.get(columnName)));
                 if (columnValue == null)
                 {
                     columnValue = this.stringUtil.EMPTY_STRING;
@@ -250,11 +250,11 @@ namespace AllBinary
             int32 size = values.size();
             for (int32 i = 0; i < (size - 1); i++)
             {
-                String value = this.getValue(((String)(values.get(i))));
+                String value = this.getValue(((String)(Object)(values.get(i))));
                 stringBuffer.append_(value);
                 stringBuffer.append_(this.sqlStrings.SINGLE_QUOTE_COMMA_SEP);
             }
-            String value = this.getValue(((String)(values.get(values.size() - 1))));
+            String value = this.getValue(((String)(Object)(values.get(values.size() - 1))));
             stringBuffer.append_(value);
             stringBuffer.append_(this.INSERT_END);
             String sqlStatement = JR.toString(stringBuffer);

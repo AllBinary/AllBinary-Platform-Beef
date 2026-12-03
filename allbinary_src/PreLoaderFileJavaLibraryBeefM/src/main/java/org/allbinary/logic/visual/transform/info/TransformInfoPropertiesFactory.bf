@@ -47,7 +47,7 @@ namespace AllBinary
         NodeList transformInfoChildNodeList = node.getChildNodes();
         TransformInfoData transformInfoData = TransformInfoData.getInstance();
         NamedNodeMap attributes = node.getAttributes();
-        Attr attrNode = ((Attr)(attributes.getNamedItem(transformInfoData.NAME)));
+        Attr attrNode = ((Attr)(Object)(attributes.getNamedItem(transformInfoData.NAME)));
         String name = attrNode.getValue();
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
         {

@@ -66,11 +66,11 @@ namespace AllBinary
             StringValidationUtil stringValidationUtil = StringValidationUtil.getInstance();
             if ((transformInfoInterface != null) && (!(stringValidationUtil.isEmpty(transformInfoInterface.getStoreName()))))
             {
-                return ((TransformInfoObjectConfigInterface)(new GenericStoreTransformInfoObjectConfig(abeClientInformation, transformInfoInterface)));
+                return ((TransformInfoObjectConfigInterface)(Object)(new GenericStoreTransformInfoObjectConfig(abeClientInformation, transformInfoInterface)));
             }
             else
             {
-                return ((TransformInfoObjectConfigInterface)(new TransformInfoObjectConfig(transformInfoInterface)));
+                return ((TransformInfoObjectConfigInterface)(Object)(new TransformInfoObjectConfig(transformInfoInterface)));
             }
         }
         if (JR.jcatching)
@@ -96,11 +96,11 @@ namespace AllBinary
             StringValidationUtil stringValidationUtil = StringValidationUtil.getInstance();
             if ((transformInfoInterface != null) && (!(stringValidationUtil.isEmpty(transformInfoInterface.getStoreName()))))
             {
-                return ((TransformInfoObjectConfigInterface)(new GenericStoreTransformInfoObjectConfig(abeClientInformation, transformInfoInterface, document)));
+                return ((TransformInfoObjectConfigInterface)(Object)(new GenericStoreTransformInfoObjectConfig(abeClientInformation, transformInfoInterface, document)));
             }
             else
             {
-                return ((TransformInfoObjectConfigInterface)(new TransformInfoObjectConfig(transformInfoInterface, document)));
+                return ((TransformInfoObjectConfigInterface)(Object)(new TransformInfoObjectConfig(transformInfoInterface, document)));
             }
         }
         if (JR.jcatching)

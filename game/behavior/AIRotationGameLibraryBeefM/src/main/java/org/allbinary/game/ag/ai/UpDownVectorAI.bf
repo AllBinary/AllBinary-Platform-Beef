@@ -29,7 +29,7 @@ namespace AllBinary
         {
             this.jfields_UpDownVectorAI();
         
-        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
         this.velocityInterface = velocityInterfaceCompositeInterface.getVelocityProperties();
         this.velocityInterface.getVelocityYBasicDecimalP().setint(0);
         }

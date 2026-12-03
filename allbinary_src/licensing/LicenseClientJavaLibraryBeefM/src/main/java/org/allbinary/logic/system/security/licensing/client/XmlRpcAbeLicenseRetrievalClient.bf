@@ -50,7 +50,7 @@ namespace AllBinary
             param.add(hashtable);
             Object result = xmlRpcClient.executeWithCrypt(this.getRemoteMethod(), param, cryptInterface);
             this.logUtil.putF(JR.cat(JR.str(this.RESULT), JR.str(JR.toString(result))), this, this.commonStrings.GET);
-            ABHashtable resultHashtable = ((ABHashtable)(result));
+            ABHashtable resultHashtable = ((ABHashtable)(Object)(result));
             if (!(AbeClientLicense.hasRequiredKeys(resultHashtable)))
             {
                 this.logUtil.putF(this.INVALID, this, this.commonStrings.GET);

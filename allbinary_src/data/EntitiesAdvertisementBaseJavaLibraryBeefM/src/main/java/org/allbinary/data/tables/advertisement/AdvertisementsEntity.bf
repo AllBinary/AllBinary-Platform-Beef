@@ -65,7 +65,7 @@ namespace AllBinary
         int32 size = hashMapVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap hashMap = ((HashMap)(hashMapVector.get(index)));
+            HashMap hashMap = ((HashMap)(Object)(hashMapVector.get(index)));
         }
         return vector;
         }
@@ -101,7 +101,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(EntryData.getInstance().ID, ((String)(updatedValues.get(EntryData.getInstance().ID))), updatedValues);
+        base.updateWhere(EntryData.getInstance().ID, ((String)(Object)(updatedValues.get(EntryData.getInstance().ID))), updatedValues);
         }
     
 

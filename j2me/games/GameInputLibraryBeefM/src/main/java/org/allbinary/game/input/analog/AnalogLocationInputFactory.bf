@@ -35,7 +35,7 @@ namespace AllBinary
         AnalogLocationInput analogLocationInput = AnalogLocationInput.NULL_ANALOG_LOCATION_INPUT;
         if (playerInputId < this.list.size())
         {
-            analogLocationInput = ((AnalogLocationInput)(this.list.get(playerInputId)));
+            analogLocationInput = ((AnalogLocationInput)(Object)(this.list.get(playerInputId)));
         }
         if (JR.same(analogLocationInput, AnalogLocationInput.NULL_ANALOG_LOCATION_INPUT))
         {
@@ -47,7 +47,7 @@ namespace AllBinary
 
         public virtual AnalogLocationInput getInstanceForPlayer(int32 playerInputId)
         {
-        return ((AnalogLocationInput)(this.list.get(playerInputId)));
+        return ((AnalogLocationInput)(Object)(this.list.get(playerInputId)));
         }
     
 

@@ -42,7 +42,7 @@ namespace AllBinary
         {
             GameGraphicsResourceUtil.instance = new GameGraphicsResourceUtil();
         }
-        return ((GameGraphicsResourceUtil)(GameGraphicsResourceUtil.instance));
+        return ((GameGraphicsResourceUtil)(Object)(GameGraphicsResourceUtil.instance));
         }
     
 

@@ -90,7 +90,7 @@ namespace AllBinary
 
         public virtual String getLicenseServer(int32 index)
         {
-        return ((String)(this.licenseServers.objectArray[index]));
+        return ((String)(Object)(this.licenseServers.objectArray[index]));
         }
     
 
@@ -143,10 +143,10 @@ namespace AllBinary
         }
         for (int32 index = size; index >= 0; index--)
         {
-            String newServerName = ((String)(list.objectArray[index]));
+            String newServerName = ((String)(Object)(list.objectArray[index]));
             for (int32 index2 = currentSize; index2 >= 0; index2--)
             {
-                String nextOldServerName = ((String)(this.licenseServers.objectArray[index]));
+                String nextOldServerName = ((String)(Object)(this.licenseServers.objectArray[index]));
                 if (this.tsUtil.compareTo(newServerName, nextOldServerName) != 0)
                 {
                     return true;

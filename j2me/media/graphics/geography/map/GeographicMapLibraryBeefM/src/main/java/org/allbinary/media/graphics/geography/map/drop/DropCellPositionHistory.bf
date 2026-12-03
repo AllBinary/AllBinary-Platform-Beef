@@ -56,7 +56,7 @@ namespace AllBinary
         {
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            this.add(((CellPosition)(list.get(index))), layerInterface);
+            this.add(((CellPosition)(Object)(list.get(index))), layerInterface);
         }
         }
     
@@ -104,7 +104,7 @@ namespace AllBinary
         {
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            if (this.isCellPositionWithDrop(((CellPosition)(list.get(index)))))
+            if (this.isCellPositionWithDrop(((CellPosition)(Object)(list.get(index)))))
             {
                 return true;
             }
@@ -118,7 +118,7 @@ namespace AllBinary
         CellPosition cellPosition = null;
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            cellPosition = ((CellPosition)(list.get(index)));
+            cellPosition = ((CellPosition)(Object)(list.get(index)));
             if (this.isCellPositionWithDrop(cellPosition))
             {
                 return cellPosition;
@@ -133,7 +133,7 @@ namespace AllBinary
         int32 index = this.positionList.indexOf(cellPosition);
         if (index >= 0)
         {
-            return ((AllBinaryLayer)(this.layerList.get(index)));
+            return ((AllBinaryLayer)(Object)(this.layerList.get(index)));
         }
         else
         {

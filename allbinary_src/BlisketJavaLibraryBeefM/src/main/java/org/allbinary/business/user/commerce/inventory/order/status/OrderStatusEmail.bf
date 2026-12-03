@@ -57,8 +57,8 @@ namespace AllBinary
             }
             String adminEmailSubject = JR.cat(JR.cat("Order ", JR.str(this.orderHistory.getStatus())), " Attempt");
             String adminEmailTextBody = JR.cat(JR.cat(JR.cat("Order attempt: ", JR.str(this.orderHistory.getId())), " Preprocessing by: "), JR.str(this.user.getUserName()));
-            BasicEmailInfo adminBasicEmailInfo = ((BasicEmailInfo)(new AdminEmailInfo(adminEmailSubject, adminEmailTextBody)));
-            BasicEmailInfo storeAdminBasicEmailInfo = ((BasicEmailInfo)(new StoreEmailInfo(this.storeFrontInterface, adminEmailSubject, adminEmailTextBody)));
+            BasicEmailInfo adminBasicEmailInfo = ((BasicEmailInfo)(Object)(new AdminEmailInfo(adminEmailSubject, adminEmailTextBody)));
+            BasicEmailInfo storeAdminBasicEmailInfo = ((BasicEmailInfo)(Object)(new StoreEmailInfo(this.storeFrontInterface, adminEmailSubject, adminEmailTextBody)));
             EmailInfo storeAdminEmailInfo = new EmailInfo(storeAdminBasicEmailInfo);
             EmailInfo adminEmailInfo = new EmailInfo(adminBasicEmailInfo);
             UserEmailEventNameData userEmailEventNameData = UserEmailEventNameData.getInstance(this.orderHistory.getStatus());
@@ -87,7 +87,7 @@ namespace AllBinary
             }
             String subject = JR.cat(JR.cat("Order ", JR.str(this.orderHistory.getStatus())), " Attempt");
             String textBody = JR.cat(JR.cat(JR.cat("Order attempt: ", JR.str(this.orderHistory.getId())), " Preprocessing by: "), JR.str(this.user.getUserName()));
-            BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(new StoreEmailInfo(this.storeFrontInterface, subject, textBody)));
+            BasicEmailInfo basicEmailInfo = ((BasicEmailInfo)(Object)(new StoreEmailInfo(this.storeFrontInterface, subject, textBody)));
             EmailInfo emailInfo = new EmailInfo(basicEmailInfo);
             UserEmailEventNameData userEmailEventNameData = UserEmailEventNameData.getInstance(this.orderHistory.getStatus());
             UserEmailEventHandler userEmailEventHandler = UserEmailEventHandlerSingletons.getInstance().getInstance(this.abeClientInformation, userEmailEventNameData, this.user);

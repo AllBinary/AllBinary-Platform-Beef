@@ -41,13 +41,13 @@ namespace AllBinary
 
         public static void addListener(MyGraphicItemEventListener listener)
         {
-        MyGraphicItemEventService.listenerList.add(((String)(((String)(JR.getClass(listener))))), ((EventListener)(listener)));
+        MyGraphicItemEventService.listenerList.add(((String)(Object)(((String)(Object)(JR.getClass(listener))))), ((EventListener)(Object)(listener)));
         }
     
 
         public static void removeListener(MyGraphicItemEventListener listener)
         {
-        MyGraphicItemEventService.listenerList.remove(((String)(((String)(JR.getClass(listener))))), ((EventListener)(listener)));
+        MyGraphicItemEventService.listenerList.remove(((String)(Object)(((String)(Object)(JR.getClass(listener))))), ((EventListener)(Object)(listener)));
         }
     
 
@@ -60,23 +60,23 @@ namespace AllBinary
             {
                 if (JString.compareTo(evt.getCommand(), MyGraphicItemEventService.SELECT) == 0)
                 {
-                    (((MyGraphicItemEventListener)(listeners[i + 1]))).highlight(evt);
+                    (((MyGraphicItemEventListener)(Object)(listeners[i + 1]))).highlight(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyGraphicItemEventService.DESELECT) == 0)
                 {
-                    (((MyGraphicItemEventListener)(listeners[i + 1]))).deselect(evt);
+                    (((MyGraphicItemEventListener)(Object)(listeners[i + 1]))).deselect(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyGraphicItemEventService.DELETE) == 0)
                 {
-                    (((MyGraphicItemEventListener)(listeners[i + 1]))).delete_(evt);
+                    (((MyGraphicItemEventListener)(Object)(listeners[i + 1]))).delete_(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyGraphicItemEventService.DUPLICATE) == 0)
                 {
-                    (((MyGraphicItemEventListener)(listeners[i + 1]))).duplicate(evt);
+                    (((MyGraphicItemEventListener)(Object)(listeners[i + 1]))).duplicate(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyGraphicItemEventService.ROTATE) == 0)
                 {
-                    (((MyGraphicItemEventListener)(listeners[i + 1]))).rotate(evt);
+                    (((MyGraphicItemEventListener)(Object)(listeners[i + 1]))).rotate(evt);
                 }
             }
         }

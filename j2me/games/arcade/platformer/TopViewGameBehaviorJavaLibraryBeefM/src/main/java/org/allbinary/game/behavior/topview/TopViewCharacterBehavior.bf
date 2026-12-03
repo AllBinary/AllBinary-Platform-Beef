@@ -38,7 +38,7 @@ namespace AllBinary
         BasicTopViewGeographicMapCellTypeFactory basicTopViewGeographicMapCellTypeFactory = null;
         for (int32 index = 0; index < size; index++)
         {
-            basicTopViewGeographicMapCellTypeFactory = ((BasicTopViewGeographicMapCellTypeFactory)(geographicMapInterfaceArray[index].getGeographicMapCellTypeFactory()));
+            basicTopViewGeographicMapCellTypeFactory = ((BasicTopViewGeographicMapCellTypeFactory)(Object)(geographicMapInterfaceArray[index].getGeographicMapCellTypeFactory()));
             if (basicTopViewGeographicMapCellTypeFactory.BLOCK_CELL_TYPE.isType(geographicMapCellTypeArray[index]))
             {
                 return true;

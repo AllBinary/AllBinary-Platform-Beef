@@ -35,7 +35,7 @@ namespace AllBinary
         public override Object visit(Object anyType)
         {
         {
-            BasicAI basicAI = ((BasicAI)(anyType));
+            BasicAI basicAI = ((BasicAI)(Object)(anyType));
             basicAI.processKeyAI(Canvas.UP);
         }
         if (JR.jcatching)

@@ -25,7 +25,7 @@ namespace AllBinary
 
         public static ValidationInterface getInstance(Node node)
         {
-        return ((ValidationInterface)(new FontFamilyValidation(node)));
+        return ((ValidationInterface)(Object)(new FontFamilyValidation(node)));
         }
     }
 }

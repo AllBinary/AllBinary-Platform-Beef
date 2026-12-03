@@ -30,7 +30,7 @@ namespace AllBinary
         public this()
         {
             this.jfields_UniqueIdGenerator();
-        this.idGeneratorEntity = ((IdGeneratorEntity)(IdGeneratorEntityFactory.getInstance()));
+        this.idGeneratorEntity = ((IdGeneratorEntity)(Object)(IdGeneratorEntityFactory.getInstance()));
         }
     
 

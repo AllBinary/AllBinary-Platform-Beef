@@ -109,7 +109,7 @@ namespace AllBinary
         int32 optionsSize = ((int32)optionsArray.Count);
         for (int32 i = 0; i < optionsSize; i++)
         {
-            String value = ((String)(optionsArray[i]));
+            String value = ((String)(Object)(optionsArray[i]));
             if ((value != null) && (JString.compareTo(value, stringUtil.EMPTY_STRING) != 0))
             {
                 result = JR.cat(JR.str(result), JR.str(this.STARTOPTION));
@@ -138,8 +138,8 @@ namespace AllBinary
         result = JR.cat(JR.str(result), "\" ");
         for (int32 i = 0; i < attributeSize; i++)
         {
-            String key = ((String)(attributeKeys[i]));
-            String value = ((String)(this.otherAttributes.get(key)));
+            String key = ((String)(Object)(attributeKeys[i]));
+            String value = ((String)(Object)(this.otherAttributes.get(key)));
             if ((value != null) && (JString.compareTo(value, stringUtil.EMPTY_STRING) != 0))
             {
                 result = JR.cat(JR.str(result), JR.str(key));

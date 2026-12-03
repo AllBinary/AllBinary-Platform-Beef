@@ -180,7 +180,7 @@ namespace AllBinary
         int32 numberOfNodes = nodeList.size();
         for (int32 index = 0; index < numberOfNodes; index++)
         {
-            Node node = ((Node)(nodeList.get(index)));
+            Node node = ((Node)(Object)(nodeList.get(index)));
             this.logUtil.putF(JR.cat("NodeName: ", JR.str(node.getNodeName())), this, "searchNodeList");
             if (node.getNodeName().compareTo(nodeName) == 0)
             {

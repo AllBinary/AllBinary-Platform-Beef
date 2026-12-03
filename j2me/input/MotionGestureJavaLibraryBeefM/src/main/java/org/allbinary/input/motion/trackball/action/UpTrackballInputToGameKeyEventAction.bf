@@ -30,7 +30,7 @@ namespace AllBinary
         {
             UpTrackballInputToGameKeyEventAction.instance = new UpTrackballInputToGameKeyEventAction();
         }
-        return ((GameKeyCompleteMotionGestureInputEvent)(UpTrackballInputToGameKeyEventAction.instance));
+        return ((GameKeyCompleteMotionGestureInputEvent)(Object)(UpTrackballInputToGameKeyEventAction.instance));
         }
     
 

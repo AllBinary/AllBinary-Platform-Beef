@@ -69,7 +69,7 @@ namespace AllBinary
 
         public virtual UserEmailEventListenerInterface getEventListener(AbeClientInformationInterface abeClientInformation, UserEmailEventNameData userEmailEventNameData, UserInterface userInterface)
         {
-        UserEmailEventConfigurationInterface userEmailEventConfigurationInterface = ((UserEmailEventConfigurationInterface)(this.emailEventHashMap.get(JR.toString(userEmailEventNameData))));
+        UserEmailEventConfigurationInterface userEmailEventConfigurationInterface = ((UserEmailEventConfigurationInterface)(Object)(this.emailEventHashMap.get(JR.toString(userEmailEventNameData))));
         return UserEmailEventListenerFactory.getInstance(abeClientInformation, userEmailEventConfigurationInterface, userInterface);
         }
     }

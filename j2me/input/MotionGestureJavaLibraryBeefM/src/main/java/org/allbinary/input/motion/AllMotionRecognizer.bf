@@ -56,7 +56,7 @@ namespace AllBinary
         }
         if (!(this.touchButtonProcessing))
         {
-            CustomGPoint point = ((CustomGPoint)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
+            CustomGPoint point = ((CustomGPoint)(Object)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
             point.setX(x);
             point.setY(y);
             this.motionGestureRecognizer.processPressedMotionEvent(point, deviceId, modifiers);
@@ -71,7 +71,7 @@ namespace AllBinary
         }
         if (!(this.touchButtonProcessing))
         {
-            CustomGPoint point = ((CustomGPoint)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
+            CustomGPoint point = ((CustomGPoint)(Object)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
             point.setX(x);
             point.setY(y);
             this.motionGestureRecognizer.processReleasedMotionEvent(point, deviceId, modifiers);
@@ -91,7 +91,7 @@ namespace AllBinary
         }
         if (!(this.touchButtonProcessing))
         {
-            CustomGPoint point = ((CustomGPoint)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
+            CustomGPoint point = ((CustomGPoint)(Object)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
             point.setX(x);
             point.setY(y);
             this.motionGestureRecognizer.processDraggedMotionEvent(point, deviceId, modifiers);
@@ -105,7 +105,7 @@ namespace AllBinary
         {
             this.lastX = x;
             this.lastY = y;
-            CustomGPoint point = ((CustomGPoint)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
+            CustomGPoint point = ((CustomGPoint)(Object)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
             point.setX(x);
             point.setY(y);
             this.motionGestureRecognizer.processMovedMotionEvent(point, deviceId, modifiers);
@@ -115,7 +115,7 @@ namespace AllBinary
 
         public virtual void processScrolledMotionEvent(int32 x, int32 y, int32 deviceId, int32 modifiers)
         {
-        CustomGPoint point = ((CustomGPoint)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
+        CustomGPoint point = ((CustomGPoint)(Object)(AllMotionRecognizer.pointCircularPool.getNextInstance()));
         point.setX(x);
         point.setY(y);
         this.motionGestureRecognizer.processScrolledMotionEvent(point, deviceId, modifiers);

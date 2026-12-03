@@ -25,7 +25,7 @@ namespace AllBinary
 
         public static WorkFlowInterface getInstance(ServletRequest request, ServletResponse response, ServletConfig servletConfig, ServletContext servletContext)
         {
-        HttpServletRequest httpRequest = ((HttpServletRequest)(request));
+        HttpServletRequest httpRequest = ((HttpServletRequest)(Object)(request));
         String requestCommand = httpRequest.getPathInfo();
         int32 index = JString.indexOf(requestCommand, AbPathData.getInstance().SEPARATOR);
         String storeName = JString.substring(requestCommand, 0, index);
@@ -36,7 +36,7 @@ namespace AllBinary
 
         public static WorkFlowInterface getInstance(HashMap hashMap, PageContext pageContext)
         {
-        String workFlowName = ((String)(pageContext.getRequest().getParameter(WorkFlowData.getInstance().NAME)));
+        String workFlowName = ((String)(Object)(pageContext.getRequest().getParameter(WorkFlowData.getInstance().NAME)));
         WeblisketSession weblisketSession = new WeblisketSession(hashMap, pageContext);
         String storeName = weblisketSession.getStoreName();
         return WorkFlowEntityFactory.getInstance().create2().get(workFlowName, storeName);

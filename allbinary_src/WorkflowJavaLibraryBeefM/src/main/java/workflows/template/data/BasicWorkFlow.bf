@@ -40,13 +40,13 @@ namespace AllBinary
         }
         this.propertiesHashMap = propertiesHashMap;
         this.pageContext = pageContext;
-        this.validationDomNodeInterface = ((ValidationComponentInterface)(TransformFactory.getInstance().getInstance(this.abeClientInformation, propertiesHashMap, pageContext)));
+        this.validationDomNodeInterface = ((ValidationComponentInterface)(Object)(TransformFactory.getInstance().getInstance(this.abeClientInformation, propertiesHashMap, pageContext)));
         }
     
 
         public virtual String getName()
         {
-        return ((String)(this.getPropertiesHashMap().get(WorkFlowData.getInstance().NAME)));
+        return ((String)(Object)(this.getPropertiesHashMap().get(WorkFlowData.getInstance().NAME)));
         }
     
 

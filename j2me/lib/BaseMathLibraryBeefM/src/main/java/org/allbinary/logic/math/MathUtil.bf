@@ -80,13 +80,13 @@ namespace AllBinary
 
         public virtual int32 abs(int32 value)
         {
-        return (((value < 0)) ? (-(value)) : (value));
+        return (((value < 0)) ? (-((value))) : (value));
         }
     
 
         public virtual int64 abslong(int64 value)
         {
-        return (((value < 0)) ? (-(value)) : (value));
+        return (((value < 0)) ? (-((value))) : (value));
         }
     
 

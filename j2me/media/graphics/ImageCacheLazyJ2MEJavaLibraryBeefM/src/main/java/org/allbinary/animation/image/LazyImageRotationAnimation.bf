@@ -42,7 +42,7 @@ namespace AllBinary
         ImageCache imageCache = ImageCacheFactory.getInstance();
         imageCache.add(this);
         this.scaleProperties = scaleProperties;
-        this.NULL_INDEX_ANIMATION = ((IndexedAnimation)(NullRotationAnimationFactory.getFactoryInstance().getInstance(0)));
+        this.NULL_INDEX_ANIMATION = ((IndexedAnimation)(Object)(NullRotationAnimationFactory.getFactoryInstance().getInstance(0)));
         // Java local class ActualRotationAnimation is not converted
         this.animation = new ActualRotationAnimation(this);
         }
@@ -53,7 +53,7 @@ namespace AllBinary
         {
             IndexedAnimation animation = this.animation;
             this.animationInterfaceFactoryInterface.setInitialScale(this.scaleProperties);
-            this.animation = ((IndexedAnimation)(this.animationInterfaceFactoryInterface.getInstance(this.instanceId)));
+            this.animation = ((IndexedAnimation)(Object)(this.animationInterfaceFactoryInterface.getInstance(this.instanceId)));
             this.animation.setState(animation);
         }
         if (JR.jcatching)
@@ -108,42 +108,42 @@ namespace AllBinary
 
         public override void nextRotation()
         {
-        RotationAnimation rotationAnimation = (((RotationAnimation)(this.animation)));
+        RotationAnimation rotationAnimation = (((RotationAnimation)(Object)(this.animation)));
         rotationAnimation.nextRotation();
         }
     
 
         public override void previousRotation()
         {
-        RotationAnimation rotationAnimation = (((RotationAnimation)(this.animation)));
+        RotationAnimation rotationAnimation = (((RotationAnimation)(Object)(this.animation)));
         rotationAnimation.previousRotation();
         }
     
 
         public override void nextRotationX()
         {
-        RotationAnimation rotationAnimation = (((RotationAnimation)(this.animation)));
+        RotationAnimation rotationAnimation = (((RotationAnimation)(Object)(this.animation)));
         rotationAnimation.nextRotationX();
         }
     
 
         public override void previousRotationX()
         {
-        RotationAnimation rotationAnimation = (((RotationAnimation)(this.animation)));
+        RotationAnimation rotationAnimation = (((RotationAnimation)(Object)(this.animation)));
         rotationAnimation.previousRotationX();
         }
     
 
         public override void nextRotationZ()
         {
-        RotationAnimation rotationAnimation = (((RotationAnimation)(this.animation)));
+        RotationAnimation rotationAnimation = (((RotationAnimation)(Object)(this.animation)));
         rotationAnimation.nextRotationZ();
         }
     
 
         public override void previousRotationZ()
         {
-        RotationAnimation rotationAnimation = (((RotationAnimation)(this.animation)));
+        RotationAnimation rotationAnimation = (((RotationAnimation)(Object)(this.animation)));
         rotationAnimation.previousRotationZ();
         }
     

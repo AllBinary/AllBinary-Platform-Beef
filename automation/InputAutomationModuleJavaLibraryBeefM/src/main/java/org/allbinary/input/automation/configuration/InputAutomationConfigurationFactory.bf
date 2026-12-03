@@ -56,7 +56,7 @@ namespace AllBinary
             JAXBContext jaxbContext = JAXBContext.newInstance("InputAutomationConfiguration");
             Unmarshaller unmarshaller = jaxbContext.createUnmarshaller();
             JAXBElement root = unmarshaller.unmarshal(new StreamSource(new FileInputStream(file)), "InputAutomationConfiguration");
-            this.inputAutomationConfiguration = ((InputAutomationConfiguration)(root.getValue()));
+            this.inputAutomationConfiguration = ((InputAutomationConfiguration)(Object)(root.getValue()));
             List inputAutomationModuleConfigurationList = this.inputAutomationConfiguration.getInputAutomationModuleConfigurationList();
             logUtil.putF(JR.cat(JR.cat(JR.cat("isInstalled: ", JR.str(this.inputAutomationConfiguration.isInstalled())), " inputAutomationModuleConfigurationList: "), JR.str(inputAutomationModuleConfigurationList)), INPUT_AUTOMATION_CONFIGURATION, commonStrings.INIT);
             if (inputAutomationModuleConfigurationList != null)

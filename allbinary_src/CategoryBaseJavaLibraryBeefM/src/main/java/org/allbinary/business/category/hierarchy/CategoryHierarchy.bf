@@ -39,7 +39,7 @@ namespace AllBinary
 
         public this(CategoryInterface rootCategoryInterface, CategoryInterface parentCategoryInterface, HashMap categoryPropertiesHashMap)
         {
-        String levelString = StringUtil.getInstance().getNonNull(((String)(categoryPropertiesHashMap.get(CategoryData.getInstance().LEVEL))));
+        String levelString = StringUtil.getInstance().getNonNull(((String)(Object)(categoryPropertiesHashMap.get(CategoryData.getInstance().LEVEL))));
         this.level = JInteger.valueOf(levelString).intValue();
         this.setRoot(rootCategoryInterface);
         this.setParent(parentCategoryInterface);

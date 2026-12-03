@@ -40,7 +40,7 @@ namespace AllBinary
 
         public virtual String getServer(int32 index)
         {
-        return ((String)(this.serverVector.objectArray[index]));
+        return ((String)(Object)(this.serverVector.objectArray[index]));
         }
     
 

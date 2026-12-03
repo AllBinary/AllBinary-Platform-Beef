@@ -28,7 +28,7 @@ namespace AllBinary
         BasicArrayList vector = new BasicArrayListD();
         vector.add(extension_);
         IncludeFileExtensionsBooleanFileVisitor includeFileExtensionsBooleanFileVisitor = new IncludeFileExtensionsBooleanFileVisitor(vector);
-        return ((FileFilter)(new VisitorFileFilter(includeFileExtensionsBooleanFileVisitor)));
+        return ((FileFilter)(Object)(new VisitorFileFilter(includeFileExtensionsBooleanFileVisitor)));
         }
     }
 }

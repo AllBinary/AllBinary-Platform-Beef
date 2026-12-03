@@ -33,7 +33,7 @@ namespace AllBinary
         {
             { JR.Throw(new JException("No Request Params Found")); return; }
         }
-        this.id = ((String)(hashMap.get(this.basicItemData.ID)));
+        this.id = ((String)(Object)(hashMap.get(this.basicItemData.ID)));
         }
     
 

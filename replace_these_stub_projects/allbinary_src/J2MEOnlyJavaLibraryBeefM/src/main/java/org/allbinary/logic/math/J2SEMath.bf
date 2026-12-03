@@ -42,13 +42,13 @@ namespace AllBinary
 
         public virtual float abs(float value)
         {
-        return (((value < 0)) ? (-(value)) : (value));
+        return (((value < 0)) ? (-((value))) : (value));
         }
     
 
         public virtual double absdouble(double value)
         {
-        return (((value < 0)) ? (-(value)) : (value));
+        return (((value < 0)) ? (-((value))) : (value));
         }
     }
 }

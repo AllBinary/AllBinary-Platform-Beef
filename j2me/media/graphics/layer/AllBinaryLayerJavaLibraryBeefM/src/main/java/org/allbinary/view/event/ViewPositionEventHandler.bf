@@ -70,8 +70,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                AllBinaryLayer layerInterface = ((AllBinaryLayer)(this.list.objectArray[index]));
-                layerInterface.onChangeEvent(((ViewPositionEvent)(eventObject)));
+                AllBinaryLayer layerInterface = ((AllBinaryLayer)(Object)(this.list.objectArray[index]));
+                layerInterface.onChangeEvent(((ViewPositionEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -85,8 +85,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        ViewPositionEventListenerInterface viewPositionEventListenerInterface = (((ViewPositionEventListenerInterface)(eventListenerInterface)));
-        viewPositionEventListenerInterface.onChangeEvent(((ViewPositionEvent)(eventObject)));
+        ViewPositionEventListenerInterface viewPositionEventListenerInterface = (((ViewPositionEventListenerInterface)(Object)(eventListenerInterface)));
+        viewPositionEventListenerInterface.onChangeEvent(((ViewPositionEvent)(Object)(eventObject)));
         }
     }
 }

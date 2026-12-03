@@ -96,7 +96,7 @@ namespace AllBinary
         if (JR.same(image, NullImage.NULL_IMAGE))
         {
             ResourceUtil resourceUtil = ResourceUtil.getInstance();
-            InputStream resourceInputStream = resourceUtil.getResourceAsStream(((String)(key)));
+            InputStream resourceInputStream = resourceUtil.getResourceAsStream(((String)(Object)(key)));
             if (resourceInputStream == null)
             {
                 { JR.Throw(new JRuntimeException(JR.toString(new StringMaker().append_("Image resource is not available for key: ").append_(StringUtil.getInstance().toString(key))))); return default; }

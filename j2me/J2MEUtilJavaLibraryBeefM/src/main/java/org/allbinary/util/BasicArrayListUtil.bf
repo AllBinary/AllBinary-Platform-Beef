@@ -83,7 +83,7 @@ namespace AllBinary
         stringBuffer.appendint(size);
         for (int32 index = size - 1; index >= 0; index--)
         {
-            BasicArrayList usedList = ((BasicArrayList)(list.objectArray[index]));
+            BasicArrayList usedList = ((BasicArrayList)(Object)(list.objectArray[index]));
             stringBuffer.append_(S_LABEL);
             stringBuffer.appendint(usedList.size());
         }

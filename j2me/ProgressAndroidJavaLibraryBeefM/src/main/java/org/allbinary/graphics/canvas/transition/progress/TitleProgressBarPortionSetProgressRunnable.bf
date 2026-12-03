@@ -34,7 +34,7 @@ namespace AllBinary
         public override void run()
         {
         {
-            AndroidBasicTitleProgressBar progressCanvas = ((AndroidBasicTitleProgressBar)(this.progressCanvas));
+            AndroidBasicTitleProgressBar progressCanvas = ((AndroidBasicTitleProgressBar)(Object)(this.progressCanvas));
             this.midletActivity.onSetProgress(JR.d2i((this.progressCanvas.getValue() + (this.progressCanvas.getMaxValue() / progressCanvas.getPortion()))), this.progressCanvas.getText());
         }
         if (JR.jcatching)

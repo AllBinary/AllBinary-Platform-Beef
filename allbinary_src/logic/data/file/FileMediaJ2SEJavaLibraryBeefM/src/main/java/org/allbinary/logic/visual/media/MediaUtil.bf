@@ -50,7 +50,7 @@ namespace AllBinary
         imageFile.createNewFile();
         ImageUtil imageUtil = ImageUtil.getInstance();
         BufferedImage newBufferedImage = imageUtil.createBufferedImageForSave(bufferedImage, newWidth, newHeight);
-        bool isWritten = ImageIOUtil.write(((RenderedImage)(newBufferedImage)), mediaData.getName(), imageFile);
+        bool isWritten = ImageIOUtil.write(((RenderedImage)(Object)(newBufferedImage)), mediaData.getName(), imageFile);
         if (!(isWritten))
         {
             { JR.Throw(new JException("Unable to write.")); return; }

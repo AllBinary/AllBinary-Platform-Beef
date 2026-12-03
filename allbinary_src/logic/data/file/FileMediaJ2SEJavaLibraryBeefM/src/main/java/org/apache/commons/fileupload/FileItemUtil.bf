@@ -69,7 +69,7 @@ namespace AllBinary
                 stringBuffer.append_(fileItem.getName());
                 this.logUtil.putF(JR.toString(stringBuffer), this, "write()");
             }
-            outputStream = ((ByteArrayOutputStream)(streamUtil.get(inputStream, outputStream, new int8[16384])));
+            outputStream = ((ByteArrayOutputStream)(Object)(streamUtil.get(inputStream, outputStream, new int8[16384])));
             return outputStream.toByteArray();
         }
         }

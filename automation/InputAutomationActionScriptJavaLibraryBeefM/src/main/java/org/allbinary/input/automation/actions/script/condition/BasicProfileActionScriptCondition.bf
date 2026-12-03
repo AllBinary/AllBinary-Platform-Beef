@@ -171,14 +171,14 @@ namespace AllBinary
         int32 size = profileActionConditionInterfaceVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            ProfileActionScriptConditionInterface profileActionConditionInterface = ((ProfileActionScriptConditionInterface)(profileActionConditionInterfaceVector.get(index)));
+            ProfileActionScriptConditionInterface profileActionConditionInterface = ((ProfileActionScriptConditionInterface)(Object)(profileActionConditionInterfaceVector.get(index)));
             node.appendChild(profileActionConditionInterface.toXmlNode(document));
         }
         BasicArrayList profileActionProcessorInterfaceVector = this.getProfileActionProcessorInterfaceVector();
         int32 size2 = profileActionProcessorInterfaceVector.size();
         for (int32 index = 0; index < size2; index++)
         {
-            ProfileActionScriptProcessorInterface profileActionProcessorInterface = ((ProfileActionScriptProcessorInterface)(profileActionProcessorInterfaceVector.get(index)));
+            ProfileActionScriptProcessorInterface profileActionProcessorInterface = ((ProfileActionScriptProcessorInterface)(Object)(profileActionProcessorInterfaceVector.get(index)));
             node.appendChild(profileActionProcessorInterface.toXmlNode(document));
         }
         return node;
@@ -205,7 +205,7 @@ namespace AllBinary
             {
                 if ((this.getParent() is ProfileActionScriptNodeInterface))
                 {
-                    ProfileActionScriptNodeInterface profileActionScriptNodeInterface = ((ProfileActionScriptNodeInterface)(this.getParent()));
+                    ProfileActionScriptNodeInterface profileActionScriptNodeInterface = ((ProfileActionScriptNodeInterface)(Object)(this.getParent()));
                     profileActionScriptNodeInterface.removeCondition(this);
                     JTreeInterfaceFactory.getInstance().getJTreeInterface().updateJTree();
                 }
@@ -275,7 +275,7 @@ namespace AllBinary
         int32 size = profileActionConditionInterfaceVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            ProfileActionScriptConditionInterface profileActionScriptConditionInterface = ((ProfileActionScriptConditionInterface)(profileActionConditionInterfaceVector.get(index)));
+            ProfileActionScriptConditionInterface profileActionScriptConditionInterface = ((ProfileActionScriptConditionInterface)(Object)(profileActionConditionInterfaceVector.get(index)));
             if (!(profileActionScriptConditionInterface.shouldProcess(frame)))
             {
                 return false;
@@ -292,7 +292,7 @@ namespace AllBinary
         int32 size = profileActionProcessorInterfaceVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            ProfileActionScriptProcessorInterface profileActionScriptProcessorInterface = ((ProfileActionScriptProcessorInterface)(profileActionProcessorInterfaceVector.get(index)));
+            ProfileActionScriptProcessorInterface profileActionScriptProcessorInterface = ((ProfileActionScriptProcessorInterface)(Object)(profileActionProcessorInterfaceVector.get(index)));
             profileActionScriptProcessorInterface.process(frame);
         }
         }

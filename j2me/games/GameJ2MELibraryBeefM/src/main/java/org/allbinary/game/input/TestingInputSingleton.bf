@@ -72,7 +72,7 @@ namespace AllBinary
         int32 size = list.size();
         for (int32 index = 0; index < size; index++)
         {
-            gameKeyEvent = (((GameKeyEvent)(list.objectArray[index])));
+            gameKeyEvent = (((GameKeyEvent)(Object)(list.objectArray[index])));
             key = gameKeyEvent.getKey();
             this.inputProcessorArray[key].processEvent(allbinaryLayerManager, GameKeyEvent.NONE);
         }

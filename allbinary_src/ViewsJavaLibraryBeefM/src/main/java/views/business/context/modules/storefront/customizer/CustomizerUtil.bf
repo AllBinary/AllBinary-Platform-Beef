@@ -50,7 +50,7 @@ namespace AllBinary
         }
         TransformInfoEntity transformInfoEntityInterface = TransformInfoEntityBuilder.getInstance();
         String viewName = transformInfoInterface.getName();
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(customizerTransformInfoInterface));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(customizerTransformInfoInterface));
         TransformInfoInterface customizedTransformInfoInterface = transformInfoEntityInterface.get(viewName, httpTransformInfoInterface.getPropertiesHashMap(), httpTransformInfoInterface.getPageContext());
         return customizedTransformInfoInterface;
         }
@@ -64,7 +64,7 @@ namespace AllBinary
         }
         TransformInfoEntity transformInfoEntityInterface = TransformInfoEntityBuilder.getInstance();
         String viewName = transformInfoInterface.getName();
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(customizerTransformInfoInterface));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(customizerTransformInfoInterface));
         TransformInfoInterface customizedTransformInfoInterface = transformInfoEntityInterface.get(viewName, httpTransformInfoInterface.getPropertiesHashMap(), httpTransformInfoInterface.getPageContext());
         return this.getTransformInfoObjectConfigComponentNodes(customizedTransformInfoInterface);
         }
@@ -116,7 +116,7 @@ namespace AllBinary
         int32 size = allViewsToBeModified.size();
         for (int32 index = 0; index < size; index++)
         {
-            TransformInfo transformInfo = ((TransformInfo)(allViewsToBeModified.get(index)));
+            TransformInfo transformInfo = ((TransformInfo)(Object)(allViewsToBeModified.get(index)));
             String viewNameOfViewToBeModified = transformInfo.getName();
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
             {
@@ -126,7 +126,7 @@ namespace AllBinary
                 stringBuffer.append_(viewNameOfViewToBeModified);
                 this.logUtil.putF(JR.toString(stringBuffer), this, "insert()");
             }
-            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(transformInfoInterface));
+            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(transformInfoInterface));
             TransformInfoInterface specifiedTransformInfoInterface = transformInfoEntityInterface.get(viewNameOfViewToBeModified, httpTransformInfoInterface.getPropertiesHashMap(), httpTransformInfoInterface.getPageContext());
             if (specifiedTransformInfoInterface == null)
             {
@@ -186,9 +186,9 @@ namespace AllBinary
         int32 size = allViewsToBeModified.size();
         for (int32 index = 0; index < size; index++)
         {
-            TransformInfo nextTransformInfoInterface = ((TransformInfo)(allViewsToBeModified.get(index)));
+            TransformInfo nextTransformInfoInterface = ((TransformInfo)(Object)(allViewsToBeModified.get(index)));
             String viewNameOfViewToBeModified = nextTransformInfoInterface.getName();
-            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(transformInfoInterface));
+            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(transformInfoInterface));
             TransformInfoInterface specifiedTransformInfoInterface = transformInfoEntityInterface.get(viewNameOfViewToBeModified, httpTransformInfoInterface.getPropertiesHashMap(), httpTransformInfoInterface.getPageContext());
             return specifiedTransformInfoInterface.getDataDocument();
         }

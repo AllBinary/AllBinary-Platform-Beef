@@ -101,8 +101,8 @@ namespace AllBinary
         result = JR.cat(JR.str(result), " ");
         for (int32 i = 0; i < ((int32)attributeKeys.Count); i++)
         {
-            String key = ((String)(attributeKeys[i]));
-            String value = ((String)(this.otherAttributes.get(key)));
+            String key = ((String)(Object)(attributeKeys[i]));
+            String value = ((String)(Object)(this.otherAttributes.get(key)));
             if ((value != null) && (JString.compareTo(value, stringUtil.EMPTY_STRING) != 0))
             {
                 result = JR.cat(JR.str(result), JR.str(key));

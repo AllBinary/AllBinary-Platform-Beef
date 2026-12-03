@@ -32,7 +32,7 @@ namespace AllBinary
         {
             this.logUtil.putF(this.commonStrings.CONSTRUCTOR, this, this.commonStrings.CONSTRUCTOR);
         }
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
         }
     
 
@@ -44,7 +44,7 @@ namespace AllBinary
                 this.logUtil.putF(this.commonStrings.START, this, "insert()");
             }
             String success = "Successfully inserted AdminConfiguration";
-            AdminConfigurationInterface adminConfigurationInterface = ((AdminConfigurationInterface)(new AdminConfiguration(this.request)));
+            AdminConfigurationInterface adminConfigurationInterface = ((AdminConfigurationInterface)(Object)(new AdminConfiguration(this.request)));
             adminConfigurationInterface.write();
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().SQLTAGS))
             {
@@ -92,7 +92,7 @@ namespace AllBinary
         {
         {
             String success = "Updated AdminConfiguration Successful";
-            AdminConfigurationInterface adminConfigurationInterface = ((AdminConfigurationInterface)(new AdminConfiguration(this.request)));
+            AdminConfigurationInterface adminConfigurationInterface = ((AdminConfigurationInterface)(Object)(new AdminConfiguration(this.request)));
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().SQLTAGS))
             {
                 this.logUtil.putF(success, this, "update()");

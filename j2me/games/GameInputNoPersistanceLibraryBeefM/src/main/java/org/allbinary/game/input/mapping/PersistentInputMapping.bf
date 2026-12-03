@@ -47,7 +47,7 @@ namespace AllBinary
         {
             PersistentInputMapping.instance = new PersistentInputMapping(GamePersistanceStrings.getInstance().SAVED_INPUT_CONFIGURATION_RECORD_ID);
         }
-        return ((PersistentInputMapping)(PersistentInputMapping.instance));
+        return ((PersistentInputMapping)(Object)(PersistentInputMapping.instance));
         }
     
 
@@ -125,12 +125,12 @@ namespace AllBinary
         Input gameActionInput = null;
         for (int32 index = 0; index < size; index++)
         {
-            hashtable = ((ABHashtable)(list.objectArray[index]));
+            hashtable = ((ABHashtable)(Object)(list.objectArray[index]));
             enumeration = hashtable.keys();
             while (this.enumerationUtil.hasMoreElements(enumeration))
             {
-                mappedToInput = ((Input)(this.enumerationUtil.nextElement(enumeration)));
-                gameActionInput = ((Input)(hashtable.get(mappedToInput)));
+                mappedToInput = ((Input)(Object)(this.enumerationUtil.nextElement(enumeration)));
+                gameActionInput = ((Input)(Object)(hashtable.get(mappedToInput)));
                 totalMappedTo++;
                 this.getInputMapping().add(gameActionInput, mappedToInput);
             }

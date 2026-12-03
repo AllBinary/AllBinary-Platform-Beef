@@ -57,7 +57,7 @@ namespace AllBinary
         int32 size = this.list.size();
         for (int32 index = 0; index < size; index++)
         {
-            GameFeatureControlledInterface featureInterface = ((GameFeatureControlledInterface)(this.list.objectArray[index]));
+            GameFeatureControlledInterface featureInterface = ((GameFeatureControlledInterface)(Object)(this.list.objectArray[index]));
             bool isLoadingLevel = featureInterface.isLoadingLevel(level);
             bool isFeature = featureInterface.isFeature();
             this.logUtil.putF(JR.toString(new StringMaker().append_(this.GAME_FEATURE_CONTROLLED).append_(JR.toString(featureInterface)).append_(this.IS_LOADING_LEVEL_LABEL).append_(ResourceLoadingLevelFactory.getInstance().getLevelString(level)).append_(CommonSeps.getInstance().COLON_SEP).appendboolean(isLoadingLevel).append_(this.IS_FEATURE).appendboolean(isFeature)), this, this.commonStrings.INIT);

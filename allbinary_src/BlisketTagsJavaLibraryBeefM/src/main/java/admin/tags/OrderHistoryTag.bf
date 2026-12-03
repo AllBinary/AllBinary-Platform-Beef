@@ -42,13 +42,13 @@ namespace AllBinary
         public String setOrderStatus()
         {
         {
-            HttpServletRequest request = ((HttpServletRequest)(this.pageContext.getRequest()));
+            HttpServletRequest request = ((HttpServletRequest)(Object)(this.pageContext.getRequest()));
             Object anyType = new OrderHistoryRequestHelperFactory().getInstance(this.getPropertiesHashMap(), this.pageContext);
             if (this.status == null)
             {
                 String helperClass = JR.getClass(anyType);
                 Method method = helperClass.getMethod("setOrderStatus", null);
-                String result = ((String)(method.invoke(anyType, null)));
+                String result = ((String)(Object)(method.invoke(anyType, null)));
                 return result;
             }
             else
@@ -57,7 +57,7 @@ namespace AllBinary
                 String[] methodParams = new String[] (JR.getClass(this.status));
                 Method method = helperClass.getMethod("setOrderStatus", methodParams);
                 Object[] methodArgs = new Object[] (this.status);
-                String result = ((String)(method.invoke(anyType, methodArgs)));
+                String result = ((String)(Object)(method.invoke(anyType, methodArgs)));
                 return result;
             }
         }

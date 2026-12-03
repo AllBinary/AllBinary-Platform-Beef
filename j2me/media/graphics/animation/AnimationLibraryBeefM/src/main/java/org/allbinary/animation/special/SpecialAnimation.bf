@@ -38,7 +38,7 @@ namespace AllBinary
 
         public override void nextFrame()
         {
-        IndexedAnimationBehavior indexedAnimationBehavior = (((IndexedAnimationBehavior)(this.animationBehaviorP)));
+        IndexedAnimationBehavior indexedAnimationBehavior = (((IndexedAnimationBehavior)(Object)(this.animationBehaviorP)));
         indexedAnimationBehavior.loopIndex++;
         }
     

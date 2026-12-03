@@ -71,7 +71,7 @@ namespace AllBinary
             {
                 { JR.Throw(new JException(JR.cat("To Many Root Template Views: ", JR.str(componentsVector.size())))); return default; }
             }
-            TransformInfo transformInfoInterface = ((TransformInfo)(componentsVector.get(0)));
+            TransformInfo transformInfoInterface = ((TransformInfo)(Object)(componentsVector.get(0)));
             String viewName = transformInfoInterface.getName();
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
             {

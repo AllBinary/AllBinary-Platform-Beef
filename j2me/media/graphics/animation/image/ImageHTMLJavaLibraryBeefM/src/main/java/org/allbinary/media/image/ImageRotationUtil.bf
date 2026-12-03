@@ -43,20 +43,20 @@ namespace AllBinary
             Image originalPlayNImage = null;
             if (originalImage.isMutable())
             {
-                PlaynMutableImage originalHTMLImage = ((PlaynMutableImage)(originalImage));
-                originalPlayNImage = ((Image)(originalHTMLImage.getImage()));
+                PlaynMutableImage originalHTMLImage = ((PlaynMutableImage)(Object)(originalImage));
+                originalPlayNImage = ((Image)(Object)(originalHTMLImage.getImage()));
             }
             else
             {
-                PlaynImmutableImage originalHTMLImage = ((PlaynImmutableImage)(originalImage));
-                originalPlayNImage = ((Image)(originalHTMLImage.getImage()));
+                PlaynImmutableImage originalHTMLImage = ((PlaynImmutableImage)(Object)(originalImage));
+                originalPlayNImage = ((Image)(Object)(originalHTMLImage.getImage()));
             }
-            PlaynMutableImage htmlImage = ((PlaynMutableImage)(image));
-            CanvasImage canvasImage = ((CanvasImage)(htmlImage.getImage()));
+            PlaynMutableImage htmlImage = ((PlaynMutableImage)(Object)(image));
+            CanvasImage canvasImage = ((CanvasImage)(Object)(htmlImage.getImage()));
             CanvasSurface canvasSurface = htmlImage.getCanvasSurface(canvasImage);
             canvasSurface.translate(originalPlayNImage.width() / 2, originalPlayNImage.height() / 2);
             canvasSurface.rotate(((float)(JMath.toRadians(rotationInDegrees))));
-            canvasSurface.drawImage(originalPlayNImage, (-(originalPlayNImage.width())) / 2, (-(originalPlayNImage.height())) / 2);
+            canvasSurface.drawImage(originalPlayNImage, (-((originalPlayNImage.width()))) / 2, (-((originalPlayNImage.height()))) / 2);
             return image;
         }
         else

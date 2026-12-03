@@ -45,11 +45,11 @@ namespace AllBinary
         HashMap keysAndValues = StdUtil.getInstance().createHashMap();
         keysAndValues.put(this.NAME, name);
         HashMap hashMap = base.getRow(keysAndValues);
-        if (JString.compareTo((((String)(hashMap.get(this.NAME)))), name) != 0)
+        if (JString.compareTo((((String)(Object)(hashMap.get(this.NAME)))), name) != 0)
         {
             { JR.Throw(new JException("results do not match")); return default; }
         }
-        String value = ((String)(hashMap.get(this.VALUE)));
+        String value = ((String)(Object)(hashMap.get(this.VALUE)));
         return JLong.parseLong(value);
         }
     
@@ -93,7 +93,7 @@ namespace AllBinary
 
         public virtual void update(HashMap hashMap)
         {
-        base.updateWhere(this.NAME, ((String)(hashMap.get(this.NAME))), hashMap);
+        base.updateWhere(this.NAME, ((String)(Object)(hashMap.get(this.NAME))), hashMap);
         }
     
 

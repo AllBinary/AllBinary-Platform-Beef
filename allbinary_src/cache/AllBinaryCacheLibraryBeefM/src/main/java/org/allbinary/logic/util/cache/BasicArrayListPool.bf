@@ -35,7 +35,7 @@ namespace AllBinary
         int32 size = this.buffers.size();
         if (size > 0)
         {
-            return ((CacheableInterface)(this.buffers.removeAt(size - 1)));
+            return ((CacheableInterface)(Object)(this.buffers.removeAt(size - 1)));
         }
         else
         {
@@ -48,7 +48,7 @@ namespace AllBinary
         {
         for (int32 index = usedList.size(); (--index) >= 0; )
         {
-            CacheableInterface anyType = ((CacheableInterface)(usedList.objectArray[index]));
+            CacheableInterface anyType = ((CacheableInterface)(Object)(usedList.objectArray[index]));
             this.add(anyType);
         }
         usedList.clear();
@@ -59,7 +59,7 @@ namespace AllBinary
         {
         for (int32 index = usedList.size(); (--index) >= 0; )
         {
-            BasicArrayListCacheable list = ((BasicArrayListCacheable)(usedList.objectArray[index]));
+            BasicArrayListCacheable list = ((BasicArrayListCacheable)(Object)(usedList.objectArray[index]));
             if (list.size() == 0)
             {
                 usedList.removeAt(index);

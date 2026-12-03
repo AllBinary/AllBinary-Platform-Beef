@@ -45,13 +45,13 @@ namespace AllBinary
 
         public static void addListener(MyCanvasEventListener listener)
         {
-        MyCanvasEventService.listenerList.add(((String)(((String)(JR.getClass(listener))))), ((EventListener)(listener)));
+        MyCanvasEventService.listenerList.add(((String)(Object)(((String)(Object)(JR.getClass(listener))))), ((EventListener)(Object)(listener)));
         }
     
 
         public static void removeListener(MyCanvasEventListener listener)
         {
-        MyCanvasEventService.listenerList.remove(((String)(((String)(JR.getClass(listener))))), ((EventListener)(listener)));
+        MyCanvasEventService.listenerList.remove(((String)(Object)(((String)(Object)(JR.getClass(listener))))), ((EventListener)(Object)(listener)));
         }
     
 
@@ -64,31 +64,31 @@ namespace AllBinary
             {
                 if (JString.compareTo(evt.getCommand(), MyCanvasEventService.DELETE) == 0)
                 {
-                    (((MyCanvasEventListener)(listeners[i + 1]))).delete_(evt);
+                    (((MyCanvasEventListener)(Object)(listeners[i + 1]))).delete_(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyCanvasEventService.DUPLICATE) == 0)
                 {
-                    (((MyCanvasEventListener)(listeners[i + 1]))).duplicate(evt);
+                    (((MyCanvasEventListener)(Object)(listeners[i + 1]))).duplicate(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyCanvasEventService.SELECT) == 0)
                 {
-                    (((MyCanvasEventListener)(listeners[i + 1]))).select(evt);
+                    (((MyCanvasEventListener)(Object)(listeners[i + 1]))).select(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyCanvasEventService.ROTATE) == 0)
                 {
-                    (((MyCanvasEventListener)(listeners[i + 1]))).rotate(evt);
+                    (((MyCanvasEventListener)(Object)(listeners[i + 1]))).rotate(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyCanvasEventService.EXPLODE) == 0)
                 {
-                    (((MyCanvasEventListener)(listeners[i + 1]))).explode(evt);
+                    (((MyCanvasEventListener)(Object)(listeners[i + 1]))).explode(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyCanvasEventService.AUTOEXPLODE) == 0)
                 {
-                    (((MyCanvasEventListener)(listeners[i + 1]))).autoExplode(evt);
+                    (((MyCanvasEventListener)(Object)(listeners[i + 1]))).autoExplode(evt);
                 }
                 else if (JString.compareTo(evt.getCommand(), MyCanvasEventService.CENTER) == 0)
                 {
-                    (((MyCanvasEventListener)(listeners[i + 1]))).center(evt);
+                    (((MyCanvasEventListener)(Object)(listeners[i + 1]))).center(evt);
                 }
             }
         }

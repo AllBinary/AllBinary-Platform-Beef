@@ -53,7 +53,7 @@ namespace AllBinary
         {
             GameConfigurationCentral.SINGLETON = new GameConfigurationCentral();
         }
-        return ((GameConfigurationCentral)(GameConfigurationCentral.SINGLETON));
+        return ((GameConfigurationCentral)(Object)(GameConfigurationCentral.SINGLETON));
         }
     
 
@@ -92,7 +92,7 @@ namespace AllBinary
             {
                 ABHashtable hashtable = keyValuePersistance.get(0);
                 Object anyType = ((Object)(this.SCALE.getName()));
-                String value = ((String)(hashtable.get(anyType)));
+                String value = ((String)(Object)(hashtable.get(anyType)));
                 this.SCALE.setValue(smallIntegerSingletonFactory.getAt(JInteger.valueOf(value).intValue()));
             }
             else

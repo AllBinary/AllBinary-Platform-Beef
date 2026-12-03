@@ -24,10 +24,10 @@ namespace AllBinary
 
         public this(StoreFrontInterface storeFrontInterface)
         {
-        this.storeFrontAdvertisementsStatisticsInterface = ((StoreFrontAdvertisementsStatisticsInterface)(new StoreFrontAdvertisementsStatistics(storeFrontInterface)));
-        this.storeFrontUsersStatisticsInterface = ((StoreFrontUsersStatisticsInterface)(new StoreFrontUsersStatistics(storeFrontInterface)));
-        this.storeFrontInventoryStatisticsInterface = ((StoreFrontInventoryStatisticsInterface)(new StoreFrontInventoryStatistics(storeFrontInterface)));
-        this.storeFrontOrderHistoryStatisticsInterface = ((StoreFrontOrdersHistoryStatisticsInterface)(new StoreFrontOrdersHistoryStatistics(storeFrontInterface)));
+        this.storeFrontAdvertisementsStatisticsInterface = ((StoreFrontAdvertisementsStatisticsInterface)(Object)(new StoreFrontAdvertisementsStatistics(storeFrontInterface)));
+        this.storeFrontUsersStatisticsInterface = ((StoreFrontUsersStatisticsInterface)(Object)(new StoreFrontUsersStatistics(storeFrontInterface)));
+        this.storeFrontInventoryStatisticsInterface = ((StoreFrontInventoryStatisticsInterface)(Object)(new StoreFrontInventoryStatistics(storeFrontInterface)));
+        this.storeFrontOrderHistoryStatisticsInterface = ((StoreFrontOrdersHistoryStatisticsInterface)(Object)(new StoreFrontOrdersHistoryStatistics(storeFrontInterface)));
         }
     
 

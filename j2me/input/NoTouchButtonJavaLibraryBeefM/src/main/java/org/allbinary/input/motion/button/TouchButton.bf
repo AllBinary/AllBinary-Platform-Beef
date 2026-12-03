@@ -40,7 +40,7 @@ namespace AllBinary
         {
             this.jfields_TouchButton();
         this.touchButtonInput = touchButtonInput;
-        this.animationInterface = ((Animation)(animationInterface));
+        this.animationInterface = ((Animation)(Object)(animationInterface));
         this.rawRectangle = rawRectangle;
         this.cellPosition = cellPosition;
         this.xBorder = xBorder;

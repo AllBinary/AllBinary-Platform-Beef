@@ -18,7 +18,7 @@ namespace AllBinary
     {
     
 
-        public this(Object anyType, AnimationBehavior animationBehavior) : base((((ImageArrayRotationAnimationInfo)(anyType))).getImageArray(), (((ImageArrayRotationAnimationInfo)(anyType))).getAngleInfoP(), (((ImageArrayRotationAnimationInfo)(anyType))).getTotalAngle(), (((ImageArrayRotationAnimationInfo)(anyType))).getDx(), (((ImageArrayRotationAnimationInfo)(anyType))).getDy(), animationBehavior)
+        public this(Object anyType, AnimationBehavior animationBehavior) : base((((ImageArrayRotationAnimationInfo)(Object)(anyType))).getImageArray(), (((ImageArrayRotationAnimationInfo)(Object)(anyType))).getAngleInfoP(), (((ImageArrayRotationAnimationInfo)(Object)(anyType))).getTotalAngle(), (((ImageArrayRotationAnimationInfo)(Object)(anyType))).getDx(), (((ImageArrayRotationAnimationInfo)(Object)(anyType))).getDy(), animationBehavior)
         {
         
         }

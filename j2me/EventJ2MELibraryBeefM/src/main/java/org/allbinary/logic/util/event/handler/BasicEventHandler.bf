@@ -48,7 +48,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            eventListenerInterface = ((EventListenerInterface)(vector.get(index)));
+            eventListenerInterface = ((EventListenerInterface)(Object)(vector.get(index)));
             this.addListenerInterface(eventListenerInterface);
         }
         }
@@ -60,7 +60,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            eventListenerInterface = ((EventListenerInterface)(vector.get(index)));
+            eventListenerInterface = ((EventListenerInterface)(Object)(vector.get(index)));
             this.removeListener(eventListenerInterface);
         }
         }
@@ -103,7 +103,7 @@ namespace AllBinary
         while (index < this.eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(this.eventListenerInterfaceList.get(index)));
+                eventListenerInterface = ((EventListenerInterface)(Object)(this.eventListenerInterfaceList.get(index)));
                 this.process(eventObject, eventListenerInterface);
             }
             if (JR.jcatching)
@@ -138,7 +138,7 @@ namespace AllBinary
         while (index < this.eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(this.eventListenerInterfaceList.get(index)));
+                eventListenerInterface = ((EventListenerInterface)(Object)(this.eventListenerInterfaceList.get(index)));
                 stringBuffer.append_(this.eventStrings.LISTENER_LABEL);
                 stringBuffer.append_(JR.toString(eventListenerInterface));
             }

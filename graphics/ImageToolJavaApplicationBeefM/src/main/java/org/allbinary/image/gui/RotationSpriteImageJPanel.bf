@@ -136,8 +136,8 @@ namespace AllBinary
                     BufferedImage[] bufferedImageArray = imageProcessorInput.getBufferedImageArray();
                     for (int32 index = 0; index < ((int32)bufferedImageArray.Count); index++)
                     {
-                        Object totalFrames = JInteger.valueOf(((String)(this.jouter.totalFramesJComboBox.getSelectedItem())));
-                        Object totalAngle = JInteger.valueOf(((String)(this.jouter.totalAngleJComboBox.getSelectedItem())));
+                        Object totalFrames = JInteger.valueOf(((String)(Object)(this.jouter.totalFramesJComboBox.getSelectedItem())));
+                        Object totalAngle = JInteger.valueOf(((String)(Object)(this.jouter.totalAngleJComboBox.getSelectedItem())));
                         generatedBufferedImageArray = ImageJ2SERotationUtil.getInstance().getRotatedImages(bufferedImageArray[index], totalFrames, totalAngle);
                         this.jouter.result = ImageJ2SERotationUtil.getInstance().createSpriteImage(generatedBufferedImageArray);
                         this.jouter.getParent().repaint();
@@ -150,7 +150,7 @@ namespace AllBinary
                             logUtil.putF(JR.cat("New File Path: ", JR.str(filePath)), this, this.jouter.commonStrings.RUN);
                             file = new File(filePath);
                         }
-                        bool isWritten = ImageIO.write(((RenderedImage)(this.jouter.result)), this.jouter.imageStrings.PNG, file);
+                        bool isWritten = ImageIO.write(((RenderedImage)(Object)(this.jouter.result)), this.jouter.imageStrings.PNG, file);
                         logUtil.putF(JR.cat(JR.cat(JR.cat("File: ", JR.str(file)), " Wrote: "), JR.str(isWritten)), this, this.jouter.commonStrings.RUN);
                     }
                 }

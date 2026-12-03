@@ -46,7 +46,7 @@ namespace AllBinary
             this.canvasJPanelList.add(canvasJPanel);
             this.selectedFrame = 0;
             this.propertiesJPanel.set(this.workAreaJTreeJPanel);
-            this.canvasHolderJPanel.add(((Component)(canvasJPanel)));
+            this.canvasHolderJPanel.add(((Component)(Object)(canvasJPanel)));
         }
         if (JR.jcatching)
         {
@@ -67,12 +67,12 @@ namespace AllBinary
             int32 numberOfFrames = canvasNodeList.size();
             for (int32 index = 0; index < numberOfFrames; index++)
             {
-                Node node = ((Node)(canvasNodeList.get(index)));
+                Node node = ((Node)(Object)(canvasNodeList.get(index)));
                 CanvasJPanel canvasJPanel = new CanvasJPanel(this.workAreaJTreeJPanel, this.getSize(), new CanvasDom(node));
                 this.canvasJPanelList.add(canvasJPanel);
             }
             this.selectedFrame = 0;
-            this.canvasHolderJPanel.add(((Component)(this.getCurrentFrame())));
+            this.canvasHolderJPanel.add(((Component)(Object)(this.getCurrentFrame())));
             this.propertiesJPanel.set(this.workAreaJTreeJPanel);
         }
         if (JR.jcatching)
@@ -126,7 +126,7 @@ namespace AllBinary
         this.propertiesJPanel = new PropertiesJPanel();
         gridBagLayout.setConstraints(this.propertiesJPanel, gridBagConstraints);
         this.innerJPanel.add(this.propertiesJPanel);
-        MyCanvasEventService.addListener(((MyCanvasEventListener)(this)));
+        MyCanvasEventService.addListener(((MyCanvasEventListener)(Object)(this)));
         }
     
 
@@ -136,7 +136,7 @@ namespace AllBinary
         int32 size = this.canvasJPanelList.size();
         for (int32 index = 0; index < size; index++)
         {
-            CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.canvasJPanelList.get(index)));
+            CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.canvasJPanelList.get(index)));
             canvasJPanelHashMap.put(canvasJPanel.getTreeNode(), JR.boxInteger(index));
         }
         return canvasJPanelHashMap;
@@ -181,7 +181,7 @@ namespace AllBinary
 
         public virtual void enableCanvas()
         {
-        this.canvasHolderJPanel.add(((Component)(this.getCurrentFrame())));
+        this.canvasHolderJPanel.add(((Component)(Object)(this.getCurrentFrame())));
         }
     
 
@@ -210,7 +210,7 @@ namespace AllBinary
         int32 size = this.canvasJPanelList.size();
         for (int32 index = 0; index < size; index++)
         {
-            CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.canvasJPanelList.get(index)));
+            CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.canvasJPanelList.get(index)));
             canvasJPanel.getGrid().setZoom(canvasJPanel.getGrid().getZoom() + factor);
         }
         }
@@ -218,7 +218,7 @@ namespace AllBinary
 
         public virtual CanvasJPanel getCurrentFrame()
         {
-        return ((CanvasJPanel)(this.canvasJPanelList.get(this.selectedFrame)));
+        return ((CanvasJPanel)(Object)(this.canvasJPanelList.get(this.selectedFrame)));
         }
     
 
@@ -238,7 +238,7 @@ namespace AllBinary
         if (canvasJPanelHashMap.containsKey(treeNode))
         {
             Object frameInteger = ((Object)(canvasJPanelHashMap.get(treeNode)));
-            CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.canvasJPanelList.get(JR.intValue(frameInteger))));
+            CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.canvasJPanelList.get(JR.intValue(frameInteger))));
             this.initDuplicate(canvasJPanel.duplicate());
         }
         }
@@ -249,7 +249,7 @@ namespace AllBinary
         int32 incrementAngle = (totalAngle / increments);
         for (int32 index = 1; index < increments; index++)
         {
-            CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.getCurrentFrame()));
+            CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.getCurrentFrame()));
             CanvasJPanel newCanvasJPanel = canvasJPanel.duplicate();
             newCanvasJPanel.setAngle(incrementAngle * index);
             this.initDuplicate(newCanvasJPanel);
@@ -259,7 +259,7 @@ namespace AllBinary
 
         public virtual void explodeAll()
         {
-        CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.getCurrentFrame()));
+        CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.getCurrentFrame()));
         canvasJPanel.explodeAll();
         }
     
@@ -268,7 +268,7 @@ namespace AllBinary
         {
         for (int32 index = 1; index < numberOfFrames; index++)
         {
-            CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.getCurrentFrame()));
+            CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.getCurrentFrame()));
             CanvasJPanel newCanvasJPanel = canvasJPanel.duplicate();
             newCanvasJPanel.explode(index + 1, explodeType);
             this.initDuplicate(newCanvasJPanel);
@@ -278,7 +278,7 @@ namespace AllBinary
 
         public virtual void autoMirror()
         {
-        CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.getCurrentFrame()));
+        CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.getCurrentFrame()));
         CanvasJPanel newCanvasJPanel = canvasJPanel.duplicate();
         newCanvasJPanel.mirror();
         this.initDuplicate(newCanvasJPanel);
@@ -289,7 +289,7 @@ namespace AllBinary
         {
         if (index < this.canvasJPanelList.size())
         {
-            CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.canvasJPanelList.get(index)));
+            CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.canvasJPanelList.get(index)));
             if (canvasJPanel != null)
             {
                 this.canvasHolderJPanel.removeAll();
@@ -331,7 +331,7 @@ namespace AllBinary
         int32 size = this.canvasJPanelList.size();
         for (int32 index = 0; index < size; index++)
         {
-            CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.canvasJPanelList.get(index)));
+            CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.canvasJPanelList.get(index)));
             framesNode.appendChild(canvasJPanel.toDom());
         }
         workAreaNode.appendChild(nameNode);
@@ -415,7 +415,7 @@ namespace AllBinary
         HashMap canvasJPanelHashMap = this.getCanvasHashMap();
         MutableTreeNode treeNode = evt.getTreeNode();
         Object frameInt = ((Object)(canvasJPanelHashMap.get(evt.getTreeNode())));
-        CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.canvasJPanelList.get(JR.intValue(frameInt))));
+        CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.canvasJPanelList.get(JR.intValue(frameInt))));
         if (canvasJPanel != null)
         {
             canvasJPanel.addAngle(evt.getAngle());
@@ -439,7 +439,7 @@ namespace AllBinary
 
         public virtual void center()
         {
-        CanvasJPanel canvasJPanel = ((CanvasJPanel)(this.getCurrentFrame()));
+        CanvasJPanel canvasJPanel = ((CanvasJPanel)(Object)(this.getCurrentFrame()));
         canvasJPanel.center();
         }
     

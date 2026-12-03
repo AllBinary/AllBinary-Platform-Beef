@@ -49,7 +49,7 @@ namespace AllBinary
             Object isValid = this.body.isValid();
             if (JR.same(isValid, true))
             {
-                CustomizerUtil.getInstance().insert(this.getTransformInfoInterface(), ((DomNodeInterface)(this.body)));
+                CustomizerUtil.getInstance().insert(this.getTransformInfoInterface(), ((DomNodeInterface)(Object)(this.body)));
             }
             return isValid;
         }

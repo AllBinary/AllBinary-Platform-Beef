@@ -50,7 +50,7 @@ namespace AllBinary
         {
             this.jfields_ThemeValidation();
         this.transformInfoInterface = transformInfoInterface;
-        AbPath categoryThemeAbPath = new AbPath(((String)(hashMap.get(ThemeData.getInstance().PATH))), StringUtil.getInstance().EMPTY_STRING);
+        AbPath categoryThemeAbPath = new AbPath(((String)(Object)(hashMap.get(ThemeData.getInstance().PATH))), StringUtil.getInstance().EMPTY_STRING);
         AbPathData pathData = AbPathData.getInstance();
         PathUtil pathUtil = PathUtil.getInstance();
         this.categoryAbPath = pathUtil.removeNameFromPath(JR.toString(categoryThemeAbPath));
@@ -90,7 +90,7 @@ namespace AllBinary
         {
         CategoryFactoryInterface categoryFactoryInterface = new StoreThemeCategoryFactory(this.getTransformInfoInterface());
         CategoryLoaderInterface categoryLoaderInterface = CategoryLoaderFactory.getInstance(categoryFactoryInterface);
-        StoreThemeCategoryInterface rootStoreThemeCategoryInterface = ((StoreThemeCategoryInterface)(categoryFactoryInterface.getRootInstance()));
+        StoreThemeCategoryInterface rootStoreThemeCategoryInterface = ((StoreThemeCategoryInterface)(Object)(categoryFactoryInterface.getRootInstance()));
         this.init(rootStoreThemeCategoryInterface);
         }
     
@@ -141,7 +141,7 @@ namespace AllBinary
             Document document = DomDocumentHelper.create(cryptFileReader.get(cssStyleFileAbPath));
             this.styleValidationInterface = new CssStyleValidation(document);
         }
-        return ((CssStyleValidation)(this.styleValidationInterface));
+        return ((CssStyleValidation)(Object)(this.styleValidationInterface));
         }
     
 
@@ -246,7 +246,7 @@ namespace AllBinary
         public virtual Node toXmlNode(Document document)
         {
         Node node = ModDomHelper.createNameValueNodes(document, ThemeData.getInstance().NAME, this.toHashMap());
-        DomNodeInterface domNodeInterface = ((DomNodeInterface)(this.getCssStyleValidation()));
+        DomNodeInterface domNodeInterface = ((DomNodeInterface)(Object)(this.getCssStyleValidation()));
         node.appendChild(domNodeInterface.toXmlNode(document));
         return node;
         }

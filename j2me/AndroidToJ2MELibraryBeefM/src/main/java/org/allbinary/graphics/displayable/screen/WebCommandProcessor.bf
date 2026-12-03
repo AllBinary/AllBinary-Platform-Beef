@@ -50,9 +50,9 @@ namespace AllBinary
         public virtual void process(CommandListener midletCommandListener, Command command, Canvas canvas)
         {
         {
-            Context context = ((Context)(this.aboutCommandProcessor.getContext()));
+            Context context = ((Context)(Object)(this.aboutCommandProcessor.getContext()));
             Intent intent = new Intent(context, TsUtil.getInstance().getClassClassLoader(this).loadClass(this.WEB_VIEW_ACTIVITY));
-            intent.putExtra(this.aboutCommandProcessor.URL, ((String)(this.list.removeAt(0))));
+            intent.putExtra(this.aboutCommandProcessor.URL, ((String)(Object)(this.list.removeAt(0))));
             intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
             context.startActivity(intent);
         }

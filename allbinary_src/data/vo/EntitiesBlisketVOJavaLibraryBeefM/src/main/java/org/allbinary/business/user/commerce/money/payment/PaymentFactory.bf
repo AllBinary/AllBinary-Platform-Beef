@@ -27,7 +27,7 @@ namespace AllBinary
         {
         LogUtil logUtil = LogUtil.getInstance();
         {
-            return ((PaymentInterface)(new Payment(request)));
+            return ((PaymentInterface)(Object)(new Payment(request)));
         }
         if (JR.jcatching)
         {

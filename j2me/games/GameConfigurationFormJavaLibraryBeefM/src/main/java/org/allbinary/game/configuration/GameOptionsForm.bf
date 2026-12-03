@@ -55,7 +55,7 @@ namespace AllBinary
             Object listCanBeNull = hashtable.get(key);
             if (listCanBeNull != null)
             {
-                BasicArrayList list = ((BasicArrayList)(listCanBeNull));
+                BasicArrayList list = ((BasicArrayList)(Object)(listCanBeNull));
                 if (list.contains(SensorFeatureFactory.getInstance().SIMULATED_ORIENTATION_SENSORS))
                 {
                     this.addTextFields();
@@ -74,7 +74,7 @@ namespace AllBinary
         TextField textField = null;
         for (int32 index = 0; index < size; index++)
         {
-            gameConfigurationTextInput = ((GameConfigurationTextInput)(hashtable.get(((Object)(objectArray[index])))));
+            gameConfigurationTextInput = ((GameConfigurationTextInput)(Object)(hashtable.get(((Object)(objectArray[index])))));
             textField = new TextField(gameConfigurationTextInput.getLabel(), gameConfigurationTextInput.getText(), 30, TextField.ANY);
             this.meUtil.appendItem(this, textField);
         }
@@ -93,7 +93,7 @@ namespace AllBinary
         GameConfigurationGauge gauge = null;
         for (int32 index = 0; index < size; index++)
         {
-            gameConfiguration = ((GameConfiguration)(list.objectArray[index]));
+            gameConfiguration = ((GameConfiguration)(Object)(list.objectArray[index]));
             stringMaker.delete_(0, stringMaker.length());
             this.logUtil.putF(JR.toString(stringMaker.append_(NAME).append_(JR.toString(gameConfiguration))), this, METHOD_NAME);
             gauge = new GameConfigurationGauge(gameConfiguration);
@@ -123,11 +123,11 @@ namespace AllBinary
             item = this.get(index);
             if ((item is GameConfigurationGauge))
             {
-                GameConfigurationUtil.getInstance().update(((GameConfigurationGauge)(item)));
+                GameConfigurationUtil.getInstance().update(((GameConfigurationGauge)(Object)(item)));
             }
             else if ((item is TextField))
             {
-                GameConfigurationTextInput.update(((TextField)(item)));
+                GameConfigurationTextInput.update(((TextField)(Object)(item)));
             }
         }
         GameConfigurationUtil.getInstance().updateCompetitionValue();

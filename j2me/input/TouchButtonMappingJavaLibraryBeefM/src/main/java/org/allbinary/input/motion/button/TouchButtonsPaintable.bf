@@ -43,12 +43,12 @@ namespace AllBinary
         TouchButton touchButton = null;
         for (int32 index = list.size(); (--index) >= 0; )
         {
-            touchButton = ((TouchButton)(list.objectArray[index]));
+            touchButton = ((TouchButton)(Object)(list.objectArray[index]));
             touchButton.paint(graphics);
         }
         for (int32 index = list.size(); (--index) >= 0; )
         {
-            touchButton = ((TouchButton)(list.objectArray[index]));
+            touchButton = ((TouchButton)(Object)(list.objectArray[index]));
             touchButton.paintHint(graphics);
         }
         }

@@ -27,7 +27,7 @@ namespace AllBinary
         if (OpenGLFeatureUtil.getInstance().isAnyThreed())
         {
             FeaturedAnimationInterfaceFactoryInterfaceFactory featuredAnimationInterfaceFactoryInterfaceFactory = FeaturedAnimationInterfaceFactoryInterfaceFactory.getInstance();
-            HealthBarAnimationInterfaceFactory healthBarAnimationInterfaceFactory = ((HealthBarAnimationInterfaceFactory)(featuredAnimationInterfaceFactoryInterfaceFactory.get(Health.NAME)));
+            HealthBarAnimationInterfaceFactory healthBarAnimationInterfaceFactory = ((HealthBarAnimationInterfaceFactory)(Object)(featuredAnimationInterfaceFactoryInterfaceFactory.get(Health.NAME)));
             return new HealthBar(layerInterface, healthInterface, healthBarAnimationInterfaceFactory.getInstanceByLocation(layerInterface, location), direction);
         }
         else

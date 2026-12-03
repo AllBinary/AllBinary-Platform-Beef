@@ -35,7 +35,7 @@ namespace AllBinary
         BaseTouchInput baseTouchInput = null;
         for (int32 index = 0; index < size; index++)
         {
-            baseTouchInput = ((BaseTouchInput)(this.baseTouchInputList.get(index)));
+            baseTouchInput = ((BaseTouchInput)(Object)(this.baseTouchInputList.get(index)));
             list.addAllList(baseTouchInput.getList());
         }
         }

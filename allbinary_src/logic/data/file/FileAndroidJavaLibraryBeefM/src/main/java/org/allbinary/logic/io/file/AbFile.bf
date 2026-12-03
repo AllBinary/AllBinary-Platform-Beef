@@ -201,25 +201,25 @@ namespace AllBinary
 
         public virtual String[] listWithFilter(FilenameFilter filter)
         {
-        return File.list(filter);
+        return this.file.list(filter);
         }
     
 
         public virtual Object[] listFiles()
         {
-        return ((Object[])(this.file.listFiles()));
+        return ((Object[])(Object)(this.file.listFiles()));
         }
     
 
         public virtual Object[] listFilesFileNameFilter(FilenameFilter filter)
         {
-        return ((Object[])(this.file.listFiles(filter)));
+        return ((Object[])(Object)(this.file.listFiles(filter)));
         }
     
 
         public virtual Object[] listFilesFileFilter(FileFilter filter)
         {
-        return ((Object[])(this.file.listFiles(filter)));
+        return ((Object[])(Object)(this.file.listFiles(filter)));
         }
     
 

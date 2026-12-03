@@ -50,7 +50,7 @@ namespace AllBinary
 
         public virtual BasicColor getAndOrCreate(Object integer)
         {
-        BasicColor basicColor = ((BasicColor)(this.hashtable.get(integer)));
+        BasicColor basicColor = ((BasicColor)(Object)(this.hashtable.get(integer)));
         if (basicColor == null)
         {
             basicColor = BasicColorFactory.getInstance().createInstance(JR.intValue(integer));

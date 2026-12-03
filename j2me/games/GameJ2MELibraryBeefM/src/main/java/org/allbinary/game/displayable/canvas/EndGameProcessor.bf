@@ -42,7 +42,7 @@ namespace AllBinary
             {
                 if (JR.same(this.gameCanvas.getGameState(), this.gameStateFactory.SHOW_END_RESULT_GAME_STATE))
                 {
-                    HighScoresHelperBase highScoresBase = ((HighScoresHelperBase)(this.gameCanvas.highScoresHelper));
+                    HighScoresHelperBase highScoresBase = ((HighScoresHelperBase)(Object)(this.gameCanvas.highScoresHelper));
                     HighScores highScores = highScoresBase.getSelectedHighScores();
                     if (!JR.same(highScores, NullHighScoresSingletonFactory.getInstance()))
                     {

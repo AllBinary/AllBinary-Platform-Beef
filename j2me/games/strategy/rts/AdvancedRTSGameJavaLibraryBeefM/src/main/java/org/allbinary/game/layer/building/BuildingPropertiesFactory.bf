@@ -68,7 +68,7 @@ namespace AllBinary
         Paintable healthBar = NullPaintable.getInstance();
         if (Features.getInstance().isFeature(GameFeatureFactory.getInstance().HEALTH_BARS))
         {
-            healthBar = new HealthBar(buildingLayer, buildingLayer.getHealthInterface(), new HealthBarTwodAnimation(((AllBinaryLayer)(buildingLayer)), BasicHudFactory.getInstance().BOTTOMLEFT), -1);
+            healthBar = new HealthBar(buildingLayer, buildingLayer.getHealthInterface(), new HealthBarTwodAnimation(((AllBinaryLayer)(Object)(buildingLayer)), BasicHudFactory.getInstance().BOTTOMLEFT), -1);
         }
         return healthBar;
         }

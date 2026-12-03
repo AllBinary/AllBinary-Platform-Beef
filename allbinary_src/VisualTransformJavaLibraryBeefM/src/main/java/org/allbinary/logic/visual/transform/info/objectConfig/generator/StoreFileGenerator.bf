@@ -32,18 +32,18 @@ namespace AllBinary
         public this(TransformInfoInterface transformInfoInterface)
         {
             this.jfields_StoreFileGenerator();
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(transformInfoInterface));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(transformInfoInterface));
         WeblisketSession weblisketSession = new WeblisketSession(httpTransformInfoInterface.getPropertiesHashMap(), httpTransformInfoInterface.getPageContext());
         StringMaker stringBuffer = new StringMaker();
         stringBuffer.append_(URLGLOBALS.getWebappPath());
         stringBuffer.append_(weblisketSession.getStoreName());
         stringBuffer.append_(AbPathData.getInstance().SEPARATOR);
         AbPath abPath = new AbPath(JR.toString(stringBuffer), StringUtil.getInstance().EMPTY_STRING);
-        String fileName = ((String)(httpTransformInfoInterface.getPropertiesHashMap().get(InputOutputTypeData.getInstance().FILE)));
+        String fileName = ((String)(Object)(httpTransformInfoInterface.getPropertiesHashMap().get(InputOutputTypeData.getInstance().FILE)));
         StringValidationUtil stringValidationUtil = StringValidationUtil.getInstance();
         if (stringValidationUtil.isEmpty(fileName))
         {
-            TransformInfoHttpStoreInterface transformInfoHttpStoreInterface = ((TransformInfoHttpStoreInterface)(transformInfoInterface));
+            TransformInfoHttpStoreInterface transformInfoHttpStoreInterface = ((TransformInfoHttpStoreInterface)(Object)(transformInfoInterface));
             fileName = JString.substring(transformInfoInterface.getName(), JString.length(transformInfoHttpStoreInterface.getStoreName()) + 1);
             HashMap outputMappingHashMap = StdUtil.getInstance().createHashMap();
             outputMappingHashMap.put(TransformInfosData.getInstance().PREVIEW, "Preview");
@@ -56,7 +56,7 @@ namespace AllBinary
         {
             { JR.Throw(new JException("TransformInfoObjectConfigGenerator FileName Not Specified")); return; }
         }
-        String tempOutput = ((String)(httpTransformInfoInterface.getPropertiesHashMap().get(InputOutputTypeData.getInstance().NAME)));
+        String tempOutput = ((String)(Object)(httpTransformInfoInterface.getPropertiesHashMap().get(InputOutputTypeData.getInstance().NAME)));
         if (stringValidationUtil.isEmpty(tempOutput))
         {
             tempOutput = InputOutputTypeData.getInstance().DEFAULT;

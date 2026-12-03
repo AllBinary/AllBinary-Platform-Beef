@@ -35,7 +35,7 @@ namespace AllBinary
         int32 size = this.streetAddressList.size();
         for (int32 index = 0; index < size; index++)
         {
-            StreetAddress streetAddress = ((StreetAddress)(this.streetAddressList.get(index)));
+            StreetAddress streetAddress = ((StreetAddress)(Object)(this.streetAddressList.get(index)));
             if (JR.same(streetAddress.isValid(), false))
             {
                 this.streetAddressList.remove(streetAddress);

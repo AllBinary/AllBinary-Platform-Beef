@@ -58,14 +58,14 @@ namespace AllBinary
         this.surroundingCellPositions[1] = geographicMapCellPositionFactory.getAt(column, row + 1);
         this.surroundingCellPositions[2] = geographicMapCellPositionFactory.getAt(column - 1, row);
         this.surroundingCellPositions[3] = geographicMapCellPositionFactory.getAt(column + 1, row);
-        BaseRaceTrackGeographicMap baseRaceTrackGeographicMap = ((BaseRaceTrackGeographicMap)(this.raceTrackGeographicMap));
-        RaceTrackGeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(baseRaceTrackGeographicMap.getGeographicMapCellTypeFactory()));
+        BaseRaceTrackGeographicMap baseRaceTrackGeographicMap = ((BaseRaceTrackGeographicMap)(Object)(this.raceTrackGeographicMap));
+        RaceTrackGeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = ((RaceTrackGeographicMapCellTypeFactory)(Object)(baseRaceTrackGeographicMap.getGeographicMapCellTypeFactory()));
         GeographicMapCellPosition geographicMapCellPosition = null;
         RaceTrackGeographicMapCellType raceTrackGeographicMapCellType = null;
         for (int32 index = ((int32)this.surroundingCellPositions.Count); (--index) >= 0; )
         {
             geographicMapCellPosition = this.surroundingCellPositions[index];
-            raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(this.raceTrackGeographicMap.getCellTypeAt(geographicMapCellPosition)));
+            raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(Object)(this.raceTrackGeographicMap.getCellTypeAt(geographicMapCellPosition)));
             if (!(raceTrackGeographicMapCellTypeFactory.isPath(raceTrackGeographicMapCellType)))
             {
                 nonRoadGeographicMapCellPosition = geographicMapCellPosition;
@@ -85,7 +85,7 @@ namespace AllBinary
 
         public override void drop(AllBinaryLayerManager allBinaryLayerManager, int32 index)
         {
-        GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(this.list.get(index)));
+        GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(this.list.get(index)));
         GeographicMapCellPosition randomGeographicMapCellPosition = this.getFirstNonRoadAdjacentCellPosition(geographicMapCellPosition.getColumn(), geographicMapCellPosition.getRow());
         if (randomGeographicMapCellPosition == null)
         {
@@ -109,7 +109,7 @@ namespace AllBinary
             int32 y = point.getY();
             int32 z = point.getZ();
             AllBinaryLayer layerInterface = RaceTrackAdjacentDropLayerFactory.getInstance().getRandomInstance().getNextInstance(this.hashtable, x, y, z);
-            BaseRaceTrackGeographicMap baseRaceTrackGeographicMap = ((BaseRaceTrackGeographicMap)(this.raceTrackGeographicMap));
+            BaseRaceTrackGeographicMap baseRaceTrackGeographicMap = ((BaseRaceTrackGeographicMap)(Object)(this.raceTrackGeographicMap));
             BasicArrayList list = this.layerCoveringCellPositionsUtil.getAll(baseRaceTrackGeographicMap, randomGeographicMapCellPosition, layerInterface, new BasicArrayListD());
             if (dropCellPositionHistory.anyCellPositionWithDrop(list))
             {
@@ -118,7 +118,7 @@ namespace AllBinary
             GeographicMapCellType geographicMapCellType = null;
             for (int32 index2 = list.size(); (--index2) >= 0; )
             {
-                geographicMapCellType = this.raceTrackGeographicMap.getCellTypeAt(((GeographicMapCellPosition)(list.get(index2))));
+                geographicMapCellType = this.raceTrackGeographicMap.getCellTypeAt(((GeographicMapCellPosition)(Object)(list.get(index2))));
                 if (this.raceTrackGeographicMapCellTypeFactory.isPath(geographicMapCellType))
                 {
                     return;

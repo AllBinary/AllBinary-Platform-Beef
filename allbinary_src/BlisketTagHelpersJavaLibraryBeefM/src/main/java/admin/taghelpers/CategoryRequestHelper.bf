@@ -41,7 +41,7 @@ namespace AllBinary
         {
             this.jfields_CategoryRequestHelper();
         {
-            this.request = ((HttpServletRequest)(pageContext.getRequest()));
+            this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
             this.pageContext = pageContext;
             this.hashMap = hashMap;
             this.getXmlData();
@@ -67,11 +67,11 @@ namespace AllBinary
             int32 size = ((int32)keyArray.Count);
             if (size > 0)
             {
-                String xmlRequest = ((String)(keyArray[0]));
+                String xmlRequest = ((String)(Object)(keyArray[0]));
                 int32 index = 1;
                 while ((index < size) && (!(JString.startsWith(xmlRequest, CategoryRequestHelper.categoryRequest))))
                 {
-                    xmlRequest = ((String)(keyArray[index]));
+                    xmlRequest = ((String)(Object)(keyArray[index]));
                     if (JString.startsWith(xmlRequest, CategoryRequestHelper.categoryRequest))
                     {
                         break;
@@ -90,7 +90,7 @@ namespace AllBinary
                 this.setCategoryLoader(requestNode);
                 Node parentCategoryNode = DomSearchHelper.getNode(categoryData.PARENT, requestNode.getChildNodes());
                 Node categoryNode = DomSearchHelper.getNode(categoryData.NAME, parentCategoryNode.getChildNodes());
-                this.categoryInterface = ((CategoryInterface)(new StoreCategoryFactory(this.transformInfoInterface).getRootInstanceFromNode(categoryNode)));
+                this.categoryInterface = ((CategoryInterface)(Object)(new StoreCategoryFactory(this.transformInfoInterface).getRootInstanceFromNode(categoryNode)));
                 this.categoryInterface = this.categoryLoaderInterface.get(this.categoryInterface);
                 if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPER))
                 {
@@ -104,7 +104,7 @@ namespace AllBinary
                     {
                         this.logUtil.putF("Loading Child Category", this, "getXmlData()");
                     }
-                    this.childCategoryInterface = ((CategoryInterface)(new StoreCategoryFactory(this.transformInfoInterface).getInstance(childCategoryNode)));
+                    this.childCategoryInterface = ((CategoryInterface)(Object)(new StoreCategoryFactory(this.transformInfoInterface).getInstance(childCategoryNode)));
                     if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPER))
                     {
                         this.childCategoryInterface.log();
@@ -137,7 +137,7 @@ namespace AllBinary
             if (storeName != null)
             {
                 StoreFrontInterface storeFrontInterface = StoreFrontFactory.getInstance(storeName);
-                this.transformInfoInterface = ((TransformInfoInterface)(new TransformInfoBasic(storeFrontInterface, this.hashMap, this.pageContext)));
+                this.transformInfoInterface = ((TransformInfoInterface)(Object)(new TransformInfoBasic(storeFrontInterface, this.hashMap, this.pageContext)));
                 if (this.transformInfoInterface == null)
                 {
                     { JR.Throw(new JException("TransformInfo null")); return; }

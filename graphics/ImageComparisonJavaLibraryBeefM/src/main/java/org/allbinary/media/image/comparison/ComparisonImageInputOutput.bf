@@ -36,7 +36,7 @@ namespace AllBinary
         CommonStrings commonStrings = CommonStrings.getInstance();
         if (frame > 0)
         {
-            ImageComparisonResultFrameCacheable imageComparisonResultFrameCacheable = ((ImageComparisonResultFrameCacheable)((((AutomaticCacheInterface)(ImageComparisonResultCacheSingleton.getInstance()))).get(frame)));
+            ImageComparisonResultFrameCacheable imageComparisonResultFrameCacheable = ((ImageComparisonResultFrameCacheable)(Object)((((AutomaticCacheInterface)(Object)(ImageComparisonResultCacheSingleton.getInstance()))).get(frame)));
             if (imageComparisonResultFrameCacheable != null)
             {
                 ImageComparisonResult imageComparisonResult = imageComparisonResultFrameCacheable.getImageComparisonResult();

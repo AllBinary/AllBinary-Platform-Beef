@@ -52,7 +52,7 @@ namespace AllBinary
         {
             NullGameCanvas.instance = NullGameCanvas.createNull();
         }
-        return ((NullGameCanvas)(NullGameCanvas.instance));
+        return ((NullGameCanvas)(Object)(NullGameCanvas.instance));
         }
     
 

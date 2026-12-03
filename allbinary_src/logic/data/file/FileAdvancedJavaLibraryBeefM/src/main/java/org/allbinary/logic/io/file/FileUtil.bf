@@ -71,7 +71,7 @@ namespace AllBinary
             {
             StreamUtil.getInstance().close(dataOutputStream);
             }
-            dataOutputStream = ((AbDataOutputStream)(StreamUtil.getInstance().get(inputStream, dataOutputStream, new int8[16384])));
+            dataOutputStream = ((AbDataOutputStream)(Object)(StreamUtil.getInstance().get(inputStream, dataOutputStream, new int8[16384])));
             dataOutputStream.flush();
         }
         }
@@ -85,7 +85,7 @@ namespace AllBinary
             {
             StreamUtil.getInstance().close(dataOutputStream);
             }
-            dataOutputStream = ((AbDataOutputStream)(StreamUtil.getInstance().get(inputStream, dataOutputStream, buffer)));
+            dataOutputStream = ((AbDataOutputStream)(Object)(StreamUtil.getInstance().get(inputStream, dataOutputStream, buffer)));
             dataOutputStream.flush();
         }
         }
@@ -100,7 +100,7 @@ namespace AllBinary
             StreamUtil.getInstance().close(dataOutputStream);
             StreamUtil.getInstance().close(dataInputStream);
             }
-            dataOutputStream = ((AbDataOutputStream)(StreamUtil.getInstance().get(dataInputStream, dataOutputStream, new int8[16384])));
+            dataOutputStream = ((AbDataOutputStream)(Object)(StreamUtil.getInstance().get(dataInputStream, dataOutputStream, new int8[16384])));
             dataOutputStream.flush();
         }
         }
@@ -374,7 +374,7 @@ namespace AllBinary
         AbFile nextFile = null;
         for (int32 index = start; index < end; index++)
         {
-            nextFile = ((AbFile)(fileList.get(index)));
+            nextFile = ((AbFile)(Object)(fileList.get(index)));
             if (nextFile.isDirectory())
             {
             }

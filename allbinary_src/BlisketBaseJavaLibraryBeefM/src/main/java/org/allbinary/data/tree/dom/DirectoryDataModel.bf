@@ -30,7 +30,7 @@ namespace AllBinary
         {
             this.jfields_DirectoryDataModel();
         this.fileBasicArrayList = Directory.getInstance().search(file);
-        this.transformDocumentInterface = ((TransformDocumentInterface)(TransformDocumentFactory.getInstance()));
+        this.transformDocumentInterface = ((TransformDocumentInterface)(Object)(TransformDocumentFactory.getInstance()));
         }
     
 
@@ -66,7 +66,7 @@ namespace AllBinary
         Node fileNode = null;
         for (int32 index = 0; index < size; index++)
         {
-            nextFile = ((AbFile)(this.fileBasicArrayList.get(index)));
+            nextFile = ((AbFile)(Object)(this.fileBasicArrayList.get(index)));
             fileNode = new FileDomDataModel(nextFile).toXmlNode(document);
             dirNode.appendChild(fileNode);
         }

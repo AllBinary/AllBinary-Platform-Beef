@@ -48,7 +48,7 @@ namespace AllBinary
         PreLogUtil.put("Using Dynamic Path Finding", this, commonStrings.GET_INSTANCE);
         this.basicGeographicMapPathFinder = new BasicGeographicMapPathFinder(max);
         this.pathFindingInfo = new PathFindingInfo(new PathFindingNodeCostInfoFactory(max), new BasicArrayListS(1), new BasicArrayListS(1));
-        this.basicGeographicMapGraph = new BasicGeographicMapGraph(((PathFindingNodeCostInfoFactory)(this.pathFindingInfo.getPathFindingNodeCostInfoFactoryInterface())));
+        this.basicGeographicMapGraph = new BasicGeographicMapGraph(((PathFindingNodeCostInfoFactory)(Object)(this.pathFindingInfo.getPathFindingNodeCostInfoFactoryInterface())));
         this.pathFinderGraphVisitorFactoryInterface = pathFinderGraphVisitorFactoryInterface;
         }
     
@@ -76,7 +76,7 @@ namespace AllBinary
         BasicGeographicMapCellPositionFactory geographicMapCellPositionFactory = geographicMapInterface.getGeographicMapCellPositionFactory();
         int32 cellTypeId = mapArray[cellPosition.getRow()][cellPosition.getColumn()];
         GeographicMapCellType geographicMapCellType = GeographicMapCellTypeFactory.getInstance().get(geographicMapInterface.getCellTypeFromMapCellTypeInt(cellTypeId));
-        RaceTrackGeographicMapCellType raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(geographicMapCellType));
+        RaceTrackGeographicMapCellType raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(Object)(geographicMapCellType));
         AllBinaryTiledLayer allBinaryTiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
         PathFindingNodeCostInfoFactoryBase pathFindingNodeCostInfoFactoryInterface = pathFindingInfo.getPathFindingNodeCostInfoFactoryInterface();
         BasicGeographicMapUtil basicGeographicMapUtil = BasicGeographicMapUtil.getInstance();

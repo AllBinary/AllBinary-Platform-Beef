@@ -69,7 +69,7 @@ namespace AllBinary
                 }
                 mimeBodyParts[1] = new MimeBodyPart(internetHeaders, JString.getBytes(htmlAttachment));
             }
-            this.init(server, ((Authenticator)(null)), new InternetAddress[] (new InternetAddress(from)), new InternetAddress[] (new InternetAddress(to)), ((InternetAddress[])(null)), ((InternetAddress[])(null)), subject, mimeBodyParts);
+            this.init(server, ((Authenticator)(Object)(null)), new InternetAddress[] (new InternetAddress(from)), new InternetAddress[] (new InternetAddress(to)), ((InternetAddress[])(Object)(null)), ((InternetAddress[])(Object)(null)), subject, mimeBodyParts);
         }
         if (JR.jcatching)
         {
@@ -164,7 +164,7 @@ namespace AllBinary
         {
         {
             HashMap hashMap = StdUtil.getInstance().createHashMap();
-            hashMap.put(EmailData.SERVER, ((String)(this.properties.get(Email.SMTP_HOST))));
+            hashMap.put(EmailData.SERVER, ((String)(Object)(this.properties.get(Email.SMTP_HOST))));
             Address[] addresses = this.msg.getFrom();
             if (addresses != null)
             {
@@ -198,12 +198,12 @@ namespace AllBinary
                 }
             }
             hashMap.put(EmailData.SUBJECT, this.msg.getSubject());
-            MimeMultipart mimeMultipart = ((MimeMultipart)(this.msg.getContent()));
+            MimeMultipart mimeMultipart = ((MimeMultipart)(Object)(this.msg.getContent()));
             if (mimeMultipart != null)
             {
                 for (int32 index = 0; index < mimeMultipart.getCount(); index++)
                 {
-                    String content = ((String)(mimeMultipart.getBodyPart(index).getContent()));
+                    String content = ((String)(Object)(mimeMultipart.getBodyPart(index).getContent()));
                     hashMap.put(EmailData.CONTENT, content);
                 }
             }

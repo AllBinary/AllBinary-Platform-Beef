@@ -57,7 +57,7 @@ namespace AllBinary
             String path = JR.cat(JR.str(file.getAbsolutePath()), JR.str(CanvasStrings.getInstance().FONT_ATLAS));
             this.logUtil.putF(path, this, commonStrings.CONSTRUCTOR);
             FileOutputStream fos = new FileOutputStream(path);
-            Bitmap bitmap = (((AndroidImageInterface)(this.fontImage.openGLBitmap.getImage()))).getBitmap();
+            Bitmap bitmap = (((AndroidImageInterface)(Object)(this.fontImage.openGLBitmap.getImage()))).getBitmap();
             bitmap.compress(Bitmap.CompressFormat.PNG, 100, fos);
         }
         if (JR.jcatching)
@@ -139,7 +139,7 @@ namespace AllBinary
             }
             canvas.save();
             Image image = AndroidImmutableImage.create(bitmap);
-            this.fontImage = ((OpenGLESImage)(this.preResourceImageUtil.encapsulate(image)));
+            this.fontImage = ((OpenGLESImage)(Object)(this.preResourceImageUtil.encapsulate(image)));
             return this.fontImage;
         }
         else

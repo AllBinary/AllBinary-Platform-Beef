@@ -67,7 +67,7 @@ namespace AllBinary
             }
             this.logUtil.putF(JR.toString(stringBuffer), this, "generate()");
         }
-        TransformInfoHttp transformInfoHttpStoreInterface = ((TransformInfoHttp)(this.getTransformInfoInterface()));
+        TransformInfoHttp transformInfoHttpStoreInterface = ((TransformInfoHttp)(Object)(this.getTransformInfoInterface()));
         String objectConfigDocumentString = XmlDocumentHelper.toString(objectConfigDocument);
         HashMap replaceHashMap = this.createReplaceHashMap(transformInfoHttpStoreInterface, objectConfigDocumentString);
         return this.generate(objectConfigDocumentString, replaceHashMap);
@@ -91,7 +91,7 @@ namespace AllBinary
         HashMap hashMap = StdUtil.getInstance().createHashMap();
         String storeName = transformInfoHttpStoreInterface.getStoreName();
         HashMap propertiesHashMap = transformInfoHttpStoreInterface.getPropertiesHashMap();
-        String templateNameOverride = StringUtil.getInstance().getNonNull(((String)(propertiesHashMap.get(TransformInfoData.getInstance().PARTIAL))));
+        String templateNameOverride = StringUtil.getInstance().getNonNull(((String)(Object)(propertiesHashMap.get(TransformInfoData.getInstance().PARTIAL))));
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
         {
             this.logUtil.putF(JR.cat("TemplateNameOverride: ", JR.str(templateNameOverride)), this, "generate()");

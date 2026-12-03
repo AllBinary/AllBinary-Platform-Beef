@@ -22,7 +22,7 @@ namespace AllBinary
         public this(TransformInfoInterface transformInfoInterface) : base(transformInfoInterface)
         {
         
-        this.getFormData(((HttpServletRequest)(this.getPageContext().getRequest())));
+        this.getFormData(((HttpServletRequest)(Object)(this.getPageContext().getRequest())));
         }
     
 

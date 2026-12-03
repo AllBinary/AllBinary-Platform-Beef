@@ -42,7 +42,7 @@ namespace AllBinary
         {
             InputToGameKeyMapping.instance = new InputToGameKeyMapping();
         }
-        return ((InputToGameKeyMapping)(InputToGameKeyMapping.instance));
+        return ((InputToGameKeyMapping)(Object)(InputToGameKeyMapping.instance));
         }
     
 
@@ -87,7 +87,7 @@ namespace AllBinary
         {
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            Input mappedToInput = ((Input)(list.objectArray[index]));
+            Input mappedToInput = ((Input)(Object)(list.objectArray[index]));
             this.add(input, mappedToInput);
         }
         }
@@ -113,7 +113,7 @@ namespace AllBinary
         int32 id = mappedToInput.getId();
         if ((id >= 0) && (id < ((int32)this.platformToGameKeyMapping.Count)))
         {
-            this.platformToGameKeyMapping[id] = ((GameKey)(input));
+            this.platformToGameKeyMapping[id] = ((GameKey)(Object)(input));
         }
         }
     
@@ -146,9 +146,9 @@ namespace AllBinary
         public void initGameKey(Canvas canvas, GameKey gameKey)
         {
         int32 key = canvas.getKeyCode(gameKey.getId());
-        if ((key < 0) && ((-(key)) < ((int32)this.negativePlatformToGameKeyMapping.Count)))
+        if ((key < 0) && ((-((key))) < ((int32)this.negativePlatformToGameKeyMapping.Count)))
         {
-            this.negativePlatformToGameKeyMapping[-(key)] = gameKey;
+            this.negativePlatformToGameKeyMapping[-((key))] = gameKey;
         }
         else if (key > 0)
         {
@@ -192,7 +192,7 @@ namespace AllBinary
                 {
                     smallestKey = -256;
                 }
-                negativePlatformToGameKeyMapping = new GameKey[-(smallestKey)];
+                negativePlatformToGameKeyMapping = new GameKey[-((smallestKey))];
                 for (int32 index = ((int32)negativePlatformToGameKeyMapping.Count); (--index) >= 0; )
                 {
                     negativePlatformToGameKeyMapping[index] = this.gameKeyFactory.NONE;
@@ -218,9 +218,9 @@ namespace AllBinary
         {
             return this.platformToGameKeyMapping[id];
         }
-        else if ((id < 0) && ((-(id)) < ((int32)this.negativePlatformToGameKeyMapping.Count)))
+        else if ((id < 0) && ((-((id))) < ((int32)this.negativePlatformToGameKeyMapping.Count)))
         {
-            return this.negativePlatformToGameKeyMapping[-(id)];
+            return this.negativePlatformToGameKeyMapping[-((id))];
         }
         else
         {
@@ -235,9 +235,9 @@ namespace AllBinary
         {
             return this.platformToGameKeyMapping[id];
         }
-        else if ((id < 0) && ((-(id)) < ((int32)this.negativePlatformToGameKeyMapping.Count)))
+        else if ((id < 0) && ((-((id))) < ((int32)this.negativePlatformToGameKeyMapping.Count)))
         {
-            return this.negativePlatformToGameKeyMapping[-(id)];
+            return this.negativePlatformToGameKeyMapping[-((id))];
         }
         else
         {

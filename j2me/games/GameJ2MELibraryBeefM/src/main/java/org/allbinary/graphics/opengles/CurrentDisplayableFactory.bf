@@ -77,7 +77,7 @@ namespace AllBinary
         {
         if ((this.displayable is MyCanvas))
         {
-            if (displayable.hasChild(((MyCanvas)(this.displayable))))
+            if (displayable.hasChild(((MyCanvas)(Object)(this.displayable))))
             {
                 PreLogUtil.put(JR.toString(new StringMaker().append_("Child Displayable is already set for: ").append_(this.stringUtil.toString(displayable))), this, this.SET_DISPLAYABLE);
                 return;

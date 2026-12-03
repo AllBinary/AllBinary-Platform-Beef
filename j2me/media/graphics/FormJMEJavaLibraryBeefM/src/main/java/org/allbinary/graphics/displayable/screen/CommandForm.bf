@@ -41,7 +41,7 @@ namespace AllBinary
         {
             CommandForm.NULL_COMMAND_FORM = new CommandForm(NullCommandListener.NULL_COMMAND_LISTENER, StringUtil.getInstance().EMPTY_STRING, BasicColorFactory.getInstance().BLACK, BasicColorFactory.getInstance().WHITE);
         }
-        return ((CommandForm)(CommandForm.NULL_COMMAND_FORM));
+        return ((CommandForm)(Object)(CommandForm.NULL_COMMAND_FORM));
         }
     
 
@@ -102,7 +102,7 @@ namespace AllBinary
         int32 size = this.commandStack.size();
         for (int32 index = 0; index < size; index++)
         {
-            base.removeCommand(((Command)(this.commandStack.pop())));
+            base.removeCommand(((Command)(Object)(this.commandStack.pop())));
         }
         }
     }

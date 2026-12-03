@@ -65,7 +65,7 @@ namespace AllBinary
         int32 size = this.themeVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            DomNodeInterface themeDomNodeInterface = ((DomNodeInterface)(this.themeVector.get(i)));
+            DomNodeInterface themeDomNodeInterface = ((DomNodeInterface)(Object)(this.themeVector.get(i)));
             node.appendChild(themeDomNodeInterface.toXmlNode(document));
         }
         return node;

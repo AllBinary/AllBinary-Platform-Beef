@@ -45,7 +45,7 @@ namespace AllBinary
             int32 size = this.emailInfoVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                Email email = ((Email)(this.emailInfoVector.get(index)));
+                Email email = ((Email)(Object)(this.emailInfoVector.get(index)));
                 Node emailNode = email.toXmlNode(document);
                 if (emailNode != null)
                 {

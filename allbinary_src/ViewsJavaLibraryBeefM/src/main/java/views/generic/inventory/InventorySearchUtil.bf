@@ -61,7 +61,7 @@ namespace AllBinary
         int32 size = subStoreVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            String subStore = ((String)(subStoreVector.get(index)));
+            String subStore = ((String)(Object)(subStoreVector.get(index)));
             BasicArrayList substoreIdColumn = inventorySearchUtil.getColumnWhereLike(inventoryEntityInterface, subStore, this.basicItemData.ID);
             column.addAllList(substoreIdColumn);
         }
@@ -96,7 +96,7 @@ namespace AllBinary
             int32 pageLength = searchParams.getLengthInt().intValue();
             int32 savedPagesInRange = 0;
             HashMap columnValueHashMap = searchParams.get();
-            String keyword = new Replace("-", CommonSeps.getInstance().SPACE).all(((String)(columnValueHashMap.get(this.basicItemData.KEYWORDS))));
+            String keyword = new Replace("-", CommonSeps.getInstance().SPACE).all(((String)(Object)(columnValueHashMap.get(this.basicItemData.KEYWORDS))));
             if (StringValidationUtil.getInstance().isEmpty(keyword))
             {
                 return null;
@@ -128,7 +128,7 @@ namespace AllBinary
                 int32 size = column.size();
                 for (int32 index = 0; index < size; index++)
                 {
-                    String product = JString.newString(((String)(column.get(index))));
+                    String product = JString.newString(((String)(Object)(column.get(index))));
                     ItemInterface itemInterface = inventoryEntityInterface.getItem(product);
                     String keywords = itemInterface.getKeywords();
                     keywords = JString.toUpperCase(keywords);
@@ -209,7 +209,7 @@ namespace AllBinary
                             }
                         }
                         String success = XmlDocumentHelper.toString(tempDocument);
-                        productListingPages[index] = new StoreTransformer(abeClientInformation, ((TransformInfoInterface)(new TransformInfoHttpSearch(searchRequest)))).translate(success);
+                        productListingPages[index] = new StoreTransformer(abeClientInformation, ((TransformInfoInterface)(Object)(new TransformInfoHttpSearch(searchRequest)))).translate(success);
                     }
                 }
                 if (savedPagesInRange == 0)

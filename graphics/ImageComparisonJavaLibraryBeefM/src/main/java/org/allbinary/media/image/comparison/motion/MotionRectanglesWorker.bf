@@ -47,7 +47,7 @@ namespace AllBinary
 
         public virtual void onEvent(AllBinaryEventObject allBinaryEventObject)
         {
-        this.onImageComparisonResultsEvent(((ImageComparisonResultsEvent)(allBinaryEventObject)));
+        this.onImageComparisonResultsEvent(((ImageComparisonResultsEvent)(Object)(allBinaryEventObject)));
         }
     
 
@@ -70,8 +70,8 @@ namespace AllBinary
             this.setRunning(true);
             TimeDelayHelper timeHelper = new TimeDelayHelper(1000);
             timeHelper.setStartTimeTNT();
-            ImageComparisonResultsEvent imageComparisonResultsEvent = ((ImageComparisonResultsEvent)(this.imageComparisonInfoVector.get(0)));
-            ImageComparisonResult imageComparisonInfo = ((ImageComparisonResult)(imageComparisonResultsEvent.getImageComparisonResult()));
+            ImageComparisonResultsEvent imageComparisonResultsEvent = ((ImageComparisonResultsEvent)(Object)(this.imageComparisonInfoVector.get(0)));
+            ImageComparisonResult imageComparisonInfo = ((ImageComparisonResult)(Object)(imageComparisonResultsEvent.getImageComparisonResult()));
             this.logUtil.putF(JR.toString(imageComparisonInfo), this, this.commonStrings.RUN);
             AllMotionRectangles allMotionRectangles = new AllMotionRectangles(imageComparisonInfo);
             AllMotionRectanglesResultsCacheSingleton.getInstance().add(new MotionRectanglesResultsFrameCacheable(allMotionRectangles, imageComparisonInfo.getFrameTwo()));
@@ -80,7 +80,7 @@ namespace AllBinary
             ConstrainedMotionRectangles constrainedMotionRectangles = new ConstrainedMotionRectangles(this.motionRectangleConstraintsInterface, consolidatedMotionRectangles);
             constrainedMotionRectangles.applyMotionRectangleConstraints(consolidatedMotionRectangles);
             ConstrainedMotionRectanglesResultsCacheSingleton.getInstance().add(new MotionRectanglesResultsFrameCacheable(constrainedMotionRectangles, imageComparisonInfo.getFrameTwo()));
-            this.fireEvent(new MotionRectanglesResultsEvent(this, imageComparisonInfo.getFrameTwo(), ((MotionRectangles)(constrainedMotionRectangles))));
+            this.fireEvent(new MotionRectanglesResultsEvent(this, imageComparisonInfo.getFrameTwo(), ((MotionRectangles)(Object)(constrainedMotionRectangles))));
             this.imageComparisonInfoVector.remove(imageComparisonResultsEvent);
             this.index++;
             this.logUtil.putF(JR.cat(JR.str(CommonLabels.getInstance().ELAPSED), JR.str(timeHelper.getElapsedTNT())), this, this.commonStrings.RUN);

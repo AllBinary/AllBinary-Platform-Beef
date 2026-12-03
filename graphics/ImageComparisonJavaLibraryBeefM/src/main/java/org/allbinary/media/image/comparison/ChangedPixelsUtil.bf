@@ -42,7 +42,7 @@ namespace AllBinary
         PoolInterface poolInterface = BufferedImagePoolSingleton.getInstance();
         for (int32 index = 0; index < ((int32)bufferedImageCacheables.Count); index++)
         {
-            BufferedImageCacheable bufferedImageCacheable = ((BufferedImageCacheable)(poolInterface.remove(bufferedImageInfo)));
+            BufferedImageCacheable bufferedImageCacheable = ((BufferedImageCacheable)(Object)(poolInterface.remove(bufferedImageInfo)));
             bufferedImageCacheables[index] = bufferedImageCacheable;
             bufferedImageCacheables[index].getBufferedImage().setRGB(ChangedPixelsUtil.START_X, ChangedPixelsUtil.START_Y, bufferedImageInfo.getWidth(), bufferedImageInfo.getHeight(), ChangedPixelsUtil.CLEAR_INT_ARRAY, ChangedPixelsUtil.OFFSET, ChangedPixelsUtil.SCAN_SIZE);
         }
@@ -50,7 +50,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            PixelDelta pixelDelta = ((PixelDelta)(vector.get(index)));
+            PixelDelta pixelDelta = ((PixelDelta)(Object)(vector.get(index)));
             if (pixelDelta.getColorDelta() == null)
             {
                 JSystem.out_.print("ColorDelta");

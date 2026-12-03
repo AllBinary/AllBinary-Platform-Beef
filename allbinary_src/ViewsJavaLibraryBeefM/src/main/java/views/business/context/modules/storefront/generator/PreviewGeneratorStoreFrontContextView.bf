@@ -34,7 +34,7 @@ namespace AllBinary
         public override String view()
         {
         {
-            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
+            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
             httpTransformInfoInterface.getPropertiesHashMap().put(TransformInfoData.getInstance().PARTIAL, JR.cat(JR.str(CommonSeps.getInstance().SPACE), JR.str(TransformInfosData.getInstance().PREVIEW)));
             return this.view(TransformInfosData.getInstance().PREVIEW);
         }

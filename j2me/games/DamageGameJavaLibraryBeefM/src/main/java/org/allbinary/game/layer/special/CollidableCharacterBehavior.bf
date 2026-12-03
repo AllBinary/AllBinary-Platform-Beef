@@ -30,8 +30,8 @@ namespace AllBinary
         CollisionType collisionType = collidableInterfaceCompositeInterface.getCollidableInferface().getCollisionTypeWith(ownerLayer);
         if (JR.same(collisionType, collisionTypeFactory.PICKUP))
         {
-            CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(ownerLayer));
-            collidableDestroyableDamageableLayer.getPickupBehavior().doPickupLayer(((PickedUpLayerInterface)(collidableInterfaceCompositeInterface)));
+            CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(Object)(ownerLayer));
+            collidableDestroyableDamageableLayer.getPickupBehavior().doPickupLayer(((PickedUpLayerInterface)(Object)(collidableInterfaceCompositeInterface)));
         }
         else
         {

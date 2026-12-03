@@ -41,7 +41,7 @@ namespace AllBinary
             int32 size = this.paymentGatewayVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                BasicPaymentType paymentType = ((BasicPaymentType)(this.paymentGatewayVector.get(index)));
+                BasicPaymentType paymentType = ((BasicPaymentType)(Object)(this.paymentGatewayVector.get(index)));
                 HashMap hashMap = paymentType.toHashMap();
                 hashMap.put(EntryData.getInstance().DEFAULT, PaymentTypeUtil.getInstance().getDefault(storeName).getBasicPaymentType().getName());
                 Node paymentGatewayNode = ModDomHelper.createNodeWithValueNodes(document, JR.toString(PaymentGatewayData.NAME), hashMap);
@@ -63,7 +63,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

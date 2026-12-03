@@ -57,8 +57,8 @@ namespace AllBinary
             {
                 this.logUtil.putF(this.commonStrings.START, this, "getInstance(String)");
             }
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(categoryName)));
-            return ((CategoryInterface)(new Category(categoryPropertiesFactoryInterface)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(categoryName)));
+            return ((CategoryInterface)(Object)(new Category(categoryPropertiesFactoryInterface)));
         }
         if (JR.jcatching)
         {
@@ -79,8 +79,8 @@ namespace AllBinary
             {
                 this.logUtil.putF(this.commonStrings.START, this, "getInstance(CategoryInterface, CategoryInterface, String)");
             }
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(categoryName)));
-            return ((CategoryInterface)(new Category(rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(categoryName)));
+            return ((CategoryInterface)(Object)(new Category(rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
         }
         if (JR.jcatching)
         {
@@ -101,8 +101,8 @@ namespace AllBinary
             {
                 this.logUtil.putF(this.commonStrings.START, this, "getInstance(Node)");
             }
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(node)));
-            return ((CategoryInterface)(new Category(categoryPropertiesFactoryInterface)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(node)));
+            return ((CategoryInterface)(Object)(new Category(categoryPropertiesFactoryInterface)));
         }
         if (JR.jcatching)
         {
@@ -123,8 +123,8 @@ namespace AllBinary
             {
                 this.logUtil.putF(this.commonStrings.START, this, "getInstance(CategoryInterface, CategoryInterface, Node)");
             }
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(node)));
-            return ((CategoryInterface)(new Category(rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(node)));
+            return ((CategoryInterface)(Object)(new Category(rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
         }
         if (JR.jcatching)
         {
@@ -145,8 +145,8 @@ namespace AllBinary
             {
                 this.logUtil.putF(this.commonStrings.START, this, "getInstance(CategoryInterface, CategoryInterface, HashMap)");
             }
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(categoryPropertiesHashMap)));
-            return ((CategoryInterface)(new Category(rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(categoryPropertiesHashMap)));
+            return ((CategoryInterface)(Object)(new Category(rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
         }
         if (JR.jcatching)
         {

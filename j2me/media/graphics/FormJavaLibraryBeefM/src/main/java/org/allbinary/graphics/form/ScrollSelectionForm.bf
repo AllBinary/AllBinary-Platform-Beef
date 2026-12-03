@@ -77,7 +77,7 @@ namespace AllBinary
         {
             ScrollSelectionForm.NULL_SCROLL_SELECTION_FORM = ScrollSelectionForm.createForm(StringUtil.getInstance().EMPTY_STRING, new ABCustomItem[0], ItemPaintableFactory.getInstance(), 0, BasicColorFactory.getInstance().BLACK, BasicColorFactory.getInstance().WHITE);
         }
-        return ((ScrollSelectionForm)(ScrollSelectionForm.NULL_SCROLL_SELECTION_FORM));
+        return ((ScrollSelectionForm)(Object)(ScrollSelectionForm.NULL_SCROLL_SELECTION_FORM));
         }
     
 
@@ -87,7 +87,7 @@ namespace AllBinary
         {
             ScrollSelectionForm.NULL_SCROLL_SELECTION_HORIZONTAL_FORM = ScrollSelectionForm.createForm(StringUtil.getInstance().EMPTY_STRING, new ABCustomItem[0], ItemPaintableFactory.getInstance(), 0, BasicColorFactory.getInstance().BLACK, BasicColorFactory.getInstance().WHITE);
         }
-        return ((ScrollSelectionForm)(ScrollSelectionForm.NULL_SCROLL_SELECTION_HORIZONTAL_FORM));
+        return ((ScrollSelectionForm)(Object)(ScrollSelectionForm.NULL_SCROLL_SELECTION_HORIZONTAL_FORM));
         }
     
 
@@ -196,7 +196,7 @@ namespace AllBinary
         int32 size = this.size();
         for (int32 index = 0; index < size; index++)
         {
-            nextItem = ((ABCustomItem)(this.get(index)));
+            nextItem = ((ABCustomItem)(Object)(this.get(index)));
             if (JR.same(nextItem, item))
             {
                 return index;

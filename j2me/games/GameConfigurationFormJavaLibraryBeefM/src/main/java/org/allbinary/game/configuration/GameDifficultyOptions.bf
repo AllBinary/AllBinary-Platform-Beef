@@ -105,21 +105,21 @@ namespace AllBinary
 
         public virtual void setSelectedId(int32 id)
         {
-        ChoiceGroup choiceGroup = ((ChoiceGroup)(this.get(0)));
+        ChoiceGroup choiceGroup = ((ChoiceGroup)(Object)(this.get(0)));
         choiceGroup.setSelectedIndex(id, true);
         }
     
 
         public virtual int32 getSelectedId()
         {
-        ChoiceGroup choiceGroup = ((ChoiceGroup)(this.get(0)));
+        ChoiceGroup choiceGroup = ((ChoiceGroup)(Object)(this.get(0)));
         return choiceGroup.getSelectedIndex();
         }
     
 
         public virtual int32 getSelectedText()
         {
-        ChoiceGroup choiceGroup = ((ChoiceGroup)(this.get(0)));
+        ChoiceGroup choiceGroup = ((ChoiceGroup)(Object)(this.get(0)));
         int32 value = JInteger.valueOf(choiceGroup.getString(choiceGroup.getSelectedIndex())).intValue();
         return value;
         }

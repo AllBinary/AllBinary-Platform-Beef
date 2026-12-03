@@ -91,11 +91,11 @@ namespace AllBinary
         public override Image getWithKey(Object key)
         {
         ResourceUtil resourceUtil = ResourceUtil.getInstance();
-        Object resourceId = resourceUtil.getResourceId(((String)(key)));
+        Object resourceId = resourceUtil.getResourceId(((String)(Object)(key)));
         Image image = this.getImage(resourceId);
         if (JR.same(image, NullImage.NULL_IMAGE))
         {
-            InputStream inputStream = resourceUtil.getResourceAsStream(((String)(key)));
+            InputStream inputStream = resourceUtil.getResourceAsStream(((String)(Object)(key)));
             {
                 this.logUtil.putF(Memory.getInfo(), this, this.commonStrings.GET);
                 image = this.createImageFromInputStream(key, inputStream);

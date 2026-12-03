@@ -37,8 +37,8 @@ namespace AllBinary
         {
             if ((this.getParent() is ProfileActionScriptConditionInterface))
             {
-                ProfileActionScriptConditionInterface profileActionScriptConditionInterface = ((ProfileActionScriptConditionInterface)(this.getParent()));
-                profileActionScriptConditionInterface.removeProcessor(((ProfileActionScriptProcessorInterface)(this)));
+                ProfileActionScriptConditionInterface profileActionScriptConditionInterface = ((ProfileActionScriptConditionInterface)(Object)(this.getParent()));
+                profileActionScriptConditionInterface.removeProcessor(((ProfileActionScriptProcessorInterface)(Object)(this)));
                 JTreeInterfaceFactory.getInstance().getJTreeInterface().updateJTree();
             }
         }

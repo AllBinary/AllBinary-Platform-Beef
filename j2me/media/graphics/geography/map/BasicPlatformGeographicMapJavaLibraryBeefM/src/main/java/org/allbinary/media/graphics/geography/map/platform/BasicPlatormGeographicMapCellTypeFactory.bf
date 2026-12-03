@@ -47,9 +47,9 @@ namespace AllBinary
         BasicPlatormGeographicMapCellType basicPlatormGeographicMapCellType = null;
         while (this.enumerationUtil.hasMoreElements(enumeration))
         {
-            key = ((String)(this.enumerationUtil.nextElement(enumeration)));
+            key = ((String)(Object)(this.enumerationUtil.nextElement(enumeration)));
             this.logUtil.putF(key, this, commonStrings.INIT);
-            idsWithTypeList = ((BasicArrayList)(tileTypeToTileIdsMap.get(key)));
+            idsWithTypeList = ((BasicArrayList)(Object)(tileTypeToTileIdsMap.get(key)));
             basicPlatormGeographicMapCellType = new BasicPlatormGeographicMapCellType(idsWithTypeList);
             if (JString.equals(key, PLATFORM))
             {

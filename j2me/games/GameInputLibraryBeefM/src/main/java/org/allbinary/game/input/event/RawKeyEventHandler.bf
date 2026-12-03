@@ -58,7 +58,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            eventListenerInterface = ((RawKeyEventListener)(vector.get(index)));
+            eventListenerInterface = ((RawKeyEventListener)(Object)(vector.get(index)));
             this.addListener(eventListenerInterface);
         }
         }
@@ -101,7 +101,7 @@ namespace AllBinary
         while (index < this.eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((RawKeyEventListener)(this.eventListenerInterfaceList.get(index)));
+                eventListenerInterface = ((RawKeyEventListener)(Object)(this.eventListenerInterfaceList.get(index)));
                 this.process(keyCode, deviceId, repeated, eventListenerInterface);
             }
             if (JR.jcatching)
@@ -137,7 +137,7 @@ namespace AllBinary
         while (index < this.eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((RawKeyEventListener)(this.eventListenerInterfaceList.get(index)));
+                eventListenerInterface = ((RawKeyEventListener)(Object)(this.eventListenerInterfaceList.get(index)));
                 stringBuffer.append_(RawKeyEventHandler.LISTENER_LABEL);
                 stringBuffer.append_(JR.toString(eventListenerInterface));
             }

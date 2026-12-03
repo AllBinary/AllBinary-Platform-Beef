@@ -49,7 +49,7 @@ namespace AllBinary
 
         public virtual Group getNextGroup()
         {
-        Group group = ((Group)(this.list.objectArray[this.index]));
+        Group group = ((Group)(Object)(this.list.objectArray[this.index]));
         this.index++;
         return group;
         }

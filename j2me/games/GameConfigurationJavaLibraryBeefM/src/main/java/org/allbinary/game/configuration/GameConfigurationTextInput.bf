@@ -48,7 +48,7 @@ namespace AllBinary
         public static void update(TextField textField)
         {
         Object anyType = ((Object)(textField.getLabel()));
-        GameConfigurationTextInput gameConfigurationTextInput = ((GameConfigurationTextInput)(GameConfigurationTextInput.hashtable.get(anyType)));
+        GameConfigurationTextInput gameConfigurationTextInput = ((GameConfigurationTextInput)(Object)(GameConfigurationTextInput.hashtable.get(anyType)));
         gameConfigurationTextInput.setText(textField.getString());
         }
     

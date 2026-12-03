@@ -28,7 +28,7 @@ namespace AllBinary
         {
         LogUtil logUtil = LogUtil.getInstance();
         {
-            return ((AdvertisementsEntityInterface)(new AdvertisementsEntity()));
+            return ((AdvertisementsEntityInterface)(Object)(new AdvertisementsEntity()));
         }
         if (JR.jcatching)
         {

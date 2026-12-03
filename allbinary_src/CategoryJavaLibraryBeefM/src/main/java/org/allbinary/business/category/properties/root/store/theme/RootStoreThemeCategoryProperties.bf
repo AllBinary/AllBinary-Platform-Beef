@@ -44,7 +44,7 @@ namespace AllBinary
 
         public override void initPath()
         {
-        TransformInfoHttpStoreInterface transformInfoHttpStoreInterface = ((TransformInfoHttpStoreInterface)(this.transformInfoInterface));
+        TransformInfoHttpStoreInterface transformInfoHttpStoreInterface = ((TransformInfoHttpStoreInterface)(Object)(this.transformInfoInterface));
         StoreFrontInterface storeFrontInterface = StoreFrontFactory.getInstance(transformInfoHttpStoreInterface.getStoreName());
         StringMaker stringBuffer = new StringMaker();
         stringBuffer.append_(AbPathData.getInstance().SEPARATOR);
@@ -53,7 +53,7 @@ namespace AllBinary
         stringBuffer.append_(AbPathData.getInstance().SEPARATOR);
         stringBuffer.append_(FREEBLISKET_PATH_GLOBALS.getInstance().THEMEPATH);
         AbPath abPath = new AbPath(JR.toString(stringBuffer), StringUtil.getInstance().EMPTY_STRING);
-        HttpServletRequest httpServletRequest = ((HttpServletRequest)(transformInfoHttpStoreInterface.getPageContext().getRequest()));
+        HttpServletRequest httpServletRequest = ((HttpServletRequest)(Object)(transformInfoHttpStoreInterface.getPageContext().getRequest()));
         this.webAppAbPath = new AbPath(JR.cat(JR.str(httpServletRequest.getContextPath()), JR.str(JR.toString(abPath))), StringUtil.getInstance().EMPTY_STRING);
         this.setRootFilePath(new AbPath(JR.cat(JR.str(URLGLOBALS.getMainPath()), JR.str(JR.toString(abPath))), StringUtil.getInstance().EMPTY_STRING));
         }

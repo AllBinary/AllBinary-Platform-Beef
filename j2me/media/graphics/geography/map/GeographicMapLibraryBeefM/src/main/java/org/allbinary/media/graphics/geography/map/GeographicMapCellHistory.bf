@@ -90,7 +90,7 @@ namespace AllBinary
         GeographicMapCellPosition geographicMapCellPosition = null;
         for (int32 index = 0; index < size; index++)
         {
-            geographicMapCellPosition = ((GeographicMapCellPosition)(list.get(index)));
+            geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(list.get(index)));
             this.track(geographicMapCellPosition);
         }
         }
@@ -124,7 +124,7 @@ namespace AllBinary
         int32 index = localList.indexOf(geographicMapCellPosition);
         if (localList.size() > (index + 1))
         {
-            return ((GeographicMapCellPosition)(localList.get(index + 1)));
+            return ((GeographicMapCellPosition)(Object)(localList.get(index + 1)));
         }
         return geographicMapCellPosition;
         }
@@ -141,10 +141,10 @@ namespace AllBinary
             value = ((Object)(this.visitedList.get(index)));
             if (JR.same(value, this.booleanFactory.FALSE))
             {
-                return ((GeographicMapCellPosition)(localList.get(index)));
+                return ((GeographicMapCellPosition)(Object)(localList.get(index)));
             }
         }
-        return ((GeographicMapCellPosition)(localList.get(0)));
+        return ((GeographicMapCellPosition)(Object)(localList.get(0)));
         }
     
 
@@ -173,7 +173,7 @@ namespace AllBinary
         GeographicMapCellPosition geographicMapCellPosition = null;
         for (int32 index = 0; index < size; index++)
         {
-            geographicMapCellPosition = ((GeographicMapCellPosition)(pathList.get(index)));
+            geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(pathList.get(index)));
             if (!(localList.contains(geographicMapCellPosition)))
             {
                 inPathButNotTrackedList.add(geographicMapCellPosition);
@@ -302,7 +302,7 @@ namespace AllBinary
             Object isCellVisitedBoolean = null;
             for (int32 index = size; (--index) >= 0; )
             {
-                geographicMapCellPosition = ((GeographicMapCellPosition)(this.list.get(index)));
+                geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(this.list.get(index)));
                 isCellVisitedBoolean = ((Object)(localVisitedList.get(index)));
                 if (!(JR.booleanValue(isCellVisitedBoolean)))
                 {

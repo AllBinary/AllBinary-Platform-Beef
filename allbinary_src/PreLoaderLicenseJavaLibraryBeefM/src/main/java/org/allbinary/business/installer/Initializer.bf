@@ -73,8 +73,8 @@ namespace AllBinary
         int32 size = ((int32)keyArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String key = ((String)(keyArray[index]));
-            String[] values = ((String[])(map.get(key)));
+            String key = ((String)(Object)(keyArray[index]));
+            String[] values = ((String[])(Object)(map.get(key)));
             hashMap.put(JString.newString(key), JString.newString(values[0]));
             stringBuffer.delete_(0, stringBuffer.length());
             stringBuffer.append_("key: ");
@@ -98,41 +98,41 @@ namespace AllBinary
         {
         {
             InitializerData initializerData = InitializerData.getInstance();
-            this.userJdbcDriver = ((String)(hashMap.get(initializerData.CUSTOMERJDBCDRIVER)));
-            this.userName = ((String)(hashMap.get(initializerData.CUSTOMERNAME)));
-            this.userUserName = ((String)(hashMap.get(initializerData.CUSTOMERUSERNAME)));
-            this.userPassword = ((String)(hashMap.get(initializerData.CUSTOMERPASSWORD)));
-            this.userSchema = ((String)(hashMap.get(initializerData.CUSTOMERSCHEMA)));
-            this.userServer = ((String)(hashMap.get(initializerData.CUSTOMERSERVER)));
-            this.userPort = ((String)(hashMap.get(initializerData.CUSTOMERPORT)));
-            this.historyJdbcDriver = ((String)(hashMap.get(initializerData.HISTORYJDBCDRIVER)));
-            this.historyName = ((String)(hashMap.get(initializerData.HISTORYNAME)));
-            this.historyUserName = ((String)(hashMap.get(initializerData.HISTORYUSERNAME)));
-            this.historyPassword = ((String)(hashMap.get(initializerData.HISTORYPASSWORD)));
-            this.historySchema = ((String)(hashMap.get(initializerData.HISTORYSCHEMA)));
-            this.historyServer = ((String)(hashMap.get(initializerData.HISTORYSERVER)));
-            this.historyPort = ((String)(hashMap.get(initializerData.HISTORYPORT)));
-            this.logJdbcDriver = ((String)(hashMap.get(initializerData.LOGJDBCDRIVER)));
-            this.logName = ((String)(hashMap.get(initializerData.LOGNAME)));
-            this.logUserName = ((String)(hashMap.get(initializerData.LOGUSERNAME)));
-            this.logPassword = ((String)(hashMap.get(initializerData.LOGPASSWORD)));
-            this.logSchema = ((String)(hashMap.get(initializerData.LOGSCHEMA)));
-            this.logServer = ((String)(hashMap.get(initializerData.LOGSERVER)));
-            this.logPort = ((String)(hashMap.get(initializerData.LOGPORT)));
-            this.inventoryJdbcDriver = ((String)(hashMap.get(initializerData.INVENTORYJDBCDRIVER)));
-            this.inventoryName = ((String)(hashMap.get(initializerData.INVENTORYNAME)));
-            this.inventoryUserName = ((String)(hashMap.get(initializerData.INVENTORYUSERNAME)));
-            this.inventoryPassword = ((String)(hashMap.get(initializerData.INVENTORYPASSWORD)));
-            this.inventorySchema = ((String)(hashMap.get(initializerData.INVENTORYSCHEMA)));
-            this.inventoryServer = ((String)(hashMap.get(initializerData.INVENTORYSERVER)));
-            this.inventoryPort = ((String)(hashMap.get(initializerData.INVENTORYPORT)));
-            this.staticPagesJdbcDriver = ((String)(hashMap.get(initializerData.STATICPAGESJDBCDRIVER)));
-            this.staticPagesName = ((String)(hashMap.get(initializerData.STATICPAGESNAME)));
-            this.staticPagesUserName = ((String)(hashMap.get(initializerData.STATICPAGESUSERNAME)));
-            this.staticPagesPassword = ((String)(hashMap.get(initializerData.STATICPAGESPASSWORD)));
-            this.staticPagesSchema = ((String)(hashMap.get(initializerData.STATICPAGESSCHEMA)));
-            this.staticPagesServer = ((String)(hashMap.get(initializerData.STATICPAGESSERVER)));
-            this.staticPagesPort = ((String)(hashMap.get(initializerData.STATICPAGESPORT)));
+            this.userJdbcDriver = ((String)(Object)(hashMap.get(initializerData.CUSTOMERJDBCDRIVER)));
+            this.userName = ((String)(Object)(hashMap.get(initializerData.CUSTOMERNAME)));
+            this.userUserName = ((String)(Object)(hashMap.get(initializerData.CUSTOMERUSERNAME)));
+            this.userPassword = ((String)(Object)(hashMap.get(initializerData.CUSTOMERPASSWORD)));
+            this.userSchema = ((String)(Object)(hashMap.get(initializerData.CUSTOMERSCHEMA)));
+            this.userServer = ((String)(Object)(hashMap.get(initializerData.CUSTOMERSERVER)));
+            this.userPort = ((String)(Object)(hashMap.get(initializerData.CUSTOMERPORT)));
+            this.historyJdbcDriver = ((String)(Object)(hashMap.get(initializerData.HISTORYJDBCDRIVER)));
+            this.historyName = ((String)(Object)(hashMap.get(initializerData.HISTORYNAME)));
+            this.historyUserName = ((String)(Object)(hashMap.get(initializerData.HISTORYUSERNAME)));
+            this.historyPassword = ((String)(Object)(hashMap.get(initializerData.HISTORYPASSWORD)));
+            this.historySchema = ((String)(Object)(hashMap.get(initializerData.HISTORYSCHEMA)));
+            this.historyServer = ((String)(Object)(hashMap.get(initializerData.HISTORYSERVER)));
+            this.historyPort = ((String)(Object)(hashMap.get(initializerData.HISTORYPORT)));
+            this.logJdbcDriver = ((String)(Object)(hashMap.get(initializerData.LOGJDBCDRIVER)));
+            this.logName = ((String)(Object)(hashMap.get(initializerData.LOGNAME)));
+            this.logUserName = ((String)(Object)(hashMap.get(initializerData.LOGUSERNAME)));
+            this.logPassword = ((String)(Object)(hashMap.get(initializerData.LOGPASSWORD)));
+            this.logSchema = ((String)(Object)(hashMap.get(initializerData.LOGSCHEMA)));
+            this.logServer = ((String)(Object)(hashMap.get(initializerData.LOGSERVER)));
+            this.logPort = ((String)(Object)(hashMap.get(initializerData.LOGPORT)));
+            this.inventoryJdbcDriver = ((String)(Object)(hashMap.get(initializerData.INVENTORYJDBCDRIVER)));
+            this.inventoryName = ((String)(Object)(hashMap.get(initializerData.INVENTORYNAME)));
+            this.inventoryUserName = ((String)(Object)(hashMap.get(initializerData.INVENTORYUSERNAME)));
+            this.inventoryPassword = ((String)(Object)(hashMap.get(initializerData.INVENTORYPASSWORD)));
+            this.inventorySchema = ((String)(Object)(hashMap.get(initializerData.INVENTORYSCHEMA)));
+            this.inventoryServer = ((String)(Object)(hashMap.get(initializerData.INVENTORYSERVER)));
+            this.inventoryPort = ((String)(Object)(hashMap.get(initializerData.INVENTORYPORT)));
+            this.staticPagesJdbcDriver = ((String)(Object)(hashMap.get(initializerData.STATICPAGESJDBCDRIVER)));
+            this.staticPagesName = ((String)(Object)(hashMap.get(initializerData.STATICPAGESNAME)));
+            this.staticPagesUserName = ((String)(Object)(hashMap.get(initializerData.STATICPAGESUSERNAME)));
+            this.staticPagesPassword = ((String)(Object)(hashMap.get(initializerData.STATICPAGESPASSWORD)));
+            this.staticPagesSchema = ((String)(Object)(hashMap.get(initializerData.STATICPAGESSCHEMA)));
+            this.staticPagesServer = ((String)(Object)(hashMap.get(initializerData.STATICPAGESSERVER)));
+            this.staticPagesPort = ((String)(Object)(hashMap.get(initializerData.STATICPAGESPORT)));
         }
         if (JR.jcatching)
         {

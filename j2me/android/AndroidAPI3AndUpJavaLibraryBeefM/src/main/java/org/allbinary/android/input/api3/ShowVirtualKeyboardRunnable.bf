@@ -35,8 +35,8 @@ namespace AllBinary
         public virtual void run()
         {
         {
-            InputMethodManager inputMethodManager = ((InputMethodManager)(this.activity.getSystemService(Context.INPUT_METHOD_SERVICE)));
-            ViewCompositeInterface viewCompositeInterface = ((ViewCompositeInterface)(this.activity));
+            InputMethodManager inputMethodManager = ((InputMethodManager)(Object)(this.activity.getSystemService(Context.INPUT_METHOD_SERVICE)));
+            ViewCompositeInterface viewCompositeInterface = ((ViewCompositeInterface)(Object)(this.activity));
             if (viewCompositeInterface == null)
             {
                 ForcedLogUtil.log("Activity Null", this);

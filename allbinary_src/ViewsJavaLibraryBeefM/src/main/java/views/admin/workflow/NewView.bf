@@ -30,8 +30,8 @@ namespace AllBinary
         {
             this.jfields_NewView();
         
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
-        this.workFlowInterface = NewWorkFlowFactory.getInstance().getInstance(this.abeClientInformation, ((String)(httpTransformInfoInterface.getPropertiesHashMap().get(DynamicObjectData.NAME))));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
+        this.workFlowInterface = NewWorkFlowFactory.getInstance().getInstance(this.abeClientInformation, ((String)(Object)(httpTransformInfoInterface.getPropertiesHashMap().get(DynamicObjectData.NAME))));
         }
     
 

@@ -156,7 +156,7 @@ namespace AllBinary
         String name = null;
         while (this.enumerationUtil.hasMoreElements(enumeration))
         {
-            name = ((String)(this.enumerationUtil.nextElement(enumeration)));
+            name = ((String)(Object)(this.enumerationUtil.nextElement(enumeration)));
             if (this.tsUtil.compareTo(itemLabel, name) == 0)
             {
                 return true;
@@ -178,7 +178,7 @@ namespace AllBinary
         for (int32 index = 0; index < size; index++)
         {
             anyType = ((Object)(objectArray[index]));
-            basicArrayList = ((BasicArrayList)(hashtable.get(anyType)));
+            basicArrayList = ((BasicArrayList)(Object)(hashtable.get(anyType)));
             this.updateExclusiveList(gameFeature, basicArrayList);
         }
         }
@@ -195,11 +195,11 @@ namespace AllBinary
             {
                 if (addIndex != index)
                 {
-                    features.remove(((Feature)(list.objectArray[index])));
+                    features.remove(((Feature)(Object)(list.objectArray[index])));
                 }
                 else
                 {
-                    features.add(((Feature)(list.objectArray[index])));
+                    features.add(((Feature)(Object)(list.objectArray[index])));
                 }
             }
         }

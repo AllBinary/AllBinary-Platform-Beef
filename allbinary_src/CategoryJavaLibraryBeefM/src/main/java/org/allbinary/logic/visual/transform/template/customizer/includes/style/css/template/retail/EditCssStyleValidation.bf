@@ -68,7 +68,7 @@ namespace AllBinary
         int32 size = this.cssStyleElementVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            DomNodeInterface styleDomNodeInterface = ((DomNodeInterface)(this.cssStyleElementVector.get(i)));
+            DomNodeInterface styleDomNodeInterface = ((DomNodeInterface)(Object)(this.cssStyleElementVector.get(i)));
             styleNode.appendChild(styleDomNodeInterface.toXmlNode(document));
         }
         return node;

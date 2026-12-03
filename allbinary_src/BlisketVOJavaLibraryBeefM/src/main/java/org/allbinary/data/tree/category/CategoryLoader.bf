@@ -168,7 +168,7 @@ namespace AllBinary
                     Node categoryNode = categoryNodeList.item(index);
                     if ((categoryNode != null) && (categoryNode.getNodeName().compareTo(CategoryData.getInstance().NAME) == 0))
                     {
-                        CategoryInterface categoryInterface = ((CategoryInterface)(this.categoryFactoryInterface.getInstance(parentCategoryInterface.getHierarchy().getRoot(), parentCategoryInterface, categoryNode)));
+                        CategoryInterface categoryInterface = ((CategoryInterface)(Object)(this.categoryFactoryInterface.getInstance(parentCategoryInterface.getHierarchy().getRoot(), parentCategoryInterface, categoryNode)));
                         parentCategoryInterface.addChild(categoryInterface);
                     }
                 }
@@ -197,7 +197,7 @@ namespace AllBinary
                     Node categoryNode = categoryNodeList.item(index);
                     if ((categoryNode != null) && (categoryNode.getNodeName().compareTo(CategoryData.getInstance().NAME) == 0))
                     {
-                        CategoryPropertiesInterface categoryPropertiesInterface = ((CategoryPropertiesInterface)(new CategoryProperties(categoryNode)));
+                        CategoryPropertiesInterface categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(new CategoryProperties(categoryNode)));
                         loadedCategoryInterface.addChildProperty(categoryPropertiesInterface);
                     }
                 }

@@ -38,7 +38,7 @@ namespace AllBinary
         {
             PickupBehavior.NULL_PICKUP_BEHAVIOR = new PickupBehavior(CollidableCompositeLayer.getNullInstance(), 0);
         }
-        return ((PickupBehavior)(PickupBehavior.NULL_PICKUP_BEHAVIOR));
+        return ((PickupBehavior)(Object)(PickupBehavior.NULL_PICKUP_BEHAVIOR));
         }
     
 
@@ -53,7 +53,7 @@ namespace AllBinary
         public virtual void doPickup(PickupProcessorInterface pickupProcessorInterface)
         {
         {
-            HealthInterfaceCompositeInterface healthInterfaceCompositeInterface = ((HealthInterfaceCompositeInterface)(this.ownerLayerInterface));
+            HealthInterfaceCompositeInterface healthInterfaceCompositeInterface = ((HealthInterfaceCompositeInterface)(Object)(this.ownerLayerInterface));
             if (healthInterfaceCompositeInterface.getHealthInterface().isAlive())
             {
                 pickupProcessorInterface.process(this.ownerLayerInterface);
@@ -76,11 +76,11 @@ namespace AllBinary
             PickedUpLayerTypeFactory pickedUpLayerTypeFactory = PickedUpLayerTypeFactory.getInstance();
             if ((((JR.same(pickedUpLayerType, pickedUpLayerTypeFactory.BEAM)) || (JR.same(pickedUpLayerType, pickedUpLayerTypeFactory.MINE))) || (JR.same(pickedUpLayerType, pickedUpLayerTypeFactory.PROJECTILE))) || (JR.same(pickedUpLayerType, pickedUpLayerTypeFactory.ENHANCEMENT)))
             {
-                this.add(((CountedPickedUpLayerInterfaceFactoryInterface)(pickedUpLayerInterfaceFactoryInterface)));
+                this.add(((CountedPickedUpLayerInterfaceFactoryInterface)(Object)(pickedUpLayerInterfaceFactoryInterface)));
             }
             else if (JR.same(pickedUpLayerInterfaceFactoryInterface.getPickedUpLayerType(), pickedUpLayerTypeFactory.PART))
             {
-                CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(this.ownerLayerInterface));
+                CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(Object)(this.ownerLayerInterface));
                 collidableDestroyableDamageableLayer.addPart(pickedUpLayerInterfaceFactoryInterface);
             }
             else if (JR.same(pickedUpLayerType, pickedUpLayerTypeFactory.NONE))
@@ -88,7 +88,7 @@ namespace AllBinary
             }
             else
             {
-                PickupProcessorInterface pickupProcessorInterface = ((PickupProcessorInterface)(pickedUpLayerInterfaceFactoryInterface));
+                PickupProcessorInterface pickupProcessorInterface = ((PickupProcessorInterface)(Object)(pickedUpLayerInterfaceFactoryInterface));
                 this.doPickup(pickupProcessorInterface);
             }
             pickupLayerInterface.setPickedUp();
@@ -111,22 +111,22 @@ namespace AllBinary
 
         public virtual void addAt(CountedPickedUpLayerInterfaceFactoryInterface countedPickedUpLayerInterfaceFactoryInterface, int32 partIndex)
         {
-        CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(this.ownerLayerInterface));
-        CountedLayerInterfaceFactoryPart countedLayerInterfaceFactory = ((CountedLayerInterfaceFactoryPart)(collidableDestroyableDamageableLayer.getPartInterfaceArray()[partIndex]));
+        CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(Object)(this.ownerLayerInterface));
+        CountedLayerInterfaceFactoryPart countedLayerInterfaceFactory = ((CountedLayerInterfaceFactoryPart)(Object)(collidableDestroyableDamageableLayer.getPartInterfaceArray()[partIndex]));
         countedLayerInterfaceFactory.setTotal(countedLayerInterfaceFactory.getTotal() + countedPickedUpLayerInterfaceFactoryInterface.getTotal());
         }
     
 
         public virtual CountedLayerInterfaceFactoryPart getFirstAvailableCountedLayerInterfaceFactory(PickedUpLayerType[] pickedUpLayerTypeArray)
         {
-        CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(this.ownerLayerInterface));
+        CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(Object)(this.ownerLayerInterface));
         PartInterface[] partInterfaceArray = collidableDestroyableDamageableLayer.getPartInterfaceArray();
         int32 size = ((int32)partInterfaceArray.Count);
         CountedLayerInterfaceFactoryPart nextCountedLayerInterfaceFactory = null;
         CountedPickedUpLayerInterfaceFactory countedPickedUpLayerInterfaceFactory = null;
         for (int32 index = this.countedIndex; index < size; index++)
         {
-            nextCountedLayerInterfaceFactory = ((CountedLayerInterfaceFactoryPart)(collidableDestroyableDamageableLayer.getPartInterfaceArray()[index]));
+            nextCountedLayerInterfaceFactory = ((CountedLayerInterfaceFactoryPart)(Object)(collidableDestroyableDamageableLayer.getPartInterfaceArray()[index]));
             countedPickedUpLayerInterfaceFactory = nextCountedLayerInterfaceFactory.getCountedPickedUpLayerInterfaceFactory();
             for (int32 index2 = ((int32)pickedUpLayerTypeArray.Count); (--index2) >= 0; )
             {
@@ -146,13 +146,13 @@ namespace AllBinary
         public virtual CountedLayerInterfaceFactoryPart getCountedLayerInterfaceFactoryForSlot(int32 slotIndex)
         {
         int32 currentSlot = 0;
-        CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(this.ownerLayerInterface));
+        CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(Object)(this.ownerLayerInterface));
         PartInterface[] partInterfaceArray = collidableDestroyableDamageableLayer.getPartInterfaceArray();
         int32 size = ((int32)partInterfaceArray.Count);
         CountedLayerInterfaceFactoryPart nextCountedLayerInterfaceFactory = null;
         for (int32 index = this.countedIndex; index < size; index++)
         {
-            nextCountedLayerInterfaceFactory = ((CountedLayerInterfaceFactoryPart)(collidableDestroyableDamageableLayer.getPartInterfaceArray()[index]));
+            nextCountedLayerInterfaceFactory = ((CountedLayerInterfaceFactoryPart)(Object)(collidableDestroyableDamageableLayer.getPartInterfaceArray()[index]));
             if (nextCountedLayerInterfaceFactory.getTotal() > 0)
             {
                 if (currentSlot == slotIndex)

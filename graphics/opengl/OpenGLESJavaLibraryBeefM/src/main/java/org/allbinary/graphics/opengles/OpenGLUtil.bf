@@ -92,7 +92,7 @@ namespace AllBinary
         graphics.update();
         ProgressCanvas progressCanvas = ProgressCanvasFactory.getInstance();
         progressCanvas.update(graphics);
-        (((OpenGLImageCache)(OpenGLImageCacheFactory.getInstance()))).update(gl);
+        (((OpenGLImageCache)(Object)(OpenGLImageCacheFactory.getInstance()))).update(gl);
         this.processRunnables();
         this.set(gl);
         }
@@ -139,7 +139,7 @@ namespace AllBinary
             int32 size = this.runnableList.size();
             for (int32 index = 0; index < size; index++)
             {
-                runnable = ((Runnable)(this.runnableList.get(index)));
+                runnable = ((Runnable)(Object)(this.runnableList.get(index)));
                 runnable.run();
             }
             this.runnableList.clear();
@@ -153,7 +153,7 @@ namespace AllBinary
         OpenGLESImage image = null;
         for (int32 index2 = 0; index2 < size; index2++)
         {
-            image = ((OpenGLESImage)(this.list.get(index2)));
+            image = ((OpenGLESImage)(Object)(this.list.get(index2)));
             image.set(gl);
         }
         }

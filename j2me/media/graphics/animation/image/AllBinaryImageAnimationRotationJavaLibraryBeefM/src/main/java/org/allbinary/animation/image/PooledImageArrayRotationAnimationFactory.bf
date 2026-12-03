@@ -29,7 +29,7 @@ namespace AllBinary
         {
         int32 totalAngle = ((int32)(AngleFactory.getInstance().TOTAL_ANGLE));
         int32 angleIncrement = (totalAngle / GameConfigurationCentral.getInstance().getGameControlFidelity());
-        return new PooledImageArrayRotationAnimationFactory(image, image.getWidth(), image.getHeight(), -((image.getWidth() >> 2)), -((image.getHeight() >> 2)), angleIncrement, animationBehaviorFactory);
+        return new PooledImageArrayRotationAnimationFactory(image, image.getWidth(), image.getHeight(), -(((image.getWidth() >> 2))), -(((image.getHeight() >> 2))), angleIncrement, animationBehaviorFactory);
         }
     
 

@@ -49,7 +49,7 @@ namespace AllBinary
         public virtual String view()
         {
         {
-            String result = ((String)(JR.getClass(this.getHelper()).getMethod("view", null).invoke(this.getHelper(), null)));
+            String result = ((String)(Object)(JR.getClass(this.getHelper()).getMethod("view", null).invoke(this.getHelper(), null)));
             return result;
         }
         if (JR.jcatching)

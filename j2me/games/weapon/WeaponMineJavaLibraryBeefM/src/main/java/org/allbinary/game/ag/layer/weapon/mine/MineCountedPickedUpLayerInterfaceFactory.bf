@@ -61,9 +61,9 @@ namespace AllBinary
 
         public override AllBinaryLayer getNextInstance(ABHashtable hashtable, int32 x, int32 y, int32 z)
         {
-        AllBinaryLayer sourceLayerInterface = ((AllBinaryLayer)(hashtable.get(((Object)(this.smallIntegerSingletonFactory.getAt(0))))));
+        AllBinaryLayer sourceLayerInterface = ((AllBinaryLayer)(Object)(hashtable.get(((Object)(this.smallIntegerSingletonFactory.getAt(0))))));
         Object angle = ((Object)(hashtable.get(((Object)(this.smallIntegerSingletonFactory.getAt(1))))));
-        ScoreableInterface scoreableInterface = ((ScoreableInterface)(sourceLayerInterface));
+        ScoreableInterface scoreableInterface = ((ScoreableInterface)(Object)(sourceLayerInterface));
         return this.weaponLayerCircularStaticPool.getInstanceWeaponLayer(sourceLayerInterface, x, y, z, JR.intValue(angle), 0, this.weaponProperties, scoreableInterface);
         }
     }

@@ -62,140 +62,140 @@ namespace AllBinary
         {
         StringUtil stringUtil = StringUtil.getInstance();
         String empty = stringUtil.EMPTY_STRING;
-        this.storeName = ((String)(hashMap.get(JR.toString(StoreFrontData.getInstance().NAME))));
-        this.name = ((String)(hashMap.get(JR.toString(PaymentGatewayData.NAME))));
-        this.enable = stringUtil.getNonNull(((String)(hashMap.get(JString.toString(EntryData.getInstance().ENABLE)))));
-        this.paymentMethod = stringUtil.getNonNull(((String)(hashMap.get(JString.toString(PaymentData.METHOD)))));
-        this.mode = stringUtil.getNonNull(((String)(hashMap.get(JR.toString(PaymentGatewayData.MODE)))));
-        this.testProtocol = stringUtil.getNonNull(((String)(hashMap.get(JR.toString(PaymentGatewayData.TESTPROTOCOL)))));
-        this.testServer = stringUtil.getNonNull(((String)(hashMap.get(JR.toString(PaymentGatewayData.TESTSERVER)))));
-        this.testPort = stringUtil.getNonNull(((String)(hashMap.get(JR.toString(PaymentGatewayData.TESTPORT)))));
-        this.testPath = ((String)(hashMap.get(JR.toString(PaymentGatewayData.TESTPATH))));
+        this.storeName = ((String)(Object)(hashMap.get(JR.toString(StoreFrontData.getInstance().NAME))));
+        this.name = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.NAME))));
+        this.enable = stringUtil.getNonNull(((String)(Object)(hashMap.get(JString.toString(EntryData.getInstance().ENABLE)))));
+        this.paymentMethod = stringUtil.getNonNull(((String)(Object)(hashMap.get(JString.toString(PaymentData.METHOD)))));
+        this.mode = stringUtil.getNonNull(((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.MODE)))));
+        this.testProtocol = stringUtil.getNonNull(((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.TESTPROTOCOL)))));
+        this.testServer = stringUtil.getNonNull(((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.TESTSERVER)))));
+        this.testPort = stringUtil.getNonNull(((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.TESTPORT)))));
+        this.testPath = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.TESTPATH))));
         if (this.testPath == null)
         {
             this.testPath = empty;
         }
-        this.serverProtocol = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SERVERPROTOCOL))));
+        this.serverProtocol = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SERVERPROTOCOL))));
         if (this.serverProtocol == null)
         {
             this.serverProtocol = empty;
         }
-        this.server = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SERVER))));
+        this.server = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SERVER))));
         if (this.server == null)
         {
             this.server = empty;
         }
-        this.serverPort = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SERVERPORT))));
+        this.serverPort = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SERVERPORT))));
         if (this.serverPort == null)
         {
             this.serverPort = empty;
         }
-        this.serverPath = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SERVERPATH))));
+        this.serverPath = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SERVERPATH))));
         if (this.serverPath == null)
         {
             this.serverPath = empty;
         }
-        this.userName = ((String)(hashMap.get(JString.toString(UserData.USERNAME))));
+        this.userName = ((String)(Object)(hashMap.get(JString.toString(UserData.USERNAME))));
         if (this.userName == null)
         {
             this.userName = empty;
         }
-        this.password = ((String)(hashMap.get(JString.toString(UserData.PASSWORD))));
+        this.password = ((String)(Object)(hashMap.get(JString.toString(UserData.PASSWORD))));
         if (this.password == null)
         {
             this.password = empty;
         }
-        this.timeout = ((String)(hashMap.get(JR.toString(PaymentGatewayData.TIMEOUT))));
+        this.timeout = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.TIMEOUT))));
         if (this.timeout == null)
         {
             this.timeout = empty;
         }
-        this.proxyProtocol = ((String)(hashMap.get(JR.toString(PaymentGatewayData.PROXYPROTOCOL))));
+        this.proxyProtocol = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.PROXYPROTOCOL))));
         if (this.proxyProtocol == null)
         {
             this.proxyProtocol = empty;
         }
-        this.proxyServer = ((String)(hashMap.get(JR.toString(PaymentGatewayData.PROXYSERVER))));
+        this.proxyServer = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.PROXYSERVER))));
         if (this.proxyServer == null)
         {
             this.proxyServer = empty;
         }
-        this.proxyPort = ((String)(hashMap.get(JR.toString(PaymentGatewayData.PROXYPORT))));
+        this.proxyPort = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.PROXYPORT))));
         if (this.proxyPort == null)
         {
             this.proxyPort = empty;
         }
-        this.proxyPath = ((String)(hashMap.get(JR.toString(PaymentGatewayData.PROXYPATH))));
+        this.proxyPath = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.PROXYPATH))));
         if (this.proxyPath == null)
         {
             this.proxyPath = empty;
         }
-        this.proxyUserName = ((String)(hashMap.get(JR.toString(PaymentGatewayData.PROXYUSERNAME))));
+        this.proxyUserName = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.PROXYUSERNAME))));
         if (this.proxyUserName == null)
         {
             this.proxyUserName = empty;
         }
-        this.proxyPassword = ((String)(hashMap.get(JR.toString(PaymentGatewayData.PROXYPASSWORD))));
+        this.proxyPassword = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.PROXYPASSWORD))));
         if (this.proxyPassword == null)
         {
             this.proxyPassword = empty;
         }
-        this.proxyTimeout = ((String)(hashMap.get(JR.toString(PaymentGatewayData.PROXYTIMEOUT))));
+        this.proxyTimeout = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.PROXYTIMEOUT))));
         if (this.proxyTimeout == null)
         {
             this.proxyTimeout = empty;
         }
-        this.special1 = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL1))));
+        this.special1 = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL1))));
         if (this.special1 == null)
         {
             this.special1 = empty;
         }
-        this.special2 = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL2))));
+        this.special2 = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL2))));
         if (this.special2 == null)
         {
             this.special2 = empty;
         }
-        this.special3 = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL3))));
+        this.special3 = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL3))));
         if (this.special3 == null)
         {
             this.special3 = empty;
         }
-        this.special4 = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL4))));
+        this.special4 = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL4))));
         if (this.special4 == null)
         {
             this.special4 = empty;
         }
-        this.special5 = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL5))));
+        this.special5 = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL5))));
         if (this.special5 == null)
         {
             this.special5 = empty;
         }
-        this.special6 = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL6))));
+        this.special6 = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL6))));
         if (this.special6 == null)
         {
             this.special6 = empty;
         }
-        this.special7 = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL7))));
+        this.special7 = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL7))));
         if (this.special7 == null)
         {
             this.special7 = empty;
         }
-        this.special8 = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL8))));
+        this.special8 = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL8))));
         if (this.special8 == null)
         {
             this.special8 = empty;
         }
-        this.special9 = ((String)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL9))));
+        this.special9 = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.SPECIAL9))));
         if (this.special9 == null)
         {
             this.special9 = empty;
         }
-        this.lastModified = ((String)(hashMap.get(JString.toString(EntryData.getInstance().LASTMODIFIED))));
+        this.lastModified = ((String)(Object)(hashMap.get(JString.toString(EntryData.getInstance().LASTMODIFIED))));
         if (this.lastModified == null)
         {
             this.lastModified = empty;
         }
-        this.timeEntered = ((String)(hashMap.get(JString.toString(EntryData.getInstance().TIMECREATED))));
+        this.timeEntered = ((String)(Object)(hashMap.get(JString.toString(EntryData.getInstance().TIMECREATED))));
         if (this.timeEntered == null)
         {
             this.timeEntered = empty;

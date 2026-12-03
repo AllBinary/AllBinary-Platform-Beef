@@ -44,7 +44,7 @@ namespace AllBinary
 
         public override void process()
         {
-        MyCanvas myCanvas = (((MyCanvas)(this.gameCanvas)));
+        MyCanvas myCanvas = (((MyCanvas)(Object)(this.gameCanvas)));
         myCanvas.draw(this.offScreenImage[this.circularIndexUtil.getIndex()].getGraphics());
         this.circularIndexUtil.next();
         this.drawCircularIndexUtil.next();

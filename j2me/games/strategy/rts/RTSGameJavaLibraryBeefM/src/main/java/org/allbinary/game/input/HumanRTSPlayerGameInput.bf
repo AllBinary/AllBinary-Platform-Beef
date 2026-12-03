@@ -67,7 +67,7 @@ namespace AllBinary
 
         public override void setAllBinaryGameLayerManager(AllBinaryGameLayerManager allBinaryGameLayerManager)
         {
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(allBinaryGameLayerManager));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(allBinaryGameLayerManager));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         this.notYoursGameNotificationEvent.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
         }
@@ -75,7 +75,7 @@ namespace AllBinary
 
         public bool processDraggingMotionInput(AllBinaryLayerManager layerManager)
         {
-        MotionGestureEvent motionGestureEvent = ((MotionGestureEvent)(this.getMotionGestureInputList().get(this.getMotionGestureInputList().size() - 1)));
+        MotionGestureEvent motionGestureEvent = ((MotionGestureEvent)(Object)(this.getMotionGestureInputList().get(this.getMotionGestureInputList().size() - 1)));
         MotionGestureInput motionGestureInput = motionGestureEvent.getMotionGesture();
         RTSFormInput rtsFormInput = this.getSelectedRtsFormInput();
         if (JR.same(motionGestureInput, this.PRESSED))
@@ -144,7 +144,7 @@ namespace AllBinary
         RTSLayer rtsLayer = null;
         for (int32 index = rtsLayerList.size() - 1; index >= 0; index--)
         {
-            rtsLayer = ((RTSLayer)(rtsLayerList.get(index)));
+            rtsLayer = ((RTSLayer)(Object)(rtsLayerList.get(index)));
             stringBuffer.delete_(0, stringBuffer.length());
             ViewPositionBase viewPosition = rtsLayer.getViewPosition();
             stringBuffer.append_(this.POSSIBLE);
@@ -165,7 +165,7 @@ namespace AllBinary
         CollidableDestroyableDamageableLayer gameLayer = this.getSelectedBuildingPlayerGameInput().getLastSelectedRtsLayer();
         if (!JR.same(gameLayer, CollidableDestroyableDamageableLayer.getNullInstance()))
         {
-            RTSLayer lastRTSLayer = ((RTSLayer)(gameLayer));
+            RTSLayer lastRTSLayer = ((RTSLayer)(Object)(gameLayer));
             if (!JR.same(lastRTSLayer.getScrollSelectionForm(), ScrollSelectionForm.getNullScrollSelectionForm()))
             {
                 this.updateForm(lastRTSLayer.getScrollSelectionForm(), lastRTSLayer.getRTSFormInput());
@@ -180,7 +180,7 @@ namespace AllBinary
         {
         for (int32 index = this.getMotionGestureInputList().size() - 1; index >= 0; index--)
         {
-            MotionGestureEvent motionGestureEvent = ((MotionGestureEvent)(this.getMotionGestureInputList().get(index)));
+            MotionGestureEvent motionGestureEvent = ((MotionGestureEvent)(Object)(this.getMotionGestureInputList().get(index)));
             MotionGestureInput motionGestureInput = motionGestureEvent.getMotionGesture();
             GPoint point = motionGestureEvent.getCurrentPoint();
             if (JR.same(motionGestureInput, this.touchMotionGestureFactory.PRESSED))
@@ -267,7 +267,7 @@ namespace AllBinary
         if (!JR.same(rtSLayer, CollidableDestroyableDamageableLayer.getNullInstance()))
         {
             this.getRtsPlayerLayerInterface().add(SelectBuildingSound.getInstance());
-            RTSLayer rtsLayer = ((RTSLayer)(rtSLayer));
+            RTSLayer rtsLayer = ((RTSLayer)(Object)(rtSLayer));
             rtsLayer.select();
             this.updateFormForLayer(rtsLayer);
             if (JR.same(gameCanvas.getGameState(), this.gameStateFactory.PLAYING_GAME_STATE))
@@ -322,7 +322,7 @@ namespace AllBinary
         BasicArrayList list = this.getSelectedBuildingPlayerGameInput().getSelectedBasicArrayList();
         if (list.size() > 1)
         {
-            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.getGameCanvas()));
+            GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.getGameCanvas()));
             BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
             this.multiSelectPaintable.setBasicColorP(geographicMapInterface.getForegroundBasicColor());
             this.multiSelectPaintable.update(list);
@@ -330,7 +330,7 @@ namespace AllBinary
         }
         else if (list.size() == 1)
         {
-            RTSLayer rtsLayer = ((RTSLayer)(list.get(0)));
+            RTSLayer rtsLayer = ((RTSLayer)(Object)(list.get(0)));
             this.getRTSLayerInfoPaintable().updateRTSLayerInfoSelection(rtsLayer.createHudPaintable());
         }
         else

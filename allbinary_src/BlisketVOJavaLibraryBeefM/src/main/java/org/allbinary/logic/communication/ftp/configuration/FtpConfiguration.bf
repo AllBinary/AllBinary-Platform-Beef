@@ -29,10 +29,10 @@ namespace AllBinary
 
         public this(HashMap hashMap)
         {
-        this.ftpServer = ((String)(hashMap.get(FtpConfigurationData.SERVER)));
-        this.ftpPath = ((String)(hashMap.get(FtpConfigurationData.PATH)));
-        this.ftpUserName = ((String)(hashMap.get(FtpConfigurationData.USERNAME)));
-        this.ftpPassword = ((String)(hashMap.get(FtpConfigurationData.PASSWORD)));
+        this.ftpServer = ((String)(Object)(hashMap.get(FtpConfigurationData.SERVER)));
+        this.ftpPath = ((String)(Object)(hashMap.get(FtpConfigurationData.PATH)));
+        this.ftpUserName = ((String)(Object)(hashMap.get(FtpConfigurationData.USERNAME)));
+        this.ftpPassword = ((String)(Object)(hashMap.get(FtpConfigurationData.PASSWORD)));
         }
     
 

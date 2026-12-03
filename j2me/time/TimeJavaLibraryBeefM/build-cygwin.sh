@@ -49,6 +49,39 @@ cp -R "$runtime_dir/." "$workspace/src/runtime/"
 if [ -d "$dependency_dir/src" ]; then
     cp -R "$dependency_dir/src/." "$workspace/src/dependencies/"
 fi
+# Tier 3, the Java class path order (AngelScript precedent): maven-dependency-plugin unpacks every dependency over the
+# earlier ones, so a same path file of a later dependency (TempBase TsUtil.bf) replaced the one of an earlier dependency
+# (J2MEOnly TsUtil.bf), unlike Java where the first class path entry wins. The pom writes the class path
+# (dependency:build-classpath, target/beef-classpath.txt); every dependency file that more than one entry has is taken
+# from the first entry that has it.
+classpath_file="$(dirname "$object_dir")/beef-classpath.txt"
+if [ -f "$classpath_file" ] && [ -d "$dependency_dir/src" ]; then
+    tr ';' '\n' < "$classpath_file" | tr -d '\r' | grep -v '^$' | while IFS= read -r entry; do
+        entry_u="$(cygpath -u "$entry")"
+        if [ -f "$entry_u" ]; then
+            unzip -Z1 "$entry_u" 2>/dev/null | tr -d '\r' | grep -E '^META-INF/beef/src/.*\.bf$' | sed "s#^#$entry_u\t#"
+        elif [ -d "$entry_u/META-INF/beef/src" ]; then
+            (cd "$entry_u" && find META-INF/beef/src -type f -name '*.bf') | sed "s#^#$entry_u\t#"
+        fi
+    done > "$object_dir/classpath_files.txt"
+    awk -F'\t' '{ count[$2]++; if (!($2 in first)) { first[$2] = $1 } } END { for (path in count) { if (count[path] > 1) { print first[path] "\t" path } } }' "$object_dir/classpath_files.txt" | sort > "$object_dir/classpath_first.txt"
+    jar_dir="$object_dir/jar"
+    cut -f1 "$object_dir/classpath_first.txt" | sort -u | while IFS= read -r entry_u; do
+        if [ -f "$entry_u" ]; then
+            rm -rf "$jar_dir"
+            mkdir -p "$jar_dir"
+            unzip -o -qq "$entry_u" -d "$jar_dir" > /dev/null 2>&1
+            source_root="$jar_dir"
+        else
+            source_root="$entry_u"
+        fi
+        grep -F "$entry_u	" "$object_dir/classpath_first.txt" | cut -f2 | while IFS= read -r path; do
+            [ -f "$source_root/$path" ] && cp "$source_root/$path" "$workspace/src/dependencies/${path#META-INF/beef/src/}"
+        done
+    done
+    rm -rf "$jar_dir"
+    echo "Beef dependency files in more than one class path entry (first one taken): $(grep -c . "$object_dir/classpath_first.txt")"
+fi
 cp -R "$source_dir/." "$workspace/src/project/"
 # Only the Beef files
 find "$workspace/src" -type f ! -name '*.bf' -delete
@@ -90,7 +123,18 @@ if [ "$status" = "0" ] && [ "$compiled" != "0" ]; then
     echo "Beef checked: $artifact"
     exit 0
 fi
-if [ "$own_errors" = "0" ] && [ -n "$errors" ]; then
+# Tier 3: BeefBuild displays at most 100 errors ("Errors: N. Only the first 100 are displayed."), so when it hides some,
+# an error of this project's files can be among the hidden ones: that is not checked, so it fails like an own error
+# (the 100 counts warnings too: hidden is more errors in "Errors: N." than ERROR lines shown)
+error_total="$(echo "$output" | grep -o -E '^Errors: [0-9]+' | grep -o -E '[0-9]+' | head -1)"
+error_shown="$(echo "$output" | grep -c -E '^ERROR: ')"
+hidden=0
+[ -n "$error_total" ] && [ "$error_total" -gt "$error_shown" ] && hidden=1
+if [ "$own_errors" = "0" ] && [ -n "$errors" ] && [ "$hidden" != "0" ]; then
+    echo "$output" | grep -E '^Errors: '
+    echo "Beef errors only in dependency files are shown ($dependency_errors) but BeefBuild hid the rest: own errors are not ruled out"
+    own_errors="hidden"
+elif [ "$own_errors" = "0" ] && [ -n "$errors" ]; then
     echo "$errors" | head -20
     echo "Beef errors only in dependency files ($dependency_errors): not this project's"
     echo "Beef checked: $artifact"

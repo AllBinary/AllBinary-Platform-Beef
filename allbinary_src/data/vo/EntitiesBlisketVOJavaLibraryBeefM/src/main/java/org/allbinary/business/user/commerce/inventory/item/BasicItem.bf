@@ -65,35 +65,35 @@ namespace AllBinary
         {
             this.logUtil.putF(this.commonStrings.START, this, "Constructor(HashMap)");
         }
-        this.itemId = ((String)(itemHashMap.get(this.basicItemData.ID)));
-        this.number = ((String)(itemHashMap.get(this.basicItemData.NUMBER)));
-        this.inBaskets = ((String)(itemHashMap.get(this.basicItemData.INBASKETS)));
-        this.weight = ((String)(itemHashMap.get(this.basicItemData.WEIGHT)));
-        this.enabled = ((String)(itemHashMap.get(EntryData.getInstance().ENABLE)));
-        this.newOrUsed = ((String)(itemHashMap.get(this.basicItemData.NEWORUSED)));
-        this.summary = ((String)(itemHashMap.get(this.basicItemData.SUMMARY)));
-        this.distributor = ((String)(itemHashMap.get(this.basicItemData.DISTRIBUTOR)));
-        this.idUsedByDistributor = ((String)(itemHashMap.get(this.basicItemData.IDUSEDBYDISTRIBUTOR)));
-        this.producedBy = ((String)(itemHashMap.get(this.basicItemData.PRODUCEDBY)));
-        this.productionDate = ((String)(itemHashMap.get(this.basicItemData.PRODUCTIONDATE)));
-        this.startProductionDate = ((String)(itemHashMap.get(this.basicItemData.STARTPRODUCTIONDATE)));
-        this.description = ((String)(itemHashMap.get(this.basicItemData.DESCRIPTION)));
-        this.keywords = ((String)(itemHashMap.get(this.basicItemData.KEYWORDS)));
-        this.category = ((String)(itemHashMap.get(this.basicItemData.CATEGORY)));
-        this.type = ((String)(itemHashMap.get(this.basicItemData.TYPE)));
-        this.smallImage = ((String)(itemHashMap.get(this.basicItemData.SMALLIMAGE)));
-        this.mediumImage = ((String)(itemHashMap.get(this.basicItemData.MEDIUMIMAGE)));
-        this.largeImage = ((String)(itemHashMap.get(this.basicItemData.LARGEIMAGE)));
-        this.timeEntered = ((String)(itemHashMap.get(EntryData.getInstance().TIMECREATED)));
-        this.lastModified = ((String)(itemHashMap.get(EntryData.getInstance().LASTMODIFIED)));
-        this.price = new Money(((String)(itemHashMap.get(this.basicItemData.PRICE))));
-        this.comment = ((String)(itemHashMap.get(this.basicItemData.COMMENT)));
-        this.customs = ((String)(itemHashMap.get(this.basicItemData.CUSTOMS)));
-        this.setDownloads(((String)(itemHashMap.get(this.basicItemData.DOWNLOADS))));
-        this.groups = ((String)(itemHashMap.get(this.basicItemData.GROUPS)));
-        this.options = ((String)(itemHashMap.get(this.basicItemData.OPTIONS)));
-        this.permissions = ((String)(itemHashMap.get(this.basicItemData.PERMISSIONS)));
-        this.specials = ((String)(itemHashMap.get(this.basicItemData.SPECIALS)));
+        this.itemId = ((String)(Object)(itemHashMap.get(this.basicItemData.ID)));
+        this.number = ((String)(Object)(itemHashMap.get(this.basicItemData.NUMBER)));
+        this.inBaskets = ((String)(Object)(itemHashMap.get(this.basicItemData.INBASKETS)));
+        this.weight = ((String)(Object)(itemHashMap.get(this.basicItemData.WEIGHT)));
+        this.enabled = ((String)(Object)(itemHashMap.get(EntryData.getInstance().ENABLE)));
+        this.newOrUsed = ((String)(Object)(itemHashMap.get(this.basicItemData.NEWORUSED)));
+        this.summary = ((String)(Object)(itemHashMap.get(this.basicItemData.SUMMARY)));
+        this.distributor = ((String)(Object)(itemHashMap.get(this.basicItemData.DISTRIBUTOR)));
+        this.idUsedByDistributor = ((String)(Object)(itemHashMap.get(this.basicItemData.IDUSEDBYDISTRIBUTOR)));
+        this.producedBy = ((String)(Object)(itemHashMap.get(this.basicItemData.PRODUCEDBY)));
+        this.productionDate = ((String)(Object)(itemHashMap.get(this.basicItemData.PRODUCTIONDATE)));
+        this.startProductionDate = ((String)(Object)(itemHashMap.get(this.basicItemData.STARTPRODUCTIONDATE)));
+        this.description = ((String)(Object)(itemHashMap.get(this.basicItemData.DESCRIPTION)));
+        this.keywords = ((String)(Object)(itemHashMap.get(this.basicItemData.KEYWORDS)));
+        this.category = ((String)(Object)(itemHashMap.get(this.basicItemData.CATEGORY)));
+        this.type = ((String)(Object)(itemHashMap.get(this.basicItemData.TYPE)));
+        this.smallImage = ((String)(Object)(itemHashMap.get(this.basicItemData.SMALLIMAGE)));
+        this.mediumImage = ((String)(Object)(itemHashMap.get(this.basicItemData.MEDIUMIMAGE)));
+        this.largeImage = ((String)(Object)(itemHashMap.get(this.basicItemData.LARGEIMAGE)));
+        this.timeEntered = ((String)(Object)(itemHashMap.get(EntryData.getInstance().TIMECREATED)));
+        this.lastModified = ((String)(Object)(itemHashMap.get(EntryData.getInstance().LASTMODIFIED)));
+        this.price = new Money(((String)(Object)(itemHashMap.get(this.basicItemData.PRICE))));
+        this.comment = ((String)(Object)(itemHashMap.get(this.basicItemData.COMMENT)));
+        this.customs = ((String)(Object)(itemHashMap.get(this.basicItemData.CUSTOMS)));
+        this.setDownloads(((String)(Object)(itemHashMap.get(this.basicItemData.DOWNLOADS))));
+        this.groups = ((String)(Object)(itemHashMap.get(this.basicItemData.GROUPS)));
+        this.options = ((String)(Object)(itemHashMap.get(this.basicItemData.OPTIONS)));
+        this.permissions = ((String)(Object)(itemHashMap.get(this.basicItemData.PERMISSIONS)));
+        this.specials = ((String)(Object)(itemHashMap.get(this.basicItemData.SPECIALS)));
         }
     
 

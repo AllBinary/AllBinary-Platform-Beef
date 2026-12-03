@@ -153,7 +153,7 @@ namespace AllBinary
                             logUtil.putF(JR.cat("Renamed File: ", JR.str(filePath)), this, this.jouter.commonStrings.RUN);
                             file = new File(filePath);
                         }
-                        bool isWritten = ImageIO.write(((RenderedImage)(this.jouter.result)), this.jouter.imageStrings.PNG, file);
+                        bool isWritten = ImageIO.write(((RenderedImage)(Object)(this.jouter.result)), this.jouter.imageStrings.PNG, file);
                         logUtil.putF(JR.cat(JR.cat(JR.cat("File: ", JR.str(file)), " Wrote: "), JR.str(isWritten)), this, this.jouter.commonStrings.RUN);
                         this.jouter.getParent().repaint();
                     }

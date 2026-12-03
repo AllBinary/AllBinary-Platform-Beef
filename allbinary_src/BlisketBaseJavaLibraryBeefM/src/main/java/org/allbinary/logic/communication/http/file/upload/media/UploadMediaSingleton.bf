@@ -40,8 +40,8 @@ namespace AllBinary
         int32 size = ((int32)mediaDataNameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String mediaDataName = ((String)(mediaDataNameArray[index]));
-            MediaData mediaData = ((MediaData)(hashMap.get(mediaDataName)));
+            String mediaDataName = ((String)(Object)(mediaDataNameArray[index]));
+            MediaData mediaData = ((MediaData)(Object)(hashMap.get(mediaDataName)));
             this.readerFileTypesHashMap.put(mediaData.getName(), mediaData.getType());
         }
         MediaIOUtil mediaIOUtil = MediaIOUtil.getInstance();
@@ -118,7 +118,7 @@ namespace AllBinary
         {
         if (hashMap.containsKey(mediaFileType))
         {
-            String mediaType = ((String)(hashMap.get(mediaFileType)));
+            String mediaType = ((String)(Object)(hashMap.get(mediaFileType)));
             if (JString.compareTo(mediaType, aMediaType) == 0)
             {
                 return true;

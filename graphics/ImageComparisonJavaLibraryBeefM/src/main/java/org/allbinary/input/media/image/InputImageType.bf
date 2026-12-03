@@ -57,7 +57,7 @@ namespace AllBinary
 
         public static InputImageType getInstance(String imageTypeString)
         {
-        return ((InputImageType)(InputImageType.hashMap.get(imageTypeString)));
+        return ((InputImageType)(Object)(InputImageType.hashMap.get(imageTypeString)));
         }
     
 

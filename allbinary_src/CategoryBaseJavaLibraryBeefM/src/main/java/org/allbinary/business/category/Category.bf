@@ -45,7 +45,7 @@ namespace AllBinary
             this.logUtil.putF(this.commonStrings.CONSTRUCTOR, this, "Category(CategoryPropertiesFactoryInterface)");
         }
         this.categoryPropertiesInterface = categoryPropertiesFactoryInterface.getInstance();
-        this.categoryHierarchyInterface = ((CategoryHierarchyInterface)(new CategoryHierarchy(this, this)));
+        this.categoryHierarchyInterface = ((CategoryHierarchyInterface)(Object)(new CategoryHierarchy(this, this)));
         this.log();
         }
     
@@ -54,7 +54,7 @@ namespace AllBinary
         {
             this.jfields_Category();
         this.categoryPropertiesInterface = categoryPropertiesFactoryInterface.getInstance();
-        this.categoryHierarchyInterface = ((CategoryHierarchyInterface)(new CategoryHierarchy(this, this, level)));
+        this.categoryHierarchyInterface = ((CategoryHierarchyInterface)(Object)(new CategoryHierarchy(this, this, level)));
         this.log();
         }
     
@@ -62,8 +62,8 @@ namespace AllBinary
         public this(CategoryInterface rootCategoryInterface, CategoryInterface parentCategoryInterface, CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface)
         {
             this.jfields_Category();
-        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(categoryPropertiesFactoryInterface.getInstance()));
-        this.categoryHierarchyInterface = ((CategoryHierarchyInterface)(new CategoryHierarchy(rootCategoryInterface, parentCategoryInterface)));
+        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(categoryPropertiesFactoryInterface.getInstance()));
+        this.categoryHierarchyInterface = ((CategoryHierarchyInterface)(Object)(new CategoryHierarchy(rootCategoryInterface, parentCategoryInterface)));
         this.log();
         }
     
@@ -80,7 +80,7 @@ namespace AllBinary
         CategoryInterface categoryInterface = this.categoryHierarchyInterface.getRoot();
         if (categoryInterface.getProperties().isRoot())
         {
-            RootCategoryPropertiesInterface rootCategoryPropertiesInterface = ((RootCategoryPropertiesInterface)(categoryInterface.getProperties()));
+            RootCategoryPropertiesInterface rootCategoryPropertiesInterface = ((RootCategoryPropertiesInterface)(Object)(categoryInterface.getProperties()));
             rootAbPath = rootCategoryPropertiesInterface.getRootFilePath();
         }
         return rootAbPath;
@@ -145,7 +145,7 @@ namespace AllBinary
             if (JR.same(this.CATEGORY, this.typeVector.get(index)))
             {
                 Object anyType = this.childCategoryVector.get(index);
-                CategoryInterface currentCategoryInterface = ((CategoryInterface)(anyType));
+                CategoryInterface currentCategoryInterface = ((CategoryInterface)(Object)(anyType));
                 if (JString.compareTo(currentCategoryInterface.getProperties().getValue(), categoryInterface.getProperties().getValue()) == 0)
                 {
                     removalVector.add(currentCategoryInterface);
@@ -181,7 +181,7 @@ namespace AllBinary
             Object anyType = this.childCategoryVector.get(index);
             if (JR.same(this.PROPERTIES, this.typeVector.get(index)))
             {
-                CategoryPropertiesInterface categoryPropertiesInterface = ((CategoryPropertiesInterface)(anyType));
+                CategoryPropertiesInterface categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(anyType));
                 if (JString.compareTo(categoryInterface.getProperties().getValue(), categoryPropertiesInterface.getValue()) == 0)
                 {
                     removalVector.add(categoryPropertiesInterface);
@@ -191,7 +191,7 @@ namespace AllBinary
             }
             else if (JR.same(this.CATEGORY, this.typeVector.get(index)))
             {
-                CategoryInterface existingCategoryInterface = ((CategoryInterface)(anyType));
+                CategoryInterface existingCategoryInterface = ((CategoryInterface)(Object)(anyType));
                 CategoryPropertiesInterface categoryPropertiesInterface = existingCategoryInterface.getProperties();
                 if (JString.compareTo(categoryInterface.getProperties().getValue(), categoryPropertiesInterface.getValue()) == 0)
                 {
@@ -259,7 +259,7 @@ namespace AllBinary
             Object anyType = this.childCategoryVector.get(index);
             if (JR.same(this.PROPERTIES, this.typeVector.get(index)))
             {
-                CategoryPropertiesInterface categoryPropertiesInterface = ((CategoryPropertiesInterface)(anyType));
+                CategoryPropertiesInterface categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(anyType));
                 if (!(categoryPropertiesInterface.isValid().booleanValue()))
                 {
                     return false;
@@ -267,7 +267,7 @@ namespace AllBinary
             }
             else if (JR.same(this.CATEGORY, this.typeVector.get(index)))
             {
-                CategoryInterface categoryInterface = ((CategoryInterface)(anyType));
+                CategoryInterface categoryInterface = ((CategoryInterface)(Object)(anyType));
                 if (!(categoryInterface.isValid().booleanValue()))
                 {
                     return false;

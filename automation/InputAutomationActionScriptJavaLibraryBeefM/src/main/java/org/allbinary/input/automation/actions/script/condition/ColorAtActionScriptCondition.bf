@@ -25,7 +25,7 @@ namespace AllBinary
         public void jfields_ColorAtActionScriptCondition()
         {
             this.logUtil = LogUtil.getInstance();
-            this.colorRangeInterface = ((ColorRangeInterface)(new ColorRange()));
+            this.colorRangeInterface = ((ColorRangeInterface)(Object)(new ColorRange()));
         }
     
 
@@ -150,11 +150,11 @@ namespace AllBinary
 
         public override bool shouldProcess(int64 frame)
         {
-        BufferedImageFrameCacheable capturedBufferedImageCacheable = ((BufferedImageFrameCacheable)((((AutomaticCacheInterface)(CapturedBufferedImagesCacheSingleton.getInstance()))).get(JLong.valueOf(frame))));
+        BufferedImageFrameCacheable capturedBufferedImageCacheable = ((BufferedImageFrameCacheable)(Object)((((AutomaticCacheInterface)(Object)(CapturedBufferedImagesCacheSingleton.getInstance()))).get(JLong.valueOf(frame))));
         BufferedImage bufferedImage = capturedBufferedImageCacheable.getBufferedImage();
         AutomaticCacheInterface automaticCacheInterface = ColorCacheFactory.getInstance();
         Object colorInteger = JInteger.valueOf(bufferedImage.getRGB(this.getPoint().x, this.getPoint().y));
-        ColorCacheable colorCacheable = ((ColorCacheable)(automaticCacheInterface.get(colorInteger)));
+        ColorCacheable colorCacheable = ((ColorCacheable)(Object)(automaticCacheInterface.get(colorInteger)));
         Color color = colorCacheable.getColor();
         if (this.colorRangeInterface.isInRange(color))
         {

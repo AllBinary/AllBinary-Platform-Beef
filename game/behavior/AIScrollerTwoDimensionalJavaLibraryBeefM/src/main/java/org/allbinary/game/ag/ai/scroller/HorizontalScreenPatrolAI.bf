@@ -47,7 +47,7 @@ namespace AllBinary
         {
             this.jfields_HorizontalScreenPatrolAI();
         
-        this.sound = ((Sound)(hashtable.get(HorizontalScreenPatrolAI.SOUND)));
+        this.sound = ((Sound)(Object)(hashtable.get(HorizontalScreenPatrolAI.SOUND)));
         if (this.sound == null)
         {
             { JR.Throw(new JException("No Sound Provided!!")); return; }
@@ -62,7 +62,7 @@ namespace AllBinary
         {
             AllBinaryLayer layerInterface = this.getOwnerLayerInterface();
             int32 currentOwnerLayerX = layerInterface.getXP();
-            if (currentOwnerLayerX < (-(layerInterface.getWidth())))
+            if (currentOwnerLayerX < (-((layerInterface.getWidth()))))
             {
                 int32 y = MyRandomFactory.getInstance().getAbsoluteNextIntAllowZero(50);
                 layerInterface.setPosition((this.displayInfoSingleton.getLastWidth() + layerInterface.getWidth()) + 50, y, layerInterface.getZP());
@@ -70,10 +70,10 @@ namespace AllBinary
                 this.firingX = this.displayInfoSingleton.getLastHalfWidth() + MyRandomFactory.getInstance().getNextInt(this.displayInfoSingleton.getLastHalfWidth());
                 this.secondaryPlayerQueue.add(this.sound);
             }
-            if ((currentOwnerLayerX < this.firingX) && (currentOwnerLayerX > (-(layerInterface.getWidth()))))
+            if ((currentOwnerLayerX < this.firingX) && (currentOwnerLayerX > (-((layerInterface.getWidth())))))
             {
                 base.processKeyAI(Canvas.KEY_NUM1);
-                AllBinaryGameLayerManager gameLayerManager = ((AllBinaryGameLayerManager)(allBinaryLayerManager));
+                AllBinaryGameLayerManager gameLayerManager = ((AllBinaryGameLayerManager)(Object)(allBinaryLayerManager));
                 int32 FIRE = (gameLayerManager.getGameInfo().getCurrentLevel() + 12) >> 2;
                 if (FIRE > this.MAX_FIRE)
                 {

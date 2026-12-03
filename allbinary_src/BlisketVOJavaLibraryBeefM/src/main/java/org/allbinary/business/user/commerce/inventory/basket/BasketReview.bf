@@ -54,7 +54,7 @@ namespace AllBinary
         int32 size = ((int32)itemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            Item item = ((Item)(itemArray[index]));
+            Item item = ((Item)(Object)(itemArray[index]));
             if (JString.compareTo(item.getId(), id) == 0)
             {
                 this.items.remove(item);
@@ -69,7 +69,7 @@ namespace AllBinary
         int32 size = ((int32)itemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            Item item = ((Item)(itemArray[index]));
+            Item item = ((Item)(Object)(itemArray[index]));
             if (JString.compareTo(item.getId(), id) == 0)
             {
                 item.setNumber(num);
@@ -85,7 +85,7 @@ namespace AllBinary
         int32 size = ((int32)itemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            Item item = ((Item)(itemArray[index]));
+            Item item = ((Item)(Object)(itemArray[index]));
             weightFloat += JR.floatValue(JR.boxFloat(item.getWeight()));
         }
         return JR.toString(JR.boxFloat(weightFloat));
@@ -105,10 +105,10 @@ namespace AllBinary
         int32 size = ((int32)itemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            Item item = ((Item)(itemArray[index]));
+            Item item = ((Item)(Object)(itemArray[index]));
             idSet.add(item.getId());
         }
-        return ((Set)(idSet));
+        return ((Set)(Object)(idSet));
         }
     
 
@@ -118,7 +118,7 @@ namespace AllBinary
         int32 size = ((int32)itemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            Item item = ((Item)(itemArray[index]));
+            Item item = ((Item)(Object)(itemArray[index]));
             if (JString.compareTo(item.getId(), id) == 0)
             {
                 return JR.boxInteger(item.getNumber());
@@ -135,7 +135,7 @@ namespace AllBinary
         int32 size = ((int32)itemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            Item item = ((Item)(itemArray[index]));
+            Item item = ((Item)(Object)(itemArray[index]));
             node.appendChild(new ItemView(item, new BasicArrayListD()).toXmlNode(document));
         }
         return node;

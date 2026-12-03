@@ -41,7 +41,7 @@ namespace AllBinary
 
         public virtual MotionGestureEvent getInstance(MotionGestureInput motionGestureInput)
         {
-        return ((MotionGestureEvent)(this.eventPool.getInstance(motionGestureInput.getId() - this.MIN)));
+        return ((MotionGestureEvent)(Object)(this.eventPool.getInstance(motionGestureInput.getId() - this.MIN)));
         }
     }
 }

@@ -53,10 +53,10 @@ namespace AllBinary
         
         this.logUtil.putF(JR.cat(JR.str(this.commonStrings.START), JR.str(label)), this, this.commonStrings.CONSTRUCTOR);
         InputRobotFactory inputRobotFactory = InputRobotFactory.getInstance();
-        ABHashtable hashtable = ((ABHashtable)(inputRobotFactory.get()));
+        ABHashtable hashtable = ((ABHashtable)(Object)(inputRobotFactory.get()));
         Set set = hashtable.keySet();
         Iterator iterator = set.iterator();
-        this.setInputRobotInterface(inputRobotFactory.get(((String)(iterator.next()))));
+        this.setInputRobotInterface(inputRobotFactory.get(((String)(Object)(iterator.next()))));
         this.setTime(0);
         }
     

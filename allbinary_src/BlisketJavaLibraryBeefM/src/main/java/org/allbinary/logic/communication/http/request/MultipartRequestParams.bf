@@ -38,7 +38,7 @@ namespace AllBinary
         {
             this.jfields_MultipartRequestParams();
         
-        this.processMultipartRequest(((HttpServletRequest)(pageContext.getRequest())));
+        this.processMultipartRequest(((HttpServletRequest)(Object)(pageContext.getRequest())));
         }
     
 
@@ -63,7 +63,7 @@ namespace AllBinary
                 int32 size = ((int32)fileItemArray.Count);
                 for (int32 index = 0; index < size; index++)
                 {
-                    FileItem fileItem = ((FileItem)(fileItemArray[index]));
+                    FileItem fileItem = ((FileItem)(Object)(fileItemArray[index]));
                     String name = fileItem.getName();
                     if (StringValidationUtil.getInstance().isEmpty(name))
                     {
@@ -107,7 +107,7 @@ namespace AllBinary
         {
         if (this.special)
         {
-            return ((HashMap)(this.getMap()));
+            return ((HashMap)(Object)(this.getMap()));
         }
         else
         {

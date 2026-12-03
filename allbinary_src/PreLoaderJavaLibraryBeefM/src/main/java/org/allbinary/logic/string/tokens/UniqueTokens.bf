@@ -62,12 +62,12 @@ namespace AllBinary
             CommonSeps commonSeps = CommonSeps.getInstance();
             while (index < stringVector.size())
             {
-                String keywords = ((String)(stringVector.get(index)));
+                String keywords = ((String)(Object)(stringVector.get(index)));
                 Tokenizer tokenizer = new Tokenizer(commonSeps.COMMA);
                 BasicArrayList keywordVector = tokenizer.getTokensFromString(keywords, new BasicArrayListD());
                 for (int32 forIndex = 0; forIndex < keywordVector.size(); forIndex++)
                 {
-                    String cleanString = ((String)(keywordVector.get(forIndex)));
+                    String cleanString = ((String)(Object)(keywordVector.get(forIndex)));
                     cleanString = JString.trim(cleanString);
                     if (JString.indexOf(cleanString, ((char16)'-')) != (-1))
                     {
@@ -80,7 +80,7 @@ namespace AllBinary
                         BasicArrayList subKeywordVector = spaceTokenizer.getTokensFromString(cleanString, new BasicArrayListD());
                         for (int32 spaceIndex = 0; spaceIndex < subKeywordVector.size(); spaceIndex++)
                         {
-                            String subCleanString = ((String)(subKeywordVector.get(spaceIndex)));
+                            String subCleanString = ((String)(Object)(subKeywordVector.get(spaceIndex)));
                             if ((!(this.isSpecialCharacter(subCleanString))) && (!(this.numberOnly(subCleanString))))
                             {
                                 hashSet.add(subCleanString);
@@ -118,7 +118,7 @@ namespace AllBinary
         {
         for (int32 index = 0; index < this.specialCharacters.size(); index++)
         {
-            if (JString.compareTo(subCleaningString, ((String)(this.specialCharacters.get(index)))) == 0)
+            if (JString.compareTo(subCleaningString, ((String)(Object)(this.specialCharacters.get(index)))) == 0)
             {
                 return true;
             }

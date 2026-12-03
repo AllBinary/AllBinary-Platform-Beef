@@ -33,12 +33,12 @@ namespace AllBinary
         {
             this.jfields_HorizontaRotationManeuverAI();
         
-        RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+        RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
         this.rotationAnimationInterface = rotationAnimationInterfaceCompositeInterface.getRotationAnimationInterface();
-        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
         this.baseVelocityInterface = velocityInterfaceCompositeInterface.getVelocityProperties();
-        this.velocityInterface = ((VelocityInterface)(this.baseVelocityInterface));
-        RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(this.rotationAnimationInterface));
+        this.velocityInterface = ((VelocityInterface)(Object)(this.baseVelocityInterface));
+        RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(Object)(this.rotationAnimationInterface));
         AngleIncrementInfo angleIncrementInfo = rotationAnimationInterface.getAngleInfoP().getAngleIncrementInfo();
         rotationAnimationInterfaceCompositeInterface.setFrame(angleIncrementInfo.RIGHT_FRAME.intValue());
         }
@@ -46,9 +46,9 @@ namespace AllBinary
 
         public virtual void transition()
         {
-        RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(this.rotationAnimationInterface));
+        RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(Object)(this.rotationAnimationInterface));
         AngleIncrementInfo angleIncrementInfo = rotationAnimationInterface.getAngleInfoP().getAngleIncrementInfo();
-        RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+        RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
         rotationAnimationInterfaceCompositeInterface.setFrame(angleIncrementInfo.RIGHT_FRAME.intValue());
         AllBinaryLayer allbinaryLayer = this.getOwnerLayerInterface();
         allbinaryLayer.setPosition(allbinaryLayer.getXP(), 1, allbinaryLayer.getZP());
@@ -57,7 +57,7 @@ namespace AllBinary
 
         public override void processAI(AllBinaryLayerManager allBinaryLayerManager)
         {
-        RotationAnimationInterface rotationAnimationInterface = (((RotationAnimationInterface)(this.rotationAnimationInterface)));
+        RotationAnimationInterface rotationAnimationInterface = (((RotationAnimationInterface)(Object)(this.rotationAnimationInterface)));
         AngleIncrementInfo angleIncrementInfo = rotationAnimationInterface.getAngleInfoP().getAngleIncrementInfo();
         int32 frame = this.rotationAnimationInterface.getFrame();
         AllBinaryLayer ownerLayerInterface = this.getOwnerLayerInterface();
@@ -93,18 +93,18 @@ namespace AllBinary
 
         public virtual void reverse()
         {
-        RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(this.rotationAnimationInterface));
+        RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(Object)(this.rotationAnimationInterface));
         AngleIncrementInfo angleIncrementInfo = rotationAnimationInterface.getAngleInfoP().getAngleIncrementInfo();
         int32 frame = this.rotationAnimationInterface.getFrame();
         if (frame == angleIncrementInfo.LEFT_FRAME.intValue())
         {
-            RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+            RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
             rotationAnimationInterfaceCompositeInterface.setFrame(angleIncrementInfo.RIGHT_FRAME.intValue());
             this.baseVelocityInterface.zero();
         }
         else if (frame == angleIncrementInfo.RIGHT_FRAME.intValue())
         {
-            RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+            RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
             rotationAnimationInterfaceCompositeInterface.setFrame(angleIncrementInfo.LEFT_FRAME.intValue());
             this.baseVelocityInterface.zero();
         }

@@ -54,7 +54,7 @@ namespace AllBinary
         int32 size = avoidVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            Rectangle avoidRectangle = ((Rectangle)(avoidVector.get(index)));
+            Rectangle avoidRectangle = ((Rectangle)(Object)(avoidVector.get(index)));
             if (RectangleCollisionUtil.isCollision(avoidRectangle, rectangle))
             {
                 isCollsionWithAvoidRectangles = true;
@@ -71,7 +71,7 @@ namespace AllBinary
         int32 size = avoidVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            Rectangle avoidRectangle = ((Rectangle)(avoidVector.get(index)));
+            Rectangle avoidRectangle = ((Rectangle)(Object)(avoidVector.get(index)));
             if (RectangleCollisionUtil.isCollision(avoidRectangle, point))
             {
                 isCollsionWithAvoidRectangles = true;
@@ -127,7 +127,7 @@ namespace AllBinary
         int32 size = avoidVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            Rectangle avoidRectangle = ((Rectangle)(avoidVector.get(index)));
+            Rectangle avoidRectangle = ((Rectangle)(Object)(avoidVector.get(index)));
             this.logUtil.putF(JR.cat("Avoid Rectangle: ", JR.str(avoidRectangle)), this, "log");
         }
         }

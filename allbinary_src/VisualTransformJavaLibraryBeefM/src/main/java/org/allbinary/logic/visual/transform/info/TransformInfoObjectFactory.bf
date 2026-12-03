@@ -54,7 +54,7 @@ namespace AllBinary
             String[] classes = new String[1];
             classes[0] = "TransformInfoInterface";
             params_[0] = ((Object)(transformInfoInterface));
-            TransformInterface anyType = ((TransformInterface)(AbeFactory.getInstance().getInstance(abeClientInformation, transformInfoInterface.getObjectFile(), classes, params_)));
+            TransformInterface anyType = ((TransformInterface)(Object)(AbeFactory.getInstance().getInstance(abeClientInformation, transformInfoInterface.getObjectFile(), classes, params_)));
             if (anyType == null)
             {
                 if (transformInfoInterface != null)

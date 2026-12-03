@@ -30,7 +30,7 @@ namespace AllBinary
         {
             PaintableForm.NULL_PAINTABLE_FORM = new PaintableForm(StringUtil.getInstance().EMPTY_STRING, new ABCustomItem[0], BasicColorFactory.getInstance().BLACK, BasicColorFactory.getInstance().WHITE);
         }
-        return ((PaintableForm)(PaintableForm.NULL_PAINTABLE_FORM));
+        return ((PaintableForm)(Object)(PaintableForm.NULL_PAINTABLE_FORM));
         }
     
 

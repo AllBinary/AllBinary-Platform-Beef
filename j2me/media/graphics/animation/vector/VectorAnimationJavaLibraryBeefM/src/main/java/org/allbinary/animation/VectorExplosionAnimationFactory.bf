@@ -37,7 +37,7 @@ namespace AllBinary
 
         public virtual Animation getInstanceAnimation(Animation animationInterface)
         {
-        VectorAnimationInterface vectorRotationAnimationInterface = ((VectorAnimationInterface)(animationInterface));
+        VectorAnimationInterface vectorRotationAnimationInterface = ((VectorAnimationInterface)(Object)(animationInterface));
         int32 frame = vectorRotationAnimationInterface.getFrame();
         int32[][] framePoints = vectorRotationAnimationInterface.getPoints(frame);
         int32[][][] points = this.vectorExplosionGenerator.getInstance(framePoints, 6, this.vectorExplosionGenerator.ROTATION);

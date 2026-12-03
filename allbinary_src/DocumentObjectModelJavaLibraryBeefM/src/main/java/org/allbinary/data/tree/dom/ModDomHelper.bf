@@ -90,7 +90,7 @@ namespace AllBinary
         for (int32 i = 0; i < size; i++)
         {
             Object objectKey = keyArray[i];
-            String name = ((String)(objectKey));
+            String name = ((String)(Object)(objectKey));
             Object anyType = ((Object)(hashMap.get(objectKey)));
             if (anyType == null)
             {
@@ -99,7 +99,7 @@ namespace AllBinary
             }
             else if ((anyType is String))
             {
-                String value = stringUtil.getNonNull(((String)(anyType)));
+                String value = stringUtil.getNonNull(((String)(Object)(anyType)));
                 node.appendChild(ModDomHelper.createNameValueNodes(document, name, value));
             }
             else if ((anyType is HashMap))
@@ -122,7 +122,7 @@ namespace AllBinary
         int32 size = valueVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            String value = stringUtil.getNonNull(((String)(valueVector.get(i))));
+            String value = stringUtil.getNonNull(((String)(Object)(valueVector.get(i))));
             node.appendChild(ModDomHelper.createNameValueNodes(document, duplicateNodeName, value));
         }
         return node;
@@ -136,7 +136,7 @@ namespace AllBinary
         int32 size = valueVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            String value = stringUtil.getNonNull(((String)(valueVector.get(index))));
+            String value = stringUtil.getNonNull(((String)(Object)(valueVector.get(index))));
             node.appendChild(ModDomHelper.createNameValueIndexNodes(document, duplicateNodeName, index, value));
         }
         return node;
@@ -158,9 +158,9 @@ namespace AllBinary
         int32 size = ((int32)keyArray.Count);
         for (int32 i = 0; i < size; i++)
         {
-            String name = ((String)(keyArray[i]));
+            String name = ((String)(Object)(keyArray[i]));
             Object anyType = ((Object)(hashMap.get(name)));
-            String value = stringUtil.getNonNull(((String)(anyType)));
+            String value = stringUtil.getNonNull(((String)(Object)(anyType)));
             node.appendChild(ModDomHelper.createTextNode(document, name, value));
         }
         return node;

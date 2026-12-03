@@ -23,7 +23,7 @@ namespace AllBinary
 
         public this()
         {
-        this.setColorRangeInterface(((ColorRangeInterface)(new ColorRange())));
+        this.setColorRangeInterface(((ColorRangeInterface)(Object)(new ColorRange())));
         }
     
 

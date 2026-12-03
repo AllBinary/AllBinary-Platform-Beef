@@ -26,8 +26,8 @@ namespace AllBinary
 
         public virtual void visit(AllBinaryLayer sourceLayerInterface)
         {
-        PointsLayer pointsLayer = ((PointsLayer)(this.getNextInstance()));
-        ScoreableInterface scoreableInterface = ((ScoreableInterface)(sourceLayerInterface));
+        PointsLayer pointsLayer = ((PointsLayer)(Object)(this.getNextInstance()));
+        ScoreableInterface scoreableInterface = ((ScoreableInterface)(Object)(sourceLayerInterface));
         pointsLayer.visit(scoreableInterface);
         }
     }

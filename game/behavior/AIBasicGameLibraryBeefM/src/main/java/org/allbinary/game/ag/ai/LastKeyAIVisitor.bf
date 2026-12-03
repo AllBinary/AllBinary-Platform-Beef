@@ -35,7 +35,7 @@ namespace AllBinary
         public override Object visit(Object anyType)
         {
         {
-            BasicAI basicAI = ((BasicAI)(anyType));
+            BasicAI basicAI = ((BasicAI)(Object)(anyType));
             int32 key = basicAI.getLastKey();
             if (key != (-1))
             {

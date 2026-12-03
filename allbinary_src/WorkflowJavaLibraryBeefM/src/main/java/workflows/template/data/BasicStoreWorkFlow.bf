@@ -26,7 +26,7 @@ namespace AllBinary
 
         public virtual String getStoreName()
         {
-        return ((String)(this.getPropertiesHashMap().get(StoreFrontData.getInstance().NAME)));
+        return ((String)(Object)(this.getPropertiesHashMap().get(StoreFrontData.getInstance().NAME)));
         }
     }
 }

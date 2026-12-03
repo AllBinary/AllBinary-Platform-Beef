@@ -51,7 +51,7 @@ namespace AllBinary
         Object cachedIntegerCanBeNull = null;
         while (this.enumerationUtil.hasMoreElements(enumeration))
         {
-            layerHashtableCanBeNull = ((ABHashtable)(hashtable.get(((Object)(this.enumerationUtil.nextElement(enumeration))))));
+            layerHashtableCanBeNull = ((ABHashtable)(Object)(hashtable.get(((Object)(this.enumerationUtil.nextElement(enumeration))))));
             integerCanBeNull = ((Object)(layerHashtableCanBeNull.get(((Object)(Layer.ID)))));
             cachedIntegerCanBeNull = smallIntegerSingletonFactory.getAt(JR.intValue(integerCanBeNull));
             if (!(list.contains(cachedIntegerCanBeNull)))

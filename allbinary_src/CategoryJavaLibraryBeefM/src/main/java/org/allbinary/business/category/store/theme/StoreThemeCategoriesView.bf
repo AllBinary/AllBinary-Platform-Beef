@@ -32,8 +32,8 @@ namespace AllBinary
         int32 size = ((int32)childArray.Count);
         for (int32 i = 0; i < size; i++)
         {
-            CategoryInterface childCategoryInterface = ((CategoryInterface)(childArray[i]));
-            Node childCategoryNode = new StoreThemeCategoriesView(((StoreThemeCategoryInterface)(childCategoryInterface))).toXmlNode(document);
+            CategoryInterface childCategoryInterface = ((CategoryInterface)(Object)(childArray[i]));
+            Node childCategoryNode = new StoreThemeCategoriesView(((StoreThemeCategoryInterface)(Object)(childCategoryInterface))).toXmlNode(document);
             node.appendChild(childCategoryNode);
         }
         return node;

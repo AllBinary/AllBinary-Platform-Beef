@@ -40,7 +40,7 @@ namespace AllBinary
         ABHashtable robotHashtable = InputRobotFactory.getInstance().get();
         BufferedImage[] bufferedImageArray = new BufferedImage[1];
         int32 index = 0;
-        InputRobotInterface inputRobotInterface = ((InputRobotInterface)(robotHashtable.get("Java Robot")));
+        InputRobotInterface inputRobotInterface = ((InputRobotInterface)(Object)(robotHashtable.get("Java Robot")));
         bufferedImageArray[index] = inputRobotInterface.createScreenCapture(rectScreenSize);
         this.logUtil.putF("Finish", this, "getScreenAsBufferedImages");
         return bufferedImageArray;

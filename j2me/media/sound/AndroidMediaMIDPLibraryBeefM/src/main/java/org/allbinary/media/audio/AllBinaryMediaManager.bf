@@ -79,10 +79,10 @@ namespace AllBinary
                     player = soundInterfaceArray[i].getPlayerP();
                     if (player != null)
                     {
-                        player2 = (((PlayerComposite)(player))).getPlayerP();
+                        player2 = (((PlayerComposite)(Object)(player))).getPlayerP();
                         if ((player2 is AndroidMediaPlayerWrapper))
                         {
-                            androidMediaPlayerWrapper = ((AndroidMediaPlayerWrapper)(player2));
+                            androidMediaPlayerWrapper = ((AndroidMediaPlayerWrapper)(Object)(player2));
                             MediaPlayerUtil.getInstance().waitForMediaPlayer(androidMediaPlayerWrapper.getMediaPlayer());
                         }
                         else

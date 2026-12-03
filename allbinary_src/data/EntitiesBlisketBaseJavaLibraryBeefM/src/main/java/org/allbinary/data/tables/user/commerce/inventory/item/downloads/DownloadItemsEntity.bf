@@ -78,7 +78,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(DownloadItemData.ID, ((String)(updatedValues.get(DownloadItemData.ID))), updatedValues);
+        base.updateWhere(DownloadItemData.ID, ((String)(Object)(updatedValues.get(DownloadItemData.ID))), updatedValues);
         }
     
 
@@ -91,7 +91,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap hashMap = ((HashMap)(vector.get(index)));
+            HashMap hashMap = ((HashMap)(Object)(vector.get(index)));
             returnVector.add(new DownloadableItem(hashMap));
         }
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().SQLLOGGING))
@@ -112,7 +112,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap hashMap = ((HashMap)(vector.get(index)));
+            HashMap hashMap = ((HashMap)(Object)(vector.get(index)));
             returnVector.add(new DownloadableItem(hashMap));
         }
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().SQLLOGGING))

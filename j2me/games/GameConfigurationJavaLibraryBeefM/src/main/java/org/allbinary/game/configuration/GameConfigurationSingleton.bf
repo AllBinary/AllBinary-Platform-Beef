@@ -41,7 +41,7 @@ namespace AllBinary
 
         public virtual GameConfiguration getInstanceByName(String name)
         {
-        return ((GameConfiguration)(this.hashtable.get(name)));
+        return ((GameConfiguration)(Object)(this.hashtable.get(name)));
         }
     
 

@@ -49,7 +49,7 @@ namespace AllBinary
         {
             AllBinaryMidlet.NULL_ALLBINARY_MIDLET = new AllBinaryMidlet();
         }
-        return ((AllBinaryMidlet)(AllBinaryMidlet.NULL_ALLBINARY_MIDLET));
+        return ((AllBinaryMidlet)(Object)(AllBinaryMidlet.NULL_ALLBINARY_MIDLET));
         }
     
 

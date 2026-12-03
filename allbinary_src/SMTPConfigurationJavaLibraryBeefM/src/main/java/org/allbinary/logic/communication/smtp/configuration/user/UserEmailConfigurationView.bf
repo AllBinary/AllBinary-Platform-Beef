@@ -34,7 +34,7 @@ namespace AllBinary
         {
             this.logUtil.putF(this.commonStrings.CONSTRUCTOR, this, this.commonStrings.CONSTRUCTOR);
         }
-        this.userEmailConfigurationInterface = ((UserEmailConfigurationInterface)(new UserEmailConfiguration()));
+        this.userEmailConfigurationInterface = ((UserEmailConfigurationInterface)(Object)(new UserEmailConfiguration()));
         NodeList childNodeList = node.getChildNodes();
         Node userEmailEventsConfigurationNode = DomSearchHelper.getNodeNoThrow(UserEmailEventsConfigurationData.NAME, childNodeList);
         UserEmailEventsConfigurationView userEmailEventsConfigurationView = new UserEmailEventsConfigurationView(userEmailEventsConfigurationNode);

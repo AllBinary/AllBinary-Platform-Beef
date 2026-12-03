@@ -43,7 +43,7 @@ namespace AllBinary
             stringBuffer.append_(this.path);
             stringBuffer.append_(AbPathData.getInstance().SEPARATOR);
             stringBuffer.append_(href);
-            AbPath fileAbPath = ((AbPath)(new AbFilePath(JR.toString(stringBuffer))));
+            AbPath fileAbPath = ((AbPath)(Object)(new AbFilePath(JR.toString(stringBuffer))));
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().XMLLOGGING))
             {
                 stringBuffer.delete_(0, stringBuffer.length());

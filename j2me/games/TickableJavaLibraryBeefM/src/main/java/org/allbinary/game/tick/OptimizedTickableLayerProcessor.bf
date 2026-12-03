@@ -26,7 +26,7 @@ namespace AllBinary
 
         public override void processAt(AllBinaryLayerManager allBinaryLayerManager, AllBinaryLayer layerInterface, int32 index)
         {
-        AllBinaryGameLayer tickableInterface = ((AllBinaryGameLayer)(layerInterface));
+        AllBinaryGameLayer tickableInterface = ((AllBinaryGameLayer)(Object)(layerInterface));
         tickableInterface.processTick(allBinaryLayerManager);
         }
     

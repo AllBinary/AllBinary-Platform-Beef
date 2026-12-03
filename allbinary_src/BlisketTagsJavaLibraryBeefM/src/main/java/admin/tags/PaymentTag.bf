@@ -46,7 +46,7 @@ namespace AllBinary
             Object anyType = new PaymentHelperFactory().getInstance(this.getPropertiesHashMap(), this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("select", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)

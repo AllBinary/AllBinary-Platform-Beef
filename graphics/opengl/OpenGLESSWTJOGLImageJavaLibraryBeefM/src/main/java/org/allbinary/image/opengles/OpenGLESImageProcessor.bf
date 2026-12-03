@@ -42,7 +42,7 @@ namespace AllBinary
 
         public virtual void rotate(GL10 gl, float angle)
         {
-        gl.glRotatef(-(angle), 0, 0, 1);
+        gl.glRotatef(-((angle)), 0, 0, 1);
         }
     
 

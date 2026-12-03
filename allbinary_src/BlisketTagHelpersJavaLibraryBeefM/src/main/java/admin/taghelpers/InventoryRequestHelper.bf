@@ -30,7 +30,7 @@ namespace AllBinary
         public this(HashMap propertiesHashMap, PageContext pageContext)
         {
             this.jfields_InventoryRequestHelper();
-        HelperTag inventoryTag = ((HelperTag)(propertiesHashMap.get(AbTagData.PARENT)));
+        HelperTag inventoryTag = ((HelperTag)(Object)(propertiesHashMap.get(AbTagData.PARENT)));
         InventoryItemView itemView = InventoryItemViewParentTagHelper.getInstance().getInventoryItemView(inventoryTag);
         this.itemInterface = itemView.getItemInterface();
         }
@@ -39,7 +39,7 @@ namespace AllBinary
         public override String insert()
         {
         {
-            TableMappingInterface dataMappingInterface = ((TableMappingInterface)(this.getItemInterface()));
+            TableMappingInterface dataMappingInterface = ((TableMappingInterface)(Object)(this.getItemInterface()));
             BasicArrayList values = dataMappingInterface.toVector();
             InventoryEntityFactory.getInstance().getInventoryEntityInstance().insert(values);
             String success = "Successfully Added Product";
@@ -65,8 +65,8 @@ namespace AllBinary
         public override String delete_()
         {
         {
-            TableMappingInterface dataMappingInterface = ((TableMappingInterface)(this.getItemInterface()));
-            String id = ((String)(dataMappingInterface.getKey()));
+            TableMappingInterface dataMappingInterface = ((TableMappingInterface)(Object)(this.getItemInterface()));
+            String id = ((String)(Object)(dataMappingInterface.getKey()));
             InventoryEntityFactory.getInstance().getInventoryEntityInstance().deleteWhere(this.basicItemData.ID, id);
             StringMaker stringBuffer = new StringMaker();
             stringBuffer.append_("Successfully Removed the item with ");

@@ -154,7 +154,7 @@ namespace AllBinary
             if (inApplicationPurchaseFactory.isEnabled())
             {
                 BasicArrayList list = LockableFeatureFactory.getInstance().getList();
-                if ((list.size() > 0) && (!(inApplicationPurchaseFactory.isPurchased(((LockableFeature)(list.get(0)))))))
+                if ((list.size() > 0) && (!(inApplicationPurchaseFactory.isPurchased(((LockableFeature)(Object)(list.get(0)))))))
                 {
                     commandList.add(gameCommandsFactory.BUY_COMMAND);
                 }
@@ -191,7 +191,7 @@ namespace AllBinary
         int32 size = ((int32)commandArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            this.addCommand(((Command)(commandArray[index])));
+            this.addCommand(((Command)(Object)(commandArray[index])));
         }
         CustomGameMenuUtil.add(this);
         this.setCommandListener(cmdListener);
@@ -395,7 +395,7 @@ namespace AllBinary
         }
     
 
-        public override void paintThreed(Graphics graphics)
+        public virtual void paintThreed(Graphics graphics)
         {
         this.paintableInterface.paintThreed(graphics);
         this.paintedSpecialAnimationInterface.paintThreedXYZ(graphics, 0, 0, 0);
@@ -504,12 +504,12 @@ namespace AllBinary
         this.preDemoProcess();
         if (this.state == 0)
         {
-            IndexedAnimationBehavior indexedAnimationBehavior = ((IndexedAnimationBehavior)(this.getSpecialAnimationInterface().getAnimationBehavior()));
+            IndexedAnimationBehavior indexedAnimationBehavior = ((IndexedAnimationBehavior)(Object)(this.getSpecialAnimationInterface().getAnimationBehavior()));
             if (indexedAnimationBehavior.loopIndex < 1)
             {
                 this.timeDelayHelper.setStartTimeTNT();
             }
-            DemoGameMidlet demoGameMidlet = ((DemoGameMidlet)(this.getCustomCommandListener()));
+            DemoGameMidlet demoGameMidlet = ((DemoGameMidlet)(Object)(this.getCustomCommandListener()));
         }
         }
     

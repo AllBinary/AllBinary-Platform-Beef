@@ -60,7 +60,7 @@ namespace AllBinary
 
         public virtual int8[] getRecord(Object anyType, int32 recordId)
         {
-        RecordStore recordStore = ((RecordStore)(anyType));
+        RecordStore recordStore = ((RecordStore)(Object)(anyType));
         int8[] data = null;
         {
             data = new int8[recordStore.getRecordSize(recordId)];

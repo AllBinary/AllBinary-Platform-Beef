@@ -41,7 +41,7 @@ namespace AllBinary
         PathFindingNode startPathFindingNode = null;
         for (int32 index = startPathFindingNodeList.size() - 1; index >= 0; index--)
         {
-            startPathFindingNode = ((PathFindingNode)(startPathFindingNodeList.get(index)));
+            startPathFindingNode = ((PathFindingNode)(Object)(startPathFindingNodeList.get(index)));
             pathList.remove(startPathFindingNode.geographicMapCellPosition);
             pathList.addAt(0, startPathFindingNode.geographicMapCellPosition);
         }

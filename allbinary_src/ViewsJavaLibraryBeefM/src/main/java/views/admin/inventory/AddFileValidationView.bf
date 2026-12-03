@@ -43,7 +43,7 @@ namespace AllBinary
         public virtual Object isValid()
         {
         {
-            String command = ((String)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
+            String command = ((String)(Object)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
             if (StringValidationUtil.getInstance().isEmpty(command) || ((JString.compareTo(command, AddFileValidationView.ADDPRODUCT) != 0) && (JString.compareTo(command, AddFileValidationView.NEXTSTEP) != 0)))
             {
                 if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
@@ -91,7 +91,7 @@ namespace AllBinary
             Object imageFileItemObject = this.getRequestHashMap().get(this.basicItemData.IMAGE);
             if (HttpFileUploadUtil.getInstance().isValid(imageFileItemObject))
             {
-                FileItem fileItem = ((FileItem)(imageFileItemObject));
+                FileItem fileItem = ((FileItem)(Object)(imageFileItemObject));
                 String fileName = fileItem.getName();
                 int64 size = fileItem.getSize();
                 HttpFileUploadUtil.log(fileItem);
@@ -130,7 +130,7 @@ namespace AllBinary
         {
         {
             StringMaker stringBuffer = new StringMaker();
-            String command = ((String)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
+            String command = ((String)(Object)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
             if (StringValidationUtil.getInstance().isEmpty(command) || ((JString.compareTo(command, AddFileValidationView.ADDPRODUCT) != 0) && (JString.compareTo(command, AddFileValidationView.NEXTSTEP) != 0)))
             {
                 return StringUtil.getInstance().EMPTY_STRING;
@@ -171,7 +171,7 @@ namespace AllBinary
             Object anyType = this.getRequestHashMap().get(this.basicItemData.IMAGE);
             if (HttpFileUploadUtil.getInstance().isValid(anyType))
             {
-                FileItem fileItem = ((FileItem)(anyType));
+                FileItem fileItem = ((FileItem)(Object)(anyType));
                 String fileName = fileItem.getName();
                 String fileItemFieldName = fileItem.getFieldName();
                 int64 size = fileItem.getSize();

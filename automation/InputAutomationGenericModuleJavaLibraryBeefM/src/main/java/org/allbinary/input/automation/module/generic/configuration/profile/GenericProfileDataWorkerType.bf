@@ -68,7 +68,7 @@ namespace AllBinary
         public static GenericProfileDataWorkerType getInstance(Node node)
         {
         String name = DomNodeHelper.getTextNodeValue(node);
-        return ((GenericProfileDataWorkerType)(GenericProfileDataWorkerType.hashMap.get(name)));
+        return ((GenericProfileDataWorkerType)(Object)(GenericProfileDataWorkerType.hashMap.get(name)));
         }
     }
 }

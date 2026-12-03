@@ -45,21 +45,21 @@ namespace AllBinary
 
         public virtual void paint(Image image, Image originalImage, Paint paint)
         {
-        AndroidImageInterface androidImage = ((AndroidImageInterface)(image));
+        AndroidImageInterface androidImage = ((AndroidImageInterface)(Object)(image));
         androidImage.getBitmap().eraseColor(Color.TRANSPARENT);
         Canvas canvas = androidImage.getCanvas();
-        AndroidImageInterface originalAndroidImage = ((AndroidImageInterface)(originalImage));
+        AndroidImageInterface originalAndroidImage = ((AndroidImageInterface)(Object)(originalImage));
         canvas.drawBitmap(originalAndroidImage.getBitmap(), 0.0f, 0.0f, paint);
         }
     
 
         public virtual void rotate(Image image, Image originalImage, Matrix matrix, Paint paint)
         {
-        AndroidImageInterface androidImage = ((AndroidImageInterface)(image));
+        AndroidImageInterface androidImage = ((AndroidImageInterface)(Object)(image));
         androidImage.getBitmap().eraseColor(Color.TRANSPARENT);
         Canvas canvas = androidImage.getCanvas();
         canvas.concat(matrix);
-        AndroidImageInterface originalAndroidImage = ((AndroidImageInterface)(originalImage));
+        AndroidImageInterface originalAndroidImage = ((AndroidImageInterface)(Object)(originalImage));
         canvas.drawBitmap(originalAndroidImage.getBitmap(), 0.0f, 0.0f, paint);
         }
     }

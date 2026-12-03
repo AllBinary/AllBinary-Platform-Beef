@@ -104,9 +104,9 @@ namespace AllBinary
         if (cellPositionCanBeNull == null)
         {
             cellPositionCanBeNull = this.geographicMapCellPositionFactoryInterface.getInstance(this.geographicMapInterface, i_column, i_row, this.columns, this.rows, width, height);
-            this.geographicMapCellPositionArray[i_row][i_column] = ((GeographicMapCellPosition)(cellPositionCanBeNull));
+            this.geographicMapCellPositionArray[i_row][i_column] = ((GeographicMapCellPosition)(Object)(cellPositionCanBeNull));
         }
-        return ((GeographicMapCellPosition)(cellPositionCanBeNull));
+        return ((GeographicMapCellPosition)(Object)(cellPositionCanBeNull));
         }
     
 

@@ -35,7 +35,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 
@@ -64,7 +64,7 @@ namespace AllBinary
             int32 size = this.workFlowsVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                WorkFlowInterface workFlowInterface = ((WorkFlowInterface)(this.workFlowsVector.get(index)));
+                WorkFlowInterface workFlowInterface = ((WorkFlowInterface)(Object)(this.workFlowsVector.get(index)));
             }
             return node;
         }

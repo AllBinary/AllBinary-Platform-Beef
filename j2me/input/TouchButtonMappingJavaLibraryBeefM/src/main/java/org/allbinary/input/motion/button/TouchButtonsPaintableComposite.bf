@@ -60,7 +60,7 @@ namespace AllBinary
         {
             this.logUtil.putF(this.commonStrings.START, this, "onCompleteMotionGestureInputEvent");
             TouchMotionGestureFactory touchMotionGestureFactory = TouchMotionGestureFactory.getInstance();
-            GameKeyCompleteMotionGestureInputEvent gameKeyCompleteMotionGestureInputEvent = ((GameKeyCompleteMotionGestureInputEvent)(completeMotionGestureInputEvent));
+            GameKeyCompleteMotionGestureInputEvent gameKeyCompleteMotionGestureInputEvent = ((GameKeyCompleteMotionGestureInputEvent)(Object)(completeMotionGestureInputEvent));
             GameKey gameKey = gameKeyCompleteMotionGestureInputEvent.getGameKey();
             MotionGestureInput motionGestureInput = completeMotionGestureInputEvent.getMotionGestureInput();
             if (JR.same(motionGestureInput, touchMotionGestureFactory.RELEASED))

@@ -64,7 +64,7 @@ namespace AllBinary
 
         public override void initVisibility(RTSPlayerLayerInterface rtsPlayerLayerInterface)
         {
-        AdvancedRTSPlayerLayerInterface advancedRTSPlayerLayerInterface = ((AdvancedRTSPlayerLayerInterface)(rtsPlayerLayerInterface));
+        AdvancedRTSPlayerLayerInterface advancedRTSPlayerLayerInterface = ((AdvancedRTSPlayerLayerInterface)(Object)(rtsPlayerLayerInterface));
         if (advancedRTSPlayerLayerInterface.isLocalPlayer())
         {
             this.local = true;
@@ -88,7 +88,7 @@ namespace AllBinary
         public override void onMovement(TrackingEvent trackingEvent)
         {
         {
-            AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(trackingEvent.getLayerInterface()));
+            AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(Object)(trackingEvent.getLayerInterface()));
             if (layerInterface.getGroupInterface()[0] != this.getGroupInterface()[0])
             {
                 layerInterface.onMovementFound(this.trackingEvent);
@@ -239,10 +239,10 @@ namespace AllBinary
         for (int32 index2 = occupyList.size() - 1; index2 >= 0; index2--)
         {
             pathsList = new BasicArrayListD();
-            occupyGeographicMapCellPosition = ((GeographicMapCellPosition)(occupyList.get(index2)));
+            occupyGeographicMapCellPosition = ((GeographicMapCellPosition)(Object)(occupyList.get(index2)));
             for (int32 index = surroundList.size() - 1; index >= 0; index--)
             {
-                surroundGeographicMapCellPosition = ((GeographicMapCellPosition)(surroundList.get(index)));
+                surroundGeographicMapCellPosition = ((GeographicMapCellPosition)(Object)(surroundList.get(index)));
                 if (!JR.same(geographicMapDirectionUtil.getEightDirectionFromCellPositionToAdjacentCellPosition(surroundGeographicMapCellPosition, occupyGeographicMapCellPosition), NO_DIRECTION))
                 {
                     list = new BasicArrayListS(1);
@@ -257,7 +257,7 @@ namespace AllBinary
 
         public override BasicArrayList getMoveOutOfBuildAreaPath(GeographicMapCellPosition geographicMapCellPosition)
         {
-        BasicArrayList pathsList = ((BasicArrayList)(this.pathsHashtable.get(geographicMapCellPosition)));
+        BasicArrayList pathsList = ((BasicArrayList)(Object)(this.pathsHashtable.get(geographicMapCellPosition)));
         return pathsList;
         }
     

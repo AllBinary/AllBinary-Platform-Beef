@@ -47,9 +47,9 @@ namespace AllBinary
             CommonStrings commonStrings = CommonStrings.getInstance();
             this.logUtil.putF(commonStrings.START, this, "EmailServerConfiguration(HashMap)");
         }
-        this.setAccountName(((String)(hashMap.get(EmailServerConfigurationData.ACCOUNT))));
-        this.setPassword(((String)(hashMap.get(EmailServerConfigurationData.PASSWORD))));
-        this.setSmtpServer(((String)(hashMap.get(EmailServerConfigurationData.SERVER))));
+        this.setAccountName(((String)(Object)(hashMap.get(EmailServerConfigurationData.ACCOUNT))));
+        this.setPassword(((String)(Object)(hashMap.get(EmailServerConfigurationData.PASSWORD))));
+        this.setSmtpServer(((String)(Object)(hashMap.get(EmailServerConfigurationData.SERVER))));
         this.log();
         }
     

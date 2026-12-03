@@ -61,7 +61,7 @@ namespace AllBinary
         {
         LogUtil logUtil = LogUtil.getInstance();
         {
-            HighScores highScores = ((HighScores)(RemoteHighScores.hashTable.get(gameInfo)));
+            HighScores highScores = ((HighScores)(Object)(RemoteHighScores.hashTable.get(gameInfo)));
             if (highScores == null)
             {
                 highScores = new RemoteHighScores(abeClientInformation, softwareInformation, gameInfo, heading, columnTwoHeading, isAscending, preload);
@@ -88,15 +88,15 @@ namespace AllBinary
         public virtual void update(ABHashtable hashtable)
         {
         this.getList().clear();
-        BasicArrayList vector = ((BasicArrayList)(hashtable.get(((Object)(RemoteHighScoresData.getInstance().HIGH_SCORES)))));
+        BasicArrayList vector = ((BasicArrayList)(Object)(hashtable.get(((Object)(RemoteHighScoresData.getInstance().HIGH_SCORES)))));
         if (vector != null)
         {
             int32 size = vector.size();
             for (int32 index = 0; index < size; index++)
             {
-                BasicArrayList highScoreVector = ((BasicArrayList)(vector.get(index)));
-                String displayName = ((String)(highScoreVector.get(0)));
-                String score = ((String)(highScoreVector.get(1)));
+                BasicArrayList highScoreVector = ((BasicArrayList)(Object)(vector.get(index)));
+                String displayName = ((String)(Object)(highScoreVector.get(0)));
+                String score = ((String)(Object)(highScoreVector.get(1)));
                 int64 longScore = JLong.parseLong(score);
                 HighScore highScore = new HighScore(-1, displayName, null, longScore);
                 this.getList().add(highScore);

@@ -9,7 +9,7 @@ namespace AllBinary
 
         public this(Object bitmap)
         {
-        this.image = ((Image)(bitmap));
+        this.image = ((Image)(Object)(bitmap));
         }
     
 
@@ -23,12 +23,12 @@ namespace AllBinary
         {
         if (this.image.isMutable())
         {
-            SwtMutableImage mutableImage = ((SwtMutableImage)(this.image));
+            SwtMutableImage mutableImage = ((SwtMutableImage)(Object)(this.image));
             return mutableImage.getDepth();
         }
         else
         {
-            SwtImmutableImage immutableImage = ((SwtImmutableImage)(this.image));
+            SwtImmutableImage immutableImage = ((SwtImmutableImage)(Object)(this.image));
             return immutableImage.getDepth();
         }
         }
@@ -38,12 +38,12 @@ namespace AllBinary
         {
         if (this.image.isMutable())
         {
-            SwtMutableImage mutableImage = ((SwtMutableImage)(this.image));
+            SwtMutableImage mutableImage = ((SwtMutableImage)(Object)(this.image));
             mutableImage.getRGB(pixels, offset, stride, x, y, width, height);
         }
         else
         {
-            SwtImmutableImage immutableImage = ((SwtImmutableImage)(this.image));
+            SwtImmutableImage immutableImage = ((SwtImmutableImage)(Object)(this.image));
             immutableImage.getRGB(pixels, offset, stride, x, y, width, height);
         }
         }

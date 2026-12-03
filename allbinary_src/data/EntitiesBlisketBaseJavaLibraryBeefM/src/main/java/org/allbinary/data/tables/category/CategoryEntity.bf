@@ -111,7 +111,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(CategoryData.getInstance().NAME, ((String)(updatedValues.get(CategoryData.getInstance().NAME))), updatedValues);
+        base.updateWhere(CategoryData.getInstance().NAME, ((String)(Object)(updatedValues.get(CategoryData.getInstance().NAME))), updatedValues);
         }
     
 

@@ -36,7 +36,7 @@ namespace AllBinary
         stringbuffer.appendint(height);
         stringbuffer.appendint(type);
         String key = JR.toString(stringbuffer);
-        BufferedImageInfo bufferedImageInfo = ((BufferedImageInfo)(BufferedImageInfoFactory.hashMap.get(key)));
+        BufferedImageInfo bufferedImageInfo = ((BufferedImageInfo)(Object)(BufferedImageInfoFactory.hashMap.get(key)));
         if (bufferedImageInfo == null)
         {
             bufferedImageInfo = new BufferedImageInfo(width, height, type);

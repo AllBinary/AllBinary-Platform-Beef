@@ -36,18 +36,18 @@ namespace AllBinary
         public override void collideNone(CollidableCompositeLayer ownerLayer, CollidableCompositeLayer collidableInterfaceCompositeInterface)
         {
         this.chase(ownerLayer, collidableInterfaceCompositeInterface);
-        AdvancedRTSGameLayer rtsLayer = ((AdvancedRTSGameLayer)(collidableInterfaceCompositeInterface));
+        AdvancedRTSGameLayer rtsLayer = ((AdvancedRTSGameLayer)(Object)(collidableInterfaceCompositeInterface));
         if (rtsLayer.getType() == UnitLayer.getStaticType())
         {
-            this.collideUnit(ownerLayer, ((UnitLayer)(rtsLayer)));
+            this.collideUnit(ownerLayer, ((UnitLayer)(Object)(rtsLayer)));
         }
         }
     
 
         public bool steer(CollidableCompositeLayer ownerLayer, CollidableCompositeLayer collidableInterfaceCompositeInterface)
         {
-        UnitLayer ownerUnitLayer = ((UnitLayer)(ownerLayer));
-        UnitLayer unitLayer = ((UnitLayer)(collidableInterfaceCompositeInterface));
+        UnitLayer ownerUnitLayer = ((UnitLayer)(Object)(ownerLayer));
+        UnitLayer unitLayer = ((UnitLayer)(Object)(collidableInterfaceCompositeInterface));
         AngleInfo angleInfo2 = unitLayer.getRotationAnimationInterface().getAngleInfoP();
         AngleInfo angleInfo = ownerUnitLayer.getRotationAnimationInterface().getAngleInfoP();
         int32 angle = angleInfo.getAngle() - angleInfo2.getAngle();
@@ -66,14 +66,14 @@ namespace AllBinary
 
         public void chase(CollidableCompositeLayer ownerLayer, CollidableCompositeLayer collidableInterfaceCompositeInterface)
         {
-        AdvancedRTSGameLayer rtsLayer = ((AdvancedRTSGameLayer)(collidableInterfaceCompositeInterface));
+        AdvancedRTSGameLayer rtsLayer = ((AdvancedRTSGameLayer)(Object)(collidableInterfaceCompositeInterface));
         if (rtsLayer.getType() == UnitLayer.getStaticType())
         {
             if (!(this.simpleSteeringVisitor.getList().contains(collidableInterfaceCompositeInterface)))
             {
                 this.simpleSteeringVisitor.getList().add(collidableInterfaceCompositeInterface);
             }
-            UnitLayer ownerUnitLayer = ((UnitLayer)(ownerLayer));
+            UnitLayer ownerUnitLayer = ((UnitLayer)(Object)(ownerLayer));
             BasicArrayList list = ownerUnitLayer.getUnitWaypointBehavior().getSteeringVisitorList();
             if (!(list.contains(this.simpleSteeringVisitor)))
             {
@@ -85,9 +85,9 @@ namespace AllBinary
 
         public virtual void collideUnit(CollidableCompositeLayer ownerLayer, UnitLayer unitLayer)
         {
-        UnitLayer ownerUnitLayer = ((UnitLayer)(ownerLayer));
+        UnitLayer ownerUnitLayer = ((UnitLayer)(Object)(ownerLayer));
         BasicArrayList partialPositionList = UnitLayer.getPartialpositionlist();
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(ownerUnitLayer.allBinaryGameLayerManagerP));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(ownerUnitLayer.allBinaryGameLayerManagerP));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         BasicGeographicMap basicGeographicMap = geographicMapInterface;
         DropCellPositionHistory dropCellPositionHistory = DropCellPositionHistory.getInstance();
@@ -96,7 +96,7 @@ namespace AllBinary
         if ((ownerLayer.getXP() < unitLayer.getXP()) && (ownerLayer.getX2() > unitLayer.getXP()))
         {
             int32 diff = ownerLayer.getWidth() + 1;
-            this.layerPartialCellPositionsUtil.getAllDXY(basicGeographicMap, ownerLayer, -(diff), 0, partialPositionList);
+            this.layerPartialCellPositionsUtil.getAllDXY(basicGeographicMap, ownerLayer, -((diff)), 0, partialPositionList);
             if (!(dropCellPositionHistory.anyCellPositionWithDrop(partialPositionList)))
             {
                 int32 x = unitLayer.getXP() - diff;
@@ -118,7 +118,7 @@ namespace AllBinary
         if ((ownerLayer.getYP() < unitLayer.getYP()) && (ownerLayer.getY2() > unitLayer.getYP()))
         {
             int32 diff = ownerLayer.getHeight() + 1;
-            this.layerPartialCellPositionsUtil.getAllDXY(basicGeographicMap, ownerLayer, 0, -(diff), partialPositionList);
+            this.layerPartialCellPositionsUtil.getAllDXY(basicGeographicMap, ownerLayer, 0, -((diff)), partialPositionList);
             if (!(dropCellPositionHistory.anyCellPositionWithDrop(partialPositionList)))
             {
                 int32 x = ownerLayer.getXP();
@@ -152,10 +152,10 @@ namespace AllBinary
         {
             LogUtil logUtil = LogUtil.getInstance();
             {
-                CollidableCompositeLayer ownerLayer = ((CollidableCompositeLayer)(anyType));
+                CollidableCompositeLayer ownerLayer = ((CollidableCompositeLayer)(Object)(anyType));
                 if (this.getList().size() > 0)
                 {
-                    CollidableCompositeLayer allbinaryLayer = ((CollidableCompositeLayer)(this.getList().get(0)));
+                    CollidableCompositeLayer allbinaryLayer = ((CollidableCompositeLayer)(Object)(this.getList().get(0)));
                     bool clear = this.steer(ownerLayer, allbinaryLayer);
                     if (clear)
                     {

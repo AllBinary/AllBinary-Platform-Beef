@@ -21,7 +21,7 @@ namespace AllBinary
         public this(AbeClientInformationInterface abeClientInformation, TransformInfoInterface transformInfoInterface) : base(abeClientInformation, transformInfoInterface)
         {
         
-        this.setURIResolver(((URIResolver)(new ContextUriResolver(((BasicUriResolver)(this.getURIResolver()))))));
+        this.setURIResolver(((URIResolver)(Object)(new ContextUriResolver(((BasicUriResolver)(Object)(this.getURIResolver()))))));
         }
     }
 }

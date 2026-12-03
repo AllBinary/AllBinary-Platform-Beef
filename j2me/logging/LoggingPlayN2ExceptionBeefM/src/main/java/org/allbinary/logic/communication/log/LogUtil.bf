@@ -90,7 +90,7 @@ namespace AllBinary
         PlayN playN = PlayN.getInstance();
         if (exception != null)
         {
-            playN.log().error(JR.cat(JR.str(this.LOG_SUCCESS), JR.str(message)), ((JThrowable)(exception)));
+            playN.log().error(JR.cat(JR.str(this.LOG_SUCCESS), JR.str(message)), ((JThrowable)(Object)(exception)));
         }
         else
         {

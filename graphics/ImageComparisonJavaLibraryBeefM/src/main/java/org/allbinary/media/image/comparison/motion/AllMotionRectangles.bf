@@ -32,7 +32,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            PixelDelta pixelDelta = ((PixelDelta)(vector.get(index)));
+            PixelDelta pixelDelta = ((PixelDelta)(Object)(vector.get(index)));
             this.addPixelDeltaToAMotionRectangle(pixelDelta);
         }
         }
@@ -44,7 +44,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            MotionRectangle motionRectangle = ((MotionRectangle)(vector.get(index)));
+            MotionRectangle motionRectangle = ((MotionRectangle)(Object)(vector.get(index)));
             if (this.shouldPixelDeltaPartOfMotionRectangle(motionRectangle, pixelDelta))
             {
                 int32 newWidth = pixelDelta.getPoint().getX() - motionRectangle.getRectangle().x;

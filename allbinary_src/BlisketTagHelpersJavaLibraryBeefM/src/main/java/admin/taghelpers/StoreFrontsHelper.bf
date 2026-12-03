@@ -140,7 +140,7 @@ namespace AllBinary
             int32 size = storeNamesVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                String storeName = ((String)(storeNamesVector.get(index)));
+                String storeName = ((String)(Object)(storeNamesVector.get(index)));
                 storeSelect.addOption(storeName);
             }
             success = JR.cat(JR.str(success), JR.str(storeSelect));

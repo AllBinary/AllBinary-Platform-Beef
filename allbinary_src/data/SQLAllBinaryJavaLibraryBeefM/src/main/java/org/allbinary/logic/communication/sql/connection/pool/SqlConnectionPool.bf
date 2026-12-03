@@ -79,7 +79,7 @@ namespace AllBinary
         }
         else
         {
-            BasicArrayList connectionVector = ((BasicArrayList)(this.connectionHashMap.get(url)));
+            BasicArrayList connectionVector = ((BasicArrayList)(Object)(this.connectionHashMap.get(url)));
             if (connectionVector == null)
             {
                 connectionVector = new BasicArrayListD();
@@ -108,7 +108,7 @@ namespace AllBinary
                 int32 size = connectionVector.size();
                 for (int32 i = 0; i < size; i++)
                 {
-                    Connection sqlConnection = ((Connection)(connectionVector.get(i)));
+                    Connection sqlConnection = ((Connection)(Object)(connectionVector.get(i)));
                     if (!(sqlConnection.isClosed()))
                     {
                         connectionVector.remove(sqlConnection);
@@ -123,7 +123,7 @@ namespace AllBinary
                             this.logUtil.putF(JR.cat(JR.str(this.NUMBER_OF_SQL_CONNECTION_VECTORS), JR.str(this.connectionHashMap.size())), this, this.METHOD_GET);
                             this.logUtil.putF(JR.toString(stringBuffer), this, this.METHOD_GET);
                         }
-                        return ((Connection)(sqlConnection));
+                        return ((Connection)(Object)(sqlConnection));
                     }
                 }
             }
@@ -153,7 +153,7 @@ namespace AllBinary
             }
             else
             {
-                connectionVector = ((BasicArrayList)(this.connectionHashMap.get(url)));
+                connectionVector = ((BasicArrayList)(Object)(this.connectionHashMap.get(url)));
                 if (connectionVector == null)
                 {
                     connectionVector = new BasicArrayListD();

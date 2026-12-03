@@ -51,7 +51,7 @@ namespace AllBinary
         mediaFileType = JString.toLowerCase(mediaFileType);
         for (int32 index = this.list.size() - 1; index >= 0; index--)
         {
-            String name = ((String)(this.list.objectArray[index]));
+            String name = ((String)(Object)(this.list.objectArray[index]));
             if (JString.compareTo(mediaFileType, name) == 0)
             {
                 return true;

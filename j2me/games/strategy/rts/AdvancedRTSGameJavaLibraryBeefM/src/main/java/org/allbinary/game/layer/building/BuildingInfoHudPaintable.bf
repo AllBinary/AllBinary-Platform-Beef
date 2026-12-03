@@ -110,7 +110,7 @@ namespace AllBinary
 
         public override void updateSelectionInfo()
         {
-        BuildingLayer buildingLayer = ((BuildingLayer)(this.rtsLayer));
+        BuildingLayer buildingLayer = ((BuildingLayer)(Object)(this.rtsLayer));
         this.setName(buildingLayer.getName());
         this.setAnimationInterface(buildingLayer.getVerticleBuildAnimationInterface());
         this.productivityHud.set(buildingLayer.getProductivity());

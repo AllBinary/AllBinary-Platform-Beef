@@ -33,7 +33,7 @@ namespace AllBinary
         public static String getNameFromNode(Node node)
         {
         NamedNodeMap attributes = node.getAttributes();
-        Attr attrNode = ((Attr)(attributes.getNamedItem(CategoryData.getInstance().LABEL)));
+        Attr attrNode = ((Attr)(Object)(attributes.getNamedItem(CategoryData.getInstance().LABEL)));
         if (attrNode != null)
         {
             return attrNode.getValue();

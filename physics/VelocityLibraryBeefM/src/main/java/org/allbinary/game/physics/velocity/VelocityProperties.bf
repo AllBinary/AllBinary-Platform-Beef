@@ -130,9 +130,9 @@ namespace AllBinary
 
         public virtual void limitMaxNegativeYVelocity(int32 maxVelocity)
         {
-        if (this.velocityYBasicDecimal.getUnscaled() < (-(maxVelocity)))
+        if (this.velocityYBasicDecimal.getUnscaled() < (-((maxVelocity))))
         {
-            this.velocityYBasicDecimal.setint(-(maxVelocity));
+            this.velocityYBasicDecimal.setint(-((maxVelocity)));
         }
         }
     
@@ -150,9 +150,9 @@ namespace AllBinary
         {
             this.velocityXBasicDecimal.setint(maxVelocity);
         }
-        if (this.velocityXBasicDecimal.getUnscaled() < (-(maxVelocity)))
+        if (this.velocityXBasicDecimal.getUnscaled() < (-((maxVelocity))))
         {
-            this.velocityXBasicDecimal.setint(-(maxVelocity));
+            this.velocityXBasicDecimal.setint(-((maxVelocity)));
         }
         }
     
@@ -163,7 +163,7 @@ namespace AllBinary
         {
             return true;
         }
-        if (this.velocityXBasicDecimal.getUnscaled() < (-(maxVelocity)))
+        if (this.velocityXBasicDecimal.getUnscaled() < (-((maxVelocity))))
         {
             return true;
         }
@@ -171,7 +171,7 @@ namespace AllBinary
         {
             return true;
         }
-        if (this.velocityYBasicDecimal.getUnscaled() < (-(maxVelocity)))
+        if (this.velocityYBasicDecimal.getUnscaled() < (-((maxVelocity))))
         {
             return true;
         }

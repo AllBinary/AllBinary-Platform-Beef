@@ -28,7 +28,7 @@ namespace AllBinary
         public virtual Node toXmlNode(Document document)
         {
         Node categoryNode = document.createElement(CategoryData.getInstance().NAME);
-        Element newCategoryNode = ((Element)(categoryNode));
+        Element newCategoryNode = ((Element)(Object)(categoryNode));
         newCategoryNode.setAttribute(CategoryData.getInstance().LABEL, this.categoryPropertiesInterface.getValue());
         return categoryNode;
         }

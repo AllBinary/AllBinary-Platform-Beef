@@ -54,7 +54,7 @@ namespace AllBinary
         DisplayChangeEventListener displayChangeEventListener = null;
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
-            displayChangeEventListener = ((DisplayChangeEventListener)(this.list.objectArray[index]));
+            displayChangeEventListener = ((DisplayChangeEventListener)(Object)(this.list.objectArray[index]));
             displayChangeEventHandler.removeListener(displayChangeEventListener);
         }
         this.list.clear();

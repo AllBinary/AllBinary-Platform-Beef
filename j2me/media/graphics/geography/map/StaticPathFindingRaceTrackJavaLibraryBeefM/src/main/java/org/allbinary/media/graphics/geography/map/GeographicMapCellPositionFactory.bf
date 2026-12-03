@@ -45,12 +45,12 @@ namespace AllBinary
             this.logUtil.putF(JR.toString(new StringMaker().append_("Creating GeographicMapCellPositionFactory for TileLayer: ").appendint(allBinaryTiledLayer.getDataId().intValue())), this, commonStrings.GET_INSTANCE);
             geographicMapCellPositionFactoryCanBeNull = new BasicGeographicMapCellPositionFactory(geographicMapInterface);
             GeographicMapCellPositionFactory.hashtable.put(allBinaryTiledLayer.getDataId(), geographicMapCellPositionFactoryCanBeNull);
-            return ((BasicGeographicMapCellPositionFactory)(geographicMapCellPositionFactoryCanBeNull));
+            return ((BasicGeographicMapCellPositionFactory)(Object)(geographicMapCellPositionFactoryCanBeNull));
         }
         else
         {
             this.logUtil.putF(JR.toString(new StringMaker().append_("Reusing GeographicMapCellPositionFactory for TileLayer: ").appendint(allBinaryTiledLayer.getDataId().intValue())), this, commonStrings.GET_INSTANCE);
-            return ((BasicGeographicMapCellPositionFactory)(geographicMapCellPositionFactoryCanBeNull));
+            return ((BasicGeographicMapCellPositionFactory)(Object)(geographicMapCellPositionFactoryCanBeNull));
         }
         }
     

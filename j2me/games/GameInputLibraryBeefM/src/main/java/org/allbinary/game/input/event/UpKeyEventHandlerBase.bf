@@ -67,7 +67,7 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                PlayerGameInput playerGameInput = ((PlayerGameInput)(this.list.objectArray[index]));
+                PlayerGameInput playerGameInput = ((PlayerGameInput)(Object)(this.list.objectArray[index]));
                 playerGameInput.onUpKeyEvent(eventObject);
             }
             if (JR.jcatching)
@@ -81,7 +81,7 @@ namespace AllBinary
         while (index < this.eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(this.eventListenerInterfaceList.get(index)));
+                eventListenerInterface = ((EventListenerInterface)(Object)(this.eventListenerInterfaceList.get(index)));
                 this.processForInteger(eventObject, eventListenerInterface);
             }
             if (JR.jcatching)
@@ -96,7 +96,7 @@ namespace AllBinary
 
         public virtual void processForInteger(Object eventObject, EventListenerInterface eventListenerInterface)
         {
-        UpKeyEventListenerInterface upKeyEventListenerInterface = ((UpKeyEventListenerInterface)(eventListenerInterface));
+        UpKeyEventListenerInterface upKeyEventListenerInterface = ((UpKeyEventListenerInterface)(Object)(eventListenerInterface));
         upKeyEventListenerInterface.onUpKeyEvent(eventObject);
         }
     
@@ -110,7 +110,7 @@ namespace AllBinary
         for (int32 index = 0; index < this.list.size(); index++)
         {
             {
-                EventListenerInterface eventListenerInterface = ((EventListenerInterface)(this.list.get(index)));
+                EventListenerInterface eventListenerInterface = ((EventListenerInterface)(Object)(this.list.get(index)));
                 stringBuffer.append_(UpKeyEventHandlerBase.LISTENER_LABEL);
                 stringBuffer.append_(JR.toString(eventListenerInterface));
             }

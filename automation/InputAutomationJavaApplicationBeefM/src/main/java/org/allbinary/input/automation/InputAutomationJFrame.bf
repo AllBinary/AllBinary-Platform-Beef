@@ -284,12 +284,12 @@ namespace AllBinary
         public void inputAutomationModuleJListValueChanged(ListSelectionEvent evt)
         {
         {
-            String gameAutomationRobotModuleNameString = ((String)(this.inputAutomationModuleJList.getSelectedValue()));
+            String gameAutomationRobotModuleNameString = ((String)(Object)(this.inputAutomationModuleJList.getSelectedValue()));
             if (gameAutomationRobotModuleNameString != null)
             {
                 this.inputAutomationModuleInterface = this.inputAutomationModuleFactory.getInstance(gameAutomationRobotModuleNameString);
                 this.getAutomationModuleConfigurationJPanel().removeAll();
-                GroupLayout layout = ((GroupLayout)(this.getAutomationModuleConfigurationJPanel().getLayout()));
+                GroupLayout layout = ((GroupLayout)(Object)(this.getAutomationModuleConfigurationJPanel().getLayout()));
                 layout.setHorizontalGroup(layout.createParallelGroup(GroupLayout.Alignment.LEADING).addGap(0, 395, JShort.MAX_VALUE).addComponent(this.inputAutomationModuleInterface.getConfigurationJPanel(), GroupLayout.PREFERRED_SIZE, GroupLayout.DEFAULT_SIZE, GroupLayout.PREFERRED_SIZE));
                 layout.setVerticalGroup(layout.createParallelGroup(GroupLayout.Alignment.LEADING).addGap(0, 256, JShort.MAX_VALUE).addComponent(this.inputAutomationModuleInterface.getConfigurationJPanel(), GroupLayout.PREFERRED_SIZE, GroupLayout.DEFAULT_SIZE, GroupLayout.PREFERRED_SIZE));
                 this.gameRobotJTabbedPane.setEnabledAt(1, true);

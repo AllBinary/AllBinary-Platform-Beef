@@ -43,7 +43,7 @@ namespace AllBinary
 
         public override PlatformBitmapBase createBitmap(Image image)
         {
-        return new OpenGLBitmap((((AndroidImageInterface)(image))).getBitmap());
+        return new OpenGLBitmap((((AndroidImageInterface)(Object)(image))).getBitmap());
         }
     }
 }

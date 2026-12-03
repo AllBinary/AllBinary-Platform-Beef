@@ -51,8 +51,8 @@ namespace AllBinary
         int32 size = vectorOfHashMaps.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap hashMap = ((HashMap)(vectorOfHashMaps.get(index)));
-            String categoryName = ((String)(hashMap.get(this.basicItemData.CATEGORY)));
+            HashMap hashMap = ((HashMap)(Object)(vectorOfHashMaps.get(index)));
+            String categoryName = ((String)(Object)(hashMap.get(this.basicItemData.CATEGORY)));
             if ((!(StringValidationUtil.getInstance().isEmpty(categoryName))) && JString.startsWith(categoryName, category))
             {
                 keywords.add(hashMap.get(column));

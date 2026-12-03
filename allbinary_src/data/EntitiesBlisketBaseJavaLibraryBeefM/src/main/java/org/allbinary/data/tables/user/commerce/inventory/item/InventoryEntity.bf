@@ -88,10 +88,10 @@ namespace AllBinary
         int32 size = itemHashMapVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            HashMap itemHashMap = ((HashMap)(itemHashMapVector.get(i)));
+            HashMap itemHashMap = ((HashMap)(Object)(itemHashMapVector.get(i)));
             if (itemHashMap != null)
             {
-                String category = ((String)(itemHashMap.get(this.basicItemData.CATEGORY)));
+                String category = ((String)(Object)(itemHashMap.get(this.basicItemData.CATEGORY)));
                 if ((!(StringValidationUtil.getInstance().isEmpty(category))) && JString.startsWith(category, storeFrontInterface.getCategoryPath()))
                 {
                     itemVector.add(new BasicItem(itemHashMap));
@@ -203,7 +203,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(this.basicItemData.ID, ((String)(updatedValues.get(this.basicItemData.ID))), updatedValues);
+        base.updateWhere(this.basicItemData.ID, ((String)(Object)(updatedValues.get(this.basicItemData.ID))), updatedValues);
         }
     
 

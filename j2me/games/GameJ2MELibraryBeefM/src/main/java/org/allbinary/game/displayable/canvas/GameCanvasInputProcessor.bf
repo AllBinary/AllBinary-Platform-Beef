@@ -85,7 +85,7 @@ namespace AllBinary
             GameKey gameKey = this.inputToGameKeyMapping.getInstanceForCanvas(canvas, keyCode);
             if (!JR.same(gameKey, this.NONE))
             {
-                GameKeyEventSourceInterface gameKeyEventSourceInterface = ((GameKeyEventSourceInterface)(canvas));
+                GameKeyEventSourceInterface gameKeyEventSourceInterface = ((GameKeyEventSourceInterface)(Object)(canvas));
                 GameKeyEvent gameKeyEvent = this.gameKeyEventFactory.getInstanceForInput(gameKeyEventSourceInterface, gameKey);
                 this.upGameKeyEventHandler.fireEvent(gameKeyEvent);
                 this.upGameKeyEventHandler.getInstanceForDevice(deviceId).fireEvent(gameKeyEvent);

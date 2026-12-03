@@ -99,7 +99,7 @@ namespace AllBinary
 
         public static GameSkill getInstance(GameSkillType gameSkillType, String extra)
         {
-        return ((GameSkill)(GameSkill.hashMap.get(JR.toString(new StringMaker().append_(gameSkillType.getName()).append_(CommonSeps.getInstance().SPACE).append_(extra)))));
+        return ((GameSkill)(Object)(GameSkill.hashMap.get(JR.toString(new StringMaker().append_(gameSkillType.getName()).append_(CommonSeps.getInstance().SPACE).append_(extra)))));
         }
     
 

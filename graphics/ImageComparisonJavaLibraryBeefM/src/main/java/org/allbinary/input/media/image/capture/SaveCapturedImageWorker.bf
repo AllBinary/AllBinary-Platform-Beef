@@ -56,7 +56,7 @@ namespace AllBinary
 
         public virtual void onEvent(AllBinaryEventObject allBinaryEventObject)
         {
-        this.onCaptureEvent(((CapturedImageWorkerResultsEvent)(allBinaryEventObject)));
+        this.onCaptureEvent(((CapturedImageWorkerResultsEvent)(Object)(allBinaryEventObject)));
         }
     
 
@@ -67,7 +67,7 @@ namespace AllBinary
             this.setRunning(true);
             TimeDelayHelper timeHelper = new TimeDelayHelper(1000);
             timeHelper.setStartTimeTNT();
-            CapturedImageWorkerResultsEvent capturedImageWorkerResultsEvent = (((CapturedImageWorkerResultsEvent)(this.capturedImageWorkerResultsEventVector.get(0))));
+            CapturedImageWorkerResultsEvent capturedImageWorkerResultsEvent = (((CapturedImageWorkerResultsEvent)(Object)(this.capturedImageWorkerResultsEventVector.get(0))));
             BufferedImage screenBufferedImage = capturedImageWorkerResultsEvent.getBufferedImage();
             new CapturedImageInputOutput().save(screenBufferedImage, capturedImageWorkerResultsEvent.getFrame());
             this.capturedImageWorkerResultsEventVector.remove(capturedImageWorkerResultsEvent);

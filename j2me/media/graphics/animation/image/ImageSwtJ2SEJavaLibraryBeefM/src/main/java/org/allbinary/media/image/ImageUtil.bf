@@ -183,7 +183,7 @@ namespace AllBinary
         stringBuffer.append_(commonLabels.HEIGHT_LABEL);
         stringBuffer.appendint(imageData.height);
         stringBuffer.append_(" Type: ");
-        stringBuffer.appendint(imageData.type);
+        stringBuffer.appendint(((int32)(imageData.type)));
         return JR.toString(stringBuffer);
         }
     }

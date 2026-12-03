@@ -152,7 +152,7 @@ namespace AllBinary
             filePath = JR.toString(new StringMaker().append_(JString.substring(filePath, 0, extensionIndex)).append_(this.commonSeps.UNDERSCORE).append_(name).append_(this.imageStrings.PNG_EXTENSION));
             file = new File(filePath);
         }
-        bool isWritten = ImageIO.write(((RenderedImage)(this.result)), this.imageStrings.PNG, file);
+        bool isWritten = ImageIO.write(((RenderedImage)(Object)(this.result)), this.imageStrings.PNG, file);
         this.logUtil.putF(JR.toString(new StringMaker().append_("File: ").append_(StringUtil.getInstance().toString(file)).append_(" Wrote: ").appendboolean(isWritten)), this, this.commonStrings.RUN);
         }
     }
@@ -178,7 +178,7 @@ namespace AllBinary
                     int32 heightReduction = JInteger.valueOf(this.jouter.heightReductionTextField.getText());
                     if ((((leftReduction <= 0) || (topReduction <= 0)) || (widthReduction <= 0)) || (heightReduction <= 0))
                     {
-                        canvasTrimUtil.process(this.jouter.getImageProcessorInput(), -(leftReduction), -(topReduction), -(widthReduction), -(heightReduction), this.jouter);
+                        canvasTrimUtil.process(this.jouter.getImageProcessorInput(), -((leftReduction)), -((topReduction)), -((widthReduction)), -((heightReduction)), this.jouter);
                     }
                     else
                     {

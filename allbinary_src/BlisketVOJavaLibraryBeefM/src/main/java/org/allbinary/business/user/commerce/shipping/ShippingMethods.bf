@@ -48,7 +48,7 @@ namespace AllBinary
         int32 size = this.shippingVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            shipping = ((ShippingInterface)(this.shippingVector.get(index)));
+            shipping = ((ShippingInterface)(Object)(this.shippingVector.get(index)));
             if (JString.compareTo(name, shipping.getName()) == 0)
             {
                 return shipping;

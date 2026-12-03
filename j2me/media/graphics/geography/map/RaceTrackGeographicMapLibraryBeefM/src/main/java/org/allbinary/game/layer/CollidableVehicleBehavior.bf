@@ -39,8 +39,8 @@ namespace AllBinary
         CollisionType collisionType = collidableInterfaceCompositeInterface.getCollidableInferface().getCollisionTypeWith(ownerLayer);
         if (JR.same(collisionType, collisionTypeFactory.PICKUP))
         {
-            CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = (((CollidableDestroyableDamageableLayer)(ownerLayer)));
-            collidableDestroyableDamageableLayer.getPickupBehavior().doPickupLayer(((PickedUpLayerInterface)(collidableInterfaceCompositeInterface)));
+            CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = (((CollidableDestroyableDamageableLayer)(Object)(ownerLayer)));
+            collidableDestroyableDamageableLayer.getPickupBehavior().doPickupLayer(((PickedUpLayerInterface)(Object)(collidableInterfaceCompositeInterface)));
         }
         else if (JR.same(collisionType, collisionTypeFactory.COLLISION))
         {
@@ -48,7 +48,7 @@ namespace AllBinary
         }
         else
         {
-            this.collideVehicle(ownerLayer, ((VehiclePropertiesCompositeInterface)(collidableInterfaceCompositeInterface)));
+            this.collideVehicle(ownerLayer, ((VehiclePropertiesCompositeInterface)(Object)(collidableInterfaceCompositeInterface)));
         }
         }
     
@@ -61,7 +61,7 @@ namespace AllBinary
 
         public virtual void collideVehicle(CollidableCompositeLayer ownerLayer, VehiclePropertiesCompositeInterface vehiclePropertiesCompositeInterface)
         {
-        VehiclePropertiesCompositeInterface ownerVehicleLayerInterface = (((VehiclePropertiesCompositeInterface)(ownerLayer)));
+        VehiclePropertiesCompositeInterface ownerVehicleLayerInterface = (((VehiclePropertiesCompositeInterface)(Object)(ownerLayer)));
         VehicleProperties ownerVehicleProperties = ownerVehicleLayerInterface.getVehicleProperties();
         VehicleProperties vehicleProperties = vehiclePropertiesCompositeInterface.getVehicleProperties();
         int64 impactVelocityX = ownerVehicleProperties.getVelocityProperties().getVelocityXBasicDecimalP().getUnscaled() - vehicleProperties.getVelocityProperties().getVelocityXBasicDecimalP().getUnscaled();

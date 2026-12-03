@@ -23,7 +23,7 @@ namespace AllBinary
 
         public this(HashMap hashMap, PageContext pageContext)
         {
-        String storeName = ((String)(hashMap.get(StoreFrontData.getInstance().NAME)));
+        String storeName = ((String)(Object)(hashMap.get(StoreFrontData.getInstance().NAME)));
         if (storeName != null)
         {
             this.storeFrontInterface = StoreFrontFactory.getInstance(storeName);

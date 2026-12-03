@@ -43,7 +43,7 @@ namespace AllBinary
         {
             PlatformFormInputMappingFactory.instance = new PlatformFormInputMappingFactory();
         }
-        return ((PlatformFormInputMappingFactory)(PlatformFormInputMappingFactory.instance));
+        return ((PlatformFormInputMappingFactory)(Object)(PlatformFormInputMappingFactory.instance));
         }
     
 

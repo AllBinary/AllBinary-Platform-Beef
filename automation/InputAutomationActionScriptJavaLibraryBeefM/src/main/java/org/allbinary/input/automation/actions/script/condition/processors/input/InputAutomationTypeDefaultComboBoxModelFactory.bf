@@ -31,7 +31,7 @@ namespace AllBinary
         int32 size = ((int32)nameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            defaultComboBoxModel.addElement(((String)(nameArray[index])));
+            defaultComboBoxModel.addElement(((String)(Object)(nameArray[index])));
         }
         return defaultComboBoxModel;
         }

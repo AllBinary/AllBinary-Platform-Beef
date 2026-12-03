@@ -87,7 +87,7 @@ namespace AllBinary
         {
             GameKeyFactory.instance = new GameKeyFactory();
         }
-        return ((GameKeyFactory)(GameKeyFactory.instance));
+        return ((GameKeyFactory)(Object)(GameKeyFactory.instance));
         }
     }
 }

@@ -29,7 +29,7 @@ namespace AllBinary
         String[] classes = new String[1];
         classes[0] = "UserInterface";
         params_[0] = ((Object)(userInterface));
-        return ((UserEmailEventListenerInterface)(AbeFactory.getInstance().getInstance(abeClientInformation, userEmailEventConfigurationInterface.getEventListenerClassPath(), classes, params_)));
+        return ((UserEmailEventListenerInterface)(Object)(AbeFactory.getInstance().getInstance(abeClientInformation, userEmailEventConfigurationInterface.getEventListenerClassPath(), classes, params_)));
         }
     }
 }

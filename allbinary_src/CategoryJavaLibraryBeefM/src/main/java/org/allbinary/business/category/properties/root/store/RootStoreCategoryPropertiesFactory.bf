@@ -28,35 +28,35 @@ namespace AllBinary
         public this(TransformInfoInterface transformInfoInterface)
         {
             this.jfields_RootStoreCategoryPropertiesFactory();
-        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(new RootStoreCategoryProperties(transformInfoInterface)));
+        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(new RootStoreCategoryProperties(transformInfoInterface)));
         }
     
 
         public this(TransformInfoInterface transformInfoInterface, AbPath abPath)
         {
             this.jfields_RootStoreCategoryPropertiesFactory();
-        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(new RootStoreCategoryProperties(transformInfoInterface, abPath)));
+        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(new RootStoreCategoryProperties(transformInfoInterface, abPath)));
         }
     
 
         public this(TransformInfoInterface transformInfoInterface, Node node)
         {
             this.jfields_RootStoreCategoryPropertiesFactory();
-        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(new RootStoreCategoryProperties(transformInfoInterface, node)));
+        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(new RootStoreCategoryProperties(transformInfoInterface, node)));
         }
     
 
         public this(TransformInfoInterface transformInfoInterface, HashMap categoryPropertiesHashMap)
         {
             this.jfields_RootStoreCategoryPropertiesFactory();
-        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(new RootStoreCategoryProperties(transformInfoInterface, categoryPropertiesHashMap)));
+        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(new RootStoreCategoryProperties(transformInfoInterface, categoryPropertiesHashMap)));
         }
     
 
         public virtual CategoryPropertiesInterface getInstance()
         {
         {
-            return ((CategoryPropertiesInterface)(this.categoryPropertiesInterface));
+            return ((CategoryPropertiesInterface)(Object)(this.categoryPropertiesInterface));
         }
         if (JR.jcatching)
         {

@@ -84,6 +84,15 @@
 
         </dependency>
 
+        <!-- Beef (as GNU Awk): TsUtil of TempBaseJavaLibraryBeef is used by a dependency (an optional dependency of a dependency is not transitive, and the Beef check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryBeef</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
@@ -107,6 +116,20 @@
                             <includes>META-INF/beef/**</includes>
                             <outputDirectory>${project.build.directory}/beef-dependencies</outputDirectory>
                             <overWriteSnapshots>true</overWriteSnapshots>
+                        </configuration>
+                    </execution>
+                    <!-- Beef: the Java class path order of the dependencies (build-cygwin.sh collects their sources first one wins, like Java; the unpack above lets the last one win) -->
+                    <execution>
+                        <id>beef-classpath</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>build-classpath</goal>
+                        </goals>
+                        <configuration>
+                            <includeScope>compile</includeScope>
+                            <includeTypes>jar</includeTypes>
+                            <excludeClassifiers>sources</excludeClassifiers>
+                            <outputFile>${project.build.directory}/beef-classpath.txt</outputFile>
                         </configuration>
                     </execution>
                 </executions>

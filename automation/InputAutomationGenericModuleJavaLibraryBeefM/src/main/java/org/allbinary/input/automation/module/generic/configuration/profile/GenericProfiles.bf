@@ -94,7 +94,7 @@ namespace AllBinary
 
         public virtual GenericProfile get(String name)
         {
-        GenericProfile genericProfile = ((GenericProfile)(this.hashMap.get(name)));
+        GenericProfile genericProfile = ((GenericProfile)(Object)(this.hashMap.get(name)));
         if (genericProfile == null)
         {
             CommonStrings commonStrings = CommonStrings.getInstance();
@@ -130,7 +130,7 @@ namespace AllBinary
         int32 size = ((int32)nameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            GenericProfile genericProfile = ((GenericProfile)(this.hashMap.get(((String)(nameArray[index])))));
+            GenericProfile genericProfile = ((GenericProfile)(Object)(this.hashMap.get(((String)(Object)(nameArray[index])))));
             node.appendChild(genericProfile.toXmlNode(document));
         }
         return node;

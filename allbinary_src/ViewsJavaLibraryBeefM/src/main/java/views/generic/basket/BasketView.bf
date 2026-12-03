@@ -29,7 +29,7 @@ namespace AllBinary
         {
             this.jfields_BasketView();
         
-        this.request = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        this.request = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         }
     
 
@@ -46,7 +46,7 @@ namespace AllBinary
             int32 size = ((int32)productArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                String product = JString.newString(((String)(productArray[index])));
+                String product = JString.newString(((String)(Object)(productArray[index])));
                 ItemInterface itemInterface = inventoryEntity.getItem(product);
                 if (itemInterface != null)
                 {
@@ -94,7 +94,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

@@ -73,7 +73,7 @@ namespace AllBinary
         int32 size = files.size();
         for (int32 index = 0; index < size; index++)
         {
-            AbFile file = ((AbFile)(files.get(index)));
+            AbFile file = ((AbFile)(Object)(files.get(index)));
             stringBuffer.append_(file.getPath());
             stringBuffer.append_(NEW_LINE);
         }

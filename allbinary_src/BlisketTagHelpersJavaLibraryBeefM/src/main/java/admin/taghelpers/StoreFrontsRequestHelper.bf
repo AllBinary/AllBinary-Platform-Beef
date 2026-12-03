@@ -36,7 +36,7 @@ namespace AllBinary
         {
             this.jfields_StoreFrontsRequestHelper();
         this.pageContext = pageContext;
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
         this.weblisketSession = new WeblisketSession(hashMap, pageContext);
         this.portion = new Portion(hashMap);
         this.getFormData();
@@ -46,7 +46,7 @@ namespace AllBinary
         public void getFormData()
         {
         this.storeName = this.weblisketSession.getStoreName();
-        this.modifyingStoreFrontInterface = ((StoreFrontInterface)(new StoreFront(this.request)));
+        this.modifyingStoreFrontInterface = ((StoreFrontInterface)(Object)(new StoreFront(this.request)));
         }
     
 
@@ -94,8 +94,8 @@ namespace AllBinary
         stringBuffer.append_("UserName: ");
         stringBuffer.append_(this.weblisketSession.getUserName());
         String adminEmailTextBody = JR.toString(stringBuffer);
-        BasicEmailInfo adminBasicEmailInfo = ((BasicEmailInfo)(new AdminEmailInfo(adminEmailSubject, adminEmailTextBody)));
-        BasicEmailInfo storeAdminBasicEmailInfo = ((BasicEmailInfo)(new StoreEmailInfo(this.modifyingStoreFrontInterface, storeManagerEmailSubject, adminEmailTextBody)));
+        BasicEmailInfo adminBasicEmailInfo = ((BasicEmailInfo)(Object)(new AdminEmailInfo(adminEmailSubject, adminEmailTextBody)));
+        BasicEmailInfo storeAdminBasicEmailInfo = ((BasicEmailInfo)(Object)(new StoreEmailInfo(this.modifyingStoreFrontInterface, storeManagerEmailSubject, adminEmailTextBody)));
         EmailInfo storeAdminEmailInfo = new EmailInfo(storeAdminBasicEmailInfo);
         EmailInfo adminEmailInfo = new EmailInfo(adminBasicEmailInfo);
         UserEmailEventHandler adminUserEmailEventHandler = AdminUserEmailEventHandlerSingletons.getInstance().getInstance(this.abeClientInformation, UserEmailEventNameData.STORECREATED);

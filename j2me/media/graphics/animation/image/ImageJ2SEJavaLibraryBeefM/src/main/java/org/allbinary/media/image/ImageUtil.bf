@@ -188,13 +188,13 @@ namespace AllBinary
         BufferedImage bufferedImage = null;
         if (image.isMutable())
         {
-            J2SEMutableImage j2seImage = ((J2SEMutableImage)(image));
-            bufferedImage = ((BufferedImage)(j2seImage.getImage()));
+            J2SEMutableImage j2seImage = ((J2SEMutableImage)(Object)(image));
+            bufferedImage = ((BufferedImage)(Object)(j2seImage.getImage()));
         }
         else
         {
-            J2SEImmutableImage j2seImage = ((J2SEImmutableImage)(image));
-            bufferedImage = ((BufferedImage)(j2seImage.getImage()));
+            J2SEImmutableImage j2seImage = ((J2SEImmutableImage)(Object)(image));
+            bufferedImage = ((BufferedImage)(Object)(j2seImage.getImage()));
         }
         return bufferedImage;
         }

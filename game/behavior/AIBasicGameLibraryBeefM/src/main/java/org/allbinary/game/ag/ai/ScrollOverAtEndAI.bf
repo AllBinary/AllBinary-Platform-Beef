@@ -40,11 +40,11 @@ namespace AllBinary
         {
             ownerLayerInterface.setPosition(x, 0, ownerLayerInterface.getZP());
         }
-        if (x < (-(width)))
+        if (x < (-((width))))
         {
             ownerLayerInterface.setPosition(displayInfo.getLastWidth() - width, y, ownerLayerInterface.getZP());
         }
-        if (y < (-(height)))
+        if (y < (-((height))))
         {
             ownerLayerInterface.setPosition(x, displayInfo.getLastHeight() - height, ownerLayerInterface.getZP());
         }

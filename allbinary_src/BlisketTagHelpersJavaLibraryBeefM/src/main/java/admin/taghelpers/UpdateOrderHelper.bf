@@ -65,7 +65,7 @@ namespace AllBinary
         public this(HashMap hashMap, PageContext pageContext)
         {
             this.jfields_UpdateOrderHelper();
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
         this.getFormData();
         }
     

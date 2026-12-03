@@ -23,7 +23,7 @@ namespace AllBinary
         public JTextField nameJTextField;
     
 
-        public this(MyFrame parent, bool modal, Dimension dimension, String newName) : base(((Frame)(parent)), modal)
+        public this(MyFrame parent, bool modal, Dimension dimension, String newName) : base(((Frame)(Object)(parent)), modal)
         {
         
         {
@@ -68,7 +68,7 @@ namespace AllBinary
             }
             WorkAreaJPanel workAreaJPanel = new WorkAreaJPanel(newName, this.dimension, JR.intValue(canvasWidth), JR.intValue(canvasHeight));
             workAreaJPanel.setLayout(new GridLayout(1, 1));
-            this.parent.add(((WorkAreaJPanelInterface)(workAreaJPanel)));
+            this.parent.add(((WorkAreaJPanelInterface)(Object)(workAreaJPanel)));
             this.dispose();
         }
         if (JR.jcatching)

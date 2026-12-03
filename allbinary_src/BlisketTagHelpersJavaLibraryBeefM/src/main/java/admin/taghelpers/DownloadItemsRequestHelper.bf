@@ -28,7 +28,7 @@ namespace AllBinary
         public this(HashMap hashMap, PageContext pageContext)
         {
             this.jfields_DownloadItemsRequestHelper();
-        HelperTag inventoryTag = ((HelperTag)(hashMap.get(AbTagData.PARENT)));
+        HelperTag inventoryTag = ((HelperTag)(Object)(hashMap.get(AbTagData.PARENT)));
         InventoryItemViewParentTagHelper inventoryItemViewParentTagHelper = InventoryItemViewParentTagHelper.getInstance();
         DownloadableInventoryItemView downloadableInventoryItemView = inventoryItemViewParentTagHelper.getDownloadableInventoryItemView(inventoryTag);
         this.downloadableItem = downloadableInventoryItemView.getDownloadableItem();

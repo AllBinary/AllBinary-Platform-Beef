@@ -66,7 +66,7 @@ namespace AllBinary
             for (int32 indexX = 0; indexX < bufferedImage.getWidth(); indexX++)
             {
                 Object keyInteger = JInteger.valueOf(bufferedImage.getRGB(indexX, indexY));
-                ColorCacheable colorCacheable = ((ColorCacheable)(ColorCacheFactory.getInstance().get(keyInteger)));
+                ColorCacheable colorCacheable = ((ColorCacheable)(Object)(ColorCacheFactory.getInstance().get(keyInteger)));
                 Color color = colorCacheable.getColor();
                 ImageAnalysis.processColorRangeResults(imageAnalysisResults, colorRangeInterface, color);
                 ImageAnalysis.processImageColorResults(imageAnalysisResults.getImageColorResults(), colorRangeInterface, color);

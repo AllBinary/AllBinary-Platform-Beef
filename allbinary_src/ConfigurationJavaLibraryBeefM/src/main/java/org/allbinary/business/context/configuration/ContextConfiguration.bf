@@ -31,7 +31,7 @@ namespace AllBinary
         {
             this.jfields_ContextConfiguration();
         this.logUtil.putF(this.commonStrings.START, this, "ContextConfiguration");
-        this.setEmailServerConfigurationInterface(((EmailServerConfigurationInterface)(new EmailServerConfiguration())));
+        this.setEmailServerConfigurationInterface(((EmailServerConfigurationInterface)(Object)(new EmailServerConfiguration())));
         }
     
 
@@ -39,7 +39,7 @@ namespace AllBinary
         {
             this.jfields_ContextConfiguration();
         this.logUtil.putF(this.commonStrings.START, this, "ContextConfiguration(HashMap)");
-        this.setEmailServerConfigurationInterface(((EmailServerConfigurationInterface)(new EmailServerConfiguration(hashMap))));
+        this.setEmailServerConfigurationInterface(((EmailServerConfigurationInterface)(Object)(new EmailServerConfiguration(hashMap))));
         }
     
 

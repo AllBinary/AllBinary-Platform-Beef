@@ -92,7 +92,7 @@ namespace AllBinary
             String viewsPath = null;
             for (int32 index = 0; index < size; index++)
             {
-                nextStore = ((String)(storeFrontNamesBasicArrayList.get(index)));
+                nextStore = ((String)(Object)(storeFrontNamesBasicArrayList.get(index)));
                 stringBuffer.delete_(0, stringBuffer.length());
                 stringBuffer.append_(URLGLOBALS.getWebappPath());
                 stringBuffer.append_(PATH_GLOBALS.getInstance().VIEWS_PATH);
@@ -134,7 +134,7 @@ namespace AllBinary
             String resourcesPath = null;
             for (int32 index = 0; index < size; index++)
             {
-                nextStore = ((String)(storeFrontNamesBasicArrayList.get(index)));
+                nextStore = ((String)(Object)(storeFrontNamesBasicArrayList.get(index)));
                 storeFrontInterface = storeFrontsEntity.getStoreFrontInterface(nextStore);
                 stringBuffer.delete_(0, stringBuffer.length());
                 stringBuffer.append_(URLGLOBALS.getWebappPath());
@@ -175,7 +175,7 @@ namespace AllBinary
             String nextStore = null;
             for (int32 index = 0; index < size; index++)
             {
-                nextStore = ((String)(storeFrontNamesBasicArrayList.get(index)));
+                nextStore = ((String)(Object)(storeFrontNamesBasicArrayList.get(index)));
                 PreLogUtil.put(JR.cat("Backup Store Jsps: ", JR.str(nextStore)), this, "backupJsps()");
                 stringBuffer.delete_(0, stringBuffer.length());
                 stringBuffer.append_(URLGLOBALS.getWebappPath());

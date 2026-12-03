@@ -86,7 +86,7 @@ namespace AllBinary
 
         public virtual HardwareComponentInterface getComponent(int32 index)
         {
-        return ((HardwareComponentInterface)(this.componentInterfaceVector.get(index)));
+        return ((HardwareComponentInterface)(Object)(this.componentInterfaceVector.get(index)));
         }
     
 
@@ -96,7 +96,7 @@ namespace AllBinary
         int32 size = this.componentInterfaceVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HardwareComponentInterface componentInterface = ((HardwareComponentInterface)(this.componentInterfaceVector.get(index)));
+            HardwareComponentInterface componentInterface = ((HardwareComponentInterface)(Object)(this.componentInterfaceVector.get(index)));
             stringBuilder.append_(JR.toString(componentInterface));
             stringBuilder.append_(CommonSeps.getInstance().NEW_LINE);
         }

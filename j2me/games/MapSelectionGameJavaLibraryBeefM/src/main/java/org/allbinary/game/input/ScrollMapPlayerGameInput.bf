@@ -48,8 +48,8 @@ namespace AllBinary
         public void move(int32 dx, int32 dy)
         {
         AllBinaryTiledLayer terrainTiledLayer = this.geographicMapInterface.getAllBinaryTiledLayer();
-        terrainTiledLayer.moveDXY(-(dx), -(dy));
-        this.scrollMapEvent.setDxDy(-(dx), -(dy));
+        terrainTiledLayer.moveDXY(-((dx)), -((dy)));
+        this.scrollMapEvent.setDxDy(-((dx)), -((dy)));
         ScrollMapEventHandler.getInstance().fireEvent(this.scrollMapEvent);
         }
     
@@ -65,11 +65,11 @@ namespace AllBinary
         {
         AllBinaryTiledLayer terrainTiledLayer = this.geographicMapInterface.getAllBinaryTiledLayer();
         DisplayInfoSingleton displayInfo = DisplayInfoSingleton.getInstance();
-        this.move(-(terrainTiledLayer.getXP()), 0);
+        this.move(-((terrainTiledLayer.getXP())), 0);
         if (terrainTiledLayer.getWidth() < displayInfo.getLastWidth())
         {
             int32 diffX = ((displayInfo.getLastWidth() - terrainTiledLayer.getWidth()) >> 1);
-            this.move(-(diffX), 0);
+            this.move(-((diffX)), 0);
         }
         else
         {
@@ -118,7 +118,7 @@ namespace AllBinary
 
         public virtual void down()
         {
-        int32 y = (-(this.geographicMapInterface.getAllBinaryTiledLayer().getYP())) + 10;
+        int32 y = (-((this.geographicMapInterface.getAllBinaryTiledLayer().getYP()))) + 10;
         if (this.keepOnMapMaxY(y))
         {
             this.move(0, 10);
@@ -138,7 +138,7 @@ namespace AllBinary
 
         public virtual void left()
         {
-        int32 x = (-(this.geographicMapInterface.getAllBinaryTiledLayer().getYP())) - 10;
+        int32 x = (-((this.geographicMapInterface.getAllBinaryTiledLayer().getYP()))) - 10;
         if (this.keepOnMapMaxX(x))
         {
             this.move(-10, 0);
@@ -169,7 +169,7 @@ namespace AllBinary
             int32 key = 0;
             for (int32 index = 0; index < size; index++)
             {
-                GameKeyEvent gameKeyEvent = ((GameKeyEvent)(this.inputList.get(index)));
+                GameKeyEvent gameKeyEvent = ((GameKeyEvent)(Object)(this.inputList.get(index)));
                 key = gameKeyEvent.getKey();
                 this.processInputKey(key);
             }
@@ -237,7 +237,7 @@ namespace AllBinary
         public virtual bool keepOnMapMinY(int32 newY)
         {
         int32 y = this.geographicMapInterface.getAllBinaryTiledLayer().getYP();
-        if (y < (-(this.border)))
+        if (y < (-((this.border))))
         {
             return false;
         }
@@ -251,7 +251,7 @@ namespace AllBinary
         public virtual bool keepOnMapMaxX(int32 newX)
         {
         int32 x = this.geographicMapInterface.getAllBinaryTiledLayer().getXP();
-        if (x < ((-(this.maxRight)) - this.border))
+        if (x < ((-((this.maxRight))) - this.border))
         {
             return false;
         }

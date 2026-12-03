@@ -39,7 +39,7 @@ namespace AllBinary
         for (int32 index = 0; index < size; index++)
         {
             JSystem.out_.println(JR.toString(new StringMaker().append_(" Path ").appendint(index).append_(CommonLabels.getInstance().COLON_SEP)));
-            this.printPath(((BasicArrayList)(list.get(index))));
+            this.printPath(((BasicArrayList)(Object)(list.get(index))));
         }
         }
     }

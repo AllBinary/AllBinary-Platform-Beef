@@ -38,7 +38,7 @@ namespace AllBinary
         public virtual Animation getInstance(int32 instanceId)
         {
         ABToGBUtil abToGBUtil = ABToGBUtil.getInstance();
-        AllBinaryGameCanvas abCanvas = ((AllBinaryGameCanvas)(abToGBUtil.abCanvas));
+        AllBinaryGameCanvas abCanvas = ((AllBinaryGameCanvas)(Object)(abToGBUtil.abCanvas));
         Font font = Font.getFont(Font.FACE_SYSTEM, Font.STYLE_PLAIN, this.scaleProperties.scaleHeight);
         CustomTextBox customTextBox = new CustomTextBox2(abCanvas.getCustomCommandListener(), StringUtil.getInstance().EMPTY_STRING, StringUtil.getInstance().EMPTY_STRING, this.maxLength, TextField.ANY, font, abCanvas.getLayerManager().getBackgroundBasicColor(), abCanvas.getLayerManager().getForegroundBasicColor());
         return new CustomTextBoxIndexedAnimation(customTextBox);

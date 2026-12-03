@@ -39,9 +39,9 @@ namespace AllBinary
             this.jfields_OrderHistoryHelper();
         this.propertiesHashMap = propertiesHashMap;
         this.pageContext = pageContext;
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
-        String storeName = ((String)(propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
-        this.newStatus = ((String)(propertiesHashMap.get(OrderHistoryData.STATUS)));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
+        String storeName = ((String)(Object)(propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
+        this.newStatus = ((String)(Object)(propertiesHashMap.get(OrderHistoryData.STATUS)));
         if (storeName != null)
         {
             this.storeFrontInterface = StoreFrontFactory.getInstance(storeName);

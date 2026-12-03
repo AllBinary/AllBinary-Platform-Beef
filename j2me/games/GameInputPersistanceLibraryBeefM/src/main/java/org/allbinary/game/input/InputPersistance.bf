@@ -151,14 +151,14 @@ namespace AllBinary
             int32 size = ((int32)inputObjectArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                gameActionInput = ((Input)(inputObjectArray[index]));
-                list = ((BasicArrayList)(hashtable.get(((Object)(inputObjectArray[index])))));
+                gameActionInput = ((Input)(Object)(inputObjectArray[index]));
+                list = ((BasicArrayList)(Object)(hashtable.get(((Object)(inputObjectArray[index])))));
                 for (int32 index2 = 0; index2 < list.size(); index2++)
                 {
                     String gameActionInputIdAsString = JR.toString(smallIntegerSingletonFactory.getAt(gameActionInput.getId()));
                     outputStream.writeUTF(gameActionInputIdAsString);
                     outputStream.writeUTF(commonSeps.EQUALS);
-                    input = ((Input)(list.objectArray[index2]));
+                    input = ((Input)(Object)(list.objectArray[index2]));
                     String inputIdAsString = JR.toString(smallIntegerSingletonFactory.getAt(input.getId()));
                     outputStream.writeUTF(inputIdAsString);
                 }

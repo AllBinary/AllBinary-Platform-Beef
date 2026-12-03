@@ -52,7 +52,7 @@ namespace AllBinary
 
         public virtual void onRemoveGeographicMapCellPositionEvent(GeographicMapCellPositionEvent geographicMapCellPositionEvent)
         {
-        ColorCompositeInterface colorCompositeInterface = ((ColorCompositeInterface)(geographicMapCellPositionEvent.getSource()));
+        ColorCompositeInterface colorCompositeInterface = ((ColorCompositeInterface)(Object)(geographicMapCellPositionEvent.getSource()));
         int32 index = this.list.indexOf(colorCompositeInterface);
         if (index >= 0)
         {
@@ -65,13 +65,13 @@ namespace AllBinary
 
         public virtual void onGeographicMapCellPositionEvent(GeographicMapCellPositionEvent geographicMapCellPositionEvent)
         {
-        ColorCompositeInterface colorCompositeInterface = ((ColorCompositeInterface)(geographicMapCellPositionEvent.getSource()));
+        ColorCompositeInterface colorCompositeInterface = ((ColorCompositeInterface)(Object)(geographicMapCellPositionEvent.getSource()));
         int32 layerIndex = -1;
         int32 size = this.list.size();
         ColorCompositeInterface nextColorCompositeInterface = null;
         for (int32 index = 0; index < size; index++)
         {
-            nextColorCompositeInterface = ((ColorCompositeInterface)(this.list.get(index)));
+            nextColorCompositeInterface = ((ColorCompositeInterface)(Object)(this.list.get(index)));
             if (JR.same(nextColorCompositeInterface, colorCompositeInterface))
             {
                 layerIndex = index;
@@ -104,8 +104,8 @@ namespace AllBinary
         BasicColor basicColor = null;
         for (int32 index = length; (--index) >= 0; )
         {
-            point = ((GPoint)(localPositionList.get(index)));
-            basicColor = ((BasicColor)(localBasicColorList.get(index)));
+            point = ((GPoint)(Object)(localPositionList.get(index)));
+            basicColor = ((BasicColor)(Object)(localBasicColorList.get(index)));
             graphics.setColor(basicColor.intValue());
             this.animationInterface.setBasicColorP(basicColor);
             this.animationInterface.paintXY(graphics, point.getX() + this.x, point.getY() + this.y);

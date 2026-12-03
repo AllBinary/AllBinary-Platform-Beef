@@ -47,10 +47,10 @@ namespace AllBinary
         {
         {
             BasicArrayList list = ownerAdvancedRTSGameLayer.getWaypointBehavior().getOwnedWaypointList();
-            UnitWaypointBehavior unitWaypointBehavior = ((UnitWaypointBehavior)(unitLayer.getWaypointBehavior()));
+            UnitWaypointBehavior unitWaypointBehavior = ((UnitWaypointBehavior)(Object)(unitLayer.getWaypointBehavior()));
             for (int32 index = list.size() - 1; index >= 0; index--)
             {
-                RTSLayer ownedWaypointLayer = ((RTSLayer)(list.get(index)));
+                RTSLayer ownedWaypointLayer = ((RTSLayer)(Object)(list.get(index)));
                 this.WAYPOINT_EVENT.setRtsLayer(ownedWaypointLayer);
                 unitWaypointBehavior.onWaypointEvent(this.WAYPOINT_EVENT);
             }

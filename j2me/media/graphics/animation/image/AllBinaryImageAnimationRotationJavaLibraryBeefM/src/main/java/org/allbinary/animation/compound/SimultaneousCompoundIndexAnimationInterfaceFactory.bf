@@ -33,7 +33,7 @@ namespace AllBinary
         IndexedAnimation[] animationInterfaceArray = new IndexedAnimation[size];
         for (int32 index = 0; index < size; index++)
         {
-            animationInterfaceArray[index] = ((IndexedAnimation)(this.basicAnimationInterfaceFactoryInterfaceArray[index].getInstance(instanceId)));
+            animationInterfaceArray[index] = ((IndexedAnimation)(Object)(this.basicAnimationInterfaceFactoryInterfaceArray[index].getInstance(instanceId)));
         }
         return this.getOrCreate(animationInterfaceArray);
         }

@@ -29,7 +29,7 @@ namespace AllBinary
         {
             this.jfields_AddValidationStoreFrontView();
         
-        this.newStoreFrontInterface = ((StoreFrontInterface)(new StoreFront(((HttpServletRequest)(this.getPageContext().getRequest())))));
+        this.newStoreFrontInterface = ((StoreFrontInterface)(Object)(new StoreFront(((HttpServletRequest)(Object)(this.getPageContext().getRequest())))));
         if (this.newStoreFrontInterface.getName() == null)
         {
             this.newStoreFrontInterface.setName(this.getWeblisketSession().getStoreName());

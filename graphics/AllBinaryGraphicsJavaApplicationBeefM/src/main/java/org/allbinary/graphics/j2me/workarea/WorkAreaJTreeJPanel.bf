@@ -82,7 +82,7 @@ namespace AllBinary
             Object[] obj = treePath.getPath();
             if (obj != null)
             {
-                DefaultMutableTreeNode node = ((DefaultMutableTreeNode)(obj[((int32)obj.Count) - 1]));
+                DefaultMutableTreeNode node = ((DefaultMutableTreeNode)(Object)(obj[((int32)obj.Count) - 1]));
                 return node;
             }
         }
@@ -96,7 +96,7 @@ namespace AllBinary
         this.logUtil.putF(JR.cat("size: ", JR.str(size)), this, "deselectAll");
         for (int32 index = 0; index < size; index++)
         {
-            DefaultMutableTreeNode node = ((DefaultMutableTreeNode)(this.highlightedBasicArrayList.get(index)));
+            DefaultMutableTreeNode node = ((DefaultMutableTreeNode)(Object)(this.highlightedBasicArrayList.get(index)));
             MyGraphicItemEventService.fire(new MyGraphicItemEvent(((Object)(new MyGraphicItemEventSource(MyGraphicItemEventService.DESELECT, node)))));
         }
         this.highlightedBasicArrayList.clear();
@@ -136,7 +136,7 @@ namespace AllBinary
                 this.removeGraphicItem(node);
             }
         }
-        DefaultMutableTreeNode parent = ((DefaultMutableTreeNode)(node.getParent()));
+        DefaultMutableTreeNode parent = ((DefaultMutableTreeNode)(Object)(node.getParent()));
         parent.remove(node);
         }
     
@@ -258,7 +258,7 @@ namespace AllBinary
                 {
                     for (int32 index = 0; index < ((int32)selectedTreePathArray.Count); index++)
                     {
-                        DefaultMutableTreeNode defaultMutableTreeNode = ((DefaultMutableTreeNode)(list.get(index)));
+                        DefaultMutableTreeNode defaultMutableTreeNode = ((DefaultMutableTreeNode)(Object)(list.get(index)));
                         if ((defaultMutableTreeNode.getUserObject() is CanvasTreeLabel))
                         {
                             this.itemJPopupMenu.show(this, evt.getX(), evt.getY());
@@ -274,7 +274,7 @@ namespace AllBinary
                     this.deselectAll();
                     for (int32 index = 0; index < ((int32)selectedTreePathArray.Count); index++)
                     {
-                        DefaultMutableTreeNode defaultMutableTreeNode = ((DefaultMutableTreeNode)(list.get(index)));
+                        DefaultMutableTreeNode defaultMutableTreeNode = ((DefaultMutableTreeNode)(Object)(list.get(index)));
                         if ((defaultMutableTreeNode.getUserObject() is CanvasTreeLabel))
                         {
                             MyCanvasEventService.fire(new MyCanvasEvent(((Object)(new MyCanvasEventSource(MyCanvasEventService.SELECT, defaultMutableTreeNode)))));

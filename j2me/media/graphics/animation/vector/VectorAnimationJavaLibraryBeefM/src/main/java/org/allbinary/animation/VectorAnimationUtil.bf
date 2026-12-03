@@ -43,7 +43,7 @@ namespace AllBinary
         int32[][] framePoints = null;
         for (int32 index = 0; index < size; index++)
         {
-            nextBasicArrayList = ((BasicArrayList)(vector.objectArray[index]));
+            nextBasicArrayList = ((BasicArrayList)(Object)(vector.objectArray[index]));
             framePoints = this.toFrameArrayFromPointBasicArrayList(nextBasicArrayList);
             for (int32 pointIndex = 0; pointIndex < ((int32)framePoints.Count); pointIndex++)
             {
@@ -63,7 +63,7 @@ namespace AllBinary
         int32[][] framePoints = null;
         for (int32 index = 0; index < size; index++)
         {
-            nextBasicArrayList = ((BasicArrayList)(vector.objectArray[index]));
+            nextBasicArrayList = ((BasicArrayList)(Object)(vector.objectArray[index]));
             framePoints = this.toFrameArrayFromPointBasicArrayList(nextBasicArrayList);
             points[index] = JR.newArray2<int32>(((int32)framePoints.Count), 2);
             for (int32 pointIndex = 0; pointIndex < ((int32)framePoints.Count); pointIndex++)
@@ -82,7 +82,7 @@ namespace AllBinary
         int32 size = list.size();
         for (int32 index = 0; index < size; index++)
         {
-            GPoint nextPoint = ((GPoint)(list.objectArray[index]));
+            GPoint nextPoint = ((GPoint)(Object)(list.objectArray[index]));
             points[index][0] = nextPoint.getX();
             points[index][1] = nextPoint.getY();
         }

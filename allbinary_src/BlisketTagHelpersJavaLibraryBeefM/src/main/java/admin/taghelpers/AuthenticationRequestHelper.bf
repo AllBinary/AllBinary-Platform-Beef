@@ -32,7 +32,7 @@ namespace AllBinary
         {
             this.jfields_AuthenticationRequestHelper();
         this.weblisketSession = new WeblisketSession(hashMap, pageContext);
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
         }
     
 
@@ -188,10 +188,10 @@ namespace AllBinary
             int32 size = ((int32)basicUserRoleArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                BasicUserRole nextRole = ((BasicUserRole)(basicUserRoleArray[index]));
+                BasicUserRole nextRole = ((BasicUserRole)(Object)(basicUserRoleArray[index]));
                 if (JR.equals(userInterface.getRole().getBasicUserRole(), nextRole))
                 {
-                    userInterface.validateSession(((WeblisketSessionInterface)(this.weblisketSession)));
+                    userInterface.validateSession(((WeblisketSessionInterface)(Object)(this.weblisketSession)));
                     this.request.removeAttribute(WeblisketSessionData.REMOVABLEUSERNAME);
                     this.request.removeAttribute(WeblisketSessionData.REMOVABLEPASSWORD);
                     return true;

@@ -71,7 +71,7 @@ namespace AllBinary
         public virtual Image get(Object key)
         {
         ResourceUtil resourceUtil = ResourceUtil.getInstance();
-        Object resourceId = resourceUtil.getResourceId(((String)(key)));
+        Object resourceId = resourceUtil.getResourceId(((String)(Object)(key)));
         Image image = this.getImage(resourceId);
         if (JR.same(image, NullImage.NULL_IMAGE))
         {
@@ -116,7 +116,7 @@ namespace AllBinary
 
         public virtual Image createImage(Object key, InputStream inputStream)
         {
-        return Image.createImageLater(((String)(key)), -1, -1);
+        return Image.createImageLater(((String)(Object)(key)), -1, -1);
         }
     
 

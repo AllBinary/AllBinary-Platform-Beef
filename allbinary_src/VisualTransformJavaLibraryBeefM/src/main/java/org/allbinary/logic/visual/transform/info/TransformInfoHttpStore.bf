@@ -48,7 +48,7 @@ namespace AllBinary
             stringBuffer.append_(JR.toString(propertiesHashMap));
             this.logUtil.putF(JR.toString(stringBuffer), this, "Constructor(HashMap, HashMap , PageContext)");
         }
-        this.setStoreName(((String)(databaseHashMap.get(StoreFrontData.getInstance().NAME))));
+        this.setStoreName(((String)(Object)(databaseHashMap.get(StoreFrontData.getInstance().NAME))));
         }
     
 

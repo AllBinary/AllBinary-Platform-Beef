@@ -52,7 +52,7 @@ namespace AllBinary
 
         public virtual void debugDamage(CollidableCompositeLayer collidableInterfaceCompositeInterface1, CollidableCompositeLayer collidableInterfaceCompositeInterface)
         {
-        CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(collidableInterfaceCompositeInterface));
+        CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(Object)(collidableInterfaceCompositeInterface));
         int32 damage = collidableDestroyableDamageableLayer.getDamage(0);
         if (damage > 20000)
         {

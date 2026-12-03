@@ -41,7 +41,7 @@ namespace AllBinary
 
         public override void processAI(AllBinaryLayerManager allBinaryLayerManager)
         {
-        TimeFiredInterface timeFiredInterface = ((TimeFiredInterface)(this.getOwnerLayerInterface()));
+        TimeFiredInterface timeFiredInterface = ((TimeFiredInterface)(Object)(this.getOwnerLayerInterface()));
         if (this.maxFireDelayTimeHelper.isTime(GameTickTimeDelayHelperFactory.getInstance().startTime) && ((timeFiredInterface.getLastFireTime() + this.maxFireDelayTimeHelper.delay) < this.maxFireDelayTimeHelper.getStartTime()))
         {
             base.processKeyAI(Canvas.KEY_NUM1);

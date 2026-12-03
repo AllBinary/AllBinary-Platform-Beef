@@ -32,7 +32,7 @@ namespace AllBinary
         public virtual void save(Object frame)
         {
         CommonStrings commonStrings = CommonStrings.getInstance();
-        BufferedImageFrameCacheable capturedBufferedImageCacheable = (((BufferedImageFrameCacheable)((((AutomaticCacheInterface)(CapturedBufferedImagesCacheSingleton.getInstance()))).get(frame))));
+        BufferedImageFrameCacheable capturedBufferedImageCacheable = (((BufferedImageFrameCacheable)(Object)((((AutomaticCacheInterface)(Object)(CapturedBufferedImagesCacheSingleton.getInstance()))).get(frame))));
         this.logUtil.putF((JR.cat("Saving: ", JR.str(JR.toString(capturedBufferedImageCacheable)))), this, commonStrings.SAVE);
         this.save(capturedBufferedImageCacheable.getBufferedImage(), frame);
         }

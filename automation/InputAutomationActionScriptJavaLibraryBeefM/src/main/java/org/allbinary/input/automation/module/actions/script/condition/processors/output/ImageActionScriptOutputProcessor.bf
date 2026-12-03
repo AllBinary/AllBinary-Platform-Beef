@@ -40,7 +40,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            InputImageType imageType = ((InputImageType)(vector.get(index)));
+            InputImageType imageType = ((InputImageType)(Object)(vector.get(index)));
             ImageIOInterface imageIOInterface = InputImageIOInterfaceFactory.getInstance(imageType);
             imageIOInterface.save(frame);
         }

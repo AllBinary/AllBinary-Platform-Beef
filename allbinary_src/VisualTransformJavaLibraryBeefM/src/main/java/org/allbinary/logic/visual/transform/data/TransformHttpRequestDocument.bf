@@ -34,7 +34,7 @@ namespace AllBinary
         {
             this.jfields_TransformHttpRequestDocument();
         {
-            String contentType = AcceptableResponseGenerator.getInstance().get(((HttpServletRequest)(pageContext.getRequest())));
+            String contentType = AcceptableResponseGenerator.getInstance().get(((HttpServletRequest)(Object)(pageContext.getRequest())));
             this.document = DomDocumentHelper.create();
             Node contentTypeNode = this.document.createElement(contentType);
             Node languageTypeNode = this.document.createElement(TransformHttpRequestDocument.language);

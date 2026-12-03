@@ -80,7 +80,7 @@ namespace AllBinary
         int32 size = this.trackingList.size();
         for (int32 index = 0; index < size; index++)
         {
-            lastTrackingEvent = ((TrackingEvent)(this.trackingList.get(0)));
+            lastTrackingEvent = ((TrackingEvent)(Object)(this.trackingList.get(0)));
             lastTrackingLayerInterface = lastTrackingEvent.getLayerInterface();
             int32 x = lastTrackingLayerInterface.getXP();
             int32 y = lastTrackingLayerInterface.getYP();
@@ -92,7 +92,7 @@ namespace AllBinary
             {
                 if (absXDistance < (this.getFiringDistance() / 2))
                 {
-                    directionCompositeInterface = ((DirectionCompositeInterface)(this.getOwnerLayerInterface()));
+                    directionCompositeInterface = ((DirectionCompositeInterface)(Object)(this.getOwnerLayerInterface()));
                     if ((xDistance < 0) && (JR.same(directionCompositeInterface.getDirection(), directionFactory.RIGHT)))
                     {
                         direction = directionFactory.RIGHT;

@@ -52,7 +52,7 @@ namespace AllBinary
 
         public virtual bool isReady(Image image, String name, TimeDelayHelper timeDelayHelper)
         {
-        PlaynImage playnImage = ((PlaynImage)(image));
+        PlaynImage playnImage = ((PlaynImage)(Object)(image));
         if ((!(playnImage.getImage().isReady())) && ((playnImage.getImage().width() + playnImage.getImage().height()) == 0))
         {
             if (timeDelayHelper.isTime())
@@ -67,7 +67,7 @@ namespace AllBinary
 
         public void waitForATime(Image image, String name, TimeDelayHelper timeDelayHelper)
         {
-        PlaynImage playnImage = ((PlaynImage)(image));
+        PlaynImage playnImage = ((PlaynImage)(Object)(image));
         while ((!(playnImage.getImage().isReady())) && ((playnImage.getImage().width() + playnImage.getImage().height()) == 0))
         {
             if (timeDelayHelper.isTime())
@@ -87,7 +87,7 @@ namespace AllBinary
         PreLogUtil.put(JR.cat("Total: ", JR.str(size)), this, "waitForAll");
         for (int32 index = 0; index < size; index++)
         {
-            this.waitForATime(((Image)(hashtable.get(objectArray[index]))), ((String)(objectArray[index])), this.allTimeDelayHelper);
+            this.waitForATime(((Image)(Object)(hashtable.get(objectArray[index]))), ((String)(Object)(objectArray[index])), this.allTimeDelayHelper);
         }
         }
     }

@@ -123,13 +123,13 @@ namespace AllBinary
         int32 size = this.cssPropertyVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            DomNodeInterface cssPropertyDomNodeInterface = ((DomNodeInterface)(this.cssPropertyVector.get(index)));
+            DomNodeInterface cssPropertyDomNodeInterface = ((DomNodeInterface)(Object)(this.cssPropertyVector.get(index)));
             node.appendChild(cssPropertyDomNodeInterface.toXmlNode(document));
         }
         int32 size2 = this.cssElementVector.size();
         for (int32 index = 0; index < size2; index++)
         {
-            DomNodeInterface cssElementDomNodeInterface = ((DomNodeInterface)(this.cssElementVector.get(index)));
+            DomNodeInterface cssElementDomNodeInterface = ((DomNodeInterface)(Object)(this.cssElementVector.get(index)));
             node.appendChild(cssElementDomNodeInterface.toXmlNode(document));
         }
         return node;

@@ -21,7 +21,7 @@ namespace AllBinary
 
         public this(HashMap propertiesHashMap, PageContext pageContext)
         {
-        TransformInfoHttpInterface transformInfoInterface = ((TransformInfoHttpInterface)(TransformInfoHttpFactory.getInstance(propertiesHashMap, pageContext)));
+        TransformInfoHttpInterface transformInfoInterface = ((TransformInfoHttpInterface)(Object)(TransformInfoHttpFactory.getInstance(propertiesHashMap, pageContext)));
         this.paymentProcessorComponent = new PaymentProcessorComponent(transformInfoInterface);
         }
     

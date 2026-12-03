@@ -38,12 +38,12 @@ namespace AllBinary
         {
             this.jfields_AbeHttpRequestInfo();
         StringUtil stringUtil = StringUtil.getInstance();
-        this.httpUserAgent = stringUtil.getNonNull(((String)(hashMap.get(this.abeHttpRequestInfoData.HTTP_USER_AGENT))));
-        this.remoteAddress = stringUtil.getNonNull(((String)(hashMap.get(this.abeHttpRequestInfoData.REMOTE_ADDRESS))));
-        this.remoteHost = stringUtil.getNonNull(((String)(hashMap.get(this.abeHttpRequestInfoData.REMOTE_HOST))));
-        this.remoteHostByAddr = stringUtil.getNonNull(((String)(hashMap.get(this.abeHttpRequestInfoData.REMOTE_HOST_BY_ADDRESS))));
-        this.remotePort = stringUtil.getNonNull(((String)(hashMap.get(this.abeHttpRequestInfoData.REMOTE_PORT))));
-        this.requestedFilePath = stringUtil.getNonNull(((String)(hashMap.get(this.abeHttpRequestInfoData.REQUEST_FILE_PATH))));
+        this.httpUserAgent = stringUtil.getNonNull(((String)(Object)(hashMap.get(this.abeHttpRequestInfoData.HTTP_USER_AGENT))));
+        this.remoteAddress = stringUtil.getNonNull(((String)(Object)(hashMap.get(this.abeHttpRequestInfoData.REMOTE_ADDRESS))));
+        this.remoteHost = stringUtil.getNonNull(((String)(Object)(hashMap.get(this.abeHttpRequestInfoData.REMOTE_HOST))));
+        this.remoteHostByAddr = stringUtil.getNonNull(((String)(Object)(hashMap.get(this.abeHttpRequestInfoData.REMOTE_HOST_BY_ADDRESS))));
+        this.remotePort = stringUtil.getNonNull(((String)(Object)(hashMap.get(this.abeHttpRequestInfoData.REMOTE_PORT))));
+        this.requestedFilePath = stringUtil.getNonNull(((String)(Object)(hashMap.get(this.abeHttpRequestInfoData.REQUEST_FILE_PATH))));
         }
     
 
@@ -55,7 +55,7 @@ namespace AllBinary
         Enumeration enumuration = httpServletRequest.getHeaderNames();
         while (enumuration.hasMoreElements())
         {
-            String key = ((String)(enumuration.nextElement()));
+            String key = ((String)(Object)(enumuration.nextElement()));
             String value = httpServletRequest.getHeader(key);
             if (JString.indexOf(key, "user") >= 0)
             {

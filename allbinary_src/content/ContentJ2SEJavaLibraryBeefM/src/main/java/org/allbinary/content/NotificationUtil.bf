@@ -31,7 +31,7 @@ namespace AllBinary
 
         public void jfields_NotificationUtil()
         {
-            this.notificationManager = ((NotificationManager)(ResourceUtil.getInstance().getContext().getSystemService(Context.NOTIFICATION_SERVICE)));
+            this.notificationManager = ((NotificationManager)(Object)(ResourceUtil.getInstance().getContext().getSystemService(Context.NOTIFICATION_SERVICE)));
         }
     
 

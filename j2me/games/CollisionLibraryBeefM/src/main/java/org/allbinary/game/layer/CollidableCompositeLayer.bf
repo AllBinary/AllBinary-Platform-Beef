@@ -36,7 +36,7 @@ namespace AllBinary
         {
             CollidableCompositeLayer.NULL_COLLIDABLE_COMPOSITE_LAYER = new CollidableCompositeLayer(StringUtil.getInstance().EMPTY_STRING, RectangleFactory.SINGLETON, ViewPositionBase.NULL_VIEW_POSITION, CollidableNeverCollideBehaviorFactory.getInstance());
         }
-        return ((CollidableCompositeLayer)(CollidableCompositeLayer.NULL_COLLIDABLE_COMPOSITE_LAYER));
+        return ((CollidableCompositeLayer)(Object)(CollidableCompositeLayer.NULL_COLLIDABLE_COMPOSITE_LAYER));
         }
     
 

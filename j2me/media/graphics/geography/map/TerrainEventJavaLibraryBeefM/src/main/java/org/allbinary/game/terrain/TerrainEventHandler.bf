@@ -44,7 +44,7 @@ namespace AllBinary
             eventHandlerCanBeNull = new TerrainEventHandler();
             TerrainEventHandler.hashtable.put(anyType, eventHandlerCanBeNull);
         }
-        return ((TerrainEventHandler)(eventHandlerCanBeNull));
+        return ((TerrainEventHandler)(Object)(eventHandlerCanBeNull));
         }
     
 
@@ -82,8 +82,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                TerrainEventListener terrainEventListener = ((TerrainEventListener)(this.list.get(index)));
-                terrainEventListener.onTerrainEvent(((TerrainEvent)(eventObject)));
+                TerrainEventListener terrainEventListener = ((TerrainEventListener)(Object)(this.list.get(index)));
+                terrainEventListener.onTerrainEvent(((TerrainEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -97,8 +97,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        TerrainEventListenerInterface terrainEventListenerInterface = ((TerrainEventListenerInterface)(eventListenerInterface));
-        terrainEventListenerInterface.onTerrainEvent(((TerrainEvent)(eventObject)));
+        TerrainEventListenerInterface terrainEventListenerInterface = ((TerrainEventListenerInterface)(Object)(eventListenerInterface));
+        terrainEventListenerInterface.onTerrainEvent(((TerrainEvent)(Object)(eventObject)));
         }
     }
 }

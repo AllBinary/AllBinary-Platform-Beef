@@ -80,7 +80,7 @@ namespace AllBinary
         char16[] charArray = null;
         for (int32 index = this.startIndex; index < size; index++)
         {
-            countedLayerInterfaceFactory = ((CountedLayerInterfaceFactoryPart)(this.partInterfaceArray[index]));
+            countedLayerInterfaceFactory = ((CountedLayerInterfaceFactoryPart)(Object)(this.partInterfaceArray[index]));
             if (countedLayerInterfaceFactory.getTotal() > 0)
             {
                 pickedUpLayerInterfaceFactoryInterface = countedLayerInterfaceFactory.getCountedPickedUpLayerInterfaceFactory();

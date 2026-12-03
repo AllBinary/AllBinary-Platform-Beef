@@ -95,9 +95,9 @@ namespace AllBinary
                 Object anyType = treePath.getLastPathComponent();
                 if ((anyType is CustomTreeNodeInterface))
                 {
-                    CustomTreeNodeInterface customTreeNodeInterface = ((CustomTreeNodeInterface)(anyType));
+                    CustomTreeNodeInterface customTreeNodeInterface = ((CustomTreeNodeInterface)(Object)(anyType));
                     JPopupMenu jPopupMenu = customTreeNodeInterface.getJPopupMenu();
-                    jPopupMenu.show(((JComponent)(evt.getSource())), evt.getX(), evt.getY());
+                    jPopupMenu.show(((JComponent)(Object)(evt.getSource())), evt.getX(), evt.getY());
                 }
             }
         }

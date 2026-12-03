@@ -40,7 +40,7 @@ namespace AllBinary
         {
             String helperClass = JR.getClass(this.getHelper());
             Method method = helperClass.getMethod("insert", null);
-            String result = ((String)(method.invoke(this.getHelper(), null)));
+            String result = ((String)(Object)(method.invoke(this.getHelper(), null)));
             return result;
         }
         if (JR.jcatching)
@@ -61,7 +61,7 @@ namespace AllBinary
         {
             String helperClass = JR.getClass(this.getHelper());
             Method method = helperClass.getMethod(this.commonStrings.delete_, null);
-            String result = ((String)(method.invoke(this.getHelper(), null)));
+            String result = ((String)(Object)(method.invoke(this.getHelper(), null)));
             return result;
         }
         if (JR.jcatching)
@@ -82,7 +82,7 @@ namespace AllBinary
         {
             String helperClass = JR.getClass(this.getHelper());
             Method method = helperClass.getMethod("update", null);
-            String result = ((String)(method.invoke(this.getHelper(), null)));
+            String result = ((String)(Object)(method.invoke(this.getHelper(), null)));
             return result;
         }
         if (JR.jcatching)
@@ -103,7 +103,7 @@ namespace AllBinary
         {
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().JSPTAG))
             {
-                HttpServletRequest request = ((HttpServletRequest)(this.pageContext.getRequest()));
+                HttpServletRequest request = ((HttpServletRequest)(Object)(this.pageContext.getRequest()));
                 StringMaker stringBuffer = new StringMaker();
                 stringBuffer.append_("Command: ");
                 stringBuffer.append_(this.getCommand());

@@ -119,7 +119,7 @@ namespace AllBinary
                 { JR.Throw(new JException("Should never be running here")); return; }
             }
             this.pathFindingInfo = this.targetPathFindingLayer.getWaypointBehavior().getWaypoint().getPathFindingInfo(geographicMapCellPosition);
-            PathFindingInfo localPathFindingInfo = ((PathFindingInfo)(this.pathFindingInfo));
+            PathFindingInfo localPathFindingInfo = ((PathFindingInfo)(Object)(this.pathFindingInfo));
             this.list = this.targetPathFindingLayer.getWaypointBehavior().getWaypoint().getPathsList(geographicMapCellPosition, localPathFindingInfo, this.multipassState);
             if (!JR.same(this.list, this.basicArrayListUtil.getImmutableInstance()))
             {
@@ -145,7 +145,7 @@ namespace AllBinary
         {
         {
             GeographicMapCellPosition geographicMapCellPosition = this.pathFindingLayer.getCurrentGeographicMapCellPosition();
-            PathFindingInfo localPathFindingInfo = ((PathFindingInfo)(this.pathFindingInfo));
+            PathFindingInfo localPathFindingInfo = ((PathFindingInfo)(Object)(this.pathFindingInfo));
             this.list = this.targetPathFindingLayer.getWaypointBehavior().getWaypoint().getPathsList(geographicMapCellPosition, localPathFindingInfo, this.multipassState);
             if (!JR.same(this.list, this.basicArrayListUtil.getImmutableInstance()))
             {

@@ -49,7 +49,7 @@ namespace AllBinary
 
         public virtual TrackingEvent getNextInstance(AllBinaryLayer layerInterface)
         {
-        TrackingEvent trackingEvent = ((TrackingEvent)(this.EVENT_POOL.getNextInstance()));
+        TrackingEvent trackingEvent = ((TrackingEvent)(Object)(this.EVENT_POOL.getNextInstance()));
         trackingEvent.setLayerInterfaceForCircularStaticPool(layerInterface);
         return trackingEvent;
         }

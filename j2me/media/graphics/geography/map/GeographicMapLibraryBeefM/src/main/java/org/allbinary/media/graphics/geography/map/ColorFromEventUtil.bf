@@ -46,7 +46,7 @@ namespace AllBinary
         public virtual BasicColor getForegroundColor(AllBinaryGameCanvas gameCanvasInterface)
         {
         BasicColor color = this.YELLOW;
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(gameCanvasInterface.getLayerManager()));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(gameCanvasInterface.getLayerManager()));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         if (geographicMapInterface != null)
         {

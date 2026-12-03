@@ -21,7 +21,7 @@ namespace AllBinary
 
         public this(Node node)
         {
-        this.setFtpConfigurationInterface(((FtpConfigurationInterface)(new FtpConfiguration())));
+        this.setFtpConfigurationInterface(((FtpConfigurationInterface)(Object)(new FtpConfiguration())));
         NodeList chileNodeList = node.getChildNodes();
         String server = DomNodeHelper.getTextNodeValue(FtpConfigurationData.SERVER, chileNodeList);
         this.getFtpConfigurationInterface().setServer(server);

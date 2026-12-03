@@ -110,17 +110,17 @@ namespace AllBinary
             paymentGatewayHashMap = base.getRow(whereKeyAndValue);
             if (paymentGatewayHashMap != null)
             {
-                String userName = ((String)(paymentGatewayHashMap.get(JString.toString(UserData.USERNAME))));
-                String password = ((String)(paymentGatewayHashMap.get(JString.toString(UserData.PASSWORD))));
-                String special1 = ((String)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL1))));
-                String special2 = ((String)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL2))));
-                String special3 = ((String)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL3))));
-                String special4 = ((String)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL4))));
-                String special5 = ((String)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL5))));
-                String special6 = ((String)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL6))));
-                String special7 = ((String)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL7))));
-                String special8 = ((String)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL8))));
-                String special9 = ((String)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL9))));
+                String userName = ((String)(Object)(paymentGatewayHashMap.get(JString.toString(UserData.USERNAME))));
+                String password = ((String)(Object)(paymentGatewayHashMap.get(JString.toString(UserData.PASSWORD))));
+                String special1 = ((String)(Object)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL1))));
+                String special2 = ((String)(Object)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL2))));
+                String special3 = ((String)(Object)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL3))));
+                String special4 = ((String)(Object)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL4))));
+                String special5 = ((String)(Object)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL5))));
+                String special6 = ((String)(Object)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL6))));
+                String special7 = ((String)(Object)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL7))));
+                String special8 = ((String)(Object)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL8))));
+                String special9 = ((String)(Object)(paymentGatewayHashMap.get(JR.toString(PaymentGatewayData.SPECIAL9))));
                 SuperCrypt superCrypt = new SuperCrypt(PaymentGatewayData.CRYPTNUM);
                 paymentGatewayHashMap.put(JString.toString(UserData.USERNAME), superCrypt.decrypt(userName));
                 paymentGatewayHashMap.put(JString.toString(UserData.PASSWORD), superCrypt.decrypt(password));
@@ -168,7 +168,7 @@ namespace AllBinary
                 int32 size = paymentGatewayNameVector.size();
                 for (int32 i = 0; i < size; i++)
                 {
-                    String paymentTypeString = ((String)(paymentGatewayNameVector.get(i)));
+                    String paymentTypeString = ((String)(Object)(paymentGatewayNameVector.get(i)));
                     BasicPaymentType paymentType = BasicPaymentTypeUtil.getInstance().get(paymentTypeString);
                     paymentGatewayVector.add(paymentType);
                 }

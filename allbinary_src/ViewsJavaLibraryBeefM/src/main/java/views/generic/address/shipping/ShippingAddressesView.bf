@@ -30,8 +30,8 @@ namespace AllBinary
         {
             this.jfields_ShippingAddressesView();
         
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
-        this.request = ((HttpServletRequest)(httpTransformInfoInterface.getPageContext().getRequest()));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
+        this.request = ((HttpServletRequest)(Object)(httpTransformInfoInterface.getPageContext().getRequest()));
         }
     
 
@@ -48,7 +48,7 @@ namespace AllBinary
             int32 size = this.streetAddressList.size();
             for (int32 index = 0; index < size; index++)
             {
-                StreetAddress streetAddress = ((StreetAddress)(this.streetAddressList.get(index)));
+                StreetAddress streetAddress = ((StreetAddress)(Object)(this.streetAddressList.get(index)));
                 billingAddressesNode.appendChild(streetAddress.toXmlNode(document));
             }
             billingAddressesNode.appendChild(ModDomHelper.createNameValueNodes(document, StreetAddressData.NUMBEROFADDRESSES, JR.toString(JR.boxInteger(this.streetAddressList.size()))));
@@ -68,7 +68,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

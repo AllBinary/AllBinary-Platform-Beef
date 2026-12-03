@@ -47,7 +47,7 @@ namespace AllBinary
         {
         if (key == Canvas.KEY_STAR)
         {
-            AllBinaryGameCanvas gameCanvas = ((AllBinaryGameCanvas)(this.getCanvas()));
+            AllBinaryGameCanvas gameCanvas = ((AllBinaryGameCanvas)(Object)(this.getCanvas()));
             gameCanvas.toggleMenu();
             return 1;
         }
@@ -65,7 +65,7 @@ namespace AllBinary
             GameKeyEvent gameKeyEvent = null;
             for (int32 index = 0; index < size; index++)
             {
-                gameKeyEvent = ((GameKeyEvent)(list.objectArray[index]));
+                gameKeyEvent = ((GameKeyEvent)(Object)(list.objectArray[index]));
                 if (gameKeyEvent != null)
                 {
                     key = gameKeyEvent.getKey();
@@ -99,7 +99,7 @@ namespace AllBinary
         int32 lastIndex = this.motionGestureEventList.size() - 1;
         if (lastIndex >= 0)
         {
-            MotionGestureEvent motionGestureEvent = ((MotionGestureEvent)(this.motionGestureEventList.objectArray[lastIndex]));
+            MotionGestureEvent motionGestureEvent = ((MotionGestureEvent)(Object)(this.motionGestureEventList.objectArray[lastIndex]));
             this.processMotionInput(motionGestureEvent);
         }
         this.motionGestureEventList.clear();
@@ -124,7 +124,7 @@ namespace AllBinary
             {
                 if (this.clickTimeHelper.isTimeTNT())
                 {
-                    AllBinaryGameCanvas gameCanvas = ((AllBinaryGameCanvas)(this.getCanvas()));
+                    AllBinaryGameCanvas gameCanvas = ((AllBinaryGameCanvas)(Object)(this.getCanvas()));
                     gameCanvas.toggleMenu();
                 }
             }

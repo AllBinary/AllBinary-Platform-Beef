@@ -111,7 +111,7 @@ namespace AllBinary
             stringBuffer.append_(this.STACK_TRACE);
             if (!JR.same(exception, this.nullUtil.NULL_OBJECT))
             {
-                stringBuffer.append_(this.exceptionUtil.getStackTrace(((JThrowable)(exception))));
+                stringBuffer.append_(this.exceptionUtil.getStackTrace(((JThrowable)(Object)(exception))));
             }
             else
             {

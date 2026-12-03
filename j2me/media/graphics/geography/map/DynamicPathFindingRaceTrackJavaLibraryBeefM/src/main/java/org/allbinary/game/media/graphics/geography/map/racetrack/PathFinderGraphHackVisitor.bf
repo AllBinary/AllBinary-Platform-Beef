@@ -45,7 +45,7 @@ namespace AllBinary
         AllBinaryTiledLayer tiledLayer = this.geographicMapInterface.getAllBinaryTiledLayer();
         for (int32 index = startPathFindingNodeList.size() - 1; index >= 0; index--)
         {
-            PathFindingNode startPathFindingNode = ((PathFindingNode)(startPathFindingNodeList.get(index)));
+            PathFindingNode startPathFindingNode = ((PathFindingNode)(Object)(startPathFindingNodeList.get(index)));
             GeographicMapCellPosition geographicMapCellPosition = startPathFindingNode.geographicMapCellPosition;
             int32 column = geographicMapCellPosition.getColumn();
             int32 row = geographicMapCellPosition.getRow();
@@ -65,7 +65,7 @@ namespace AllBinary
         AllBinaryTiledLayer tiledLayer = this.geographicMapInterface.getAllBinaryTiledLayer();
         for (int32 index = endPathFindingNodeList.size() - 1; index >= 0; index--)
         {
-            PathFindingNode endPathFindingNode = ((PathFindingNode)(endPathFindingNodeList.get(index)));
+            PathFindingNode endPathFindingNode = ((PathFindingNode)(Object)(endPathFindingNodeList.get(index)));
             GeographicMapCellPosition geographicMapCellPosition = endPathFindingNode.geographicMapCellPosition;
             graph.addVertex(geographicMapCellPosition);
             int32 column = geographicMapCellPosition.getColumn();
@@ -83,7 +83,7 @@ namespace AllBinary
         public void fixOverPassEdges(SimpleWeightedGraph graph)
         {
         BasicGeographicMapCellPositionFactory geographicMapCellPositionFactory = this.geographicMapInterface.getGeographicMapCellPositionFactory();
-        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(this.geographicMapInterface));
+        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(Object)(this.geographicMapInterface));
         CellPosition[] CellPositionArray = raceTrackGeographicMap.getRaceTrackData().getOverPassGeographicMapCellPositionArray();
         for (int32 index = ((int32)CellPositionArray.Count) - 1; index >= 0; index--)
         {
@@ -105,8 +105,8 @@ namespace AllBinary
         {
         for (int32 index = startPathFindingNodeList.size() - 1; index >= 0; index--)
         {
-            PathFindingNode endPathFindingNode = ((PathFindingNode)(endPathFindingNodeList.get(index)));
-            PathFindingNode startPathFindingNode = ((PathFindingNode)(startPathFindingNodeList.get(index)));
+            PathFindingNode endPathFindingNode = ((PathFindingNode)(Object)(endPathFindingNodeList.get(index)));
+            PathFindingNode startPathFindingNode = ((PathFindingNode)(Object)(startPathFindingNodeList.get(index)));
             if (BasicGeographicMapUtil.getInstance().isSameCellPosition(startPathFindingNode.geographicMapCellPosition, endPathFindingNode.geographicMapCellPosition))
             {
                 if (pathList.remove(endPathFindingNode.geographicMapCellPosition))
@@ -123,7 +123,7 @@ namespace AllBinary
         public void removeOverPassEdges(BasicArrayList pathList)
         {
         BasicGeographicMapCellPositionFactory geographicMapCellPositionFactory = this.geographicMapInterface.getGeographicMapCellPositionFactory();
-        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(this.geographicMapInterface));
+        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(Object)(this.geographicMapInterface));
         CellPosition[] CellPositionArray = raceTrackGeographicMap.getRaceTrackData().getOverPassGeographicMapCellPositionArray();
         for (int32 index = ((int32)CellPositionArray.Count) - 1; index >= 0; index--)
         {

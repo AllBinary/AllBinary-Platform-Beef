@@ -56,7 +56,7 @@ namespace AllBinary
         int32 size = this.paymentTypeVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            BasicPaymentType paymentType = ((BasicPaymentType)(this.paymentTypeVector.get(i)));
+            BasicPaymentType paymentType = ((BasicPaymentType)(Object)(this.paymentTypeVector.get(i)));
             if (JString.compareTo(paymentType.getName(), paymentTypeString) == 0)
             {
                 return paymentType;
@@ -78,7 +78,7 @@ namespace AllBinary
         int32 size = this.paymentTypeVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            BasicPaymentType paymentType = ((BasicPaymentType)(this.paymentTypeVector.get(i)));
+            BasicPaymentType paymentType = ((BasicPaymentType)(Object)(this.paymentTypeVector.get(i)));
             if (!(a_PaymentTypeVector.contains(paymentType)))
             {
                 diff.add(paymentType);

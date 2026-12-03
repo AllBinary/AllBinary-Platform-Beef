@@ -54,12 +54,12 @@ namespace AllBinary
         if (AndroidUtil.isAndroid())
         {
             int32 widthPortion = (((innerWidth / 3) * 10) / 7);
-            this.xAdjustment = -(((this.width >> 1) - widthPortion));
+            this.xAdjustment = -((((this.width >> 1) - widthPortion)));
             this.yAdjustment = this.xAdjustment;
         }
         else
         {
-            this.xAdjustment = -(((this.width >> 1) - innerWidth));
+            this.xAdjustment = -((((this.width >> 1) - innerWidth)));
             this.yAdjustment = this.xAdjustment;
         }
         }

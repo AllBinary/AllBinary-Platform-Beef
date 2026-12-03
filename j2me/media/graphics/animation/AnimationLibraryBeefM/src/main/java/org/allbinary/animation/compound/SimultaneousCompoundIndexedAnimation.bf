@@ -31,7 +31,7 @@ namespace AllBinary
         IndexedAnimation indexedAnimation = null;
         for (int32 index = ((int32)this.animationInterfaceArray.Count); (--index) >= 0; )
         {
-            indexedAnimation = ((IndexedAnimation)(this.animationInterfaceArray[index]));
+            indexedAnimation = ((IndexedAnimation)(Object)(this.animationInterfaceArray[index]));
             indexedAnimation.setFrame(frameIndex);
         }
         }
@@ -39,14 +39,14 @@ namespace AllBinary
 
         public override int32 getFrame()
         {
-        IndexedAnimation indexedAnimation = ((IndexedAnimation)(this.animationInterfaceArray[0]));
+        IndexedAnimation indexedAnimation = ((IndexedAnimation)(Object)(this.animationInterfaceArray[0]));
         return indexedAnimation.getFrame();
         }
     
 
         public override int32 getSize()
         {
-        IndexedAnimation indexedAnimation = ((IndexedAnimation)(this.animationInterfaceArray[0]));
+        IndexedAnimation indexedAnimation = ((IndexedAnimation)(Object)(this.animationInterfaceArray[0]));
         return indexedAnimation.getSize();
         }
     
@@ -56,7 +56,7 @@ namespace AllBinary
         IndexedAnimation indexedAnimation = null;
         for (int32 index = ((int32)this.animationInterfaceArray.Count); (--index) >= 0; )
         {
-            indexedAnimation = ((IndexedAnimation)(this.animationInterfaceArray[index]));
+            indexedAnimation = ((IndexedAnimation)(Object)(this.animationInterfaceArray[index]));
             indexedAnimation.previousFrame();
         }
         }

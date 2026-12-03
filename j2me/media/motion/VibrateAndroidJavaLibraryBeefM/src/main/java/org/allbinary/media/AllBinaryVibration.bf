@@ -26,7 +26,7 @@ namespace AllBinary
 
         public void jfields_AllBinaryVibration()
         {
-            this.vibrator = ((Vibrator)(ResourceUtil.getInstance().getContext().getSystemService(Context.VIBRATOR_SERVICE)));
+            this.vibrator = ((Vibrator)(Object)(ResourceUtil.getInstance().getContext().getSystemService(Context.VIBRATOR_SERVICE)));
         }
     
 

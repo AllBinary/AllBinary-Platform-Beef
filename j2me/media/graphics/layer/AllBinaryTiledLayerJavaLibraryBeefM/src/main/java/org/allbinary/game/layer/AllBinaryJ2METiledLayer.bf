@@ -85,14 +85,14 @@ namespace AllBinary
         public override void moveDXY(int32 dx, int32 dy)
         {
         this.tiledLayerP.move(dx, dy);
-        base.moveDXY(-(dx), -(dy));
+        base.moveDXY(-((dx)), -((dy)));
         }
     
 
         public override void setPosition(int32 x, int32 y, int32 z)
         {
         this.tiledLayerP.setPosition(x, y);
-        base.setPosition(-(x), -(y), z);
+        base.setPosition(-((x)), -((y)), z);
         }
     
 

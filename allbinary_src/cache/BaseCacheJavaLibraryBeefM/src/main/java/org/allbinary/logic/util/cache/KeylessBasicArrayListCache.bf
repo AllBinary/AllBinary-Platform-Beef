@@ -39,7 +39,7 @@ namespace AllBinary
             {
                 this.addDefault();
             }
-            BasicArrayList list = ((BasicArrayList)(this.getAt(this.index++)));
+            BasicArrayList list = ((BasicArrayList)(Object)(this.getAt(this.index++)));
             return list;
         }
         if (JR.jcatching)
@@ -57,7 +57,7 @@ namespace AllBinary
         BasicArrayList basicArrayList = null;
         for (int32 index = this.list.size() - 1; index >= 0; index--)
         {
-            basicArrayList = (((BasicArrayList)(this.list.objectArray[index])));
+            basicArrayList = (((BasicArrayList)(Object)(this.list.objectArray[index])));
             basicArrayList.clear();
         }
         }
@@ -73,7 +73,7 @@ namespace AllBinary
         for (int32 index = this.list.size() - 1; index >= 0; index--)
         {
             stringBuffer.append_(S_LABEL);
-            basicArrayList = (((BasicArrayList)(this.list.objectArray[index])));
+            basicArrayList = (((BasicArrayList)(Object)(this.list.objectArray[index])));
             stringBuffer.appendint(basicArrayList.size());
         }
         return JR.toString(stringBuffer);

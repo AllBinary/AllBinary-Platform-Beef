@@ -222,7 +222,7 @@ namespace AllBinary
         }
     
 
-        public override void paintThreed(Graphics graphics)
+        public virtual void paintThreed(Graphics graphics)
         {
         }
     

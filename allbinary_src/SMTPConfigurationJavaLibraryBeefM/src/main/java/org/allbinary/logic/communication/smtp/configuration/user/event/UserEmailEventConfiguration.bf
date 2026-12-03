@@ -41,8 +41,8 @@ namespace AllBinary
         public this(HashMap hashMap)
         {
             this.jfields_UserEmailEventConfiguration();
-        this.setName(((String)(hashMap.get(UserEmailEventConfigurationData.NAME))));
-        this.setEventListenerClassPath(((String)(hashMap.get(UserEmailEventConfigurationData.LISTENER_CLASSPATH))));
+        this.setName(((String)(Object)(hashMap.get(UserEmailEventConfigurationData.NAME))));
+        this.setEventListenerClassPath(((String)(Object)(hashMap.get(UserEmailEventConfigurationData.LISTENER_CLASSPATH))));
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().EMAILLOGGING))
         {
             this.logUtil.putF(JR.cat("Log: ", JR.str(this.log())), this, " Constructor");

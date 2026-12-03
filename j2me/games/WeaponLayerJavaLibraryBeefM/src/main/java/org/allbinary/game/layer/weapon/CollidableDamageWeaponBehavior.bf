@@ -58,9 +58,9 @@ namespace AllBinary
 
         public override bool isCollisionInterface(CollidableCompositeLayer ownerLayer, CollidableInterfaceCompositeInterface collidableInterfaceCompositeInterface)
         {
-        if (this.collisionHelper.isCollidable(((CollidableCompositeLayer)(collidableInterfaceCompositeInterface))))
+        if (this.collisionHelper.isCollidable(((CollidableCompositeLayer)(Object)(collidableInterfaceCompositeInterface))))
         {
-            AllBinaryLayer layerInterface = ((AllBinaryLayer)(collidableInterfaceCompositeInterface));
+            AllBinaryLayer layerInterface = ((AllBinaryLayer)(Object)(collidableInterfaceCompositeInterface));
             if (ownerLayer.getGroupInterface()[0] != layerInterface.getGroupInterface()[0])
             {
                 if (this.layerCollisionUtil.isCollision(ownerLayer, layerInterface))
@@ -75,7 +75,7 @@ namespace AllBinary
 
         public override void collideInterface(CollidableCompositeLayer ownerLayer, CollidableInterfaceCompositeInterface collidableInterfaceCompositeInterface)
         {
-        this.damageUtil.process(((DamageableInterface)(ownerLayer)), ((DamageableInterface)(collidableInterfaceCompositeInterface)));
+        this.damageUtil.process(((DamageableInterface)(Object)(ownerLayer)), ((DamageableInterface)(Object)(collidableInterfaceCompositeInterface)));
         this.collided = true;
         }
     

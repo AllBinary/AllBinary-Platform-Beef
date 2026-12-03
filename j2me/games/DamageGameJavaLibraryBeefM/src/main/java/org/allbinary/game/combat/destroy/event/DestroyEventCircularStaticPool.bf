@@ -50,7 +50,7 @@ namespace AllBinary
 
         public virtual DestroyedEvent getInstanceForLayer(AllBinaryLayer layerInterface)
         {
-        DestroyedEvent destroyedEvent = ((DestroyedEvent)(this.EVENT_POOL.getNextInstance()));
+        DestroyedEvent destroyedEvent = ((DestroyedEvent)(Object)(this.EVENT_POOL.getNextInstance()));
         destroyedEvent.setLayerInterfaceForCircularStaticPool(layerInterface);
         return destroyedEvent;
         }

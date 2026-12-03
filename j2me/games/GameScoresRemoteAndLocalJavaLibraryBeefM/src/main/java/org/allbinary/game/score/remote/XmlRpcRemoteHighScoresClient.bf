@@ -50,7 +50,7 @@ namespace AllBinary
             XmlRpcClient xmlRpcClient = new XmlRpcClient(serverUrl);
             this.setClient(xmlRpcClient);
             xmlRpcClient.setBasicAuthentication(StringUtil.getInstance().EMPTY_STRING, StringUtil.getInstance().EMPTY_STRING);
-            ABHashtable hashtable = ((ABHashtable)(anyType));
+            ABHashtable hashtable = ((ABHashtable)(Object)(anyType));
             this.logUtil.putF(JR.cat(JR.str(this.CLIENT_INFO), JR.str(JR.toString(hashtable))), this, this.commonStrings.GET);
             param.add(hashtable);
             Object result = xmlRpcClient.executeWithCrypt(this.getRemoteMethod(), param, cryptInterface);

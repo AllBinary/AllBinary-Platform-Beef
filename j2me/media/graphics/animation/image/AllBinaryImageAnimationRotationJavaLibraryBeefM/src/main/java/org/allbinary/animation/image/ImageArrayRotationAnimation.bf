@@ -21,7 +21,7 @@ namespace AllBinary
 
         public static ImageArrayRotationAnimation createAnimation(Object anyType, AnimationBehavior animationBehavior)
         {
-        ImageArrayRotationAnimationInfo imageRotationAnimationInfo = ((ImageArrayRotationAnimationInfo)(anyType));
+        ImageArrayRotationAnimationInfo imageRotationAnimationInfo = ((ImageArrayRotationAnimationInfo)(Object)(anyType));
         return new ImageArrayRotationAnimation(imageRotationAnimationInfo.getImageArray(), imageRotationAnimationInfo.getAngleInfoP(), imageRotationAnimationInfo.getTotalAngle(), animationBehavior);
         }
     

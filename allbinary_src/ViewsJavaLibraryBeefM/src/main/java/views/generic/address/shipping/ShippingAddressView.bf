@@ -30,8 +30,8 @@ namespace AllBinary
         {
             this.jfields_ShippingAddressView();
         
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(this.getTransformInfoInterface()));
-        this.request = ((HttpServletRequest)(httpTransformInfoInterface.getPageContext().getRequest()));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(this.getTransformInfoInterface()));
+        this.request = ((HttpServletRequest)(Object)(httpTransformInfoInterface.getPageContext().getRequest()));
         }
     
 
@@ -62,8 +62,8 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
-        this.addDomNodeInterface(((DomNodeInterface)(new StatesView())));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(new StatesView())));
         }
     
 

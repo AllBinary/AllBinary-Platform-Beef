@@ -58,7 +58,7 @@ namespace AllBinary
             String name = null;
             for (int32 index = 0; index < size; index++)
             {
-                name = ((String)(this.list.get(index)));
+                name = ((String)(Object)(this.list.get(index)));
                 if (JString.startsWith(imageName, name))
                 {
                     isNormalScaling = true;

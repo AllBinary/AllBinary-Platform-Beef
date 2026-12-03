@@ -40,10 +40,10 @@ namespace AllBinary
         int32 size = commandActionsList.size();
         for (int32 index = size - 1; index >= 0; index--)
         {
-            MotionGestureToMotionGestureActionAssociation association = ((MotionGestureToMotionGestureActionAssociation)(commandActionsList.objectArray[index]));
+            MotionGestureToMotionGestureActionAssociation association = ((MotionGestureToMotionGestureActionAssociation)(Object)(commandActionsList.objectArray[index]));
             if (association.isMotionGestureArrayEquals(list) == true)
             {
-                GameKeyCompleteMotionGestureInputEvent completeMotionGestureInputEvent = ((GameKeyCompleteMotionGestureInputEvent)(association.getCommandAction()));
+                GameKeyCompleteMotionGestureInputEvent completeMotionGestureInputEvent = ((GameKeyCompleteMotionGestureInputEvent)(Object)(association.getCommandAction()));
                 CompleteMotionGestureInputEventHandler.getInstance().fireEvent(completeMotionGestureInputEvent);
                 break;
             }

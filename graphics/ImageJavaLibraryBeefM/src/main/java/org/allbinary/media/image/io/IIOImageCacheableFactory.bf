@@ -25,7 +25,7 @@ namespace AllBinary
 
         public virtual CacheableInterface getInstance(Object key)
         {
-        return new IIOImageCacheable(((String)(key)));
+        return new IIOImageCacheable(((String)(Object)(key)));
         }
     }
 }

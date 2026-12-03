@@ -55,7 +55,7 @@ namespace AllBinary
         int32[][] points = JR.newArray2<int32>(size, 2);
         for (int32 index = 0; index < size; index++)
         {
-            point = ((GPoint)(list.objectArray[index]));
+            point = ((GPoint)(Object)(list.objectArray[index]));
             points[index][0] = point.getX();
             points[index][1] = point.getY();
         }
@@ -66,7 +66,7 @@ namespace AllBinary
         public virtual int32[][][] getInstance(int32[][] points, int32 howMuch, VectorExplosionType type)
         {
         BasicArrayList pointsBasicArrayList = this.getInstanceStartFrame(points, howMuch, type, true);
-        BasicArrayList tempBasicArrayList = ((BasicArrayList)(pointsBasicArrayList.objectArray[0]));
+        BasicArrayList tempBasicArrayList = ((BasicArrayList)(Object)(pointsBasicArrayList.objectArray[0]));
         int32[][][] newPoints = this.vectorAnimationUtil.toAnimationArrayFromListOfPointListWithPointsPerFrame(pointsBasicArrayList, tempBasicArrayList.size());
         return newPoints;
         }
@@ -82,7 +82,7 @@ namespace AllBinary
             BasicArrayList pointBasicArrayList = null;
             while (frameIndex < howMuch)
             {
-                tempBasicArrayList = ((BasicArrayList)(pointsBasicArrayList.objectArray[frameIndex]));
+                tempBasicArrayList = ((BasicArrayList)(Object)(pointsBasicArrayList.objectArray[frameIndex]));
                 pointBasicArrayList = this.createListFromPoints(tempBasicArrayList, points, howMuch, type);
                 pointsBasicArrayList.add(pointBasicArrayList);
                 frameIndex++;

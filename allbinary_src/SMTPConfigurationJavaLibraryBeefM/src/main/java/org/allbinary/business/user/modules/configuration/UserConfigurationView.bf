@@ -21,11 +21,11 @@ namespace AllBinary
 
         public this(Node node)
         {
-        this.userConfigurationInterface = ((UserConfigurationInterface)(new UserConfiguration()));
+        this.userConfigurationInterface = ((UserConfigurationInterface)(Object)(new UserConfiguration()));
         NodeList childNodeList = node.getChildNodes();
         Node emailConfigurationNode = DomSearchHelper.getNode(UserEmailConfigurationData.NAME, childNodeList);
         UserEmailConfigurationView userEmailConfigurationView = new UserEmailConfigurationView(emailConfigurationNode);
-        UserEmailConfigurationInterface userEmailConfigurationInterface = ((UserEmailConfigurationInterface)(userEmailConfigurationView.getEmailConfigurationInterface()));
+        UserEmailConfigurationInterface userEmailConfigurationInterface = ((UserEmailConfigurationInterface)(Object)(userEmailConfigurationView.getEmailConfigurationInterface()));
         this.userConfigurationInterface.setUserEmailConfigurationInterface(userEmailConfigurationInterface);
         Node timeCreatedNode = DomSearchHelper.getNode(EntryData.getInstance().TIMECREATED, childNodeList);
         TimeCreatedView timeCreatedView = new TimeCreatedView(timeCreatedNode);

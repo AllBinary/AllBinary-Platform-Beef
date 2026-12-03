@@ -60,14 +60,14 @@ namespace AllBinary
             for (int32 index = 0; index < size; index++)
             {
                 stringBuffer.append_(TESTING);
-                String serverName = ((String)(this.vector.get(index)));
+                String serverName = ((String)(Object)(this.vector.get(index)));
                 {
                     LicenseInitInfo licenseInitInfo = new LicenseInitInfo();
                     licenseInitInfo.addServer(serverName);
                     LicenseInitInfoUtil.getInstance().write(licenseInitInfo);
                     AbeClientInformationInterface abeClientInformation = AbeClientInformationInterfaceFactory.getInstance();
                     XmlRpcAbeLicenseRetrievalClient xmlRpcAbeLicenseClient = new XmlRpcAbeLicenseRetrievalClient(abeClientInformation);
-                    AbeLicenseInterface abeLicenseInterface = ((AbeLicenseInterface)(xmlRpcAbeLicenseClient.get(null)));
+                    AbeLicenseInterface abeLicenseInterface = ((AbeLicenseInterface)(Object)(xmlRpcAbeLicenseClient.get(null)));
                     if (abeLicenseInterface != null)
                     {
                         stringBuffer.append_(PROCESSING);

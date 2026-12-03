@@ -55,7 +55,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            InputImageType imageType = ((InputImageType)(vector.get(index)));
+            InputImageType imageType = ((InputImageType)(Object)(vector.get(index)));
             selectedArray[index++] = imageType.getIndex();
         }
         this.itemTypesJList.setSelectedIndices(selectedArray);
@@ -103,7 +103,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            InputImageType imageType = ((InputImageType)(vector.get(index)));
+            InputImageType imageType = ((InputImageType)(Object)(vector.get(index)));
             defaultListModel.addElement(imageType.getName());
         }
         this.itemTypesJList.setModel(defaultListModel);

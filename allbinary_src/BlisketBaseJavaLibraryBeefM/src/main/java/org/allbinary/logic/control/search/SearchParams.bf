@@ -176,8 +176,8 @@ namespace AllBinary
         int32 size = ((int32)searchValueArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String key = ((String)(searchValueArray[index]));
-            String searchValue = ((String)(this.columnsAndSearchValues.get(key)));
+            String key = ((String)(Object)(searchValueArray[index]));
+            String searchValue = ((String)(Object)(this.columnsAndSearchValues.get(key)));
             fieldsNode.appendChild(ModDomHelper.createNameValueNodes(document, SearchData.FIELD, key, ToDomHelper.convertNull(searchValue)));
         }
         return fieldsNode;

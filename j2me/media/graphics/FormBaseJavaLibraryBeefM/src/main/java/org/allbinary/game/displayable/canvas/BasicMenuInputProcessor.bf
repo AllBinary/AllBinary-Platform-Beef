@@ -53,7 +53,7 @@ namespace AllBinary
 
         public virtual MyCanvas getCanvas()
         {
-        return ((MyCanvas)(this.canvas));
+        return ((MyCanvas)(Object)(this.canvas));
         }
     
 

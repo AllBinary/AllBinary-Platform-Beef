@@ -56,7 +56,7 @@ namespace AllBinary
             CommonStrings commonStrings = CommonStrings.getInstance();
             this.logUtil.put(commonStrings.EXCEPTION, this, commonStrings.CONSTRUCTOR, e);
         }
-        this.motionGesturesHandler = ((BasicMotionGesturesHandler)(motionGesturesHandler));
+        this.motionGesturesHandler = ((BasicMotionGesturesHandler)(Object)(motionGesturesHandler));
         this.movedMotionGesturesHandler = movedMotionGesturesHandler;
         this.scrolledMotionGesturesHandler = scrolledMotionGesturesHandler;
         }

@@ -45,7 +45,7 @@ namespace AllBinary
             GeologicalResource geologicalResource = null;
             for (int32 index = occupyList.size(); (--index) >= 0; )
             {
-                geologicalGeographicMapCellPosition = ((GeologicalGeographicMapCellPosition)(occupyList.get(index)));
+                geologicalGeographicMapCellPosition = ((GeologicalGeographicMapCellPosition)(Object)(occupyList.get(index)));
                 geologicalResource = geologicalGeographicMapCellPosition.getGeologicalResource();
                 if (geologicalResource.getTotal() >= 1)
                 {
@@ -55,18 +55,18 @@ namespace AllBinary
                     unitLayer.setLoad(maxResourceLoad);
                 }
             }
-            WaypointInfoHudPaintable waypointInfoHudPaintable = ((WaypointInfoHudPaintable)(this.ownerLayer.getHudPaintable()));
+            WaypointInfoHudPaintable waypointInfoHudPaintable = ((WaypointInfoHudPaintable)(Object)(this.ownerLayer.getHudPaintable()));
             if (JR.same(this.ownerLayer, waypointInfoHudPaintable.getRtsLayer()))
             {
                 waypointInfoHudPaintable.updateSelectionInfo();
             }
             if (!(outOfResources))
             {
-                UnitWaypointBehavior unitWaypointBehavior = ((UnitWaypointBehavior)(unitLayer.getWaypointBehavior()));
+                UnitWaypointBehavior unitWaypointBehavior = ((UnitWaypointBehavior)(Object)(unitLayer.getWaypointBehavior()));
                 RTSLayer rtsLayer = null;
                 while (this.getConnectedWaypointList().size() > 0)
                 {
-                    rtsLayer = ((RTSLayer)(this.getConnectedWaypointList().get(0)));
+                    rtsLayer = ((RTSLayer)(Object)(this.getConnectedWaypointList().get(0)));
                     if (rtsLayer.isDestroyed())
                     {
                         this.getConnectedWaypointList().remove(rtsLayer);

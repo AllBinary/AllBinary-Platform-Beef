@@ -45,7 +45,7 @@ namespace AllBinary
             Object anyType = new StaticPagesRequestHelperFactory().getInstance(this.getPropertiesHashMap(), this.pageContext);
             String helperClass = JR.getClass(anyType);
             Method method = helperClass.getMethod("generateStaticPages", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -72,7 +72,7 @@ namespace AllBinary
             Object anyType = new StaticPagesRequestHelperFactory().getInstance(this.getPropertiesHashMap(), this.pageContext);
             String helperClass = JR.getClass(anyType);
             Method method = helperClass.getMethod("makePublic", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)

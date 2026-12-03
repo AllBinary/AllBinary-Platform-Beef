@@ -52,12 +52,12 @@ namespace AllBinary
         public virtual GeographicMapCellPosition getEndGeographicMapCellPosition(GeographicMapCellPosition startGeographicMapCellPosition)
         {
         BasicArrayList endList = this.ownerLayer.getEndGeographicMapCellPositionList();
-        GeographicMapCellPosition endGeographicMapCellPosition = ((GeographicMapCellPosition)(BasicArrayListUtil.getInstance().getRandom(endList)));
+        GeographicMapCellPosition endGeographicMapCellPosition = ((GeographicMapCellPosition)(Object)(BasicArrayListUtil.getInstance().getRandom(endList)));
         if (JR.same(startGeographicMapCellPosition, endGeographicMapCellPosition))
         {
             for (int32 index = endList.size() - 1; index >= 0; index--)
             {
-                endGeographicMapCellPosition = ((GeographicMapCellPosition)(endList.get(index)));
+                endGeographicMapCellPosition = ((GeographicMapCellPosition)(Object)(endList.get(index)));
                 if (!JR.same(startGeographicMapCellPosition, endGeographicMapCellPosition))
                 {
                     break;
@@ -86,11 +86,11 @@ namespace AllBinary
                 { JR.Throw(new JException(JR.cat("Start should not be End: ", JR.str(endGeographicMapCellPosition)))); return default; }
             }
         }
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.allBinaryGameLayerManagerP));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.allBinaryGameLayerManagerP));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
-        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(geographicMapInterface));
+        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(Object)(geographicMapInterface));
         GeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = raceTrackGeographicMap.getGeographicMapCellTypeFactory();
-        CustomMapGenerator customMapGenerator = ((CustomMapGenerator)(raceTrackGeographicMap.getCustomMapGenerator()));
+        CustomMapGenerator customMapGenerator = ((CustomMapGenerator)(Object)(raceTrackGeographicMap.getCustomMapGenerator()));
         customMapGenerator.copyMapIntoCustomMap();
         int32[][] customMapArray = customMapGenerator.getCustomMapArray();
         customMapArray[startGeographicMapCellPosition.getRow()][startGeographicMapCellPosition.getColumn()] = raceTrackGeographicMapCellTypeFactory.getStartType();
@@ -131,10 +131,10 @@ namespace AllBinary
         int32 size = this.getConnectedWaypointList().size();
         if (size > 0)
         {
-            UnitWaypointBehavior unitWaypointBehavior = ((UnitWaypointBehavior)(unitLayer.getWaypointBehavior()));
+            UnitWaypointBehavior unitWaypointBehavior = ((UnitWaypointBehavior)(Object)(unitLayer.getWaypointBehavior()));
             while (this.getConnectedWaypointList().size() > 0)
             {
-                CollidableDestroyableDamageableLayer rtsLayer = ((CollidableDestroyableDamageableLayer)(this.getConnectedWaypointList().get(0)));
+                CollidableDestroyableDamageableLayer rtsLayer = ((CollidableDestroyableDamageableLayer)(Object)(this.getConnectedWaypointList().get(0)));
                 if (rtsLayer.isDestroyed())
                 {
                     this.getConnectedWaypointList().remove(rtsLayer);

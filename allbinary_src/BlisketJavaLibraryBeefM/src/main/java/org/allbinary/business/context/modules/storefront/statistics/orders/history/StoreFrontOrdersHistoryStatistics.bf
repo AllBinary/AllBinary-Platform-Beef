@@ -36,7 +36,7 @@ namespace AllBinary
         int32 size = orderHistoryInterfaceVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            orderHistoryInterface = ((OrderHistoryInterface)(orderHistoryInterfaceVector.get(index)));
+            orderHistoryInterface = ((OrderHistoryInterface)(Object)(orderHistoryInterfaceVector.get(index)));
             numberOfOrders = numberOfOrders + 1;
             this.subTotalMoney.add(orderHistoryInterface.getSubTotal());
             this.shippingCostMoney.add(orderHistoryInterface.getShippingCost());

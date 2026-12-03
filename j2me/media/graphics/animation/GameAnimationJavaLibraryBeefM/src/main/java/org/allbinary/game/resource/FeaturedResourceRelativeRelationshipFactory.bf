@@ -48,7 +48,7 @@ namespace AllBinary
         int32 size = this.getList().size();
         for (int32 index = 0; index < size; index++)
         {
-            ResourceRelativeRelationshipFactoryInterface featureInterface = ((ResourceRelativeRelationshipFactoryInterface)(featureReleaseList.objectArray[index]));
+            ResourceRelativeRelationshipFactoryInterface featureInterface = ((ResourceRelativeRelationshipFactoryInterface)(Object)(featureReleaseList.objectArray[index]));
             if (featureInterface.isFeature())
             {
                 BasicArrayList list = featureInterface.getResourceRelativeRelationshipList(resource);
@@ -69,7 +69,7 @@ namespace AllBinary
         int32 size = list.size();
         for (int32 index = 0; index < size; index++)
         {
-            RelativeRelationship relativeRelationship = ((RelativeRelationship)(list.objectArray[index]));
+            RelativeRelationship relativeRelationship = ((RelativeRelationship)(Object)(list.objectArray[index]));
             newList.add(new RelativeLayerRelationship(layer, pointFactory.createXY(relativeRelationship.getX(), relativeRelationship.getY()), BasicArrayListUtil.getInstance().getImmutableInstance()));
         }
         return newList;

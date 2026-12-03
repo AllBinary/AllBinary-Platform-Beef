@@ -82,7 +82,7 @@ namespace AllBinary
             int32 size = paymentList.size();
             for (int32 index = 0; index < size; index++)
             {
-                HashMap paymentHashMap = ((HashMap)(paymentList.get(index)));
+                HashMap paymentHashMap = ((HashMap)(Object)(paymentList.get(index)));
                 Payment payment = new Payment(paymentHashMap);
                 if (payment != null)
                 {
@@ -118,7 +118,7 @@ namespace AllBinary
                 {
                     this.logUtil.putF(this.commonStrings.SUCCESS, this, "getDefault");
                 }
-                return ((PaymentInterface)(payment));
+                return ((PaymentInterface)(Object)(payment));
             }
             else
             {
@@ -142,7 +142,7 @@ namespace AllBinary
         {
             HashMap whereHashMap = StdUtil.getInstance().createHashMap();
             whereHashMap.put(UserData.USERNAME, userName);
-            whereHashMap.put(PaymentData.ID, ((String)(JR.toString(index))));
+            whereHashMap.put(PaymentData.ID, ((String)(Object)(JR.toString(index))));
             base.deleteWhere(whereHashMap);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().SQLLOGGING))
             {

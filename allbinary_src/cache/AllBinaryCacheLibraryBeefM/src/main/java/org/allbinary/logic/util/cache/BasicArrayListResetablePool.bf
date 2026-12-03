@@ -34,7 +34,7 @@ namespace AllBinary
         int32 size = this.buffers.size();
         if (size > 0)
         {
-            return ((CacheableInterface)(this.buffers.removeAt(size - 1)));
+            return ((CacheableInterface)(Object)(this.buffers.removeAt(size - 1)));
         }
         else
         {

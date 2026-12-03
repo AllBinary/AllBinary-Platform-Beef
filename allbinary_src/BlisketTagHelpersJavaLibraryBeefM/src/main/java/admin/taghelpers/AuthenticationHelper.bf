@@ -30,7 +30,7 @@ namespace AllBinary
         }
     
 
-        public this(HashMap hashMap, PageContext pageContext) : this(hashMap, ((HttpServletRequest)(pageContext.getRequest())))
+        public this(HashMap hashMap, PageContext pageContext) : this(hashMap, ((HttpServletRequest)(Object)(pageContext.getRequest())))
         {
         
         }
@@ -212,7 +212,7 @@ namespace AllBinary
                         int32 size = ((int32)basicUserRoleArray.Count);
                         for (int32 index = 0; index < size; index++)
                         {
-                            BasicUserRole mustBeOfRole = ((BasicUserRole)(basicUserRoleArray[index]));
+                            BasicUserRole mustBeOfRole = ((BasicUserRole)(Object)(basicUserRoleArray[index]));
                             if (JR.equals(basicUserRole, mustBeOfRole))
                             {
                                 if (JR.equals(basicUserRole, UserRoleFactory.getInstance().CUSTOMER))
@@ -347,7 +347,7 @@ namespace AllBinary
                 stringBuffer.append_(JR.toString(this.role));
                 stringBuffer.append_("<br/>\n");
                 stringBuffer.append_("Time Left: ");
-                stringBuffer.appendlong((this.role.getSessionTimeout() - (calendar.getTimeInMillis() - timeCreated)));
+                stringBuffer.appendlong(((int64)((this.role.getSessionTimeout() - (calendar.getTimeInMillis() - timeCreated)))));
                 stringBuffer.append_("<br/>\n");
                 stringBuffer.append_("Inactivity Time Allowed: ");
                 stringBuffer.appendlong(this.role.getSessionTimeout());

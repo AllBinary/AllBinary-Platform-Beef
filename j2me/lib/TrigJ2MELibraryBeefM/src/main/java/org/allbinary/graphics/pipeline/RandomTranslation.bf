@@ -25,7 +25,7 @@ namespace AllBinary
         public static BasicArrayList getInstance(BasicArrayList vector, int32 howMuch)
         {
         MyRandomFactory myRandomFactory = MyRandomFactory.getInstance();
-        int32 x = -(myRandomFactory.getNextInt(howMuch));
+        int32 x = -((myRandomFactory.getNextInt(howMuch)));
         int32 y = myRandomFactory.getNextInt(howMuch);
         BasicGraphicsPipeline graphicsPipe = new BasicGraphicsPipeline(vector);
         graphicsPipe.createMatrix();

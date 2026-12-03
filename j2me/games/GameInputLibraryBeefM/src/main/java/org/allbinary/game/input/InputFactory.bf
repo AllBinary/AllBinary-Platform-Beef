@@ -48,7 +48,7 @@ namespace AllBinary
         {
             InputFactory.instance = new InputFactory();
         }
-        return ((InputFactory)(InputFactory.instance));
+        return ((InputFactory)(Object)(InputFactory.instance));
         }
     
 
@@ -74,7 +74,7 @@ namespace AllBinary
             var id = id;
         if (id < 0)
         {
-            id = -(id);
+            id = -((id));
         }
         if (id > ((int32)this.inputIntegerArray.Count))
         {

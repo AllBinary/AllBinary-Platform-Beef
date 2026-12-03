@@ -54,7 +54,7 @@ namespace AllBinary
             int32 size = streetAddressList.size();
             for (int32 index = 0; index < size; index++)
             {
-                StreetAddress aStreetAddress = ((StreetAddress)(streetAddressList.get(index)));
+                StreetAddress aStreetAddress = ((StreetAddress)(Object)(streetAddressList.get(index)));
                 if (JString.compareTo(aStreetAddress.getName(), ShippingAddressData.TAX) == 0)
                 {
                     return false;
@@ -96,7 +96,7 @@ namespace AllBinary
             int32 size = streetAddressList.size();
             for (int32 index = 0; index < size; index++)
             {
-                StreetAddress aStreetAddress = ((StreetAddress)(streetAddressList.get(index)));
+                StreetAddress aStreetAddress = ((StreetAddress)(Object)(streetAddressList.get(index)));
                 if (JString.compareTo(aStreetAddress.getName(), ShippingAddressData.TAX) == 0)
                 {
                     stringBuffer.append_("Not a valid tax location<br/>");

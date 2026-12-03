@@ -46,7 +46,7 @@ namespace AllBinary
         public virtual int32 doStartTag()
         {
         {
-            HelperTag parentTag = ((HelperTag)(this.getParent()));
+            HelperTag parentTag = ((HelperTag)(Object)(this.getParent()));
             ParentInventoryTagHelper.getInstance().isValid(this, parentTag);
             HashMap hashMap = StdUtil.getInstance().createHashMap();
             hashMap.put(AbTagData.PARENT, parentTag);

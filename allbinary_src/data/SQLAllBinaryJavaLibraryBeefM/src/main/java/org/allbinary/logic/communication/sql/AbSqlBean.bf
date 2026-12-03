@@ -96,8 +96,8 @@ namespace AllBinary
             String value = null;
             for (int32 i = 0; i < size; i++)
             {
-                key = ((String)(keyArray[i]));
-                value = JString.newString(((String)(keysAndValues.get(key))));
+                key = ((String)(Object)(keyArray[i]));
+                value = JString.newString(((String)(Object)(keysAndValues.get(key))));
                 stringBuffer.append_(key);
                 stringBuffer.append_(this.sqlStrings.EQUAL_QUOTE);
                 stringBuffer.append_(value);
@@ -171,7 +171,7 @@ namespace AllBinary
                 {
                     columnName = JR.toString(keyArray2[i]);
                     field = JR.toString(rset.getObject(columnName));
-                    if (JString.compareTo(field, ((String)(columnsAndValues.get(columnName)))) != 0)
+                    if (JString.compareTo(field, ((String)(Object)(columnsAndValues.get(columnName)))) != 0)
                     {
                         return GLOBALS2.NOTASUBSET;
                     }

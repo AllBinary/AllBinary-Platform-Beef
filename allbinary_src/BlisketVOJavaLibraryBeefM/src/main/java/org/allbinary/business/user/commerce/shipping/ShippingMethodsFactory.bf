@@ -47,7 +47,7 @@ namespace AllBinary
         stringBuffer.append_(storeFrontInterface.getName());
         stringBuffer.append_(sep);
         stringBuffer.append_(ShippingMethodsFactory.SHIPPINGMETHODSFILEPATHSTRING);
-        AbPath abPath = ((AbPath)(new AbPath(JR.toString(stringBuffer), ShippingMethodsFactory.SHIPPINGMETHODSFILENAME)));
+        AbPath abPath = ((AbPath)(Object)(new AbPath(JR.toString(stringBuffer), ShippingMethodsFactory.SHIPPINGMETHODSFILENAME)));
         String data = new CryptFileReader(TransformInfoObjectConfigData.getInstance().UNCRYPTED_EXTENSION, TransformInfoObjectConfigData.getInstance().ENCRYPTED_EXTENSION).get(abPath);
         this.document = DomDocumentHelper.create(data);
         this.shippingVector = new BasicArrayListD();
@@ -59,7 +59,7 @@ namespace AllBinary
             Node shippingMethodNameNode = DomSearchHelper.getNode(ShippingMethodData.NAME, shippingMethodNodeChildren);
             Node classNameNode = DomSearchHelper.getNode(DynamicObjectData.NAME, shippingMethodNameNode.getChildNodes());
             String shippingMethodClassName = DomNodeHelper.getTextNodeValue(classNameNode);
-            ShippingInterface shippingMethodInterface = ((ShippingInterface)(AbeFactory.getInstance().getInstance(abeClientInformation, shippingMethodClassName)));
+            ShippingInterface shippingMethodInterface = ((ShippingInterface)(Object)(AbeFactory.getInstance().getInstance(abeClientInformation, shippingMethodClassName)));
             this.shippingVector.add(shippingMethodInterface);
             Node defaultShippingMethodNameNode = DomSearchHelper.getNode(ShippingMethodData.DEFAULT, shippingMethodNameNode.getChildNodes());
             String defaultShippingMethodNameNodeValue = DomNodeHelper.getTextNodeValue(defaultShippingMethodNameNode);

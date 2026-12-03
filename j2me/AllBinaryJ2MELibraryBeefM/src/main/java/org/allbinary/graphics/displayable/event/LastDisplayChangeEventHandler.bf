@@ -37,8 +37,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        DisplayChangeEventListener displayChangeEventListener = (((DisplayChangeEventListener)(eventListenerInterface)));
-        displayChangeEventListener.onDisplayChangeEvent(((DisplayChangeEvent)(eventObject)));
+        DisplayChangeEventListener displayChangeEventListener = (((DisplayChangeEventListener)(Object)(eventListenerInterface)));
+        displayChangeEventListener.onDisplayChangeEvent(((DisplayChangeEvent)(Object)(eventObject)));
         }
     }
 }

@@ -31,7 +31,7 @@ namespace AllBinary
             Node node = nodeList.item(index);
             if (node.getNodeName().compareTo(CssPropertyData.getInstance().NAME) == 0)
             {
-                ValidationInterface cssPropertyValidationInterface = ((ValidationInterface)(CssPropertyValidationFactory.getInstance(node)));
+                ValidationInterface cssPropertyValidationInterface = ((ValidationInterface)(Object)(CssPropertyValidationFactory.getInstance(node)));
                 propertiesVector.add(cssPropertyValidationInterface);
             }
         }

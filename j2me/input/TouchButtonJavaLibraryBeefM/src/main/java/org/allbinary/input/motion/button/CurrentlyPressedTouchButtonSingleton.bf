@@ -50,7 +50,7 @@ namespace AllBinary
 
         public virtual TouchButtonInput removeAt(int32 index)
         {
-        return ((TouchButtonInput)(this.list.removeAt(index)));
+        return ((TouchButtonInput)(Object)(this.list.removeAt(index)));
         }
     
 
@@ -62,7 +62,7 @@ namespace AllBinary
 
         public virtual TouchButtonInput get(int32 index)
         {
-        return ((TouchButtonInput)(this.list.objectArray[index]));
+        return ((TouchButtonInput)(Object)(this.list.objectArray[index]));
         }
     
 

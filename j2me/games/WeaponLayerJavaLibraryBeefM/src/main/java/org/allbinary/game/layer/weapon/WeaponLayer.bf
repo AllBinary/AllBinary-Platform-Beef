@@ -55,7 +55,7 @@ namespace AllBinary
         public override void setCollidableInferface(CollidableBaseBehavior collidableInferface)
         {
         base.setCollidableInferface(collidableInferface);
-        this.collidableWeaponBehavior = ((CollidableWeaponBehavior)(this.getCollidableInferface()));
+        this.collidableWeaponBehavior = ((CollidableWeaponBehavior)(Object)(this.getCollidableInferface()));
         }
     
 
@@ -106,7 +106,7 @@ namespace AllBinary
         {
             if (this.isReadyForExplosion())
             {
-                IndexedAnimation indexedAnimationInterface = ((IndexedAnimation)(this.getAnimationInterface()));
+                IndexedAnimation indexedAnimationInterface = ((IndexedAnimation)(Object)(this.getAnimationInterface()));
                 int32 currentFrame = indexedAnimationInterface.getFrame();
                 if (currentFrame < (indexedAnimationInterface.getAnimationSize() - 1))
                 {
@@ -119,7 +119,7 @@ namespace AllBinary
             }
             else
             {
-                CollidableWeaponBehavior collidableWeaponBehavior = ((CollidableWeaponBehavior)(this.getCollidableInferface()));
+                CollidableWeaponBehavior collidableWeaponBehavior = ((CollidableWeaponBehavior)(Object)(this.getCollidableInferface()));
                 if (collidableWeaponBehavior.isCollided())
                 {
                     this.setAnimationInterface(this.destroyedAnimationInterface);

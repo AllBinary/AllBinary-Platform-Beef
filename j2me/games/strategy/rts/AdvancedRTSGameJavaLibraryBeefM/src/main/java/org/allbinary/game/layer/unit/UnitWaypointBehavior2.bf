@@ -109,7 +109,7 @@ namespace AllBinary
                 }
                 else if (this.waitingOnWaypointPath)
                 {
-                    this.setWaypointPath(((AdvancedRTSGameLayer)(this.waypointPathRunnable.getTargetLayer())));
+                    this.setWaypointPath(((AdvancedRTSGameLayer)(Object)(this.waypointPathRunnable.getTargetLayer())));
                 }
                 else
                 {
@@ -191,7 +191,7 @@ namespace AllBinary
             }
             if (this.getCompleteTimeDelayHelper().isTimeTNT())
             {
-                GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(this.currentGeographicMapCellHistoryP.getTracked().get(this.currentGeographicMapCellHistoryP.getSize() - 1)));
+                GeographicMapCellPosition geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(this.currentGeographicMapCellHistoryP.getTracked().get(this.currentGeographicMapCellHistoryP.getSize() - 1)));
                 this.associatedAdvancedRTSGameLayer.teleportTo(geographicMapCellPosition);
             }
         }
@@ -210,7 +210,7 @@ namespace AllBinary
         if ((!(this.isCloseRange(layerInterface, anotherTargetDistance))) && this.canInsertWaypoint(0, this.currentTargetLayerInterfaceP))
         {
             GeographicMapCellPosition geographicMapCellPosition = this.associatedAdvancedRTSGameLayer.getCurrentGeographicMapCellPosition();
-            PathFindingLayerInterface pathFindingLayerInterface = (((PathFindingLayerInterface)(this.currentTargetLayerInterfaceP)));
+            PathFindingLayerInterface pathFindingLayerInterface = (((PathFindingLayerInterface)(Object)(this.currentTargetLayerInterfaceP)));
             WaypointBase waypoint = pathFindingLayerInterface.getWaypointBehavior().getWaypoint();
             BasicArrayList list = waypoint.getPathsListFromCacheOnly(geographicMapCellPosition);
             this.setWaypointPathsList(list);
@@ -260,7 +260,7 @@ namespace AllBinary
         int32 size = this.targetList.size();
         if (size > 0)
         {
-            AdvancedRTSGameLayer targetLayer = ((AdvancedRTSGameLayer)(this.targetList.get(0)));
+            AdvancedRTSGameLayer targetLayer = ((AdvancedRTSGameLayer)(Object)(this.targetList.get(0)));
             this.associatedAdvancedRTSGameLayer.waypoint2LogHelperP.processWaypoint(this.associatedAdvancedRTSGameLayer, this, targetLayer, size);
             if (targetLayer.isDestroyed())
             {
@@ -279,10 +279,10 @@ namespace AllBinary
                     }
                     if (this.currentGeographicMapCellHistoryP.isAllVisited2() && (!JR.same(this.currentTargetLayerInterfaceP, CollidableDestroyableDamageableLayer.getNullInstance())))
                     {
-                        AdvancedRTSGameLayer oldWaypointLayer = ((AdvancedRTSGameLayer)(this.currentTargetLayerInterfaceP));
+                        AdvancedRTSGameLayer oldWaypointLayer = ((AdvancedRTSGameLayer)(Object)(this.currentTargetLayerInterfaceP));
                         oldWaypointLayer.getWaypointBehavior().getWaypoint().visit(this.associatedAdvancedRTSGameLayer);
                         this.associatedAdvancedRTSGameLayer.getCaptionAnimationHelper().update(this.unitWaypointStrings.ALL_VISITED_SHORT, this.basicColorFactory.GREEN);
-                        this.removeWaypoint(((AdvancedRTSGameLayer)(this.currentTargetLayerInterfaceP)), this.unitWaypointStrings.ALL_VISITED);
+                        this.removeWaypoint(((AdvancedRTSGameLayer)(Object)(this.currentTargetLayerInterfaceP)), this.unitWaypointStrings.ALL_VISITED);
                     }
                 }
                 else if ((this.currentTargetLayerInterfaceP == null) || this.waypointOverridesAttacking)
@@ -375,7 +375,7 @@ namespace AllBinary
         this.targetWithoutCachedPathLayerInterface = CollidableDestroyableDamageableLayer.getNullInstance();
         for (int32 index = this.getPossibleTargetList().size() - 1; index >= 0; index--)
         {
-            AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(this.getPossibleTargetList().get(index)));
+            AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(Object)(this.getPossibleTargetList().get(index)));
             if (layerInterface.isDestroyed())
             {
                 this.getPossibleTargetList().remove(layerInterface);
@@ -389,7 +389,7 @@ namespace AllBinary
         {
             this.waitingOnTargetPath = true;
             this.associatedAdvancedRTSGameLayer.getCaptionAnimationHelper().update(this.unitWaypointStrings.THINKING_ABOUT_TARGET, this.basicColorFactory.GREEN);
-            this.runWaypointPathTask(((AdvancedRTSGameLayer)(this.currentTargetLayerInterfaceP)));
+            this.runWaypointPathTask(((AdvancedRTSGameLayer)(Object)(this.currentTargetLayerInterfaceP)));
         }
         this.getPossibleTargetList().clear();
         }
@@ -520,7 +520,7 @@ namespace AllBinary
         }
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(list.get(index)));
+            AdvancedRTSGameLayer layerInterface = ((AdvancedRTSGameLayer)(Object)(list.get(index)));
             if (layerInterface.isWaypointListEmptyOrOnlyTargets())
             {
                 return false;
@@ -613,8 +613,8 @@ namespace AllBinary
             {
                 if (this.getList().size() > 0)
                 {
-                    AllBinaryLayer allbinaryLayer = ((AllBinaryLayer)(this.getList().get(0)));
-                    GeographicMapCellPosition cellPosition = ((GeographicMapCellPosition)(this.getPositionList().get(0)));
+                    AllBinaryLayer allbinaryLayer = ((AllBinaryLayer)(Object)(this.getList().get(0)));
+                    GeographicMapCellPosition cellPosition = ((GeographicMapCellPosition)(Object)(this.getPositionList().get(0)));
                     bool clear = this.buildingChase(allbinaryLayer, cellPosition);
                     if (clear)
                     {

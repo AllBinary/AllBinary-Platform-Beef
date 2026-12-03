@@ -56,7 +56,7 @@ namespace AllBinary
 
         public virtual Context getContext()
         {
-        return ((Context)(this.context));
+        return ((Context)(Object)(this.context));
         }
     
 
@@ -129,7 +129,7 @@ namespace AllBinary
         {
         Object integer = ((Object)(this.hashMap.get(resource)));
         int32 id = JR.intValue(integer);
-        Resources resources = (((Resources)(this.resources)));
+        Resources resources = (((Resources)(Object)(this.resources)));
         InputStream inputStream = resources.openRawResource(id);
         if (inputStream != null)
         {

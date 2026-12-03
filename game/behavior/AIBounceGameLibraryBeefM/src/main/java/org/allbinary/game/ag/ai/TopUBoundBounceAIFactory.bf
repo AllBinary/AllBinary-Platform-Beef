@@ -24,8 +24,8 @@ namespace AllBinary
 
         public virtual ArtificialIntelligenceInterface getInstance(ABHashtable hashtable, AllBinaryLayer ownerLayerInterface, GameInput gameInput)
         {
-        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(ownerLayerInterface));
-        VelocityInterface velocityInterface = ((VelocityInterface)(velocityInterfaceCompositeInterface.getVelocityProperties()));
+        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(Object)(ownerLayerInterface));
+        VelocityInterface velocityInterface = ((VelocityInterface)(Object)(velocityInterfaceCompositeInterface.getVelocityProperties()));
         int32 maxDistancePerTick = (velocityInterface.getMaxForwardVelocity() >> velocityInterface.getVelocityXBasicDecimalP().getScaledFactor());
         int32 halfWidth = ((ownerLayerInterface.getWidth() * 2) + maxDistancePerTick) + 1;
         int32 halfHeight = ((ownerLayerInterface.getHeight() * 2) + maxDistancePerTick) + 1;

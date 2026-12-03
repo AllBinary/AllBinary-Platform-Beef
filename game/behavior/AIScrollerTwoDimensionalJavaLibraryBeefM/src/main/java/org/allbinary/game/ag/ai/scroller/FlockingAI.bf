@@ -38,7 +38,7 @@ namespace AllBinary
         AllBinaryLayer ownerLayerInterface = null;
         for (int32 index = 0; index < size; index++)
         {
-            allBinaryLayer = ((AllBinaryLayer)(list.get(index)));
+            allBinaryLayer = ((AllBinaryLayer)(Object)(list.get(index)));
             if (allBinaryLayer.getType() != WeaponLayer.getStaticType())
             {
                 int32 distance = this.getXYDistance(allBinaryLayer);

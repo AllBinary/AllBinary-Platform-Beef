@@ -308,7 +308,7 @@ namespace AllBinary
                 int32 size = this.roles.size();
                 for (int32 index = 0; index < size; index++)
                 {
-                    BasicUserRole mustBeOfRole = ((BasicUserRole)(this.roles.get(index)));
+                    BasicUserRole mustBeOfRole = ((BasicUserRole)(Object)(this.roles.get(index)));
                     if ((this.sessionUserName != null) && JR.equals(this.role, mustBeOfRole))
                     {
                         return true.booleanValue();
@@ -401,7 +401,7 @@ namespace AllBinary
         {
         {
             StringUtil stringUtil = StringUtil.getInstance();
-            this.request = ((HttpServletRequest)(this.pageContext.getRequest()));
+            this.request = ((HttpServletRequest)(Object)(this.pageContext.getRequest()));
             this.weblisketSession = new BasicWeblisketSession(this.pageContext);
             this.getFormData();
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().JSPTAG))

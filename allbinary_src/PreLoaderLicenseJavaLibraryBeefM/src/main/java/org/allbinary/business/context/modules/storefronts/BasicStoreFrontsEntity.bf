@@ -47,7 +47,7 @@ namespace AllBinary
         {
             this.logUtil.putF(JR.cat("StoreFront: ", JR.str(JR.toString(storeHashMap))), this, "getStore()");
         }
-        return ((BasicStoreFrontInterface)(new BasicStoreFront(storeHashMap)));
+        return ((BasicStoreFrontInterface)(Object)(new BasicStoreFront(storeHashMap)));
         }
     }
 }

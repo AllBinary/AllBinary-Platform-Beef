@@ -81,7 +81,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(this.basicItemData.KEYWORDS, ((String)(updatedValues.get(this.basicItemData.KEYWORDS))), updatedValues);
+        base.updateWhere(this.basicItemData.KEYWORDS, ((String)(Object)(updatedValues.get(this.basicItemData.KEYWORDS))), updatedValues);
         }
     
 

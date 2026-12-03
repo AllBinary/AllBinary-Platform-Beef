@@ -29,7 +29,7 @@ namespace AllBinary
         String instance = "CapturedBufferedImagesCacheSingleton";
         {
             logUtil.putF(commonStrings.START, instance, STATIC_BLOCK);
-            CapturedBufferedImagesCacheSingleton.cacheInterface = ((AutomaticCacheInterface)(CacheInterfaceFactory.getInstance((CacheTypeFactory.getInstance().SET), (CachePolicyFactory.getInstance().ONE_MINUTE_FIVE_MAX))));
+            CapturedBufferedImagesCacheSingleton.cacheInterface = ((AutomaticCacheInterface)(Object)(CacheInterfaceFactory.getInstance((CacheTypeFactory.getInstance().SET), (CachePolicyFactory.getInstance().ONE_MINUTE_FIVE_MAX))));
             logUtil.putF(commonStrings.END, instance, STATIC_BLOCK);
         }
         if (JR.jcatching)

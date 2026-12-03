@@ -40,7 +40,7 @@ namespace AllBinary
         {
             GameInputMotionEventProcessorAPI5.instance = new GameInputMotionEventProcessorAPI5();
         }
-        return ((GameInputMotionEventProcessorAPI5)(GameInputMotionEventProcessorAPI5.instance));
+        return ((GameInputMotionEventProcessorAPI5)(Object)(GameInputMotionEventProcessorAPI5.instance));
         }
     
 

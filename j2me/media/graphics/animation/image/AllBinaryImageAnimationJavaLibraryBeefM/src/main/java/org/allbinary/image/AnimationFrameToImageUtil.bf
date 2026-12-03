@@ -42,7 +42,7 @@ namespace AllBinary
         int32 tranlateY = (height >> 2);
         graphics.translate(tranlateX, tranlateY);
         animationInterface.paintXY(graphics, 0, 0);
-        graphics.translate(-(tranlateX), -(tranlateY));
+        graphics.translate(-((tranlateX)), -((tranlateY)));
         return image;
         }
     

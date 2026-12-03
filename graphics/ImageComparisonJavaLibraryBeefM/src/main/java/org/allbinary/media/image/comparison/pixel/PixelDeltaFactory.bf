@@ -29,7 +29,7 @@ namespace AllBinary
         String instance = "PixelDeltaFactory";
         {
             logUtil.putF(commonStrings.START, instance, STATIC_BLOCK);
-            PixelDeltaFactory.cacheInterface = ((AutomaticCacheInterface)(CacheInterfaceFactory.getInstance(CacheTypeFactory.getInstance().CACHE, CachePolicyFactory.getInstance().THIRTY_MINUTES_TEN_THOUSAND_MAX)));
+            PixelDeltaFactory.cacheInterface = ((AutomaticCacheInterface)(Object)(CacheInterfaceFactory.getInstance(CacheTypeFactory.getInstance().CACHE, CachePolicyFactory.getInstance().THIRTY_MINUTES_TEN_THOUSAND_MAX)));
             logUtil.putF(commonStrings.END, instance, STATIC_BLOCK);
         }
         if (JR.jcatching)
@@ -57,7 +57,7 @@ namespace AllBinary
         {
         GPoint point = PointFactory.getInstance().createXY(x, y);
         ColorDelta colorDelta = ColorDeltaFactory.getInstance(rgb1, rgb2);
-        PixelDelta pixelDelta = ((PixelDelta)(PixelDeltaFactory.cacheInterface.get(PixelDelta.getKey(point, colorDelta))));
+        PixelDelta pixelDelta = ((PixelDelta)(Object)(PixelDeltaFactory.cacheInterface.get(PixelDelta.getKey(point, colorDelta))));
         if (pixelDelta == null)
         {
             pixelDelta = new PixelDelta(point, colorDelta);

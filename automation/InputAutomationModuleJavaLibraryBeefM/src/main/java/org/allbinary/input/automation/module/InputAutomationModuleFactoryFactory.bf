@@ -38,7 +38,7 @@ namespace AllBinary
         InputAutomationModuleConfiguration inputAutomationModuleConfiguration = null;
         while (iterator.hasNext())
         {
-            inputAutomationModuleConfiguration = ((InputAutomationModuleConfiguration)(iterator.next()));
+            inputAutomationModuleConfiguration = ((InputAutomationModuleConfiguration)(Object)(iterator.next()));
             this.add(inputAutomationModuleConfiguration);
         }
         this.defaultListModelHelper.initDefaultModelList();
@@ -62,7 +62,7 @@ namespace AllBinary
 
         public virtual ListModel getListModel()
         {
-        return ((ListModel)(this.defaultListModelHelper.getListModel()));
+        return ((ListModel)(Object)(this.defaultListModelHelper.getListModel()));
         }
     
 
@@ -70,7 +70,7 @@ namespace AllBinary
         {
         CommonStrings commonStrings = CommonStrings.getInstance();
         this.logUtil.putF(JR.cat("Getting Module: ", JR.str(moduleName)), this, commonStrings.GET_INSTANCE);
-        InputAutomationModuleFactoryInterface inputAutomationModuleFactoryInterface = ((InputAutomationModuleFactoryInterface)(this.hashMap.get(moduleName)));
+        InputAutomationModuleFactoryInterface inputAutomationModuleFactoryInterface = ((InputAutomationModuleFactoryInterface)(Object)(this.hashMap.get(moduleName)));
         if (inputAutomationModuleFactoryInterface == null)
         {
             this.logUtil.putF(JR.cat(JR.cat("Module: ", JR.str(moduleName)), " was null"), this, commonStrings.GET_INSTANCE);

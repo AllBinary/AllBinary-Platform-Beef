@@ -36,7 +36,7 @@ namespace AllBinary
         {
             OrientationMotionGestureFactory.instance = new OrientationMotionGestureFactory();
         }
-        return ((OrientationMotionGestureFactory)(OrientationMotionGestureFactory.instance));
+        return ((OrientationMotionGestureFactory)(Object)(OrientationMotionGestureFactory.instance));
         }
     
 

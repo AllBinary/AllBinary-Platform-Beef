@@ -35,7 +35,7 @@ namespace AllBinary
         public override void initXYZ(int32 x, int32 y, int32 z)
         {
         this.setPosition(x + 5, y + 5, z);
-        this.viewPositionEventHandler.addListener(((AllBinaryLayer)(this)));
+        this.viewPositionEventHandler.addListener(((AllBinaryLayer)(Object)(this)));
         SecondaryPlayerQueueFactory.getInstance().add(DropWeaponSound.getInstance());
         }
     

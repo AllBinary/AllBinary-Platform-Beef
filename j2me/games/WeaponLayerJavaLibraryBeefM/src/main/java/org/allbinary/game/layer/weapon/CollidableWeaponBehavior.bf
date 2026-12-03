@@ -32,7 +32,7 @@ namespace AllBinary
         {
             CollidableWeaponBehavior.NULL_COLLIDABLE_WEAPON_BEHAVIOR = new CollidableWeaponBehavior(false);
         }
-        return ((CollidableWeaponBehavior)(CollidableWeaponBehavior.NULL_COLLIDABLE_WEAPON_BEHAVIOR));
+        return ((CollidableWeaponBehavior)(Object)(CollidableWeaponBehavior.NULL_COLLIDABLE_WEAPON_BEHAVIOR));
         }
     
 
@@ -74,9 +74,9 @@ namespace AllBinary
 
         public override bool isCollisionInterface(CollidableCompositeLayer ownerLayer, CollidableInterfaceCompositeInterface collidableInterfaceCompositeInterface)
         {
-        if (this.collisionHelper.isCollidable(((CollidableCompositeLayer)(collidableInterfaceCompositeInterface))))
+        if (this.collisionHelper.isCollidable(((CollidableCompositeLayer)(Object)(collidableInterfaceCompositeInterface))))
         {
-            AllBinaryLayer layerInterface = ((AllBinaryLayer)(collidableInterfaceCompositeInterface));
+            AllBinaryLayer layerInterface = ((AllBinaryLayer)(Object)(collidableInterfaceCompositeInterface));
             if (ownerLayer.getGroupInterface()[0] != layerInterface.getGroupInterface()[0])
             {
                 if (this.layerCollisionUtil.isCollision(ownerLayer, layerInterface))
@@ -91,8 +91,8 @@ namespace AllBinary
 
         public override void collideInterface(CollidableCompositeLayer ownerLayer, CollidableInterfaceCompositeInterface collidableInterfaceCompositeInterface)
         {
-        DamageableInterface ownerDamageableInterface = ((DamageableInterface)(ownerLayer));
-        DamageableInterface damageableInterface = ((DamageableInterface)(collidableInterfaceCompositeInterface));
+        DamageableInterface ownerDamageableInterface = ((DamageableInterface)(Object)(ownerLayer));
+        DamageableInterface damageableInterface = ((DamageableInterface)(Object)(collidableInterfaceCompositeInterface));
         this.damageUtil.process(ownerDamageableInterface, damageableInterface);
         this.collided = true;
         }

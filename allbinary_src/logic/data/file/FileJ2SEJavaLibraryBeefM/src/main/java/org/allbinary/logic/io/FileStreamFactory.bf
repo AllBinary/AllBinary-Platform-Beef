@@ -30,7 +30,7 @@ namespace AllBinary
         {
             FileStreamFactory.SINGLETON = new FileStreamFactory();
         }
-        return ((FileStreamFactory)(FileStreamFactory.SINGLETON));
+        return ((FileStreamFactory)(Object)(FileStreamFactory.SINGLETON));
         }
     
 

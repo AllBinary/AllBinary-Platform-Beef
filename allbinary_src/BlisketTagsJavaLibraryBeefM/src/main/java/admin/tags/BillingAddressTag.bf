@@ -45,7 +45,7 @@ namespace AllBinary
             Object anyType = new BillingAddressHelperFactory().getInstance(this.getPropertiesHashMap(), this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("set", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -72,7 +72,7 @@ namespace AllBinary
             Object anyType = new BillingAddressHelperFactory().getInstance(this.getPropertiesHashMap(), this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("setToShippingAddress", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)

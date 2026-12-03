@@ -56,7 +56,7 @@ namespace AllBinary
         int32 size = layerManager.getSize();
         for (int32 index = 0; index < size; index++)
         {
-            this.processAt(allBinaryLayerManager, ((AllBinaryLayer)(layerManager.getLayerAt(index))), index);
+            this.processAt(allBinaryLayerManager, ((AllBinaryLayer)(Object)(layerManager.getLayerAt(index))), index);
         }
         }
     }

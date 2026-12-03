@@ -155,7 +155,7 @@ namespace AllBinary
 
         public virtual GenericProfileAction getAction(String string_)
         {
-        return ((GenericProfileAction)(this.getHashMap().get(string_)));
+        return ((GenericProfileAction)(Object)(this.getHashMap().get(string_)));
         }
     
 
@@ -194,8 +194,8 @@ namespace AllBinary
         int32 size = ((int32)actionNameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String nextActionName = ((String)(actionNameArray[index]));
-            GenericProfileAction nextGenericProfileAction = ((GenericProfileAction)(this.getAction(nextActionName)));
+            String nextActionName = ((String)(Object)(actionNameArray[index]));
+            GenericProfileAction nextGenericProfileAction = ((GenericProfileAction)(Object)(this.getAction(nextActionName)));
             node.appendChild(nextGenericProfileAction.toXmlNode(document));
         }
         return node;

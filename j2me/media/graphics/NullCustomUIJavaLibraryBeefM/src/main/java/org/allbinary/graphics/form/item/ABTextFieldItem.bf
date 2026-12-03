@@ -36,7 +36,7 @@ namespace AllBinary
         }
     
 
-        public override void setFocus(bool state)
+        public virtual void setFocus(bool state)
         {
         }
     

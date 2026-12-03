@@ -48,7 +48,7 @@ namespace AllBinary
         public virtual void process(CommandListener midletCommandListener, Command command, Canvas canvas)
         {
         {
-            PlayN.openURL(((String)(this.list.removeAt(0))));
+            PlayN.openURL(((String)(Object)(this.list.removeAt(0))));
         }
         if (JR.jcatching)
         {

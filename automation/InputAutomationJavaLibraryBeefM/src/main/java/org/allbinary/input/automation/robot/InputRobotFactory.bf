@@ -50,7 +50,7 @@ namespace AllBinary
             InputRobotInterface inputRobotInterface = null;
             for (int32 i = 0; i < ((int32)screens.Count); i++)
             {
-                inputRobotInterface = ((InputRobotInterface)(new InputRobot(screens[i])));
+                inputRobotInterface = ((InputRobotInterface)(Object)(new InputRobot(screens[i])));
                 this.logUtil.putF(JR.cat("Adding Robot: ", JR.str(inputRobotInterface.getName())), this, "getRobots");
                 this.get().put(inputRobotInterface.getName(), inputRobotInterface);
             }
@@ -105,7 +105,7 @@ namespace AllBinary
         int32 size = ((int32)nameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            InputRobotInterface inputRobotInterface = InputRobotFactory.getInstance().get(((String)(nameArray[index])));
+            InputRobotInterface inputRobotInterface = InputRobotFactory.getInstance().get(((String)(Object)(nameArray[index])));
             InputRobotFactory.loadLibrary(inputRobotInterface);
         }
         }
@@ -118,7 +118,7 @@ namespace AllBinary
         Iterator iterator = collection.iterator();
         while (iterator.hasNext())
         {
-            InputRobotFactory.loadLibrary(((InputRobotInterface)(iterator.next())));
+            InputRobotFactory.loadLibrary(((InputRobotInterface)(Object)(iterator.next())));
         }
         }
     
@@ -129,7 +129,7 @@ namespace AllBinary
         if (InterfaceUtil.isImplemented("SecuredNativeLibraryInterface", inputRobotInterface))
         {
             logUtil.putF(JR.cat("Loading Library: ", JR.str(inputRobotInterface.getName())), "InputRobotFactory", "loadLibraries");
-            SecuredNativeLibraryInterface securedNativeLibraryInterface = ((SecuredNativeLibraryInterface)(inputRobotInterface));
+            SecuredNativeLibraryInterface securedNativeLibraryInterface = ((SecuredNativeLibraryInterface)(Object)(inputRobotInterface));
             securedNativeLibraryInterface.load();
         }
         }
@@ -144,11 +144,11 @@ namespace AllBinary
         int32 size = ((int32)inputRobotArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            inputRobotInterface = this.get(((String)(inputRobotArray[index])));
+            inputRobotInterface = this.get(((String)(Object)(inputRobotArray[index])));
             if (InterfaceUtil.isImplemented("SecuredNativeLibraryInterface", inputRobotInterface))
             {
                 this.logUtil.putF(JR.cat("Unloading Library: ", JR.str(inputRobotInterface.getName())), this, "unloadLibraries");
-                SecuredNativeLibraryInterface securedNativeLibraryInterface = ((SecuredNativeLibraryInterface)(inputRobotInterface));
+                SecuredNativeLibraryInterface securedNativeLibraryInterface = ((SecuredNativeLibraryInterface)(Object)(inputRobotInterface));
                 securedNativeLibraryInterface.unload();
             }
         }
@@ -164,7 +164,7 @@ namespace AllBinary
         public virtual InputRobotInterface get(String name)
         {
         this.logUtil.putF(JR.cat("Getting Robot: ", JR.str(name)), this, "getRobots");
-        return ((InputRobotInterface)(this.hashtable.get(name)));
+        return ((InputRobotInterface)(Object)(this.hashtable.get(name)));
         }
     }
 }

@@ -36,7 +36,7 @@ namespace AllBinary
         {
         String to = this.userInterface.getSecondaryEmail();
         BasicEmail email = new BasicEmail(emailEvent.getEmailInfo(), to);
-        EmailQueueFactory.getInstance().offer(((EmailInterface)(email.getEmail())));
+        EmailQueueFactory.getInstance().offer(((EmailInterface)(Object)(email.getEmail())));
         }
     
 
@@ -48,7 +48,7 @@ namespace AllBinary
         }
         String to = this.userInterface.getMainEmail();
         BasicEmail email = new BasicEmail(emailEvent.getEmailInfo(), to);
-        EmailQueueFactory.getInstance().offer(((EmailInterface)(email.getEmail())));
+        EmailQueueFactory.getInstance().offer(((EmailInterface)(Object)(email.getEmail())));
         }
     }
 }

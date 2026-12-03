@@ -93,13 +93,13 @@ namespace AllBinary
             Object anyType = hashMap.get(transformInfoData.OBJECTCONFIG);
             if (anyType != null)
             {
-                String string_ = ((String)(anyType));
+                String string_ = ((String)(Object)(anyType));
                 hashMap.put(transformInfoData.OBJECTCONFIG, JString.newString(Encoder.decode(string_)));
             }
             Object objectData = hashMap.get(transformInfoData.DATA);
             if (objectData != null)
             {
-                String string_ = ((String)(objectData));
+                String string_ = ((String)(Object)(objectData));
                 hashMap.put(transformInfoData.DATA, JString.newString(Encoder.decode(string_)));
             }
             return this.transformInfoFactoryInterface.getInstance(hashMap, propertiesHashMap, pageContext);
@@ -118,9 +118,9 @@ namespace AllBinary
         int32 size = objectConfigColumnVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            String objectConfigString = ((String)(objectConfigColumnVector.get(i)));
+            String objectConfigString = ((String)(Object)(objectConfigColumnVector.get(i)));
             objectConfigString = JString.newString(Encoder.decode(objectConfigString));
-            objectConfigVector.add(this.transformInfoObjectConfigAndManipulatorFactoryInterface.getInstance(this.abeClientInformation, ((TransformInfoInterface)(this)), DomDocumentHelper.create(objectConfigString)));
+            objectConfigVector.add(this.transformInfoObjectConfigAndManipulatorFactoryInterface.getInstance(this.abeClientInformation, ((TransformInfoInterface)(Object)(this)), DomDocumentHelper.create(objectConfigString)));
         }
         return objectConfigVector;
         }
@@ -133,7 +133,7 @@ namespace AllBinary
         int32 size = columnVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            String viewNameString = ((String)(columnVector.get(i)));
+            String viewNameString = ((String)(Object)(columnVector.get(i)));
             viewNameVector.add(viewNameString);
         }
         return viewNameVector;
@@ -185,7 +185,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(TransformInfoData.getInstance().NAME, ((String)(updatedValues.get(TransformInfoData.getInstance().NAME))), updatedValues);
+        base.updateWhere(TransformInfoData.getInstance().NAME, ((String)(Object)(updatedValues.get(TransformInfoData.getInstance().NAME))), updatedValues);
         }
     
 

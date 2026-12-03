@@ -25,7 +25,7 @@ namespace AllBinary
         this.contextConfigurationInterface = new ContextConfiguration();
         Node emailConfigurationNode = DomSearchHelper.getNode(EmailServerConfigurationData.NAME, childNodeList);
         EmailServerConfigurationView emailServerConfigurationView = new EmailServerConfigurationView(emailConfigurationNode);
-        this.contextConfigurationInterface.setEmailServerConfigurationInterface(((EmailServerConfigurationInterface)(emailServerConfigurationView.getEmailConfigurationInterface())));
+        this.contextConfigurationInterface.setEmailServerConfigurationInterface(((EmailServerConfigurationInterface)(Object)(emailServerConfigurationView.getEmailConfigurationInterface())));
         }
     
 

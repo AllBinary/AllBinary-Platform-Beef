@@ -49,7 +49,7 @@ namespace AllBinary
         int32 size = this.getList().size();
         for (int32 index = 0; index < size; index++)
         {
-            FeatureResourceAnimationInterfaceFactoryInterface featureInterface = ((FeatureResourceAnimationInterfaceFactoryInterface)(list.objectArray[index]));
+            FeatureResourceAnimationInterfaceFactoryInterface featureInterface = ((FeatureResourceAnimationInterfaceFactoryInterface)(Object)(list.objectArray[index]));
             if (featureInterface.isFeature())
             {
                 Rectangle rectangle = featureInterface.getRectangle(resource);
@@ -65,13 +65,13 @@ namespace AllBinary
 
         public virtual ProceduralAnimationInterfaceFactoryInterface getProcedural(String resource)
         {
-        return ((ProceduralAnimationInterfaceFactoryInterface)(this.getBasicAnimationInterfaceFactoryInstance(resource)));
+        return ((ProceduralAnimationInterfaceFactoryInterface)(Object)(this.getBasicAnimationInterfaceFactoryInstance(resource)));
         }
     
 
         public virtual AnimationInterfaceFactoryInterface get(String resource)
         {
-        return ((AnimationInterfaceFactoryInterface)(this.getBasicAnimationInterfaceFactoryInstance(resource)));
+        return ((AnimationInterfaceFactoryInterface)(Object)(this.getBasicAnimationInterfaceFactoryInstance(resource)));
         }
     
 
@@ -84,7 +84,7 @@ namespace AllBinary
         BasicAnimationInterfaceFactoryInterface animationInterfaceFactoryInterface = null;
         for (int32 index = 0; index < size; index++)
         {
-            featureInterface = ((FeatureResourceAnimationInterfaceFactoryInterface)(list.objectArray[index]));
+            featureInterface = ((FeatureResourceAnimationInterfaceFactoryInterface)(Object)(list.objectArray[index]));
             if (featureInterface.isFeature())
             {
                 resourceTypeAvailableList.add(featureInterface);
@@ -119,7 +119,7 @@ namespace AllBinary
             for (int32 index = 0; index < size; index++)
             {
                 stringBuffer.append_(CommonSeps.getInstance().NEW_LINE);
-                featureInterface = ((FeatureResourceAnimationInterfaceFactoryInterface)(list.objectArray[index]));
+                featureInterface = ((FeatureResourceAnimationInterfaceFactoryInterface)(Object)(list.objectArray[index]));
                 if (featureInterface.isFeature())
                 {
                     stringBuffer.append_(StringUtil.getInstance().toString(featureInterface));
@@ -135,7 +135,7 @@ namespace AllBinary
             StringMaker stringBuffer = new StringMaker();
             for (int32 index = 0; index < size; index++)
             {
-                featureInterface = ((FeatureResourceAnimationInterfaceFactoryInterface)(list.objectArray[index]));
+                featureInterface = ((FeatureResourceAnimationInterfaceFactoryInterface)(Object)(list.objectArray[index]));
                 stringBuffer.append_(JR.toString(featureInterface));
                 stringBuffer.append_(CommonSeps.getInstance().SPACE);
             }

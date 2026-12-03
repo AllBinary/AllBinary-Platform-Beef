@@ -107,7 +107,7 @@ namespace AllBinary
         if (this.firstTime)
         {
             ABToGBUtil abToGBUtil = ABToGBUtil.getInstance();
-            AllBinaryGameCanvas abCanvas = ((AllBinaryGameCanvas)(abToGBUtil.abCanvas));
+            AllBinaryGameCanvas abCanvas = ((AllBinaryGameCanvas)(Object)(abToGBUtil.abCanvas));
             while ((this.loadNowList.isEmpty() && ((!(abCanvas.isInitialized())) || (abCanvas.isInitialized() && this.hasAnyLazyAnimationFactories))) && (!(this.progressEnded)))
             {
                 Thread.sleep(120);
@@ -142,7 +142,7 @@ namespace AllBinary
                     }
                     else
                     {
-                        lazyImageRotationAnimation = ((LazyImageRotationAnimation)(this.loadAfterList.get(0)));
+                        lazyImageRotationAnimation = ((LazyImageRotationAnimation)(Object)(this.loadAfterList.get(0)));
                         if (this.loadImageForLazyAnimation(lazyImageRotationAnimation))
                         {
                             this.loadAfterList.remove(lazyImageRotationAnimation);
@@ -151,7 +151,7 @@ namespace AllBinary
                 }
                 else
                 {
-                    lazyImageRotationAnimation = ((LazyImageRotationAnimation)(this.loadSoonList.get(0)));
+                    lazyImageRotationAnimation = ((LazyImageRotationAnimation)(Object)(this.loadSoonList.get(0)));
                     if (this.loadImageForLazyAnimation(lazyImageRotationAnimation))
                     {
                         this.loadSoonList.remove(lazyImageRotationAnimation);
@@ -159,7 +159,7 @@ namespace AllBinary
                 }
                 return;
             }
-            lazyImageRotationAnimation = ((LazyImageRotationAnimation)(this.loadNowList.get(0)));
+            lazyImageRotationAnimation = ((LazyImageRotationAnimation)(Object)(this.loadNowList.get(0)));
         }
         if (this.loadImageForLazyAnimation(lazyImageRotationAnimation))
         {
@@ -225,7 +225,7 @@ namespace AllBinary
             {
                 if (!(this.loadAfterList.isEmpty()))
                 {
-                    lazyImageRotationAnimation = ((LazyImageRotationAnimation)(this.loadAfterList.removeAt(0)));
+                    lazyImageRotationAnimation = ((LazyImageRotationAnimation)(Object)(this.loadAfterList.removeAt(0)));
                 }
             }
             if (lazyImageRotationAnimation != null)
@@ -256,7 +256,7 @@ namespace AllBinary
             {
                 return;
             }
-            image = ((Image)(this.loadList.removeAt(0)));
+            image = ((Image)(Object)(this.loadList.removeAt(0)));
         }
         this.loadImage(image);
         }
@@ -396,14 +396,14 @@ namespace AllBinary
         {
             if (JR.same(key, resourceStringArray[index]))
             {
-                return this.creatImage(((String)(key)));
+                return this.creatImage(((String)(Object)(key)));
             }
         }
         this.runTask();
         int32 index = this.getIndex(key);
         int32 width = gdLazyResources.imageResourceWidthArray[index];
         int32 height = gdLazyResources.imageResourceHeightArray[index];
-        Image image = this.createImageLater(((String)(key)), width, height);
+        Image image = this.createImageLater(((String)(Object)(key)), width, height);
         {
             this.loadList.add(image);
         }
@@ -425,7 +425,7 @@ namespace AllBinary
             int32 size = this.loadAfterList.size();
             for (int32 index = 0; index < size; index++)
             {
-                lazyImageRotationAnimation2 = ((LazyImageRotationAnimation)(this.loadAfterList.get(index)));
+                lazyImageRotationAnimation2 = ((LazyImageRotationAnimation)(Object)(this.loadAfterList.get(index)));
                 if (lazyImageRotationAnimation2.instanceId == lazyImageRotationAnimation.instanceId)
                 {
                     list.add(lazyImageRotationAnimation2);

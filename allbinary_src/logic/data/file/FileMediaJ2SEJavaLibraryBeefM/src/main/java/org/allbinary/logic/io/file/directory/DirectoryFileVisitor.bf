@@ -31,7 +31,7 @@ namespace AllBinary
 
         public virtual Object visit(Object anyType)
         {
-        File file = ((File)(anyType));
+        File file = ((File)(Object)(anyType));
         int32 index = 1;
         File aFile = file.getParentFile();
         while (((aFile = aFile.getParentFile())) != null)

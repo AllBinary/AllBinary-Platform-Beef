@@ -39,16 +39,16 @@ namespace AllBinary
 
         public virtual void setColor(BasicColor basicColor)
         {
-        MainGameDemoStatePaintable mainGameDemoStatePaintable = ((MainGameDemoStatePaintable)(this.getMainDemoStatePaintable()));
-        FormPaintable formPaintable = ((FormPaintable)(mainGameDemoStatePaintable.getMenuPaintableInterface()));
-        ScrollSelectionForm scrollSelectionForm = ((ScrollSelectionForm)(formPaintable.getForm()));
+        MainGameDemoStatePaintable mainGameDemoStatePaintable = ((MainGameDemoStatePaintable)(Object)(this.getMainDemoStatePaintable()));
+        FormPaintable formPaintable = ((FormPaintable)(Object)(mainGameDemoStatePaintable.getMenuPaintableInterface()));
+        ScrollSelectionForm scrollSelectionForm = ((ScrollSelectionForm)(Object)(formPaintable.getForm()));
         mainGameDemoStatePaintable.getOwnershipPaintableInterface().setBasicColorP(basicColor);
         scrollSelectionForm.setButtonBasicColor(basicColor);
         ABTextItem item = null;
         ABStringComponent stringComponent = null;
         for (int32 index = scrollSelectionForm.size() - 1; index >= 0; index--)
         {
-            item = ((ABTextItem)(scrollSelectionForm.get(index)));
+            item = ((ABTextItem)(Object)(scrollSelectionForm.get(index)));
             stringComponent = item.getLabelStringComponent();
             if (stringComponent != null)
             {

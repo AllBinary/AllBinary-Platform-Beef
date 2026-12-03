@@ -70,8 +70,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(this.list.objectArray[index]));
-                collidableDestroyableDamageableLayer.onDestroyed(((DestroyedEvent)(eventObject)));
+                CollidableDestroyableDamageableLayer collidableDestroyableDamageableLayer = ((CollidableDestroyableDamageableLayer)(Object)(this.list.objectArray[index]));
+                collidableDestroyableDamageableLayer.onDestroyed(((DestroyedEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -85,8 +85,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        DestroyedEventListenerInterface destroyedEventListenerInterface = ((DestroyedEventListenerInterface)(eventListenerInterface));
-        destroyedEventListenerInterface.onDestroyed(((DestroyedEvent)(eventObject)));
+        DestroyedEventListenerInterface destroyedEventListenerInterface = ((DestroyedEventListenerInterface)(Object)(eventListenerInterface));
+        destroyedEventListenerInterface.onDestroyed(((DestroyedEvent)(Object)(eventObject)));
         }
     }
 }

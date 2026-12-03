@@ -207,7 +207,7 @@ namespace AllBinary
             Object anyType = new AuthenticationHelperFactory().getInstance(this.propertiesHashMap, this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("validRole", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -234,7 +234,7 @@ namespace AllBinary
             Object anyType = new AuthenticationHelperFactory().getInstance(this.propertiesHashMap, this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("invalidRole", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -343,7 +343,7 @@ namespace AllBinary
             StringUtil stringUtil = StringUtil.getInstance();
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().JSPTAG))
             {
-                HttpServletRequest request = ((HttpServletRequest)(this.pageContext.getRequest()));
+                HttpServletRequest request = ((HttpServletRequest)(Object)(this.pageContext.getRequest()));
                 StringMaker stringBuffer = new StringMaker();
                 stringBuffer.append_(" Request URI: ");
                 stringBuffer.append_(request.getRequestURI());

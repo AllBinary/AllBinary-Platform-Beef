@@ -70,8 +70,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                AnalogControllerConfigurationEventListenerInterface playerGameInput = ((AnalogControllerConfigurationEventListenerInterface)(this.list.objectArray[index]));
-                playerGameInput.onAnalogControllerConfigurationEvent(((AnalogControllerConfigurationEvent)(eventObject)));
+                AnalogControllerConfigurationEventListenerInterface playerGameInput = ((AnalogControllerConfigurationEventListenerInterface)(Object)(this.list.objectArray[index]));
+                playerGameInput.onAnalogControllerConfigurationEvent(((AnalogControllerConfigurationEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -85,8 +85,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        AnalogControllerConfigurationEventListenerInterface analogControllerConfigurationEventListenerInterface = (((AnalogControllerConfigurationEventListenerInterface)(eventListenerInterface)));
-        analogControllerConfigurationEventListenerInterface.onAnalogControllerConfigurationEvent(((AnalogControllerConfigurationEvent)(eventObject)));
+        AnalogControllerConfigurationEventListenerInterface analogControllerConfigurationEventListenerInterface = (((AnalogControllerConfigurationEventListenerInterface)(Object)(eventListenerInterface)));
+        analogControllerConfigurationEventListenerInterface.onAnalogControllerConfigurationEvent(((AnalogControllerConfigurationEvent)(Object)(eventObject)));
         }
     }
 }

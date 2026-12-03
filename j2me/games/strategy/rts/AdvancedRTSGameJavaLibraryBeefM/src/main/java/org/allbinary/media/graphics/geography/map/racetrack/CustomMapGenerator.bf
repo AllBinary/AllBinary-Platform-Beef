@@ -68,7 +68,7 @@ namespace AllBinary
             {
                 return emptyType;
             }
-            AdvancedRTSGameLayer rtsLayer = ((AdvancedRTSGameLayer)(layer));
+            AdvancedRTSGameLayer rtsLayer = ((AdvancedRTSGameLayer)(Object)(layer));
             if (!((rtsLayer.getType() == WaypointLayer.getStaticType())))
             {
                 return emptyType;

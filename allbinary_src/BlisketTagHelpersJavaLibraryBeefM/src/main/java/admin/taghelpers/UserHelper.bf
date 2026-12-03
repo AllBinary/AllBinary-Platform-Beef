@@ -34,7 +34,7 @@ namespace AllBinary
             this.jfields_UserHelper();
         this.hashMap = hashMap;
         this.pageContext = pageContext;
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
         this.path = JR.cat(JR.str(URLGLOBALS.getMainPath()), JR.str(FREEBLISKET_PATH_GLOBALS.getInstance().XSLPATH));
         this.portion = new Portion(hashMap);
         }
@@ -76,7 +76,7 @@ namespace AllBinary
         {
         {
             UserInterface userInterface = NewUserFactory.getInstance(this.request, this.hashMap);
-            String enable = ((String)(this.hashMap.get(EntryData.getInstance().ENABLE)));
+            String enable = ((String)(Object)(this.hashMap.get(EntryData.getInstance().ENABLE)));
             if (!(StringValidationUtil.getInstance().isEmpty(enable)))
             {
                 userInterface.setEnable(enable);

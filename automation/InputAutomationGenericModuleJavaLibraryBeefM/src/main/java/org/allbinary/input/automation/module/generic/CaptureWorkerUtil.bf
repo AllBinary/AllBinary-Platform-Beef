@@ -38,7 +38,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            ProfileActionScriptConditionInterface profileActionConditionInterface = ((ProfileActionScriptConditionInterface)(vector.get(index)));
+            ProfileActionScriptConditionInterface profileActionConditionInterface = ((ProfileActionScriptConditionInterface)(Object)(vector.get(index)));
             if (profileActionConditionInterface.shouldProcess(frame))
             {
                 profileActionConditionInterface.process(frame);

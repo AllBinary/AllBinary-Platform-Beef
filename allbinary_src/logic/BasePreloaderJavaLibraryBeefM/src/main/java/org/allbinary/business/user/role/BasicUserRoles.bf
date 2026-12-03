@@ -47,7 +47,7 @@ namespace AllBinary
         int32 size = roleVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            BasicUserRole userRole = ((BasicUserRole)(roleVector.get(index)));
+            BasicUserRole userRole = ((BasicUserRole)(Object)(roleVector.get(index)));
             if (JString.compareTo(role, JR.toString(userRole)) == 0)
             {
                 return userRole;

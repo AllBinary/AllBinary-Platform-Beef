@@ -45,7 +45,7 @@ namespace AllBinary
         {
             response.setContentType("text/html");
             PrintWriter out_ = response.getWriter();
-            WorkFlowInterface workflowInterface = RequestWorkFlowFactory.getInstance(((ServletRequest)(request)), ((ServletResponse)(response)), this.getServletConfig(), this.getServletContext());
+            WorkFlowInterface workflowInterface = RequestWorkFlowFactory.getInstance(((ServletRequest)(Object)(request)), ((ServletResponse)(Object)(response)), this.getServletConfig(), this.getServletContext());
             if (workflowInterface != null)
             {
                 out_.print(workflowInterface.process());

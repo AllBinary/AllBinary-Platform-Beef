@@ -36,7 +36,7 @@ namespace AllBinary
         {
             ReleaseTouchInputToGameKeyEventAction.instance = new ReleaseTouchInputToGameKeyEventAction();
         }
-        return ((GameKeyCompleteMotionGestureInputEvent)(ReleaseTouchInputToGameKeyEventAction.instance));
+        return ((GameKeyCompleteMotionGestureInputEvent)(Object)(ReleaseTouchInputToGameKeyEventAction.instance));
         }
     
 

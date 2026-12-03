@@ -34,7 +34,7 @@ namespace AllBinary
         {
             ProgressCanvasFactory.PROGRESS_FORM_SCREEN = new ProgressCanvas(StringUtil.getInstance().EMPTY_STRING, BasicColorFactory.getInstance().BLACK, BasicColorFactory.getInstance().WHITE);
         }
-        return ((ProgressCanvas)(ProgressCanvasFactory.PROGRESS_FORM_SCREEN));
+        return ((ProgressCanvas)(Object)(ProgressCanvasFactory.PROGRESS_FORM_SCREEN));
         }
     
 

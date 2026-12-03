@@ -53,7 +53,7 @@ namespace AllBinary
         int32 size = allCustomizedViews.size();
         for (int32 index = 0; index < size; index++)
         {
-            TransformInfo nextTransformInfoInterface = ((TransformInfo)(allCustomizedViews.get(index)));
+            TransformInfo nextTransformInfoInterface = ((TransformInfo)(Object)(allCustomizedViews.get(index)));
             BasicArrayList allViewsToBeModified = customizerUtil.getTransformInfoObjectConfigComponentNodesToCustomize(transformInfoInterface, nextTransformInfoInterface);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
             {
@@ -71,7 +71,7 @@ namespace AllBinary
         int32 size = allViewsToBeModifiedVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            TransformInfo nextTransformInfoInterface = ((TransformInfo)(allViewsToBeModifiedVector.get(index)));
+            TransformInfo nextTransformInfoInterface = ((TransformInfo)(Object)(allViewsToBeModifiedVector.get(index)));
             TransformInfoInterface specifiedTransformInfoInterface = customizerUtil.getTransformInfoInterfaceToCustomize(transformInfoInterface, nextTransformInfoInterface);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
             {

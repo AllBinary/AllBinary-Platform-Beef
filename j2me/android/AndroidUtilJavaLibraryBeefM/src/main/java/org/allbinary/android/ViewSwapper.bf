@@ -46,7 +46,7 @@ namespace AllBinary
 
         public virtual void setMainView(int32 id)
         {
-        ViewGroup viewGroup = ((ViewGroup)(this.activity.findViewById(this.rootViewId)));
+        ViewGroup viewGroup = ((ViewGroup)(Object)(this.activity.findViewById(this.rootViewId)));
         if (id != this.currentMainViewId)
         {
             for (int32 index = 0; index < ((int32)this.topViewArray.Count); index++)

@@ -30,7 +30,7 @@ namespace AllBinary
         {
             RightTouchInputToGameKeyEventAction.instance = new RightTouchInputToGameKeyEventAction();
         }
-        return ((GameKeyCompleteMotionGestureInputEvent)(RightTouchInputToGameKeyEventAction.instance));
+        return ((GameKeyCompleteMotionGestureInputEvent)(Object)(RightTouchInputToGameKeyEventAction.instance));
         }
     
 

@@ -72,7 +72,7 @@ namespace AllBinary
         {
             this.hashMap.put(JInteger.valueOf(0), JInteger.valueOf(this.angleIncrementJTextField.getText()));
             this.hashMap.put(JInteger.valueOf(1), JInteger.valueOf(this.totalRotationJTextField.getText()));
-            (((HashMapJDialogListenerInterface)(this.getParent()))).onHashMap(this.hashMap);
+            (((HashMapJDialogListenerInterface)(Object)(this.getParent()))).onHashMap(this.hashMap);
             this.setVisible(false);
         }
         if (JR.jcatching)

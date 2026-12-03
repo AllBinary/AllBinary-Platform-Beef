@@ -70,7 +70,7 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                AllBinaryGameLayer gameLayer = ((AllBinaryGameLayer)(this.list.get(index)));
+                AllBinaryGameLayer gameLayer = ((AllBinaryGameLayer)(Object)(this.list.get(index)));
                 gameLayer.move();
             }
             if (JR.jcatching)

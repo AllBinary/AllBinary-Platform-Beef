@@ -59,7 +59,7 @@ namespace AllBinary
 
         public void updateTotalDistance()
         {
-        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
         BasicVelocityProperties velocityProperties = velocityInterfaceCompositeInterface.getVelocityProperties();
         this.xTotalDistance += velocityProperties.getVelocityXBasicDecimalP().getScaled();
         }

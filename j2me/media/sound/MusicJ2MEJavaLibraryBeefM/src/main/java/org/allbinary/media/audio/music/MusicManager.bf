@@ -60,7 +60,7 @@ namespace AllBinary
         {
         if (JR.same(this.nextSongSound, NoSound.getInstance()))
         {
-            Sound randomSongSound = ((Sound)(this.basicArrayListUtil.getRandom(this.songList)));
+            Sound randomSongSound = ((Sound)(Object)(this.basicArrayListUtil.getRandom(this.songList)));
             this.nextSong(randomSongSound, 0, 0);
         }
         this.process();
@@ -102,7 +102,7 @@ namespace AllBinary
                 this.nextSongSound = NoSound.getInstance();
                 if (JR.same(nextSongSound, NoSound.getInstance()))
                 {
-                    this.currentSongSound = ((Sound)(BasicArrayListUtil.getInstance().getRandom(this.songList)));
+                    this.currentSongSound = ((Sound)(Object)(BasicArrayListUtil.getInstance().getRandom(this.songList)));
                 }
                 else
                 {

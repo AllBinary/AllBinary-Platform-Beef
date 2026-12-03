@@ -64,7 +64,7 @@ namespace AllBinary
                 int32 size = list.size();
                 if (size > 0)
                 {
-                    GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.allBinaryGameLayerManagerP));
+                    GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.allBinaryGameLayerManagerP));
                     BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
                     AllBinaryTiledLayer tiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
                     GeographicMapCellPosition geographicMapCellPosition = SimpleGeographicMapCellPositionFactory.NULL_GEOGRAPHIC_MAP_CELL_POSITION;
@@ -88,9 +88,9 @@ namespace AllBinary
                             this.setBasicColorP(this.middleColor);
                             this.basicSetColorUtil.setBasicColorP3(graphics, this.getBasicColorP(), this.getColor());
                         }
-                        geographicMapCellPosition = ((GeographicMapCellPosition)(list.get(index)));
+                        geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(list.get(index)));
                         point = geographicMapCellPosition.getMidPoint();
-                        geographicMapCellPosition = ((GeographicMapCellPosition)(list.get(index + 1)));
+                        geographicMapCellPosition = ((GeographicMapCellPosition)(Object)(list.get(index + 1)));
                         nextPoint = geographicMapCellPosition.getMidPoint();
                         this.linePathAnimation.paint(graphics, point, nextPoint, tiledLayer);
                     }

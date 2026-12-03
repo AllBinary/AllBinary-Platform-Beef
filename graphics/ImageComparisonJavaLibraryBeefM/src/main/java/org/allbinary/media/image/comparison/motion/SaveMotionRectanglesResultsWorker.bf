@@ -50,7 +50,7 @@ namespace AllBinary
 
         public virtual void onEvent(AllBinaryEventObject allBinaryEventObject)
         {
-        this.onMotionRectanglesImageComparisonResultsEvent(((MotionRectanglesResultsEvent)(allBinaryEventObject)));
+        this.onMotionRectanglesImageComparisonResultsEvent(((MotionRectanglesResultsEvent)(Object)(allBinaryEventObject)));
         }
     
 
@@ -73,7 +73,7 @@ namespace AllBinary
             this.setRunning(true);
             TimeDelayHelper timeHelper = new TimeDelayHelper(1000);
             timeHelper.setStartTimeTNT();
-            MotionRectanglesResultsEvent motionRectanglesResultsEvent = ((MotionRectanglesResultsEvent)(this.getMotionRectanglesVector().get(0)));
+            MotionRectanglesResultsEvent motionRectanglesResultsEvent = ((MotionRectanglesResultsEvent)(Object)(this.getMotionRectanglesVector().get(0)));
             MotionRectangles motionRectangles = motionRectanglesResultsEvent.getMotionRectangles();
             new MotionRectanglesImageInputOutput().save(motionRectangles, motionRectanglesResultsEvent.getFrame());
             this.getMotionRectanglesVector().remove(motionRectangles);

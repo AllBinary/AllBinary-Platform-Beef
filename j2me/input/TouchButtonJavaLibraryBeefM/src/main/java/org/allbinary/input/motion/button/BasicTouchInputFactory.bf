@@ -53,7 +53,7 @@ namespace AllBinary
         {
             BasicTouchInputFactory.instance = new BasicTouchInputFactory();
         }
-        return ((BasicTouchInputFactory)(BasicTouchInputFactory.instance));
+        return ((BasicTouchInputFactory)(Object)(BasicTouchInputFactory.instance));
         }
     
 
@@ -112,7 +112,7 @@ namespace AllBinary
         TouchButtonInput touchButtonInput = null;
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            touchButtonInput = ((TouchButtonInput)(list.objectArray[index]));
+            touchButtonInput = ((TouchButtonInput)(Object)(list.objectArray[index]));
             touchButtonInput.update(inputToGameKeyMapping);
         }
         }

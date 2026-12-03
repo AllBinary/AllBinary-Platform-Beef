@@ -53,33 +53,33 @@ namespace AllBinary
         this.shippingCost = orderHistory.getShippingCost();
         this.taxes = orderHistory.getTaxes();
         this.total = orderHistory.getTotal();
-        base.setUserComments(((String)(orderHistory.getUserComments())));
-        base.setUserCancelComments(((String)(orderHistory.getUserCancelComments())));
-        base.setStoreComments(((String)(orderHistory.getStoreComments())));
-        base.setStoreCancelComments(((String)(orderHistory.getStoreCancelComments())));
+        base.setUserComments(((String)(Object)(orderHistory.getUserComments())));
+        base.setUserCancelComments(((String)(Object)(orderHistory.getUserCancelComments())));
+        base.setStoreComments(((String)(Object)(orderHistory.getStoreComments())));
+        base.setStoreCancelComments(((String)(Object)(orderHistory.getStoreCancelComments())));
         }
     
 
-        public this(BasketInterface basketInterface, HashMap orderHistoryHashMap) : base(((String)(orderHistoryHashMap.get(StoreFrontData.getInstance().NAME))), basketInterface, ((String)(orderHistoryHashMap.get(OrderData.ID))), ((String)(orderHistoryHashMap.get(ShippingMethodData.NAME))), ((String)(orderHistoryHashMap.get(EntryData.getInstance().SPECIAL))), ((String)(orderHistoryHashMap.get(PaymentData.METHOD))))
+        public this(BasketInterface basketInterface, HashMap orderHistoryHashMap) : base(((String)(Object)(orderHistoryHashMap.get(StoreFrontData.getInstance().NAME))), basketInterface, ((String)(Object)(orderHistoryHashMap.get(OrderData.ID))), ((String)(Object)(orderHistoryHashMap.get(ShippingMethodData.NAME))), ((String)(Object)(orderHistoryHashMap.get(EntryData.getInstance().SPECIAL))), ((String)(Object)(orderHistoryHashMap.get(PaymentData.METHOD))))
         {
         
-        this.shippingAddress = new StreetAddress(((String)(orderHistoryHashMap.get(ShippingAddressData.NAME))), ((String)(orderHistoryHashMap.get(ShippingAddressData.STREET))), ((String)(orderHistoryHashMap.get(ShippingAddressData.CITY))), ((String)(orderHistoryHashMap.get(ShippingAddressData.STATE))), ((String)(orderHistoryHashMap.get(ShippingAddressData.CODE))), ((String)(orderHistoryHashMap.get(ShippingAddressData.COUNTRY))));
-        this.billingAddress = new StreetAddress(((String)(orderHistoryHashMap.get(BillingAddressData.NAME))), ((String)(orderHistoryHashMap.get(BillingAddressData.STREET))), ((String)(orderHistoryHashMap.get(BillingAddressData.CITY))), ((String)(orderHistoryHashMap.get(BillingAddressData.STATE))), ((String)(orderHistoryHashMap.get(BillingAddressData.CODE))), ((String)(orderHistoryHashMap.get(BillingAddressData.COUNTRY))));
+        this.shippingAddress = new StreetAddress(((String)(Object)(orderHistoryHashMap.get(ShippingAddressData.NAME))), ((String)(Object)(orderHistoryHashMap.get(ShippingAddressData.STREET))), ((String)(Object)(orderHistoryHashMap.get(ShippingAddressData.CITY))), ((String)(Object)(orderHistoryHashMap.get(ShippingAddressData.STATE))), ((String)(Object)(orderHistoryHashMap.get(ShippingAddressData.CODE))), ((String)(Object)(orderHistoryHashMap.get(ShippingAddressData.COUNTRY))));
+        this.billingAddress = new StreetAddress(((String)(Object)(orderHistoryHashMap.get(BillingAddressData.NAME))), ((String)(Object)(orderHistoryHashMap.get(BillingAddressData.STREET))), ((String)(Object)(orderHistoryHashMap.get(BillingAddressData.CITY))), ((String)(Object)(orderHistoryHashMap.get(BillingAddressData.STATE))), ((String)(Object)(orderHistoryHashMap.get(BillingAddressData.CODE))), ((String)(Object)(orderHistoryHashMap.get(BillingAddressData.COUNTRY))));
         this.payment = new Payment(orderHistoryHashMap);
-        this.userName = ((String)(orderHistoryHashMap.get(UserData.USERNAME)));
-        this.orderDate = ((String)(orderHistoryHashMap.get(OrderHistoryData.ORDERDATE)));
-        this.shipDate = ((String)(orderHistoryHashMap.get(OrderHistoryData.SHIPPEDDATE)));
-        this.transDate = ((String)(orderHistoryHashMap.get(OrderHistoryData.TRANSDATE)));
-        this.cancelDate = ((String)(orderHistoryHashMap.get(OrderHistoryData.CANCELDATE)));
-        this.status = ((String)(orderHistoryHashMap.get(OrderHistoryData.STATUS)));
-        this.subTotal = new Money(((String)(orderHistoryHashMap.get(OrderHistoryData.SUBTOTAL))));
-        this.total = new Money(((String)(orderHistoryHashMap.get(OrderHistoryData.TOTAL))));
-        this.shippingCost = new Money(((String)(orderHistoryHashMap.get(OrderHistoryData.SHIPPINGCOST))));
-        this.taxes = new Money(((String)(orderHistoryHashMap.get(OrderHistoryData.TAX))));
-        base.setUserComments(((String)(orderHistoryHashMap.get(OrderData.CUSTOMERCOMMENT))));
-        base.setUserCancelComments(((String)(orderHistoryHashMap.get(OrderData.CUSTOMERCANCELCOMMENT))));
-        base.setStoreComments(((String)(orderHistoryHashMap.get(OrderData.STORECOMMENT))));
-        base.setStoreCancelComments(((String)(orderHistoryHashMap.get(OrderData.STORECANCELCOMMENT))));
+        this.userName = ((String)(Object)(orderHistoryHashMap.get(UserData.USERNAME)));
+        this.orderDate = ((String)(Object)(orderHistoryHashMap.get(OrderHistoryData.ORDERDATE)));
+        this.shipDate = ((String)(Object)(orderHistoryHashMap.get(OrderHistoryData.SHIPPEDDATE)));
+        this.transDate = ((String)(Object)(orderHistoryHashMap.get(OrderHistoryData.TRANSDATE)));
+        this.cancelDate = ((String)(Object)(orderHistoryHashMap.get(OrderHistoryData.CANCELDATE)));
+        this.status = ((String)(Object)(orderHistoryHashMap.get(OrderHistoryData.STATUS)));
+        this.subTotal = new Money(((String)(Object)(orderHistoryHashMap.get(OrderHistoryData.SUBTOTAL))));
+        this.total = new Money(((String)(Object)(orderHistoryHashMap.get(OrderHistoryData.TOTAL))));
+        this.shippingCost = new Money(((String)(Object)(orderHistoryHashMap.get(OrderHistoryData.SHIPPINGCOST))));
+        this.taxes = new Money(((String)(Object)(orderHistoryHashMap.get(OrderHistoryData.TAX))));
+        base.setUserComments(((String)(Object)(orderHistoryHashMap.get(OrderData.CUSTOMERCOMMENT))));
+        base.setUserCancelComments(((String)(Object)(orderHistoryHashMap.get(OrderData.CUSTOMERCANCELCOMMENT))));
+        base.setStoreComments(((String)(Object)(orderHistoryHashMap.get(OrderData.STORECOMMENT))));
+        base.setStoreCancelComments(((String)(Object)(orderHistoryHashMap.get(OrderData.STORECANCELCOMMENT))));
         }
     
 
@@ -277,8 +277,8 @@ namespace AllBinary
         node.appendChild(this.payment.toXmlNode(document));
         for (int32 i = 0; i < size; i++)
         {
-            String name = ((String)(keyArray[i]));
-            String value = ((String)(hashMap.get(name)));
+            String name = ((String)(Object)(keyArray[i]));
+            String value = ((String)(Object)(hashMap.get(name)));
             value = StringUtil.getInstance().getNonNull(value);
             node.appendChild(ModDomHelper.createNameValueNodes(document, name, value));
         }

@@ -60,32 +60,32 @@ namespace AllBinary
 
         public GeographicMapCellPosition getPositionTopLeft(BasicGeographicMap[] geographicMapInterfaceArray, AllBinaryLayer layer, int32 x, int32 y)
         {
-        int32 xCellPosition = layer.getXP() + (-(x));
-        int32 yCellPosition = layer.getYP() + (-(y));
+        int32 xCellPosition = layer.getXP() + (-((x)));
+        int32 yCellPosition = layer.getYP() + (-((y)));
         return geographicMapInterfaceArray[0].getCellPositionAtXYNoThrow(xCellPosition, yCellPosition);
         }
     
 
         public GeographicMapCellPosition getPositionTopRight(BasicGeographicMap[] geographicMapInterfaceArray, AllBinaryLayer layer, int32 x, int32 y)
         {
-        int32 xCellPosition = (layer.getXP() + (-(x))) + layer.getWidth();
-        int32 yCellPosition = layer.getYP() + (-(y));
+        int32 xCellPosition = (layer.getXP() + (-((x)))) + layer.getWidth();
+        int32 yCellPosition = layer.getYP() + (-((y)));
         return geographicMapInterfaceArray[0].getCellPositionAtXYNoThrow(xCellPosition, yCellPosition);
         }
     
 
         public GeographicMapCellPosition getPositionBottomLeft(BasicGeographicMap[] geographicMapInterfaceArray, AllBinaryLayer layer, int32 x, int32 y)
         {
-        int32 xCellPosition = layer.getXP() + (-(x));
-        int32 yCellPosition = (layer.getYP() + (-(y))) + layer.getHeight();
+        int32 xCellPosition = layer.getXP() + (-((x)));
+        int32 yCellPosition = (layer.getYP() + (-((y)))) + layer.getHeight();
         return geographicMapInterfaceArray[0].getCellPositionAtXYNoThrow(xCellPosition, yCellPosition);
         }
     
 
         public GeographicMapCellPosition getPositionBottomRight(BasicGeographicMap[] geographicMapInterfaceArray, AllBinaryLayer layer, int32 x, int32 y)
         {
-        int32 xCellPosition = (layer.getXP() + (-(x))) + layer.getWidth();
-        int32 yCellPosition = (layer.getYP() + (-(y))) + layer.getHeight();
+        int32 xCellPosition = (layer.getXP() + (-((x)))) + layer.getWidth();
+        int32 yCellPosition = (layer.getYP() + (-((y)))) + layer.getHeight();
         return geographicMapInterfaceArray[0].getCellPositionAtXYNoThrow(xCellPosition, yCellPosition);
         }
     
@@ -174,7 +174,7 @@ namespace AllBinary
         {
         if (!JR.same(geographicMapCellPosition, SimpleGeographicMapCellPositionFactory.NULL_GEOGRAPHIC_MAP_CELL_POSITION))
         {
-            TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(layer)));
+            TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(Object)(layer)));
             topViewCharacterInterface.terrainMove(geographicMapInterfaceArray, geographicMapCellTypeArray, x, y);
         }
         else
@@ -210,7 +210,7 @@ namespace AllBinary
             {
                 if (this.autoStepBlocks)
                 {
-                    TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(layer)));
+                    TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(Object)(layer)));
                     topViewCharacterInterface.leftp();
                 }
                 else
@@ -220,7 +220,7 @@ namespace AllBinary
             }
             else
             {
-                TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(layer)));
+                TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(Object)(layer)));
                 topViewCharacterInterface.leftp();
             }
         }
@@ -239,7 +239,7 @@ namespace AllBinary
             {
                 if (this.autoStepBlocks)
                 {
-                    TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(layer)));
+                    TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(Object)(layer)));
                     topViewCharacterInterface.rightp();
                 }
                 else
@@ -249,7 +249,7 @@ namespace AllBinary
             }
             else
             {
-                TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(layer)));
+                TopViewCharacterInterface topViewCharacterInterface = (((TopViewCharacterInterface)(Object)(layer)));
                 topViewCharacterInterface.rightp();
             }
         }

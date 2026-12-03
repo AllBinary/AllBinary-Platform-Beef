@@ -56,7 +56,7 @@ namespace AllBinary
         }
         for (int32 index = negativeValue - 1; index >= this.lastNegativeMin; index--)
         {
-            this.INTEGER_ARRAY[index] = JR.boxLong(-(index));
+            this.INTEGER_ARRAY[index] = JR.boxLong(-((index)));
         }
         if (this.lastMin < value)
         {
@@ -82,7 +82,7 @@ namespace AllBinary
                 }
                 for (int32 index = this.NEGATIVE_MAX - 1; index >= this.lastNegativeMin; index--)
                 {
-                    this.INTEGER_ARRAY[index] = JR.boxLong(-(index));
+                    this.INTEGER_ARRAY[index] = JR.boxLong(-((index)));
                 }
                 this.lastMin = this.POSITIVE_MAX;
                 this.lastNegativeMin = this.NEGATIVE_MAX;

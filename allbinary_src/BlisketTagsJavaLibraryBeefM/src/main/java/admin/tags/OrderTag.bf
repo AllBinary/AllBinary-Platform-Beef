@@ -51,7 +51,7 @@ namespace AllBinary
             Object anyType = new OrderHelperFactory().getInstance(this.propertiesHashMap, this.pageContext);
             String helperClass = JR.getClass(anyType);
             Method method = helperClass.getMethod(this.commonStrings.PROCESS, null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)

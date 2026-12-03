@@ -30,7 +30,7 @@ namespace AllBinary
         int32 size = this.pointBasicArrayList.size();
         for (int32 index = 0; index < size; index++)
         {
-            GPoint secondPoint = ((GPoint)(this.pointBasicArrayList.get(index)));
+            GPoint secondPoint = ((GPoint)(Object)(this.pointBasicArrayList.get(index)));
             double secondX = (secondPoint.getX() * JMath.cos(aTheta)) - (secondPoint.getY() * JMath.sin(aTheta));
             double secondY = (secondPoint.getX() * JMath.sin(aTheta)) + (secondPoint.getY() * JMath.cos(aTheta));
             GPoint point = PointFactory.getInstance().createXY((JR.d2i(secondX)), (JR.d2i(secondY)));

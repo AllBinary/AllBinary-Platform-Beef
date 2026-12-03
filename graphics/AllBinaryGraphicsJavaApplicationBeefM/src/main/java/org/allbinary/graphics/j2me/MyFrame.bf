@@ -444,7 +444,7 @@ namespace AllBinary
                 Document document = DomHelper.getInstance().createDocument(files[index]);
                 WorkAreaJPanel workAreaJPanel = new WorkAreaJPanel(new WorkAreaDom(document), this.getSize());
                 workAreaJPanel.setLayout(new GridLayout(1, 1));
-                this.add(((WorkAreaJPanelInterface)(workAreaJPanel)));
+                this.add(((WorkAreaJPanelInterface)(Object)(workAreaJPanel)));
             }
             this.fileJDialog.setVisible(false);
         }
@@ -494,7 +494,7 @@ namespace AllBinary
         public void export()
         {
         {
-            WorkAreaJPanelInterface workAreaJPanel = ((WorkAreaJPanelInterface)(this.jTabbedPane.getSelectedComponent()));
+            WorkAreaJPanelInterface workAreaJPanel = ((WorkAreaJPanelInterface)(Object)(this.jTabbedPane.getSelectedComponent()));
             File file = new File(JR.cat(JR.cat(JR.cat(JR.str(MyFrame.SAVE_PATH), "/"), JR.str(workAreaJPanel.getName())), JR.str(this.JAVAEXTENSION)));
             Document document = workAreaJPanel.toDocument();
             this.logUtil.putF(JR.cat("Export: ", JR.str(DomHelper.getInstance().toString(document))), this, "exportJMenuItem1ActionPerformed");
@@ -514,7 +514,7 @@ namespace AllBinary
         public void save()
         {
         {
-            WorkAreaJPanelInterface workAreaJPanel = ((WorkAreaJPanelInterface)(this.jTabbedPane.getSelectedComponent()));
+            WorkAreaJPanelInterface workAreaJPanel = ((WorkAreaJPanelInterface)(Object)(this.jTabbedPane.getSelectedComponent()));
             DomHelper.getInstance().save(new File(JR.cat(JR.cat(JR.cat(JR.str(MyFrame.SAVE_PATH), "/"), JR.str(workAreaJPanel.getName())), JR.str(this.SAVEEXTENSION))), workAreaJPanel.toDocument());
         }
         if (JR.jcatching)
@@ -538,7 +538,7 @@ namespace AllBinary
 
         public WorkAreaJPanelInterface getSelectedWorkArea()
         {
-        return ((WorkAreaJPanelInterface)(this.jTabbedPane.getSelectedComponent()));
+        return ((WorkAreaJPanelInterface)(Object)(this.jTabbedPane.getSelectedComponent()));
         }
     
 
@@ -547,10 +547,10 @@ namespace AllBinary
         int32 numberOfTabs = this.jTabbedPane.getTabCount();
         for (int32 index = 0; index < numberOfTabs; index++)
         {
-            WorkAreaJPanelInterface workAreaJPanel = ((WorkAreaJPanelInterface)(this.jTabbedPane.getComponentAt(index)));
+            WorkAreaJPanelInterface workAreaJPanel = ((WorkAreaJPanelInterface)(Object)(this.jTabbedPane.getComponentAt(index)));
             workAreaJPanel.deselect();
         }
-        WorkAreaJPanelInterface workAreaJPanel = ((WorkAreaJPanelInterface)(this.jTabbedPane.getSelectedComponent()));
+        WorkAreaJPanelInterface workAreaJPanel = ((WorkAreaJPanelInterface)(Object)(this.jTabbedPane.getSelectedComponent()));
         if (workAreaJPanel != null)
         {
             workAreaJPanel.select();
@@ -566,9 +566,9 @@ namespace AllBinary
             {
                 { JR.Throw(new JException()); return; }
             }
-            this.jTabbedPane.addTab(newCanvasInterface.getName(), ((JPanel)(newCanvasInterface)));
-            this.jTabbedPane.setSelectedComponent(((JPanel)(newCanvasInterface)));
-            Thread animationThread = new Thread(((Runnable)(newCanvasInterface)));
+            this.jTabbedPane.addTab(newCanvasInterface.getName(), ((JPanel)(Object)(newCanvasInterface)));
+            this.jTabbedPane.setSelectedComponent(((JPanel)(Object)(newCanvasInterface)));
+            Thread animationThread = new Thread(((Runnable)(Object)(newCanvasInterface)));
             animationThread.start();
             this.updateSelectedWorkArea();
         }

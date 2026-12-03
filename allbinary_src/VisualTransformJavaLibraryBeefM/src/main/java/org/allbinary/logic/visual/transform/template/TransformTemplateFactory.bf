@@ -47,7 +47,7 @@ namespace AllBinary
         {
             TransformInfoEntity transformInfoEntity = TransformInfoEntityBuilder.getInstance();
             TransformInfoInterface transformInfoInterface = transformInfoEntity.get(templateName, propertiesHashMap, pageContext);
-            return ((TransformTemplateInterface)(TransformInfoObjectFactory.getInstance().getInstance(abeClientInformation, transformInfoInterface)));
+            return ((TransformTemplateInterface)(Object)(TransformInfoObjectFactory.getInstance().getInstance(abeClientInformation, transformInfoInterface)));
         }
         if (JR.jcatching)
         {

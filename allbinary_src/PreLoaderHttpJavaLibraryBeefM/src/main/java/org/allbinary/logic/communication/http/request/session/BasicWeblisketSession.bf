@@ -23,7 +23,7 @@ namespace AllBinary
         public this(PageContext pageContext)
         {
         this.pageContext = pageContext;
-        HttpServletRequest request = ((HttpServletRequest)(pageContext.getRequest()));
+        HttpServletRequest request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
         this.session = request.getSession(true);
         }
     
@@ -36,7 +36,7 @@ namespace AllBinary
 
         public virtual BasicUserRole getRole()
         {
-        return ((BasicUserRole)(this.session.getAttribute(JR.toString(BasicUserRoleData.NAME))));
+        return ((BasicUserRole)(Object)(this.session.getAttribute(JR.toString(BasicUserRoleData.NAME))));
         }
     
 
@@ -84,31 +84,31 @@ namespace AllBinary
 
         public virtual String getWebAppPath()
         {
-        return ((String)(this.session.getAttribute(GLOBALS2.WEBAPPPATH)));
+        return ((String)(Object)(this.session.getAttribute(GLOBALS2.WEBAPPPATH)));
         }
     
 
         public virtual String getUserName()
         {
-        return ((String)(this.session.getAttribute(UserData.USERNAME)));
+        return ((String)(Object)(this.session.getAttribute(UserData.USERNAME)));
         }
     
 
         public virtual String getPassword()
         {
-        return ((String)(this.session.getAttribute(UserData.PASSWORD)));
+        return ((String)(Object)(this.session.getAttribute(UserData.PASSWORD)));
         }
     
 
         public virtual String getPaymentMethod()
         {
-        return ((String)(this.session.getAttribute(JR.toString(PaymentGatewayData.NAME))));
+        return ((String)(Object)(this.session.getAttribute(JR.toString(PaymentGatewayData.NAME))));
         }
     
 
         public virtual String getAuthentication()
         {
-        return ((String)(this.session.getAttribute(WeblisketSessionData.AUTHENTICATED)));
+        return ((String)(Object)(this.session.getAttribute(WeblisketSessionData.AUTHENTICATED)));
         }
     
 
@@ -120,13 +120,13 @@ namespace AllBinary
 
         public virtual String getTimeout()
         {
-        return ((String)(this.session.getAttribute(WeblisketSessionData.TIMEOUT)));
+        return ((String)(Object)(this.session.getAttribute(WeblisketSessionData.TIMEOUT)));
         }
     
 
         public virtual String getStoreName()
         {
-        return ((String)(this.session.getAttribute(StoreFrontData.getInstance().NAME)));
+        return ((String)(Object)(this.session.getAttribute(StoreFrontData.getInstance().NAME)));
         }
     
 

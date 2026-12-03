@@ -34,9 +34,9 @@ namespace AllBinary
 
         public virtual void setTiledLayer(AllBinaryTiledLayer tiledLayer)
         {
-        TileLayerPositionIntoViewPosition viewPosition = ((TileLayerPositionIntoViewPosition)(this.getViewPosition()));
+        TileLayerPositionIntoViewPosition viewPosition = ((TileLayerPositionIntoViewPosition)(Object)(this.getViewPosition()));
         viewPosition.setTiledLayer(tiledLayer);
-        this.viewPositionEventHandler.addListener(((AllBinaryLayer)(this)));
+        this.viewPositionEventHandler.addListener(((AllBinaryLayer)(Object)(this)));
         }
     
 

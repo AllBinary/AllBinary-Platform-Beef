@@ -47,7 +47,7 @@ namespace AllBinary
         this.setGenericProfileActionScriptJPanel(genericProfileActionScriptJPanel);
         this.getGenericProfileActionScriptJPanel().setGenericProfileActionScript(this.getGenericProfileAction().getGenericProfileActionScript());
         this.getGenericProfileActionScriptJPanel().updateJTree();
-        GroupLayout layout = ((GroupLayout)(this.blankProfileActionScriptJPanel.getLayout()));
+        GroupLayout layout = ((GroupLayout)(Object)(this.blankProfileActionScriptJPanel.getLayout()));
         layout.setHorizontalGroup(layout.createParallelGroup(GroupLayout.Alignment.LEADING).addGap(0, 395, JShort.MAX_VALUE).addComponent(this.getGenericProfileActionScriptJPanel(), GroupLayout.PREFERRED_SIZE, GroupLayout.DEFAULT_SIZE, GroupLayout.PREFERRED_SIZE));
         layout.setVerticalGroup(layout.createParallelGroup(GroupLayout.Alignment.LEADING).addGap(0, 256, JShort.MAX_VALUE).addComponent(this.getGenericProfileActionScriptJPanel(), GroupLayout.PREFERRED_SIZE, GroupLayout.DEFAULT_SIZE, GroupLayout.PREFERRED_SIZE));
         this.logUtil.putF("Updated UI", this, "updateUI");
@@ -112,7 +112,7 @@ namespace AllBinary
         public void newTimeIntervalJButtonActionPerformed(ActionEvent evt)
         {
         this.logUtil.putF("New Time Interval Action Condition", this, "newTimeIntervalJButtonActionPerformed");
-        this.getGenericProfileAction().getGenericProfileActionScript().addCondition(((ProfileActionScriptConditionInterface)(new TimeIntervalActionScriptCondition())));
+        this.getGenericProfileAction().getGenericProfileActionScript().addCondition(((ProfileActionScriptConditionInterface)(Object)(new TimeIntervalActionScriptCondition())));
         this.updateProfileActionUI();
         }
     
@@ -120,7 +120,7 @@ namespace AllBinary
         public void newAlwaysJButtonActionPerformed(ActionEvent evt)
         {
         this.logUtil.putF("New EveryTime Action Condition", this, "newEveryTimeJButtonActionPerformed");
-        this.getGenericProfileAction().getGenericProfileActionScript().addCondition(((ProfileActionScriptConditionInterface)(new AlwaysActionScriptCondition())));
+        this.getGenericProfileAction().getGenericProfileActionScript().addCondition(((ProfileActionScriptConditionInterface)(Object)(new AlwaysActionScriptCondition())));
         this.updateProfileActionUI();
         }
     
@@ -128,7 +128,7 @@ namespace AllBinary
         public void newColorAtJButtonActionPerformed(ActionEvent evt)
         {
         this.logUtil.putF("New Color At Action Condition", this, "newColorAtJButtonActionPerformed");
-        this.getGenericProfileAction().getGenericProfileActionScript().addCondition(((ProfileActionScriptConditionInterface)(new ColorAtActionScriptCondition())));
+        this.getGenericProfileAction().getGenericProfileActionScript().addCondition(((ProfileActionScriptConditionInterface)(Object)(new ColorAtActionScriptCondition())));
         this.updateProfileActionUI();
         }
     }

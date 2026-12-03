@@ -36,7 +36,7 @@ namespace AllBinary
         {
             String helperClass = JR.getClass(this.getWorkFlowObject());
             Method method = helperClass.getMethod("getStoreName", null);
-            String result = ((String)(method.invoke(this.getWorkFlowObject(), null)));
+            String result = ((String)(Object)(method.invoke(this.getWorkFlowObject(), null)));
             return result;
         }
         if (JR.jcatching)

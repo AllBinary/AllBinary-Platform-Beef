@@ -63,13 +63,13 @@ namespace AllBinary
         int32 size = hashMapVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HashMap hashMap = ((HashMap)(hashMapVector.get(index)));
+            HashMap hashMap = ((HashMap)(Object)(hashMapVector.get(index)));
             if (hashMap != null)
             {
-                vector.add(((AdvertisementCampaignInterface)(new AdvertisementCampaign(hashMap))));
+                vector.add(((AdvertisementCampaignInterface)(Object)(new AdvertisementCampaign(hashMap))));
             }
         }
-        return ((AdvertisementCampaignsInterface)(new AdvertisementCampaigns(vector)));
+        return ((AdvertisementCampaignsInterface)(Object)(new AdvertisementCampaigns(vector)));
         }
     
 
@@ -81,7 +81,7 @@ namespace AllBinary
         HashMap hashMap = base.getRow(keysAndValues);
         if (hashMap != null)
         {
-            return ((AdvertisementCampaignInterface)(new AdvertisementCampaign(hashMap)));
+            return ((AdvertisementCampaignInterface)(Object)(new AdvertisementCampaign(hashMap)));
         }
         else
         {
@@ -92,7 +92,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(EntryData.getInstance().ID, ((String)(updatedValues.get(EntryData.getInstance().ID))), updatedValues);
+        base.updateWhere(EntryData.getInstance().ID, ((String)(Object)(updatedValues.get(EntryData.getInstance().ID))), updatedValues);
         }
     
 

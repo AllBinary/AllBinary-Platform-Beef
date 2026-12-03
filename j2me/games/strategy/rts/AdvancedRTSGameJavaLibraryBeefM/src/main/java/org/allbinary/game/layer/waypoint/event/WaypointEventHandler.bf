@@ -24,8 +24,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        WaypointEventListenerInterface waypointEventListenerInterface = (((WaypointEventListenerInterface)(eventListenerInterface)));
-        waypointEventListenerInterface.onWaypointEvent(((RTSLayerEvent)(eventObject)));
+        WaypointEventListenerInterface waypointEventListenerInterface = (((WaypointEventListenerInterface)(Object)(eventListenerInterface)));
+        waypointEventListenerInterface.onWaypointEvent(((RTSLayerEvent)(Object)(eventObject)));
         }
     }
 }

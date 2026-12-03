@@ -51,7 +51,7 @@ namespace AllBinary
 
         public virtual bool isServiceRunning(String name)
         {
-        ActivityManager activityManager = ((ActivityManager)(this.resourceUtil.getContext().getSystemService(Context.ACTIVITY_SERVICE)));
+        ActivityManager activityManager = ((ActivityManager)(Object)(this.resourceUtil.getContext().getSystemService(Context.ACTIVITY_SERVICE)));
         List runningServicesList = activityManager.getRunningServices(this.SERVICE_LIMIT_MAX);
         RunningServiceInfo runningServiceInfo = null;
         ComponentName serviceComponent = null;

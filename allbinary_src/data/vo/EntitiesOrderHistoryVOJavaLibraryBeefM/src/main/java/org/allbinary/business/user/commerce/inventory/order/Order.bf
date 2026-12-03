@@ -231,8 +231,8 @@ namespace AllBinary
         Node node = document.createElement(OrderData.ORDER);
         for (int32 i = 0; i < size; i++)
         {
-            String name = ((String)(keyArray[i]));
-            String value = ((String)(hashMap.get(name)));
+            String name = ((String)(Object)(keyArray[i]));
+            String value = ((String)(Object)(hashMap.get(name)));
             value = StringUtil.getInstance().getNonNull(value);
             node.appendChild(ModDomHelper.createNameValueNodes(document, name, value));
         }

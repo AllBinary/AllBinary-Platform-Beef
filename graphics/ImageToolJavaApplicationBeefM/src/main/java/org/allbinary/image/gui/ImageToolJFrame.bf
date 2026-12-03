@@ -419,7 +419,7 @@ namespace AllBinary
 
         public ColorRangeInterface getColorRangeInterface()
         {
-        ColorRangeInterface colorRangeInterface = ((ColorRangeInterface)(new ColorRange()));
+        ColorRangeInterface colorRangeInterface = ((ColorRangeInterface)(Object)(new ColorRange()));
         colorRangeInterface.setMinRed(JR.intValue(JR.boxInteger(this.getMinRedJTextField().getText())));
         colorRangeInterface.setMaxRed(JR.intValue(JR.boxInteger(this.getMaxRedJTextField().getText())));
         colorRangeInterface.setMinGreen(JR.intValue(JR.boxInteger(this.getMinGreenJTextField().getText())));

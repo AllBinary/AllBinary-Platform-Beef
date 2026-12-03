@@ -25,7 +25,7 @@ namespace AllBinary
 
         public virtual WeaponLayer getInstanceWeaponLayer(AllBinaryLayer sourceLayerInterface, int32 x, int32 y, int32 z, int32 angle, int32 otherAngle, WeaponProperties weaponProperties, ScoreableInterface scoreable)
         {
-        WeaponLayer weaponLayer = ((WeaponLayer)(base.getNextInstance()));
+        WeaponLayer weaponLayer = ((WeaponLayer)(Object)(base.getNextInstance()));
         weaponLayer.initXYZ(x, y, z);
         weaponLayer.init(sourceLayerInterface, angle, otherAngle, weaponProperties, scoreable);
         return weaponLayer;

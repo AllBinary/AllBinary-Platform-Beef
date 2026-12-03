@@ -23,7 +23,7 @@ namespace AllBinary
 
         public this()
         {
-        this.userEmailConfigurationInterface = ((UserEmailConfigurationInterface)(new UserEmailConfiguration()));
+        this.userEmailConfigurationInterface = ((UserEmailConfigurationInterface)(Object)(new UserEmailConfiguration()));
         this.timeCreated = new TimeCreated(0);
         this.timeLastModified = new TimeLastModified(0);
         }
@@ -31,9 +31,9 @@ namespace AllBinary
 
         public this(HashMap hashMap)
         {
-        this.userEmailConfigurationInterface = ((UserEmailConfigurationInterface)(new UserEmailConfiguration(hashMap)));
-        this.timeCreated = new TimeCreated(((String)(hashMap.get(EntryData.getInstance().TIMECREATED))));
-        this.timeLastModified = new TimeLastModified(((String)(hashMap.get(EntryData.getInstance().LASTMODIFIED))));
+        this.userEmailConfigurationInterface = ((UserEmailConfigurationInterface)(Object)(new UserEmailConfiguration(hashMap)));
+        this.timeCreated = new TimeCreated(((String)(Object)(hashMap.get(EntryData.getInstance().TIMECREATED))));
+        this.timeLastModified = new TimeLastModified(((String)(Object)(hashMap.get(EntryData.getInstance().LASTMODIFIED))));
         }
     
 

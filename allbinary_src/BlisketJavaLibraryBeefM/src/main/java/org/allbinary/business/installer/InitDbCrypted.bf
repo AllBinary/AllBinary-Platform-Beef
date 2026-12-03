@@ -31,7 +31,7 @@ namespace AllBinary
         }
     
 
-        public this(DatabaseConnectionInfoInterface databaseConnectionInfoInterface) : base(((DbConnectionInfo)(databaseConnectionInfoInterface)))
+        public this(DatabaseConnectionInfoInterface databaseConnectionInfoInterface) : base(((DbConnectionInfo)(Object)(databaseConnectionInfoInterface)))
         {
             this.jfields_InitDbCrypted();
         

@@ -87,8 +87,8 @@ namespace AllBinary
         public void initWH(int32 dx, int32 dy)
         {
         this.init(dx, dy);
-        this.animationFactoryInitializationVisitor.dx += ((-(this.animationFactoryInitializationVisitor.width)) / 5);
-        this.animationFactoryInitializationVisitor.dy += ((-(this.animationFactoryInitializationVisitor.height)) / 5);
+        this.animationFactoryInitializationVisitor.dx += ((-((this.animationFactoryInitializationVisitor.width))) / 5);
+        this.animationFactoryInitializationVisitor.dy += ((-((this.animationFactoryInitializationVisitor.height))) / 5);
         }
     
 

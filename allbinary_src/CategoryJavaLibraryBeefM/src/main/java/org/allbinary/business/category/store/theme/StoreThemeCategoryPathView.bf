@@ -18,7 +18,7 @@ namespace AllBinary
     {
     
 
-        public this(StoreThemeCategoryInterface categoryInterface) : base(((StoreThemeCategoryInterface)(categoryInterface)))
+        public this(StoreThemeCategoryInterface categoryInterface) : base(((StoreThemeCategoryInterface)(Object)(categoryInterface)))
         {
         
         }
@@ -27,13 +27,13 @@ namespace AllBinary
         public override Node toXmlNode(Document document)
         {
         Node node = base.toXmlNode(document);
-        StoreThemeCategoryInterface storeThemeCategoryInterface = ((StoreThemeCategoryInterface)(this.getCategoryInterface()));
+        StoreThemeCategoryInterface storeThemeCategoryInterface = ((StoreThemeCategoryInterface)(Object)(this.getCategoryInterface()));
         Object[] themeArray = storeThemeCategoryInterface.getThemes().toArray();
         int32 size = ((int32)themeArray.Count);
         for (int32 i = 0; i < size; i++)
         {
-            ThemeValidation themeValidation = ((ThemeValidation)(themeArray[i]));
-            DomNodeInterface domNodeInterface = ((DomNodeInterface)(new ThemePropertiesView(((ThemeInterface)(themeValidation)))));
+            ThemeValidation themeValidation = ((ThemeValidation)(Object)(themeArray[i]));
+            DomNodeInterface domNodeInterface = ((DomNodeInterface)(Object)(new ThemePropertiesView(((ThemeInterface)(Object)(themeValidation)))));
             node.appendChild(domNodeInterface.toXmlNode(document));
         }
         return node;

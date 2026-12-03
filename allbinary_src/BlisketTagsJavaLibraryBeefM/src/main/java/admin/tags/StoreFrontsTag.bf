@@ -37,7 +37,7 @@ namespace AllBinary
         {
             Object anyType = this.getTagHelperFactoryInterface().getInstance(this.getPropertiesHashMap(), this.pageContext);
             Method method = JR.getClass(anyType).getMethod("generateSelect", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -63,7 +63,7 @@ namespace AllBinary
         {
             Object anyType = this.getTagRequestHelperFactoryInterface().getInstance(this.getPropertiesHashMap(), this.pageContext);
             Method method = JR.getClass(anyType).getMethod("install", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -89,7 +89,7 @@ namespace AllBinary
         {
             Object anyType = this.getTagRequestHelperFactoryInterface().getInstance(this.getPropertiesHashMap(), this.pageContext);
             Method method = JR.getClass(anyType).getMethod("sendStoreCreatedEmails", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)

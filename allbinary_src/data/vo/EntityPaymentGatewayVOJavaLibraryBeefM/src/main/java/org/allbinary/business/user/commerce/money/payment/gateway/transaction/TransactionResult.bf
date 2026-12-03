@@ -106,7 +106,7 @@ namespace AllBinary
         int32 size = keyVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            String key = ((String)(keyVector.get(i)));
+            String key = ((String)(Object)(keyVector.get(i)));
             if (this.keyValuePairs.containsKey(key))
             {
                 valueVector.add(this.keyValuePairs.get(key));
@@ -123,127 +123,127 @@ namespace AllBinary
 
         public virtual String getPnRef()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().PNREF))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().PNREF))));
         }
     
 
         public virtual String getRespMsg()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().RESPMSG))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().RESPMSG))));
         }
     
 
         public virtual String getResult()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().RESULT))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().RESULT))));
         }
     
 
         public virtual String getScore()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().SCORE))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().SCORE))));
         }
     
 
         public virtual String getStatus()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().STATUS))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().STATUS))));
         }
     
 
         public virtual String getFraudCode()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().FRAUDCODE))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().FRAUDCODE))));
         }
     
 
         public virtual String getFraudMsg()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().FRAUDMSG))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().FRAUDMSG))));
         }
     
 
         public virtual String getOrigResult()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().ORIGRESULT))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().ORIGRESULT))));
         }
     
 
         public virtual String getAvsAddr()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().AVSADDR))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().AVSADDR))));
         }
     
 
         public virtual String getAvsZip()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().AVSZIP))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().AVSZIP))));
         }
     
 
         public virtual String getErrCode()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().ERRCODE))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().ERRCODE))));
         }
     
 
         public virtual String getException1()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION1))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION1))));
         }
     
 
         public virtual String getException2()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION2))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION2))));
         }
     
 
         public virtual String getException3()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION3))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION3))));
         }
     
 
         public virtual String getException4()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION4))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION4))));
         }
     
 
         public virtual String getException5()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION5))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION5))));
         }
     
 
         public virtual String getException6()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION6))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION6))));
         }
     
 
         public virtual String getException7()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION7))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().EXCEPTION7))));
         }
     
 
         public virtual String getReason1()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().REASON1))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().REASON1))));
         }
     
 
         public virtual String getReason2()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().REASON2))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().REASON2))));
         }
     
 
         public virtual String getReason3()
         {
-        return ((String)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().REASON3))));
+        return ((String)(Object)(this.keyValuePairs.get(JR.toString(PaymentTransactionKeysFactory.getInstance().REASON3))));
         }
     }
 }

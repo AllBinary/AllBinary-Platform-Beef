@@ -43,7 +43,7 @@ namespace AllBinary
         {
             InGameOptionsFormFactory.instance = new InGameOptionsFormFactory();
         }
-        return ((InGameOptionsFormFactory)(InGameOptionsFormFactory.instance));
+        return ((InGameOptionsFormFactory)(Object)(InGameOptionsFormFactory.instance));
         }
     
 

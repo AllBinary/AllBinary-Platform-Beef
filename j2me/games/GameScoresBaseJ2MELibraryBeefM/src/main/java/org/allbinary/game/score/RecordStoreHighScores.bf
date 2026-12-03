@@ -63,7 +63,7 @@ namespace AllBinary
             RecordStoreHighScores.hashTable.put(highScores.getName(), highScores);
             return highScores;
         }
-        return ((HighScores)(highScoresCanBeNull));
+        return ((HighScores)(Object)(highScoresCanBeNull));
         }
     
 
@@ -142,7 +142,7 @@ namespace AllBinary
             }
             recordStore = RecordStore.openRecordStore(this.getRecordId(this.abeClientInformation), true);
             RecordEnumeration recordEnum = recordStore.enumerateRecords(NullRecordFilter.NULL_RECORD_FILTER, NullRecordComparator.NULL_RECORD_COMPARATOR, true);
-            ScoreComparator scoreComparator = (((ScoreComparator)(this.recordComparatorInterface)));
+            ScoreComparator scoreComparator = (((ScoreComparator)(Object)(this.recordComparatorInterface)));
             HighScore bestHighScore = new HighScore(-1, "none", GameInfo.NONE, scoreComparator.getBestScore());
             int8[] recordAsBytes = null;
             ByteArrayInputStream byteArrayInputStream = null;
@@ -225,7 +225,7 @@ namespace AllBinary
                         int32 lastIndex = size;
                         for (int32 index = 0; index < size; index++)
                         {
-                            HighScore highScore = ((HighScore)(list.objectArray[index]));
+                            HighScore highScore = ((HighScore)(Object)(list.objectArray[index]));
                             if (this.recordComparatorInterface.compare(newHighScore.getAsBytes(), highScore.getAsBytes()) == RecordComparator.JStatic.PRECEDES)
                             {
                                 lastIndex = index;
@@ -294,7 +294,7 @@ namespace AllBinary
                 int32 size = list.size();
                 for (int32 index = 0; index < size; index++)
                 {
-                    HighScore highScore = ((HighScore)(list.objectArray[index]));
+                    HighScore highScore = ((HighScore)(Object)(list.objectArray[index]));
                     if (this.recordComparatorInterface.compare(newHighScore.getAsBytes(), highScore.getAsBytes()) == RecordComparator.JStatic.FOLLOWS)
                     {
                         this.logUtil.putF("Obtained a High Score", this, "isBestScore");
@@ -322,7 +322,7 @@ namespace AllBinary
         int32 size = list.size();
         for (int32 index = 0; index < size; index++)
         {
-            HighScore highScore = ((HighScore)(list.objectArray[index]));
+            HighScore highScore = ((HighScore)(Object)(list.objectArray[index]));
             stringBuffer.append_(highScore.getScoreString());
             stringBuffer.append_(CommonSeps.getInstance().COMMA_SEP);
         }

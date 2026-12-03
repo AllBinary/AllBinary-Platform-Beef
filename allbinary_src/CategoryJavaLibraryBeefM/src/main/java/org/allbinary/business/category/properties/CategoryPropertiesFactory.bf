@@ -28,28 +28,28 @@ namespace AllBinary
         public this(String name)
         {
             this.jfields_CategoryPropertiesFactory();
-        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(new CategoryProperties(name)));
+        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(new CategoryProperties(name)));
         }
     
 
         public this(Node node)
         {
             this.jfields_CategoryPropertiesFactory();
-        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(new CategoryProperties(node)));
+        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(new CategoryProperties(node)));
         }
     
 
         public this(HashMap categoryPropertiesHashMap)
         {
             this.jfields_CategoryPropertiesFactory();
-        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(new CategoryProperties(categoryPropertiesHashMap)));
+        this.categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(new CategoryProperties(categoryPropertiesHashMap)));
         }
     
 
         public virtual CategoryPropertiesInterface getInstance()
         {
         {
-            return ((CategoryPropertiesInterface)(this.categoryPropertiesInterface));
+            return ((CategoryPropertiesInterface)(Object)(this.categoryPropertiesInterface));
         }
         if (JR.jcatching)
         {

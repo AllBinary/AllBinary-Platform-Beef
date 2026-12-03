@@ -29,7 +29,7 @@ namespace AllBinary
         String instance = "ColorDeltaFactory";
         {
             logUtil.putF(commonStrings.START, instance, STATIC_BLOCK);
-            ColorDeltaFactory.cacheInterface = ((AutomaticCacheInterface)(CacheInterfaceFactory.getInstance(CacheTypeFactory.getInstance().CACHE, CachePolicyFactory.getInstance().THIRTY_MINUTES_TEN_THOUSAND_MAX)));
+            ColorDeltaFactory.cacheInterface = ((AutomaticCacheInterface)(Object)(CacheInterfaceFactory.getInstance(CacheTypeFactory.getInstance().CACHE, CachePolicyFactory.getInstance().THIRTY_MINUTES_TEN_THOUSAND_MAX)));
             logUtil.putF(commonStrings.END, instance, STATIC_BLOCK);
         }
         if (JR.jcatching)
@@ -55,7 +55,7 @@ namespace AllBinary
 
         public static ColorDelta getInstance(int32 rgb1, int32 rgb2)
         {
-        ColorDelta colorDelta = ((ColorDelta)(ColorDeltaFactory.cacheInterface.get(ColorDelta.getKey(rgb1, rgb2))));
+        ColorDelta colorDelta = ((ColorDelta)(Object)(ColorDeltaFactory.cacheInterface.get(ColorDelta.getKey(rgb1, rgb2))));
         if (colorDelta == null)
         {
             colorDelta = new ColorDelta(rgb1, rgb2);

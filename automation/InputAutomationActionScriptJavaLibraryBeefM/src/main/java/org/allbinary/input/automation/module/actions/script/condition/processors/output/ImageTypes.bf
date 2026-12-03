@@ -55,7 +55,7 @@ namespace AllBinary
         ImageTypes imageTypes = new ImageTypes();
         for (int32 index = 0; index < ((int32)anyType.Count); index++)
         {
-            InputImageType imageType = InputImageType.getInstance(((String)(anyType[index])));
+            InputImageType imageType = InputImageType.getInstance(((String)(Object)(anyType[index])));
             imageTypes.getVector().add(imageType);
         }
         return imageTypes;
@@ -74,7 +74,7 @@ namespace AllBinary
         int32 size = this.vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            InputImageType imageType = ((InputImageType)(this.vector.get(index)));
+            InputImageType imageType = ((InputImageType)(Object)(this.vector.get(index)));
             newNode.appendChild(ModDomHelper.createTextNode(document, ImageActionScriptOutputData.TYPE, imageType.getName()));
         }
         return newNode;
@@ -88,7 +88,7 @@ namespace AllBinary
         int32 size = this.vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            InputImageType imageType = ((InputImageType)(this.vector.get(index)));
+            InputImageType imageType = ((InputImageType)(Object)(this.vector.get(index)));
             stringBuffer.append_(imageType.getName());
             if (index < (size - 1))
             {

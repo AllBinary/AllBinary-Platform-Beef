@@ -99,7 +99,7 @@ namespace AllBinary
         public virtual Node toXmlNode(Document document)
         {
         Node node = document.createElement(HtmlMetasData.getInstance().NAME);
-        MetaValidation[] metaArray = ((MetaValidation[])(this.metaValidationVector.toArrayType(new MetaValidation[this.metaValidationVector.size()])));
+        MetaValidation[] metaArray = ((MetaValidation[])(Object)(this.metaValidationVector.toArrayType(new MetaValidation[this.metaValidationVector.size()])));
         int32 size = ((int32)metaArray.Count);
         for (int32 i = 0; i < size; i++)
         {

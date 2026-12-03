@@ -31,10 +31,10 @@ namespace AllBinary
 
         public static UserInterface getInstance(TransformInfoInterface transformInfoInterface)
         {
-        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(transformInfoInterface));
-        HttpServletRequest httpServletRequest = ((HttpServletRequest)(httpTransformInfoInterface.getPageContext().getRequest()));
+        TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(transformInfoInterface));
+        HttpServletRequest httpServletRequest = ((HttpServletRequest)(Object)(httpTransformInfoInterface.getPageContext().getRequest()));
         HashMap hashMap = new RequestParams(httpServletRequest).toHashMap();
-        String role = ((String)(httpTransformInfoInterface.getPropertiesHashMap().get(JString.toString(UserRoleData.NAME))));
+        String role = ((String)(Object)(httpTransformInfoInterface.getPropertiesHashMap().get(JString.toString(UserRoleData.NAME))));
         hashMap.put(JString.toString(UserRoleData.NAME), role);
         return CreateUserFactory.getInstance(hashMap);
         }
@@ -45,7 +45,7 @@ namespace AllBinary
         if (propertiesHashMap != null)
         {
             HashMap requestHashMap = new RequestParams(httpServletRequest).toHashMap();
-            String roleString = ((String)(propertiesHashMap.get(JString.toString(UserRoleData.NAME))));
+            String roleString = ((String)(Object)(propertiesHashMap.get(JString.toString(UserRoleData.NAME))));
             requestHashMap.put(JString.toString(UserRoleData.NAME), roleString);
             return CreateUserFactory.getInstance(requestHashMap);
         }

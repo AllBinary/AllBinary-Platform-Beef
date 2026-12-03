@@ -40,7 +40,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            UserEmailEventListenerInterface userEmailEventListenerInterface = ((UserEmailEventListenerInterface)(vector.get(index)));
+            UserEmailEventListenerInterface userEmailEventListenerInterface = ((UserEmailEventListenerInterface)(Object)(vector.get(index)));
             this.addListener(userEmailEventListenerInterface);
         }
         }
@@ -64,7 +64,7 @@ namespace AllBinary
         int32 size = this.emailVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            UserEmailEventListenerInterface emailEventListenerInterface = ((UserEmailEventListenerInterface)(this.emailVector.get(index)));
+            UserEmailEventListenerInterface emailEventListenerInterface = ((UserEmailEventListenerInterface)(Object)(this.emailVector.get(index)));
             emailEventListenerInterface.onEmailSendRequest(emailEvent);
         }
         }

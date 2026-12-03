@@ -79,7 +79,7 @@ namespace AllBinary
         GameKeyEvent gameKeyEvent = null;
         for (int32 index = list.size(); (--index) >= 0; )
         {
-            gameKeyEvent = ((GameKeyEvent)(list.objectArray[index]));
+            gameKeyEvent = ((GameKeyEvent)(Object)(list.objectArray[index]));
             if (gameKeyEvent.getSourceId() != 1)
             {
                 list.removeAt(index);

@@ -54,7 +54,7 @@ namespace AllBinary
         public void getFormData(HashMap storeHashMap)
         {
         this.logUtil.putF(this.commonStrings.START, this, "getFormData");
-        this.setContextConfigurationInterface(((ContextConfigurationInterface)(new ContextConfiguration(storeHashMap))));
+        this.setContextConfigurationInterface(((ContextConfigurationInterface)(Object)(new ContextConfiguration(storeHashMap))));
         }
     
 

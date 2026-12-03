@@ -20,7 +20,7 @@ namespace AllBinary
 
         static this()
         {
-            EmailQueueFactory.emailQueueInterface = ((EmailQueueInterface)(BasicEmailQueue.getInstance()));
+            EmailQueueFactory.emailQueueInterface = ((EmailQueueInterface)(Object)(BasicEmailQueue.getInstance()));
         }
     
 

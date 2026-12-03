@@ -107,7 +107,7 @@ namespace AllBinary
         {
             if (closeable != null)
             {
-                InputStream inputStream = (((InputStream)(closeable)));
+                InputStream inputStream = (((InputStream)(Object)(closeable)));
                 inputStream.close();
             }
             return true;

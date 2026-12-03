@@ -44,7 +44,7 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            GenericProfileDataWorkerType genericProfileDataWorkerType = ((GenericProfileDataWorkerType)(vector.get(index)));
+            GenericProfileDataWorkerType genericProfileDataWorkerType = ((GenericProfileDataWorkerType)(Object)(vector.get(index)));
             this.logUtil.putF(JR.cat("Adding Listener: ", JR.str(genericProfileDataWorkerType)), this, this.commonStrings.CONSTRUCTOR);
             if (JR.same(genericProfileDataWorkerType, GenericProfileDataWorkerType.COMPARISON))
             {
@@ -62,7 +62,7 @@ namespace AllBinary
         {
         this.logUtil.putF(this.commonStrings.START, this, this.PROCESS_DATA_WORKER_RESULTS);
         this.waitForDataWorkers();
-        J2SECacheInterface cacheInterface = ((J2SECacheInterface)(CapturedBufferedImagesCacheSingleton.getInstance()));
+        J2SECacheInterface cacheInterface = ((J2SECacheInterface)(Object)(CapturedBufferedImagesCacheSingleton.getInstance()));
         Object[] keyArray = cacheInterface.keySet().toArray();
         if (((int32)keyArray.Count) > 0)
         {
@@ -78,9 +78,9 @@ namespace AllBinary
                 int32 size = ((int32)actionNameArray.Count);
                 for (int32 index = 0; index < size; index++)
                 {
-                    String actionNameString = ((String)(actionNameArray[index]));
+                    String actionNameString = ((String)(Object)(actionNameArray[index]));
                     this.logUtil.putF(JR.cat("Processing Action: ", JR.str(actionNameString)), this, this.PROCESS_DATA_WORKER_RESULTS);
-                    GenericProfileAction genericProfileAction = ((GenericProfileAction)(hashMap.get(actionNameString)));
+                    GenericProfileAction genericProfileAction = ((GenericProfileAction)(Object)(hashMap.get(actionNameString)));
                     GenericProfileActionScript genericProfileActionScript = genericProfileAction.getGenericProfileActionScript();
                     BasicArrayList vector = genericProfileActionScript.getProfileActionConditionInterfaceVector();
                     CaptureWorkerUtil.processProfileActionConditions(vector, this.getFrame());

@@ -25,7 +25,7 @@ namespace AllBinary
 
         public static OpenGLESImage getOpenGLESImage(Image image)
         {
-        return ((OpenGLESImage)(image));
+        return ((OpenGLESImage)(Object)(image));
         }
     
 

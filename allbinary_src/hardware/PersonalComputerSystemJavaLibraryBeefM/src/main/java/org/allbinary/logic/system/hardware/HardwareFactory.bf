@@ -41,11 +41,11 @@ namespace AllBinary
             OperatingSystems operatingSystems = OperatingSystems.getInstance();
             if (JString.compareTo(os.getName(), operatingSystems.LINUX) == 0)
             {
-                return ((HardwareInterface)(new LinuxHardware()));
+                return ((HardwareInterface)(Object)(new LinuxHardware()));
             }
             else if (JString.indexOf(os.getName(), operatingSystems.WINDOWS) >= 0)
             {
-                return ((HardwareInterface)(new WindowsHardware()));
+                return ((HardwareInterface)(Object)(new WindowsHardware()));
             }
             { JR.Throw(new JException(JR.cat("No Hardware Imp for: ", JR.str(os.getName())))); return default; }
         }

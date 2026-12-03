@@ -54,9 +54,9 @@ namespace AllBinary
         
         this.aiVistor = visitor;
         this.artificialIntelligenceInterface = artificialIntelligenceInterface;
-        DirectionalCompositeInterface directionalCompositeInterface = ((DirectionalCompositeInterface)(this.getOwnerLayerInterface()));
+        DirectionalCompositeInterface directionalCompositeInterface = ((DirectionalCompositeInterface)(Object)(this.getOwnerLayerInterface()));
         this.directionalInterface = directionalCompositeInterface.getDirectionalInterface();
-        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+        VelocityInterfaceCompositeInterface velocityInterfaceCompositeInterface = ((VelocityInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
         this.velocityInterface = velocityInterfaceCompositeInterface.getVelocityProperties();
         DestroyedEventHandler.getInstance().addListenerInterface(this);
         this.init();
@@ -97,7 +97,7 @@ namespace AllBinary
         {
             return;
         }
-        TrackingEvent lastTrackingEvent = ((TrackingEvent)(this.list.removeAt(0)));
+        TrackingEvent lastTrackingEvent = ((TrackingEvent)(Object)(this.list.removeAt(0)));
         this.lastTrackingLayerInterface = lastTrackingEvent.getLayerInterface();
         AllBinaryLayer layerInterface = this.lastTrackingLayerInterface;
         AllBinaryLayer ownerLayerInterface = this.getOwnerLayerInterface();
@@ -118,7 +118,7 @@ namespace AllBinary
             {
                 this.directionOfTarget = directionFactory.UP;
             }
-            else if (yDistance < (-(this.MIN_DISTANCE)))
+            else if (yDistance < (-((this.MIN_DISTANCE))))
             {
                 this.directionOfTarget = directionFactory.DOWN;
             }
@@ -129,7 +129,7 @@ namespace AllBinary
             {
                 this.directionOfTarget = directionFactory.LEFT;
             }
-            else if (xDistance < (-(this.MIN_DISTANCE)))
+            else if (xDistance < (-((this.MIN_DISTANCE))))
             {
                 this.directionOfTarget = directionFactory.RIGHT;
             }

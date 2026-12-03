@@ -94,7 +94,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(this.basicItemData.ID, ((String)(updatedValues.get(this.basicItemData.ID))), updatedValues);
+        base.updateWhere(this.basicItemData.ID, ((String)(Object)(updatedValues.get(this.basicItemData.ID))), updatedValues);
         }
     
 

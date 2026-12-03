@@ -19,7 +19,7 @@ namespace AllBinary
         public HttpSession session;
     
 
-        public this(HashMap hashMap, PageContext pageContext) : this(hashMap, ((HttpServletRequest)(pageContext.getRequest())))
+        public this(HashMap hashMap, PageContext pageContext) : this(hashMap, ((HttpServletRequest)(Object)(pageContext.getRequest())))
         {
         
         }
@@ -32,7 +32,7 @@ namespace AllBinary
         this.session = request.getSession(true);
         if (this.getStoreName() == null)
         {
-            this.setStoreName(((String)(propertiesHashMap.get(StoreFrontData.getInstance().NAME))));
+            this.setStoreName(((String)(Object)(propertiesHashMap.get(StoreFrontData.getInstance().NAME))));
         }
         }
     
@@ -93,31 +93,31 @@ namespace AllBinary
 
         public virtual String getWebAppPath()
         {
-        return ((String)(this.session.getAttribute(GLOBALS2.WEBAPPPATH)));
+        return ((String)(Object)(this.session.getAttribute(GLOBALS2.WEBAPPPATH)));
         }
     
 
         public virtual String getUserName()
         {
-        return ((String)(this.session.getAttribute(UserData.USERNAME)));
+        return ((String)(Object)(this.session.getAttribute(UserData.USERNAME)));
         }
     
 
         public virtual String getPassword()
         {
-        return ((String)(this.session.getAttribute(UserData.PASSWORD)));
+        return ((String)(Object)(this.session.getAttribute(UserData.PASSWORD)));
         }
     
 
         public virtual String getPaymentMethod()
         {
-        return ((String)(this.session.getAttribute(JR.toString(PaymentGatewayData.NAME))));
+        return ((String)(Object)(this.session.getAttribute(JR.toString(PaymentGatewayData.NAME))));
         }
     
 
         public virtual String getAuthentication()
         {
-        return ((String)(this.session.getAttribute(WeblisketSessionData.AUTHENTICATED)));
+        return ((String)(Object)(this.session.getAttribute(WeblisketSessionData.AUTHENTICATED)));
         }
     
 
@@ -129,19 +129,19 @@ namespace AllBinary
 
         public virtual String getTimeout()
         {
-        return ((String)(this.session.getAttribute(WeblisketSessionData.TIMEOUT)));
+        return ((String)(Object)(this.session.getAttribute(WeblisketSessionData.TIMEOUT)));
         }
     
 
         public virtual String getStoreName()
         {
-        return ((String)(this.session.getAttribute(StoreFrontData.getInstance().NAME)));
+        return ((String)(Object)(this.session.getAttribute(StoreFrontData.getInstance().NAME)));
         }
     
 
         public virtual UserRole getRole()
         {
-        UserRole userRole = ((UserRole)(this.session.getAttribute(JR.toString(UserRoleData.NAME))));
+        UserRole userRole = ((UserRole)(Object)(this.session.getAttribute(JR.toString(UserRoleData.NAME))));
         if (userRole != null)
         {
             return UserRoleB.getRole(userRole.getBasicUserRole().getRole());
@@ -159,10 +159,10 @@ namespace AllBinary
         String basketName = storeFrontInterface.getBasketName();
         if (!(StringValidationUtil.getInstance().isEmpty(basketName)))
         {
-            OrderInterface orderInterface = ((OrderInterface)(this.session.getAttribute(basketName)));
+            OrderInterface orderInterface = ((OrderInterface)(Object)(this.session.getAttribute(basketName)));
             if (orderInterface == null)
             {
-                orderInterface = ((OrderInterface)(new Order(new Basket())));
+                orderInterface = ((OrderInterface)(Object)(new Order(new Basket())));
             }
             this.session.setAttribute(basketName, orderInterface);
             return orderInterface;

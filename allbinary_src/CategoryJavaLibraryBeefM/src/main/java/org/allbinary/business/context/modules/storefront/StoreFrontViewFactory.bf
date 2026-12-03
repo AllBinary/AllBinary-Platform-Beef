@@ -35,7 +35,7 @@ namespace AllBinary
         LogUtil logUtil = LogUtil.getInstance();
         {
             StoreFrontsEntity storeFronts = StoreFrontsEntityFactory.getInstance().getStoreFrontsEntityInstance();
-            return ((DomNodeInterface)(new StoreFrontView(storeFronts.getStoreFrontInterface(storeName))));
+            return ((DomNodeInterface)(Object)(new StoreFrontView(storeFronts.getStoreFrontInterface(storeName))));
         }
         if (JR.jcatching)
         {

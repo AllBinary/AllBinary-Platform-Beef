@@ -19,7 +19,7 @@ namespace AllBinary
         public GL2 gl11;
     
 
-        public this(GL gl) : this(gl, ((GL2)(gl)))
+        public this(GL gl) : this(gl, ((GL2)(Object)(gl)))
         {
         
         }

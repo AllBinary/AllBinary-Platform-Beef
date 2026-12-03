@@ -139,7 +139,7 @@ namespace AllBinary
 
         public void setAndRemove()
         {
-        this.string_ = ((String)(this.gameNotification.stringList.removeAt(0)));
+        this.string_ = ((String)(Object)(this.gameNotification.stringList.removeAt(0)));
         this.processor = this.setAndRemoveProcessor;
         }
     
@@ -156,14 +156,14 @@ namespace AllBinary
             iTime = 500;
         }
         this.timeDelayHelper.delay = iTime;
-        this.setBasicColorP(((BasicColor)(this.gameNotification.colorList.removeAt(0))));
+        this.setBasicColorP(((BasicColor)(Object)(this.gameNotification.colorList.removeAt(0))));
         }
     
 
         public void setNextUnremoveable()
         {
         int32 index = this.circularIndexUtil.getIndex();
-        this.string_ = ((String)(this.permanentGameNotification.stringList.objectArray[index]));
+        this.string_ = ((String)(Object)(this.permanentGameNotification.stringList.objectArray[index]));
         this.processor = this.nextUnremoveableProcessor;
         }
     
@@ -176,7 +176,7 @@ namespace AllBinary
         this.point.setY(this.getY());
         Object time = ((Object)(this.permanentGameNotification.timeList.objectArray[index]));
         this.timeDelayHelper.delay = JR.intValue(time) * 1000;
-        this.setBasicColorP(((BasicColor)(this.permanentGameNotification.colorList.objectArray[index])));
+        this.setBasicColorP(((BasicColor)(Object)(this.permanentGameNotification.colorList.objectArray[index])));
         this.circularIndexUtil.next();
         }
     

@@ -64,7 +64,7 @@ namespace AllBinary
         {
             String dynamicClass = JR.getClass(this.anyType);
             Method method = dynamicClass.getMethod(this.METHOD_CALL_GET_HOST_NAME, null);
-            String result = ((String)(method.invoke(this.anyType, null)));
+            String result = ((String)(Object)(method.invoke(this.anyType, null)));
             return result;
         }
         if (JR.jcatching)

@@ -32,7 +32,7 @@ namespace AllBinary
         int32 size = ((int32)childArray.Count);
         for (int32 i = 0; i < size; i++)
         {
-            CategoryInterface childCategoryInterface = ((CategoryInterface)(childArray[i]));
+            CategoryInterface childCategoryInterface = ((CategoryInterface)(Object)(childArray[i]));
             Node childCategoryNode = new CategoriesView(childCategoryInterface).toXmlNode(document);
             node.appendChild(childCategoryNode);
         }

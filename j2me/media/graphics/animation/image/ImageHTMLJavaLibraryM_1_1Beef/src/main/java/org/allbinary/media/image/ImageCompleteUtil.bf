@@ -50,8 +50,8 @@ namespace AllBinary
 
         public virtual bool isReady(Image image, String name, TimeDelayHelper timeDelayHelper)
         {
-        PlaynImage playnImage = ((PlaynImage)(image));
-        Image playnCoreImage = ((Image)(playnImage.getImage()));
+        PlaynImage playnImage = ((PlaynImage)(Object)(image));
+        Image playnCoreImage = ((Image)(Object)(playnImage.getImage()));
         if ((!(playnCoreImage.isReady())) || ((playnCoreImage.width() + playnCoreImage.height()) <= 0))
         {
             this.handleTimeout(name);

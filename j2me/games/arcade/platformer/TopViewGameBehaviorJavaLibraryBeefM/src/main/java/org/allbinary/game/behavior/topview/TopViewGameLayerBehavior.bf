@@ -70,7 +70,7 @@ namespace AllBinary
         {
             if (this.gravityActionIndex < this.maxGravityActionIndex)
             {
-                int32 acceleration2 = (-(acceleration.getForward())) * accelerationMultiplier;
+                int32 acceleration2 = (-((acceleration.getForward()))) * accelerationMultiplier;
                 velocityProperties.getVelocityYBasicDecimalP().addint(acceleration2);
                 velocityProperties.limitXYToForwardAndReverseMaxVelocity();
                 this.gravityActionIndex++;

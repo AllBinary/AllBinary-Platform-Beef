@@ -70,9 +70,9 @@ namespace AllBinary
 
         public virtual void setAlpha2(Image originalImage, Image image, int32 imageIndex, float alpha)
         {
-        PlaynImage htmlImage = ((PlaynImage)(image));
-        CanvasImage canvasImage = ((CanvasImage)(htmlImage.getImage()));
-        Image originalPlaynImage = ((Image)((((PlaynImage)(originalImage))).getImage()));
+        PlaynImage htmlImage = ((PlaynImage)(Object)(image));
+        CanvasImage canvasImage = ((CanvasImage)(Object)(htmlImage.getImage()));
+        Image originalPlaynImage = ((Image)(Object)((((PlaynImage)(Object)(originalImage))).getImage()));
         Canvas canvas = canvasImage.canvas();
         canvas.clear();
         canvas.setAlpha(alpha);
@@ -84,8 +84,8 @@ namespace AllBinary
         {
         float alphaF = alpha;
         float alphaFloat = alphaF / 255;
-        PlaynImage htmlImage = ((PlaynImage)(image));
-        CanvasImage canvasImage = ((CanvasImage)(htmlImage.getImage()));
+        PlaynImage htmlImage = ((PlaynImage)(Object)(image));
+        CanvasImage canvasImage = ((CanvasImage)(Object)(htmlImage.getImage()));
         Canvas canvas = canvasImage.canvas();
         canvas.setAlpha(alphaFloat);
         }
@@ -107,7 +107,7 @@ namespace AllBinary
 
         public virtual void handleImage(Image[] imageArray, int32 index, Image image)
         {
-        Image image3 = ((Image)((((PlaynImage)(image))).getImage()));
+        Image image3 = ((Image)(Object)((((PlaynImage)(Object)(image))).getImage()));
         if (image3 != null)
         {
             if ((image3.isReady() || ((image3.width() + image3.height()) <= 0)) || (JR.sameString(image.getName(), this.resourceCallbackStrings.FROM_DATA)))

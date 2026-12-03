@@ -43,13 +43,13 @@ namespace AllBinary
         public this(HashMap payment)
         {
             this.jfields_Payment();
-        this.name = ((String)(payment.get(PaymentData.NAME)));
-        this.type = ((String)(payment.get(PaymentData.TYPE)));
-        this.expiration = ((String)(payment.get(PaymentData.EXPIRATION)));
-        this.encryption = ((String)(payment.get(EntryData.getInstance().ENCRYPTION)));
-        this.number = ((String)(new SuperCrypt(JR.intValue(JR.boxInteger(this.encryption))).decrypt(((String)(payment.get(PaymentData.NUMBER))))));
-        this.id = ((String)(payment.get(PaymentData.ID)));
-        String def = ((String)(payment.get(EntryData.getInstance().DEFAULT)));
+        this.name = ((String)(Object)(payment.get(PaymentData.NAME)));
+        this.type = ((String)(Object)(payment.get(PaymentData.TYPE)));
+        this.expiration = ((String)(Object)(payment.get(PaymentData.EXPIRATION)));
+        this.encryption = ((String)(Object)(payment.get(EntryData.getInstance().ENCRYPTION)));
+        this.number = ((String)(Object)(new SuperCrypt(JR.intValue(JR.boxInteger(this.encryption))).decrypt(((String)(Object)(payment.get(PaymentData.NUMBER))))));
+        this.id = ((String)(Object)(payment.get(PaymentData.ID)));
+        String def = ((String)(Object)(payment.get(EntryData.getInstance().DEFAULT)));
         if ((def != null) && (JString.compareTo(def, EntryData.getInstance().DEFAULT) == 0))
         {
             this.isDefault = true;
@@ -58,16 +58,16 @@ namespace AllBinary
         {
             this.isDefault = false;
         }
-        this.tenderType = ((String)(payment.get(PaymentData.TENDERTYPE)));
-        this.transactionType = ((String)(payment.get(PaymentData.TRANSACTIONTYPE)));
-        this.aba = ((String)(payment.get(PaymentData.ABA)));
-        this.account = ((String)(payment.get(PaymentData.ACCOUNT)));
-        this.accountType = ((String)(payment.get(PaymentData.ACCOUNTTYPE)));
-        this.authorizationCode = ((String)(payment.get(PaymentData.AUTHORIZATIONCODE)));
-        this.checkNumber = ((String)(payment.get(PaymentData.CHECKNUMBER)));
-        this.checkType = ((String)(payment.get(PaymentData.CHECKTYPE)));
-        this.driversLicense = ((String)(payment.get(PaymentData.DRIVERSLICENSE)));
-        this.magneticInkCheckReader = ((String)(payment.get(PaymentData.MAGNETICINKCHECKREADER)));
+        this.tenderType = ((String)(Object)(payment.get(PaymentData.TENDERTYPE)));
+        this.transactionType = ((String)(Object)(payment.get(PaymentData.TRANSACTIONTYPE)));
+        this.aba = ((String)(Object)(payment.get(PaymentData.ABA)));
+        this.account = ((String)(Object)(payment.get(PaymentData.ACCOUNT)));
+        this.accountType = ((String)(Object)(payment.get(PaymentData.ACCOUNTTYPE)));
+        this.authorizationCode = ((String)(Object)(payment.get(PaymentData.AUTHORIZATIONCODE)));
+        this.checkNumber = ((String)(Object)(payment.get(PaymentData.CHECKNUMBER)));
+        this.checkType = ((String)(Object)(payment.get(PaymentData.CHECKTYPE)));
+        this.driversLicense = ((String)(Object)(payment.get(PaymentData.DRIVERSLICENSE)));
+        this.magneticInkCheckReader = ((String)(Object)(payment.get(PaymentData.MAGNETICINKCHECKREADER)));
         }
     
 

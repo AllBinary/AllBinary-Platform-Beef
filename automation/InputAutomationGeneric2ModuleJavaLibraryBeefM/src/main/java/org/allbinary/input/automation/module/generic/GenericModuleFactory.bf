@@ -32,9 +32,9 @@ namespace AllBinary
 
         public override RunnableInterface getInstance()
         {
-        GenericProfile genericProfile = (((GenericModuleConfigurationJPanel)(this.getConfigurationJPanel()))).getSelectedGenericProfile();
-        InputAutomationActionInterface inputAutomationActionInterface = ((InputAutomationActionInterface)(new GenericInputAutomationAction()));
-        return ((RunnableInterface)(new GenericInputAutomationWorker(inputAutomationActionInterface, genericProfile, new NoMotionRectangleConstraints(), new NoImageComparatorConstraints())));
+        GenericProfile genericProfile = (((GenericModuleConfigurationJPanel)(Object)(this.getConfigurationJPanel()))).getSelectedGenericProfile();
+        InputAutomationActionInterface inputAutomationActionInterface = ((InputAutomationActionInterface)(Object)(new GenericInputAutomationAction()));
+        return ((RunnableInterface)(Object)(new GenericInputAutomationWorker(inputAutomationActionInterface, genericProfile, new NoMotionRectangleConstraints(), new NoImageComparatorConstraints())));
         }
     }
 }

@@ -45,7 +45,7 @@ namespace AllBinary
         public virtual StoreWorkFlowInterface getInstance(AbeClientInformationInterface abeClientInformation, HashMap propertiesHashMap, PageContext pageContext)
         {
         {
-            String workFlowClassName = ((String)(propertiesHashMap.get(DynamicObjectData.NAME)));
+            String workFlowClassName = ((String)(Object)(propertiesHashMap.get(DynamicObjectData.NAME)));
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPERFACTORY))
             {
                 StringMaker stringBuffer = new StringMaker();
@@ -62,14 +62,14 @@ namespace AllBinary
             classes[1] = AbeFactory.getInstance().getClass(abeClientInformation, "javax.servlet.jsp.PageContext");
             params_[0] = ((Object)(propertiesHashMap));
             params_[1] = ((Object)(pageContext));
-            return ((StoreWorkFlowInterface)(AbeFactory.getInstance().getInstance(abeClientInformation, workFlowClassName, classes, params_)));
+            return ((StoreWorkFlowInterface)(Object)(AbeFactory.getInstance().getInstance(abeClientInformation, workFlowClassName, classes, params_)));
         }
         if (JR.jcatching)
         {
             LicensingException e = (LicensingException)(JR.jcaught);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPERFACTORYERROR))
             {
-                String workFlowClassName = ((String)(propertiesHashMap.get(DynamicObjectData.NAME)));
+                String workFlowClassName = ((String)(Object)(propertiesHashMap.get(DynamicObjectData.NAME)));
                 StringMaker stringBuffer = new StringMaker();
                 stringBuffer.append_("Error Creating WorkFlow: ");
                 stringBuffer.append_(workFlowClassName);
@@ -85,7 +85,7 @@ namespace AllBinary
             JException e = (JException)(JR.jcaught);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPERFACTORYERROR))
             {
-                String workFlowClassName = ((String)(propertiesHashMap.get(DynamicObjectData.NAME)));
+                String workFlowClassName = ((String)(Object)(propertiesHashMap.get(DynamicObjectData.NAME)));
                 StringMaker stringBuffer = new StringMaker();
                 stringBuffer.append_("Error Creating WorkFlow: ");
                 stringBuffer.append_(workFlowClassName);

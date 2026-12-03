@@ -43,7 +43,7 @@ namespace AllBinary
         {
         if (this.list.size() > 0)
         {
-            return ((BasicArrayList)(this.list.removeAt(0)));
+            return ((BasicArrayList)(Object)(this.list.removeAt(0)));
         }
         else
         {
@@ -56,7 +56,7 @@ namespace AllBinary
         {
         for (int32 index = list.size() - 1; index >= 0; index--)
         {
-            BasicGeographicMapExtractedPathCacheFactory.getInstance().release(((BasicArrayList)(list.get(index))));
+            BasicGeographicMapExtractedPathCacheFactory.getInstance().release(((BasicArrayList)(Object)(list.get(index))));
         }
         list.clear();
         this.list.add(list);

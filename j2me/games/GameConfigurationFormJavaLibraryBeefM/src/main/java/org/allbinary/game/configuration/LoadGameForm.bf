@@ -95,7 +95,7 @@ namespace AllBinary
         {
         if (this.areChoices)
         {
-            ChoiceGroup choiceGroup = ((ChoiceGroup)(this.get(0)));
+            ChoiceGroup choiceGroup = ((ChoiceGroup)(Object)(this.get(0)));
             return choiceGroup.getSelectedIndex();
         }
         else
@@ -109,7 +109,7 @@ namespace AllBinary
         {
         if (this.areChoices)
         {
-            ChoiceGroup choiceGroup = ((ChoiceGroup)(this.get(0)));
+            ChoiceGroup choiceGroup = ((ChoiceGroup)(Object)(this.get(0)));
             int32 value = JInteger.valueOf(choiceGroup.getString(choiceGroup.getSelectedIndex())).intValue();
             return value;
         }

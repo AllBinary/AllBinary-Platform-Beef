@@ -25,7 +25,7 @@ namespace AllBinary
 
         public static TransformDocumentInterface getInstance(PageContext pageContext, WeblisketSession weblisketSession)
         {
-        return ((TransformDocumentInterface)(new TransformHttpRequestDocument(pageContext, weblisketSession)));
+        return ((TransformDocumentInterface)(Object)(new TransformHttpRequestDocument(pageContext, weblisketSession)));
         }
     }
 }

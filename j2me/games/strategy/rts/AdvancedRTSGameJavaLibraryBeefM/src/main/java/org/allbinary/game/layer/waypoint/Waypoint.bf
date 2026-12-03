@@ -42,7 +42,7 @@ namespace AllBinary
         public override void setAllBinaryGameLayerManager(AllBinaryGameLayerManager allBinaryGameLayerManager)
         {
         base.setAllBinaryGameLayerManager(allBinaryGameLayerManager);
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(allBinaryGameLayerManager));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(allBinaryGameLayerManager));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         AllBinaryTiledLayer tiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
         if (!JR.same(this.paths, this.basicArrayListUtil.NULL_ARRAY_OF_ARRAY))
@@ -91,12 +91,12 @@ namespace AllBinary
 
         public virtual GeographicMapCellPosition getEndGeographicMapCellPosition(GeographicMapCellPosition startGeographicMapCellPosition)
         {
-        GeographicMapCellPosition endGeographicMapCellPosition = ((GeographicMapCellPosition)(this.basicArrayListUtil.getRandom(this.endList)));
+        GeographicMapCellPosition endGeographicMapCellPosition = ((GeographicMapCellPosition)(Object)(this.basicArrayListUtil.getRandom(this.endList)));
         if (JR.same(startGeographicMapCellPosition, endGeographicMapCellPosition))
         {
             for (int32 index = this.endList.size() - 1; index >= 0; index--)
             {
-                endGeographicMapCellPosition = ((GeographicMapCellPosition)(this.endList.get(index)));
+                endGeographicMapCellPosition = ((GeographicMapCellPosition)(Object)(this.endList.get(index)));
                 if (!JR.same(startGeographicMapCellPosition, endGeographicMapCellPosition))
                 {
                     break;
@@ -129,11 +129,11 @@ namespace AllBinary
                 { JR.Throw(new JException(JR.cat("Start should not be End: ", JR.str(this.endList.size())))); return default; }
             }
         }
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.allBinaryGameLayerManagerP));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.allBinaryGameLayerManagerP));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
-        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(geographicMapInterface));
+        RaceTrackGeographicMap raceTrackGeographicMap = ((RaceTrackGeographicMap)(Object)(geographicMapInterface));
         GeographicMapCellTypeFactory raceTrackGeographicMapCellTypeFactory = raceTrackGeographicMap.getGeographicMapCellTypeFactory();
-        CustomMapGenerator customMapGenerator = ((CustomMapGenerator)(raceTrackGeographicMap.getCustomMapGenerator()));
+        CustomMapGenerator customMapGenerator = ((CustomMapGenerator)(Object)(raceTrackGeographicMap.getCustomMapGenerator()));
         customMapGenerator.copyMapIntoCustomMap();
         int32[][] customMapArray = customMapGenerator.getCustomMapArray();
         customMapArray[startGeographicMapCellPosition.getRow()][startGeographicMapCellPosition.getColumn()] = raceTrackGeographicMapCellTypeFactory.getStartType();
@@ -188,10 +188,10 @@ namespace AllBinary
         int32 size = this.getConnectedWaypointList().size();
         if (size > 0)
         {
-            UnitWaypointBehavior unitWaypointBehavior = ((UnitWaypointBehavior)(unitLayer.getWaypointBehavior()));
+            UnitWaypointBehavior unitWaypointBehavior = ((UnitWaypointBehavior)(Object)(unitLayer.getWaypointBehavior()));
             while (this.getConnectedWaypointList().size() > 0)
             {
-                CollidableDestroyableDamageableLayer rtsLayer = ((CollidableDestroyableDamageableLayer)(this.getConnectedWaypointList().get(0)));
+                CollidableDestroyableDamageableLayer rtsLayer = ((CollidableDestroyableDamageableLayer)(Object)(this.getConnectedWaypointList().get(0)));
                 if (rtsLayer.isDestroyed())
                 {
                     this.getConnectedWaypointList().remove(rtsLayer);

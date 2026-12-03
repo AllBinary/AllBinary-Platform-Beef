@@ -44,7 +44,7 @@ namespace AllBinary
         {
             GameStateFactory.instance = new GameStateFactory();
         }
-        return ((GameStateFactory)(GameStateFactory.instance));
+        return ((GameStateFactory)(Object)(GameStateFactory.instance));
         }
     
 

@@ -45,11 +45,11 @@ namespace AllBinary
 
         public void setData(HashMap itemHashMap)
         {
-        this.group = ((String)(itemHashMap.get(ShippingMethodData.GROUP)));
-        this.tax = ((String)(itemHashMap.get(OrderHistoryData.TAX)));
-        this.shippingType = ((String)(itemHashMap.get(ShippingMethodData.NAME)));
-        this.shippingCost = ((String)(itemHashMap.get(ShippingMethodData.COST)));
-        this.shippedDate = ((String)(itemHashMap.get(OrderHistoryData.SHIPPEDDATE)));
+        this.group = ((String)(Object)(itemHashMap.get(ShippingMethodData.GROUP)));
+        this.tax = ((String)(Object)(itemHashMap.get(OrderHistoryData.TAX)));
+        this.shippingType = ((String)(Object)(itemHashMap.get(ShippingMethodData.NAME)));
+        this.shippingCost = ((String)(Object)(itemHashMap.get(ShippingMethodData.COST)));
+        this.shippedDate = ((String)(Object)(itemHashMap.get(OrderHistoryData.SHIPPEDDATE)));
         itemHashMap.put(StreetAddressData.NAME, itemHashMap.get(ShippingAddressData.NAME));
         itemHashMap.put(StreetAddressData.STREET, itemHashMap.get(ShippingAddressData.STREET));
         itemHashMap.put(StreetAddressData.CITY, itemHashMap.get(ShippingAddressData.CITY));

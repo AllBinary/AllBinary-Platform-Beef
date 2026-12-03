@@ -63,18 +63,18 @@ namespace AllBinary
             this.logUtil.putF(JR.toString(new StringMaker().append_(CommonLabels.getInstance().ITEM_LABEL).append_(itemLabel)), this, "itemStateChanged");
             if ((item is GameConfigurationGauge))
             {
-                GameConfigurationUtil.getInstance().change(this.gameOptionsForm, ((GameConfigurationGauge)(item)));
+                GameConfigurationUtil.getInstance().change(this.gameOptionsForm, ((GameConfigurationGauge)(Object)(item)));
             }
             else if ((item is ChoiceGroup))
             {
                 GameFeatureUtil gameFeatureUtil = GameFeatureUtil.getInstance();
                 if (gameFeatureUtil.isExclusive(itemLabel))
                 {
-                    gameFeatureUtil.updateExclusiveForChoiceGroup(((ChoiceGroup)(item)));
+                    gameFeatureUtil.updateExclusiveForChoiceGroup(((ChoiceGroup)(Object)(item)));
                 }
                 else
                 {
-                    gameFeatureUtil.updateMultiple(((ChoiceGroup)(item)));
+                    gameFeatureUtil.updateMultiple(((ChoiceGroup)(Object)(item)));
                 }
             }
         }

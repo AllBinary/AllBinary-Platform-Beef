@@ -43,7 +43,7 @@ namespace AllBinary
         {
         if (this.list.size() > 0)
         {
-            return ((BasicArrayList)(this.list.removeAt(0)));
+            return ((BasicArrayList)(Object)(this.list.removeAt(0)));
         }
         else
         {

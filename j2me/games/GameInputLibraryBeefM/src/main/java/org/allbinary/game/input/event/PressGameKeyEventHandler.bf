@@ -70,8 +70,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                PlayerGameInput playerGameInput = ((PlayerGameInput)(this.list.objectArray[index]));
-                playerGameInput.onPressGameKeyEvent(((GameKeyEvent)(eventObject)));
+                PlayerGameInput playerGameInput = ((PlayerGameInput)(Object)(this.list.objectArray[index]));
+                playerGameInput.onPressGameKeyEvent(((GameKeyEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -85,8 +85,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        PressGameKeyEventListenerInterface pressGameKeyEventListenerInterface = (((PressGameKeyEventListenerInterface)(eventListenerInterface)));
-        pressGameKeyEventListenerInterface.onPressGameKeyEvent(((GameKeyEvent)(eventObject)));
+        PressGameKeyEventListenerInterface pressGameKeyEventListenerInterface = (((PressGameKeyEventListenerInterface)(Object)(eventListenerInterface)));
+        pressGameKeyEventListenerInterface.onPressGameKeyEvent(((GameKeyEvent)(Object)(eventObject)));
         }
     }
 }

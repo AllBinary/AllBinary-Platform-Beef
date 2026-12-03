@@ -52,7 +52,7 @@ namespace AllBinary
         int32 size = subStoreVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            String subStore = ((String)(subStoreVector.get(index)));
+            String subStore = ((String)(Object)(subStoreVector.get(index)));
             BasicArrayList substoreKeywords = inventoryColumnUtil.getColumnWhereLike(this.inventory, JR.cat(JR.str(AbPathData.getInstance().SEPARATOR), JR.str(subStore)), this.basicItemData.CATEGORY);
             keywords.addAllList(substoreKeywords);
         }
@@ -146,8 +146,8 @@ namespace AllBinary
         for (int32 index = 0; index < size; index++)
         {
             BasicArrayList insertVector = new BasicArrayListD();
-            String keywordData = ((String)(keywordArray[index]));
-            String fileName = ((String)(keywordFilenameHashMap.get(keywordData)));
+            String keywordData = ((String)(Object)(keywordArray[index]));
+            String fileName = ((String)(Object)(keywordFilenameHashMap.get(keywordData)));
             insertVector.add(storeFront.getName());
             insertVector.add(keywordData);
             insertVector.add(fileName);
@@ -186,7 +186,7 @@ namespace AllBinary
             BasicArrayList vector = inventorySearchUtil.getBasicItemIdColumn(this.searchRequest);
             for (int32 index = 0; index < size; index++)
             {
-                String keywordData = ((String)(keywordArray[index]));
+                String keywordData = ((String)(Object)(keywordArray[index]));
                 if (JString.length(keywordData) > 1)
                 {
                     this.create(keywordData, keywordFilenameHashMap, vector, staticPath);
@@ -228,7 +228,7 @@ namespace AllBinary
                     int32 size = storeFrontVector.size();
                     for (int32 index = 0; index < size; index++)
                     {
-                        storeName = ((String)(storeFrontVector.get(index)));
+                        storeName = ((String)(Object)(storeFrontVector.get(index)));
                         this.searchRequest.setStoreFront(this.storeFronts.getStoreFrontInterface(storeName));
                         stringBuffer.append_(this.generateAll());
                         stringBuffer.append_("<br />");

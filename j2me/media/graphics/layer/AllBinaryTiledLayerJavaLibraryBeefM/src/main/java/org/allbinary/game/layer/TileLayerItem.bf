@@ -43,25 +43,25 @@ namespace AllBinary
         }
     
 
-        public override int32 getMinContentHeight()
+        public virtual int32 getMinContentHeight()
         {
         return this.tiledLayer.getHeight();
         }
     
 
-        public override int32 getMinContentWidth()
+        public virtual int32 getMinContentWidth()
         {
         return this.tiledLayer.getWidth();
         }
     
 
-        public override int32 getPrefContentHeight(int32 width)
+        public virtual int32 getPrefContentHeight(int32 width)
         {
         return this.tiledLayer.getHeight();
         }
     
 
-        public override int32 getPrefContentWidth(int32 height)
+        public virtual int32 getPrefContentWidth(int32 height)
         {
         return this.tiledLayer.getWidth();
         }

@@ -27,7 +27,7 @@ namespace AllBinary
         {
         if (hashMap != null)
         {
-            String roleString = ((String)(hashMap.get(JString.toString(UserRoleData.NAME))));
+            String roleString = ((String)(Object)(hashMap.get(JString.toString(UserRoleData.NAME))));
             if (!(StringValidationUtil.getInstance().isEmpty(roleString)))
             {
                 UserRole role = UserRoleB.getRole(roleString);

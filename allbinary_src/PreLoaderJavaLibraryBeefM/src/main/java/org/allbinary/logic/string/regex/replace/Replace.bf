@@ -73,8 +73,8 @@ namespace AllBinary
         int32 size = ((int32)keyArray.Count);
         for (int32 index2 = 0; index2 < size; index2++)
         {
-            keys = ((String[])(keyArray[index2]));
-            values = ((String[])(this.hashMap.get(keys)));
+            keys = ((String[])(Object)(keyArray[index2]));
+            values = ((String[])(Object)(this.hashMap.get(keys)));
             int64 foundTotal = 0;
             int32 index = 0;
             String nextKey = null;
@@ -148,8 +148,8 @@ namespace AllBinary
         int32 size = ((int32)keyArray.Count);
         for (int32 index2 = 0; index2 < size; index2++)
         {
-            key = ((String)(keyArray[index2]));
-            value = ((String)(this.hashMap.get(key)));
+            key = ((String)(Object)(keyArray[index2]));
+            value = ((String)(Object)(this.hashMap.get(key)));
             int32 index = 0;
             while (index < JString.length(replace))
             {

@@ -43,9 +43,9 @@ namespace AllBinary
         DropLayerInterface dropLayerInterface = null;
         for (int32 index = 0; index < size; index++)
         {
-            layerInterface = ((AllBinaryLayer)(list.objectArray[index]));
-            dropLayerInterface = ((DropLayerInterface)(layerInterface));
-            layerInterface = ((AllBinaryLayer)(dropLayerInterface.getDroppedLayer()));
+            layerInterface = ((AllBinaryLayer)(Object)(list.objectArray[index]));
+            dropLayerInterface = ((DropLayerInterface)(Object)(layerInterface));
+            layerInterface = ((AllBinaryLayer)(Object)(dropLayerInterface.getDroppedLayer()));
             allBinaryLayerManager.append_(layerInterface);
         }
         list.clear();

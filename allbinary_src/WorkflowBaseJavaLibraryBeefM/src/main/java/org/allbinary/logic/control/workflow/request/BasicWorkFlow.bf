@@ -45,17 +45,17 @@ namespace AllBinary
         WeblisketSession weblisketSession = new WeblisketSession(hashMap, pageContext);
         this.storeName = weblisketSession.getStoreName();
         HashMap requestHashMap = new RequestParams(pageContext).toHashMap();
-        this.workFlowName = ((String)(requestHashMap.get(WorkFlowData.getInstance().NAME)));
-        this.workFlowDoc = DomDocumentHelper.create(((String)(requestHashMap.get(WorkFlowData.getInstance().DATA))));
+        this.workFlowName = ((String)(Object)(requestHashMap.get(WorkFlowData.getInstance().NAME)));
+        this.workFlowDoc = DomDocumentHelper.create(((String)(Object)(requestHashMap.get(WorkFlowData.getInstance().DATA))));
         }
     
 
         public this(HashMap hashMap)
         {
             this.jfields_BasicWorkFlow();
-        this.workFlowName = ((String)(hashMap.get(WorkFlowData.getInstance().NAME)));
-        this.storeName = ((String)(hashMap.get(StoreFrontData.getInstance().NAME)));
-        this.workFlowDoc = DomDocumentHelper.create(((String)(hashMap.get(WorkFlowData.getInstance().DATA))));
+        this.workFlowName = ((String)(Object)(hashMap.get(WorkFlowData.getInstance().NAME)));
+        this.storeName = ((String)(Object)(hashMap.get(StoreFrontData.getInstance().NAME)));
+        this.workFlowDoc = DomDocumentHelper.create(((String)(Object)(hashMap.get(WorkFlowData.getInstance().DATA))));
         }
     
 
@@ -114,8 +114,8 @@ namespace AllBinary
             int32 size = ((int32)nameArray.Count);
             for (int32 index = 0; index < size; index++)
             {
-                String name = ((String)(nameArray[index]));
-                String value = ((String)(hashMap.get(name)));
+                String name = ((String)(Object)(nameArray[index]));
+                String value = ((String)(Object)(hashMap.get(name)));
                 node.appendChild(ModDomHelper.createNameValueNodes(document, name, value));
             }
             return node;

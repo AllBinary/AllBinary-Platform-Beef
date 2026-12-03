@@ -94,7 +94,7 @@ namespace AllBinary
         public override void previousRotation()
         {
         base.previousRotation();
-        this.matrix.setRotate(((float)(-(this.increment))), ((float)(this.halfWidth)), ((float)(this.halfHeight)));
+        this.matrix.setRotate(((float)(-((this.increment)))), ((float)(this.halfWidth)), ((float)(this.halfHeight)));
         this.updateImage();
         }
     

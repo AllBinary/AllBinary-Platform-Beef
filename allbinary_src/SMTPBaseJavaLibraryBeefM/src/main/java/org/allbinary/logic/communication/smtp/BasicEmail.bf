@@ -28,7 +28,7 @@ namespace AllBinary
 
         public virtual Email getEmail()
         {
-        return ((Email)(this.email.getEmail()));
+        return ((Email)(Object)(this.email.getEmail()));
         }
     
 

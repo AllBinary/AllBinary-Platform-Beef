@@ -51,7 +51,7 @@ namespace AllBinary
             hashtable.put(RemoteHighScoresData.getInstance().SCORE, JLong.toString(highScore.getScore()));
             if (XmlRpcAbeClient.isOnline)
             {
-                ABHashtable resultHashtable = ((ABHashtable)(new XmlRpcRemoteHighScoresClient(abeClientInformation, "highscoresubmissionservicessl.php", "HighScoreSubmissionService.process").get(hashtable, this.noCrypt)));
+                ABHashtable resultHashtable = ((ABHashtable)(Object)(new XmlRpcRemoteHighScoresClient(abeClientInformation, "highscoresubmissionservicessl.php", "HighScoreSubmissionService.process").get(hashtable, this.noCrypt)));
                 remoteHighScores.update(resultHashtable);
             }
         }

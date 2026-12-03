@@ -30,7 +30,7 @@ namespace AllBinary
         {
             this.jfields_CompoundTransform();
         
-        this.setURIResolver(((URIResolver)(new StoreUriResolver(this.getTransformInfoInterface(), ((BasicUriResolver)(this.getURIResolver()))))));
+        this.setURIResolver(((URIResolver)(Object)(new StoreUriResolver(this.getTransformInfoInterface(), ((BasicUriResolver)(Object)(this.getURIResolver()))))));
         CompoundContextTransformInfoObjectConfig objectConfig = new CompoundContextTransformInfoObjectConfig(this.abeClientInformation, this.getTransformInfoInterface(), this.getTransformInfoInterface().getObjectConfigInterface().toXmlDoc());
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
         {

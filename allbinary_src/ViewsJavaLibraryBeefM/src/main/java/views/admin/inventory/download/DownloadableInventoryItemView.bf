@@ -41,7 +41,7 @@ namespace AllBinary
         {
             this.jfields_DownloadableInventoryItemView();
         
-        this.request = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        this.request = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         this.getFormData();
         }
     
@@ -50,7 +50,7 @@ namespace AllBinary
         {
             this.jfields_DownloadableInventoryItemView();
         
-        this.request = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        this.request = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         }
     
 
@@ -63,7 +63,7 @@ namespace AllBinary
         public void getFormData()
         {
         this.setRequestHashMap(new MultipartRequestParams(this.request).toHashMap());
-        this.id = ((String)(this.getRequestHashMap().get(this.basicItemData.ID)));
+        this.id = ((String)(Object)(this.getRequestHashMap().get(this.basicItemData.ID)));
         }
     
 

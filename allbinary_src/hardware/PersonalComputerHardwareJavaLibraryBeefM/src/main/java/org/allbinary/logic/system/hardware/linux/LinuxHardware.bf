@@ -119,7 +119,7 @@ namespace AllBinary
                 BasicArrayList fileVector = SubDirectory.getInstance().search(filePath, AbFile.createAbFile(FilePathData.getInstance().PATH_START));
                 if (!(fileVector.isEmpty()))
                 {
-                    AbFile file = ((AbFile)(fileVector.get(0)));
+                    AbFile file = ((AbFile)(Object)(fileVector.get(0)));
                     lineNumberReader = new LineNumberReader(new FileReader(file.getPath()));
                 }
                 if (lineNumberReader == null)
@@ -184,73 +184,73 @@ namespace AllBinary
 
         public virtual MediaInterface getMultimedia(int32 index)
         {
-        return ((MediaInterface)(this.multimediaInterfaceVector.get(index)));
+        return ((MediaInterface)(Object)(this.multimediaInterfaceVector.get(index)));
         }
     
 
         public virtual BridgeInterface getBridge(int32 index)
         {
-        return ((BridgeInterface)(this.bridgeInterfaceVector.get(index)));
+        return ((BridgeInterface)(Object)(this.bridgeInterfaceVector.get(index)));
         }
     
 
         public virtual CpuInterface getCpu(int32 index)
         {
-        return ((CpuInterface)(this.cpuInterfaceVector.get(index)));
+        return ((CpuInterface)(Object)(this.cpuInterfaceVector.get(index)));
         }
     
 
         public virtual EthernetInterface getEthernet(int32 index)
         {
-        return ((EthernetInterface)(this.ethernetInterfaceVector.get(index)));
+        return ((EthernetInterface)(Object)(this.ethernetInterfaceVector.get(index)));
         }
     
 
         public virtual FireWireInterface getFireWire(int32 index)
         {
-        return ((FireWireInterface)(this.fireWireInterfaceVector.get(index)));
+        return ((FireWireInterface)(Object)(this.fireWireInterfaceVector.get(index)));
         }
     
 
         public virtual HardDriveControllerInterface getHardDriveController(int32 index)
         {
-        return ((HardDriveControllerInterface)(this.hardDriveControllerInterfaceVector.get(index)));
+        return ((HardDriveControllerInterface)(Object)(this.hardDriveControllerInterfaceVector.get(index)));
         }
     
 
         public virtual HardDriveInterface getHardDrive(int32 index)
         {
-        return ((HardDriveInterface)(this.hardDriveInterfaceVector.get(index)));
+        return ((HardDriveInterface)(Object)(this.hardDriveInterfaceVector.get(index)));
         }
     
 
         public virtual MachineAccessControlAddressInterface getMachineAccessControlAddress(int32 index)
         {
-        return ((MachineAccessControlAddressInterface)(this.macInterfaceVector.get(index)));
+        return ((MachineAccessControlAddressInterface)(Object)(this.macInterfaceVector.get(index)));
         }
     
 
         public virtual MonitorInterface getMonitor(int32 index)
         {
-        return ((MonitorInterface)(this.monitorInterfaceVector.get(index)));
+        return ((MonitorInterface)(Object)(this.monitorInterfaceVector.get(index)));
         }
     
 
         public virtual UsbInterface getUsb(int32 index)
         {
-        return ((UsbInterface)(this.usbInterfaceVector.get(index)));
+        return ((UsbInterface)(Object)(this.usbInterfaceVector.get(index)));
         }
     
 
         public virtual VideoInterface getVideo(int32 index)
         {
-        return ((VideoInterface)(this.videoInterfaceVector.get(index)));
+        return ((VideoInterface)(Object)(this.videoInterfaceVector.get(index)));
         }
     
 
         public virtual HardwareComponentInterface getComponent(int32 index)
         {
-        return ((HardwareComponentInterface)(this.componentInterfaceVector.get(index)));
+        return ((HardwareComponentInterface)(Object)(this.componentInterfaceVector.get(index)));
         }
     
 
@@ -260,7 +260,7 @@ namespace AllBinary
         int32 size = this.componentInterfaceVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            HardwareComponentInterface componentInterface = ((HardwareComponentInterface)(this.componentInterfaceVector.get(index)));
+            HardwareComponentInterface componentInterface = ((HardwareComponentInterface)(Object)(this.componentInterfaceVector.get(index)));
             hardwareBuffer.append_("Component ");
             hardwareBuffer.appendint(index);
             hardwareBuffer.append_(": \n");

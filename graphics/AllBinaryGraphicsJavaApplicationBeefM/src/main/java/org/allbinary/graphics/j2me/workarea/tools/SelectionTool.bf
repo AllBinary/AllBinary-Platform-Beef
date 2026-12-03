@@ -135,7 +135,7 @@ namespace AllBinary
         int32 size = ((int32)graphicItemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            GraphicItemInterface item = ((GraphicItemInterface)(hashMap.get(graphicItemArray[index])));
+            GraphicItemInterface item = ((GraphicItemInterface)(Object)(hashMap.get(graphicItemArray[index])));
             if (JR.sameString(item.getName(), LinesGraphicItem.getStaticName()))
             {
                 if (RectangleCollisionPointUtil.allPointsInsideCell(xRect, yRect, xRect2, yRect2, item.getPointsInterface().getPoints(), this.canvasJPanel.getXPixelsPerWorkAreaPixel(), this.canvasJPanel.getYPixelsPerWorkAreaPixel()))

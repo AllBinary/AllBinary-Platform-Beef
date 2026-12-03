@@ -30,7 +30,7 @@ namespace AllBinary
         {
             Unit1DecalGameResources.instance = new Unit1DecalGameResources();
         }
-        return ((Unit1DecalGameResources)(Unit1DecalGameResources.instance));
+        return ((Unit1DecalGameResources)(Object)(Unit1DecalGameResources.instance));
         }
     
 

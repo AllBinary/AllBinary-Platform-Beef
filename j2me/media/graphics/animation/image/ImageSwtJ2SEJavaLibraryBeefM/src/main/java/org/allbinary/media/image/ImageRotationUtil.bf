@@ -60,13 +60,13 @@ namespace AllBinary
                 PreLogUtil.put(JR.cat(JR.cat(JR.cat("OpenGL but image is: ", JR.str(image)), " type: "), JR.str(image.getType())), this, "rotateImage");
             }
         }
-        Image originalSwtImage = (((Image)(originalImage2.getImage())));
+        Image originalSwtImage = (((Image)(Object)(originalImage2.getImage())));
         GC gc = null;
         Image copySwtImage = null;
         if (image.isMutable())
         {
-            SwtMutableImage swtImage = ((SwtMutableImage)(image));
-            copySwtImage = ((Image)(swtImage.getImage()));
+            SwtMutableImage swtImage = ((SwtMutableImage)(Object)(image));
+            copySwtImage = ((Image)(Object)(swtImage.getImage()));
             gc = swtImage.getGc();
             this.imageSwtRotationUtil.rotateImage(originalSwtImage, copySwtImage, gc, totalAngle);
         }

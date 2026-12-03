@@ -30,7 +30,7 @@ namespace AllBinary
         {
             ApplicationConfiguration.instance = new ApplicationConfiguration();
         }
-        return ((ApplicationConfiguration)(ApplicationConfiguration.instance));
+        return ((ApplicationConfiguration)(Object)(ApplicationConfiguration.instance));
         }
     
 

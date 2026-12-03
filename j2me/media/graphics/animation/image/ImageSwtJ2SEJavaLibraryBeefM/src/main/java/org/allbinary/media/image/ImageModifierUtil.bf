@@ -55,13 +55,13 @@ namespace AllBinary
         Image newBufferedImage = null;
         if (image.isMutable())
         {
-            SwtMutableImage swtImage = ((SwtMutableImage)(image));
-            newBufferedImage = ((Image)(swtImage.getImage()));
+            SwtMutableImage swtImage = ((SwtMutableImage)(Object)(image));
+            newBufferedImage = ((Image)(Object)(swtImage.getImage()));
         }
         else
         {
-            SwtImmutableImage swtImage = ((SwtImmutableImage)(image));
-            newBufferedImage = ((Image)(swtImage.getImage()));
+            SwtImmutableImage swtImage = ((SwtImmutableImage)(Object)(image));
+            newBufferedImage = ((Image)(Object)(swtImage.getImage()));
         }
         int16 r = basicColor.red;
         int16 g = basicColor.green;
@@ -112,13 +112,13 @@ namespace AllBinary
         Image newBufferedImage = null;
         if (image.isMutable())
         {
-            SwtMutableImage swtImage = ((SwtMutableImage)(image));
-            newBufferedImage = ((Image)(swtImage.getImage()));
+            SwtMutableImage swtImage = ((SwtMutableImage)(Object)(image));
+            newBufferedImage = ((Image)(Object)(swtImage.getImage()));
         }
         else
         {
-            SwtImmutableImage swtImage = ((SwtImmutableImage)(image));
-            newBufferedImage = ((Image)(swtImage.getImage()));
+            SwtImmutableImage swtImage = ((SwtImmutableImage)(Object)(image));
+            newBufferedImage = ((Image)(Object)(swtImage.getImage()));
         }
         float MAX = 255;
         float r = (((float)(basicColor.red))) / MAX;
@@ -169,13 +169,13 @@ namespace AllBinary
         Image newBufferedImage = null;
         if (image.isMutable())
         {
-            SwtMutableImage swtImage = ((SwtMutableImage)(image));
-            newBufferedImage = ((Image)(swtImage.getImage()));
+            SwtMutableImage swtImage = ((SwtMutableImage)(Object)(image));
+            newBufferedImage = ((Image)(Object)(swtImage.getImage()));
         }
         else
         {
-            SwtImmutableImage swtImage = ((SwtImmutableImage)(image));
-            newBufferedImage = ((Image)(swtImage.getImage()));
+            SwtImmutableImage swtImage = ((SwtImmutableImage)(Object)(image));
+            newBufferedImage = ((Image)(Object)(swtImage.getImage()));
         }
         newBufferedImage.getImageData().alpha = alpha;
         }

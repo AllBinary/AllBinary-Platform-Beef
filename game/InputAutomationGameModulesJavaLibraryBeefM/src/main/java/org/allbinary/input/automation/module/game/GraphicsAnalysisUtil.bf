@@ -30,7 +30,7 @@ namespace AllBinary
         {
             Object colorInteger = JInteger.valueOf(bufferedImage.getRGB(index, JR.intValue(y)));
             AutomaticCacheInterface automaticCacheInterface = ColorCacheFactory.getInstance();
-            ColorCacheable colorCacheable = ((ColorCacheable)(automaticCacheInterface.get(colorInteger)));
+            ColorCacheable colorCacheable = ((ColorCacheable)(Object)(automaticCacheInterface.get(colorInteger)));
             Color color = colorCacheable.getColor();
             if (((color.getRed() < GraphicsAnalysisUtil.MAX) && (color.getGreen() < GraphicsAnalysisUtil.MAX)) && (color.getBlue() < GraphicsAnalysisUtil.MAX))
             {

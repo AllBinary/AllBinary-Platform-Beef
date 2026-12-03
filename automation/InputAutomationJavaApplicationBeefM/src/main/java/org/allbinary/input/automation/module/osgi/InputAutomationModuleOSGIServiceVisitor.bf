@@ -34,14 +34,14 @@ namespace AllBinary
 
         public virtual Object visit(Object anyType)
         {
-        return this.visit(((OSGIServiceInterface)(anyType)));
+        return this.visit(((OSGIServiceInterface)(Object)(anyType)));
         }
     
 
         public virtual Object visit(OSGIServiceInterface osgiServiceInterface)
         {
         {
-            InputAutomationModuleService inputAutomationModuleService = ((InputAutomationModuleService)(osgiServiceInterface));
+            InputAutomationModuleService inputAutomationModuleService = ((InputAutomationModuleService)(Object)(osgiServiceInterface));
             InputAutomationModuleFactoryInterface[] inputAutomationModuleInterfaceArray = inputAutomationModuleService.getInputAutomationModuleInterfaceArray();
             for (int32 index = 0; index < ((int32)inputAutomationModuleInterfaceArray.Count); index++)
             {

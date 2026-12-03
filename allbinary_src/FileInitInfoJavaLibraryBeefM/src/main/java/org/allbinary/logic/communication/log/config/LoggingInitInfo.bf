@@ -68,7 +68,7 @@ namespace AllBinary
             int32 size = logConfigNodeVector.size();
             for (int32 i = 0; i < size; i++)
             {
-                Node node = ((Node)(logConfigNodeVector.get(i)));
+                Node node = ((Node)(Object)(logConfigNodeVector.get(i)));
                 LogConfig logConfigInfo = new LogConfig(node);
                 LoggingInitInfo.logConfigInfoList.add(logConfigInfo);
             }
@@ -134,7 +134,7 @@ namespace AllBinary
         int32 size = LoggingInitInfo.logConfigInfoList.size();
         for (int32 index = 0; index < size; index++)
         {
-            LogConfig logConfigInfo = ((LogConfig)(LoggingInitInfo.logConfigInfoList.objectArray[index]));
+            LogConfig logConfigInfo = ((LogConfig)(Object)(LoggingInitInfo.logConfigInfoList.objectArray[index]));
             BasicArrayList logTypeVector = logConfigInfo.getTypeVector();
             if (logConfigInfo.isEnabled())
             {
@@ -152,7 +152,7 @@ namespace AllBinary
         int32 size = LoggingInitInfo.logConfigInfoList.size();
         for (int32 index = 0; index < size; index++)
         {
-            LogConfig logConfigInfo = ((LogConfig)(LoggingInitInfo.logConfigInfoList.objectArray[index]));
+            LogConfig logConfigInfo = ((LogConfig)(Object)(LoggingInitInfo.logConfigInfoList.objectArray[index]));
             BasicArrayList logTypeVector = logConfigInfo.getTypeVector();
             if (logConfigInfo.isEnabled())
             {

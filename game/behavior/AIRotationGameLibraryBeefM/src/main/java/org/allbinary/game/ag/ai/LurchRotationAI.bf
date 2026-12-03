@@ -22,7 +22,7 @@ namespace AllBinary
         public this(AllBinaryLayer ownerLayerInterface, GameInput gameInput) : base(ownerLayerInterface, gameInput)
         {
         
-        RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+        RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
         this.rotationAnimationInterface = rotationAnimationInterfaceCompositeInterface.getRotationAnimationInterface();
         this.update();
         }
@@ -39,16 +39,16 @@ namespace AllBinary
         {
         if (this.currentRelativeAngle == 0)
         {
-            RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(this.rotationAnimationInterface));
+            RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(Object)(this.rotationAnimationInterface));
             AngleIncrementInfo angleIncrementInfo = rotationAnimationInterface.getAngleInfoP().getAngleIncrementInfo();
-            RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+            RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
             rotationAnimationInterfaceCompositeInterface.setFrame(angleIncrementInfo.RIGHT_FRAME.intValue());
         }
         else if (this.currentRelativeAngle == 180)
         {
-            RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(this.rotationAnimationInterface));
+            RotationAnimationInterface rotationAnimationInterface = ((RotationAnimationInterface)(Object)(this.rotationAnimationInterface));
             AngleIncrementInfo angleIncrementInfo = rotationAnimationInterface.getAngleInfoP().getAngleIncrementInfo();
-            RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(this.getOwnerLayerInterface()));
+            RotationAnimationInterfaceCompositeInterface rotationAnimationInterfaceCompositeInterface = ((RotationAnimationInterfaceCompositeInterface)(Object)(this.getOwnerLayerInterface()));
             rotationAnimationInterfaceCompositeInterface.setFrame(angleIncrementInfo.LEFT_FRAME.intValue());
         }
         }

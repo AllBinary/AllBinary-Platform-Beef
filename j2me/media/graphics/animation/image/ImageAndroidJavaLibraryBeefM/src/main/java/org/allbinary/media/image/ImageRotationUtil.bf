@@ -49,11 +49,11 @@ namespace AllBinary
         Image image = ImageCreationUtil.getInstance().createImageWH(originalImage.getWidth(), originalImage.getHeight());
         if (image.isMutable())
         {
-            Bitmap bitmap = (((AndroidImageInterface)(image))).getBitmap();
+            Bitmap bitmap = (((AndroidImageInterface)(Object)(image))).getBitmap();
             int32 width = bitmap.getWidth();
             int32 height = bitmap.getHeight();
             this.matrix.setRotate(((float)(rotationInDegrees)), ((float)((width >> 1))), ((float)((height >> 1))));
-            Canvas canvas = (((AndroidImageInterface)(image))).getCanvas();
+            Canvas canvas = (((AndroidImageInterface)(Object)(image))).getCanvas();
             canvas.concat(this.matrix);
             image.getGraphics().drawImage(originalImage, 0, 0, this.anchor);
             return image;

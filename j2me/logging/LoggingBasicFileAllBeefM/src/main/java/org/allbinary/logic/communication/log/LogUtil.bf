@@ -59,7 +59,7 @@ namespace AllBinary
 
         public virtual void put(String specialMessage, Object anyType, String functionName, Object exception)
         {
-        FileLog.put(specialMessage, anyType, functionName, ((JThrowable)(exception)));
+        FileLog.put(specialMessage, anyType, functionName, ((JThrowable)(Object)(exception)));
         }
     }
 }

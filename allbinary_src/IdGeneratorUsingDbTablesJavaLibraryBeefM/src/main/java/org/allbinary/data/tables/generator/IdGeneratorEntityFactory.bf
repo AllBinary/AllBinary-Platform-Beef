@@ -26,7 +26,7 @@ namespace AllBinary
         public static IdGeneratorEntityInterface getInstance()
         {
         {
-            return ((IdGeneratorEntityInterface)(new IdGeneratorEntity()));
+            return ((IdGeneratorEntityInterface)(Object)(new IdGeneratorEntity()));
         }
         if (JR.jcatching)
         {

@@ -51,38 +51,38 @@ namespace AllBinary
             {
                 if (JString.compareTo(component, JR.toString(this.componentFactory.ETHERNET)) == 0)
                 {
-                    return ((HardwareComponentInterface)(new Ethernet(componentData)));
+                    return ((HardwareComponentInterface)(Object)(new Ethernet(componentData)));
                 }
                 else if (JString.compareTo(component, JR.toString(this.componentFactory.BRIDGE)) == 0)
                 {
-                    return ((HardwareComponentInterface)(new Bridge(componentData)));
+                    return ((HardwareComponentInterface)(Object)(new Bridge(componentData)));
                 }
                 else if (JString.compareTo(component, JR.toString(this.componentFactory.IDE)) == 0)
                 {
-                    return ((HardwareComponentInterface)(new HardDriveController(componentData)));
+                    return ((HardwareComponentInterface)(Object)(new HardDriveController(componentData)));
                 }
                 else if (JString.compareTo(component, JR.toString(this.componentFactory.MULTIMEDIA)) == 0)
                 {
-                    return ((HardwareComponentInterface)(new Media(componentData)));
+                    return ((HardwareComponentInterface)(Object)(new Media(componentData)));
                 }
                 else if (JString.compareTo(component, JR.toString(this.componentFactory.SCSI)) == 0)
                 {
-                    return ((HardwareComponentInterface)(new HardDriveController(componentData)));
+                    return ((HardwareComponentInterface)(Object)(new HardDriveController(componentData)));
                 }
                 else if (JString.compareTo(component, JR.toString(this.componentFactory.USB)) == 0)
                 {
-                    return ((HardwareComponentInterface)(new Usb(componentData)));
+                    return ((HardwareComponentInterface)(Object)(new Usb(componentData)));
                 }
                 else if (JString.compareTo(component, JR.toString(this.componentFactory.VGA)) == 0)
                 {
-                    return ((HardwareComponentInterface)(new Video(componentData)));
+                    return ((HardwareComponentInterface)(Object)(new Video(componentData)));
                 }
                 else if (JString.compareTo(component, JR.toString(this.componentFactory.PCI)) == 0)
                 {
-                    return ((HardwareComponentInterface)(new PCI(componentData)));
+                    return ((HardwareComponentInterface)(Object)(new PCI(componentData)));
                 }
             }
-            return ((HardwareComponentInterface)(new Unknown(componentData)));
+            return ((HardwareComponentInterface)(Object)(new Unknown(componentData)));
         }
         if (JR.jcatching)
         {

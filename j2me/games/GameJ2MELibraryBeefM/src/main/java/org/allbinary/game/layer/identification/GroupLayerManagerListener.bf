@@ -51,7 +51,7 @@ namespace AllBinary
         int32 size = this.list.size();
         for (int32 index = size - 1; index >= 0; index--)
         {
-            groupList = ((BasicArrayList)(this.list.objectArray[index]));
+            groupList = ((BasicArrayList)(Object)(this.list.objectArray[index]));
             groupList.clear();
         }
         }
@@ -80,14 +80,14 @@ namespace AllBinary
 
         public BasicArrayList getListById(int32 groupId)
         {
-        BasicArrayList groupList = ((BasicArrayList)(this.list.objectArray[groupId]));
+        BasicArrayList groupList = ((BasicArrayList)(Object)(this.list.objectArray[groupId]));
         return groupList;
         }
     
 
         public int32 getGroupSizeById(int32 groupId)
         {
-        BasicArrayList groupList = ((BasicArrayList)(this.list.objectArray[groupId]));
+        BasicArrayList groupList = ((BasicArrayList)(Object)(this.list.objectArray[groupId]));
         int32 size = groupList.size();
         return size;
         }
@@ -121,7 +121,7 @@ namespace AllBinary
         int32 groupId = 0;
         for (int32 index = size - 1; index >= 0; index--)
         {
-            groupInterfaceArray = ((Group[])(excludeGroupList.objectArray[index]));
+            groupInterfaceArray = ((Group[])(Object)(excludeGroupList.objectArray[index]));
             int32 size2 = ((int32)groupInterfaceArray.Count);
             for (int32 index2 = 0; index2 < size2; index2++)
             {
@@ -180,7 +180,7 @@ namespace AllBinary
         for (int32 index = 0; index < size; index++)
         {
             id = ((int32)(groupInterfaceArray[index].getGroupId()));
-            groupList = ((BasicArrayList)(this.list.objectArray[id]));
+            groupList = ((BasicArrayList)(Object)(this.list.objectArray[id]));
             if (groupList == null)
             {
                 this.logUtil.putF(JR.toString(new StringMaker().append_("id: ").appendint(id)), this, "onCreateLayerManagerEvent");
@@ -206,7 +206,7 @@ namespace AllBinary
         for (int32 index = 0; index < size; index++)
         {
             id = ((int32)(groupInterfaceArray[index].getGroupId()));
-            groupList = ((BasicArrayList)(this.list.objectArray[id]));
+            groupList = ((BasicArrayList)(Object)(this.list.objectArray[id]));
             groupList.remove(layerInterface);
         }
         }
@@ -221,7 +221,7 @@ namespace AllBinary
         int32 size = this.list.size();
         for (int32 index = size - 1; index >= 0; index--)
         {
-            BasicArrayList groupList = ((BasicArrayList)(this.list.objectArray[index]));
+            BasicArrayList groupList = ((BasicArrayList)(Object)(this.list.objectArray[index]));
             stringBuffer.append_(GROUP);
             stringBuffer.appendint(index);
             stringBuffer.append_(SPACE);

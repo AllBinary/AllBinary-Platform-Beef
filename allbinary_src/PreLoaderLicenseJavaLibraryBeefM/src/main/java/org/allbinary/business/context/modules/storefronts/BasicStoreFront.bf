@@ -54,34 +54,34 @@ namespace AllBinary
         public this(HashMap storeHashMap)
         {
         StoreFrontData storeFrontData = StoreFrontData.getInstance();
-        this.name = ((String)(storeHashMap.get(storeFrontData.NAME)));
-        this.userName = ((String)(storeHashMap.get(UserData.USERNAME)));
-        this.basketName = ((String)(storeHashMap.get(storeFrontData.NAME)));
-        this.homeHostName = ((String)(storeHashMap.get(storeFrontData.HOMEHOSTNAME)));
-        this.homeHostNamePath = ((String)(storeHashMap.get(storeFrontData.HOMEHOSTNAMEPATH)));
-        this.hostName = ((String)(storeHashMap.get(storeFrontData.HOSTNAME)));
-        this.hostNamePath = ((String)(storeHashMap.get(storeFrontData.HOSTNAMEPATH)));
-        this.testHomeHostName = ((String)(storeHashMap.get(storeFrontData.TESTHOMEHOSTNAME)));
-        this.testHomeHostNamePath = ((String)(storeHashMap.get(storeFrontData.TESTHOMEHOSTNAMEPATH)));
-        this.testHostName = ((String)(storeHashMap.get(storeFrontData.TESTHOSTNAME)));
-        this.testHostNamePath = ((String)(storeHashMap.get(storeFrontData.TESTHOSTNAMEPATH)));
-        this.imagePath = ((String)(storeHashMap.get(storeFrontData.IMAGEPATH)));
-        this.staticPath = ((String)(storeHashMap.get(storeFrontData.STATICPATH)));
-        this.categoryPath = ((String)(storeHashMap.get(storeFrontData.CATEGORYPATH)));
-        this.inventoryControl = ((String)(storeHashMap.get(storeFrontData.INVENTORYCONTROL)));
-        this.subStores = ((String)(storeHashMap.get(storeFrontData.SUBSTORES)));
-        this.tagLocation = ((String)(storeHashMap.get(storeFrontData.TAGLOCATION)));
-        this.packageLocation = ((String)(storeHashMap.get(storeFrontData.PACKAGELOCATION)));
-        this.ftp = ((String)(storeHashMap.get(storeFrontData.FTP)));
-        this.ftpPath = ((String)(storeHashMap.get(storeFrontData.FTPPATH)));
-        this.ftpUserName = ((String)(storeHashMap.get(storeFrontData.FTPUSERNAME)));
-        this.ftpPassword = ((String)(storeHashMap.get(storeFrontData.FTPPASSWORD)));
-        this.testFtp = ((String)(storeHashMap.get(storeFrontData.TESTFTP)));
-        this.testFtpPath = ((String)(storeHashMap.get(storeFrontData.TESTFTPPATH)));
-        this.testFtpUserName = ((String)(storeHashMap.get(storeFrontData.TESTFTPUSERNAME)));
-        this.testFtpPassword = ((String)(storeHashMap.get(storeFrontData.TESTFTPPASSWORD)));
-        this.timeCreated = ((String)(storeHashMap.get(EntryData.getInstance().TIMECREATED)));
-        this.lastModified = ((String)(storeHashMap.get(EntryData.getInstance().LASTMODIFIED)));
+        this.name = ((String)(Object)(storeHashMap.get(storeFrontData.NAME)));
+        this.userName = ((String)(Object)(storeHashMap.get(UserData.USERNAME)));
+        this.basketName = ((String)(Object)(storeHashMap.get(storeFrontData.NAME)));
+        this.homeHostName = ((String)(Object)(storeHashMap.get(storeFrontData.HOMEHOSTNAME)));
+        this.homeHostNamePath = ((String)(Object)(storeHashMap.get(storeFrontData.HOMEHOSTNAMEPATH)));
+        this.hostName = ((String)(Object)(storeHashMap.get(storeFrontData.HOSTNAME)));
+        this.hostNamePath = ((String)(Object)(storeHashMap.get(storeFrontData.HOSTNAMEPATH)));
+        this.testHomeHostName = ((String)(Object)(storeHashMap.get(storeFrontData.TESTHOMEHOSTNAME)));
+        this.testHomeHostNamePath = ((String)(Object)(storeHashMap.get(storeFrontData.TESTHOMEHOSTNAMEPATH)));
+        this.testHostName = ((String)(Object)(storeHashMap.get(storeFrontData.TESTHOSTNAME)));
+        this.testHostNamePath = ((String)(Object)(storeHashMap.get(storeFrontData.TESTHOSTNAMEPATH)));
+        this.imagePath = ((String)(Object)(storeHashMap.get(storeFrontData.IMAGEPATH)));
+        this.staticPath = ((String)(Object)(storeHashMap.get(storeFrontData.STATICPATH)));
+        this.categoryPath = ((String)(Object)(storeHashMap.get(storeFrontData.CATEGORYPATH)));
+        this.inventoryControl = ((String)(Object)(storeHashMap.get(storeFrontData.INVENTORYCONTROL)));
+        this.subStores = ((String)(Object)(storeHashMap.get(storeFrontData.SUBSTORES)));
+        this.tagLocation = ((String)(Object)(storeHashMap.get(storeFrontData.TAGLOCATION)));
+        this.packageLocation = ((String)(Object)(storeHashMap.get(storeFrontData.PACKAGELOCATION)));
+        this.ftp = ((String)(Object)(storeHashMap.get(storeFrontData.FTP)));
+        this.ftpPath = ((String)(Object)(storeHashMap.get(storeFrontData.FTPPATH)));
+        this.ftpUserName = ((String)(Object)(storeHashMap.get(storeFrontData.FTPUSERNAME)));
+        this.ftpPassword = ((String)(Object)(storeHashMap.get(storeFrontData.FTPPASSWORD)));
+        this.testFtp = ((String)(Object)(storeHashMap.get(storeFrontData.TESTFTP)));
+        this.testFtpPath = ((String)(Object)(storeHashMap.get(storeFrontData.TESTFTPPATH)));
+        this.testFtpUserName = ((String)(Object)(storeHashMap.get(storeFrontData.TESTFTPUSERNAME)));
+        this.testFtpPassword = ((String)(Object)(storeHashMap.get(storeFrontData.TESTFTPPASSWORD)));
+        this.timeCreated = ((String)(Object)(storeHashMap.get(EntryData.getInstance().TIMECREATED)));
+        this.lastModified = ((String)(Object)(storeHashMap.get(EntryData.getInstance().LASTMODIFIED)));
         }
     
 

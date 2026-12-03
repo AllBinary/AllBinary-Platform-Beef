@@ -39,7 +39,7 @@ namespace AllBinary
             this.logUtil.putF(JR.toString(new StringMaker().append_(CommonLabels.getInstance().ITEM_LABEL).append_(itemLabel)), this, MidletStrings.getInstance().COMMAND_ACTION);
             if ((item is GameConfigurationGauge))
             {
-                GameConfigurationUtil.getInstance().change(this.gameOptionsForm, ((GameConfigurationGauge)(item)));
+                GameConfigurationUtil.getInstance().change(this.gameOptionsForm, ((GameConfigurationGauge)(Object)(item)));
             }
         }
         if (JR.jcatching)

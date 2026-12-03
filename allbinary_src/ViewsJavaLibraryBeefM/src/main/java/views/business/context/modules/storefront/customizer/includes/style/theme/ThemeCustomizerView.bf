@@ -34,7 +34,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this.validationInterface)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this.validationInterface)));
         }
     
 

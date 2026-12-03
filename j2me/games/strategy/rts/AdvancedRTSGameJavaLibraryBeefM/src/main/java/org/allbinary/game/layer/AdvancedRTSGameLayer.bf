@@ -59,7 +59,7 @@ namespace AllBinary
 
         public virtual void initVisibility(RTSPlayerLayerInterface rtsPlayerLayerInterface)
         {
-        AdvancedRTSPlayerLayerInterface advancedRTSPlayerLayerInterface = ((AdvancedRTSPlayerLayerInterface)(rtsPlayerLayerInterface));
+        AdvancedRTSPlayerLayerInterface advancedRTSPlayerLayerInterface = ((AdvancedRTSPlayerLayerInterface)(Object)(rtsPlayerLayerInterface));
         if (advancedRTSPlayerLayerInterface.isLocalPlayer() || (JR.same(advancedRTSPlayerLayerInterface.getGameType(), GameTypeFactory.getInstance().BOT)))
         {
             this.setVisible(true);
@@ -106,7 +106,7 @@ namespace AllBinary
 
         public override WaypointBehaviorBase getWaypointBehavior()
         {
-        return ((WaypointBehaviorBase)(this.waypointBehaviorBase));
+        return ((WaypointBehaviorBase)(Object)(this.waypointBehaviorBase));
         }
     
 
@@ -138,7 +138,7 @@ namespace AllBinary
         {
         if (!JR.same(this.parentLayer, NullPathFindingLayer.NULL_PATH_FINDING_LAYER))
         {
-            AdvancedRTSGameLayer parentAdvancedRTSGameLayer = ((AdvancedRTSGameLayer)(this.parentLayer));
+            AdvancedRTSGameLayer parentAdvancedRTSGameLayer = ((AdvancedRTSGameLayer)(Object)(this.parentLayer));
             if (parentAdvancedRTSGameLayer.getType() != 1)
             {
                 return true;
@@ -263,7 +263,7 @@ namespace AllBinary
 
         public override BasicArrayList getSurroundingGeographicMapCellPositionList()
         {
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.allBinaryGameLayerManagerP));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.allBinaryGameLayerManagerP));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         this.geographicMapCellPositionAreaBase.update(geographicMapInterface);
         return this.geographicMapCellPositionAreaBase.getSurroundingGeographicMapCellPositionList();
@@ -298,7 +298,7 @@ namespace AllBinary
             if (JR.same(layerInterface, this))
             {
                 DestroyedEventHandler.getInstance().removeListener(this);
-                WaypointBase waypoint = ((WaypointBase)(this.getWaypointBehavior().getWaypoint()));
+                WaypointBase waypoint = ((WaypointBase)(Object)(this.getWaypointBehavior().getWaypoint()));
                 waypoint.reset();
             }
         }

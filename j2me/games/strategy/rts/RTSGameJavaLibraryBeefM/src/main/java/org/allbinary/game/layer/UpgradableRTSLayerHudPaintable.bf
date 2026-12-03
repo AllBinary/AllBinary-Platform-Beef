@@ -85,7 +85,7 @@ namespace AllBinary
 
         public override void updateSelectionInfo()
         {
-        RTSLayer rtsLayer = ((RTSLayer)(this.getRtsLayer()));
+        RTSLayer rtsLayer = ((RTSLayer)(Object)(this.getRtsLayer()));
         this.rtsLayerCompositePaintableLateInit.update(rtsLayer);
         this.setAnimationInterface(rtsLayer.getVerticleBuildAnimationInterface());
         this.setName(rtsLayer.getName());
@@ -94,7 +94,7 @@ namespace AllBinary
 
         public override void updateInfo()
         {
-        RTSLayer rtsLayer = ((RTSLayer)(this.getRtsLayer()));
+        RTSLayer rtsLayer = ((RTSLayer)(Object)(this.getRtsLayer()));
         this.percentComplete = rtsLayer.getPercentComplete();
         if (this.percentComplete < 10)
         {

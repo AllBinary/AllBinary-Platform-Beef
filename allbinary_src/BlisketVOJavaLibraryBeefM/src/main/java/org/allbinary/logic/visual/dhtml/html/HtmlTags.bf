@@ -27,7 +27,7 @@ namespace AllBinary
 
         public virtual HtmlTag get(int32 index)
         {
-        return ((HtmlTag)(this.htmlTagVector.get(index)));
+        return ((HtmlTag)(Object)(this.htmlTagVector.get(index)));
         }
     
 

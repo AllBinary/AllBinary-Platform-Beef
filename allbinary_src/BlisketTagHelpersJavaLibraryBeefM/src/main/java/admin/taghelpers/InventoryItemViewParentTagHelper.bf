@@ -39,7 +39,7 @@ namespace AllBinary
         if (inventoryTag != null)
         {
             this.checkForValidationViewHelper(inventoryTag.getHelper());
-            ValidationViewHelper validationViewHelper = ((ValidationViewHelper)(inventoryTag.getHelper()));
+            ValidationViewHelper validationViewHelper = ((ValidationViewHelper)(Object)(inventoryTag.getHelper()));
             TransformInterface viewObject = validationViewHelper.getViewObject();
             if (viewObject.getTypeId() != InventoryItemView.TYPE_ID)
             {
@@ -49,7 +49,7 @@ namespace AllBinary
                 stringBuffer.append_(JR.getClass(inventoryTag.getHelper()));
                 { JR.Throw(new JException(JR.toString(stringBuffer))); return default; }
             }
-            return ((InventoryItemView)(viewObject));
+            return ((InventoryItemView)(Object)(viewObject));
         }
         else
         {
@@ -63,7 +63,7 @@ namespace AllBinary
         if (inventoryTag != null)
         {
             this.checkForValidationViewHelper(inventoryTag.getHelper());
-            ValidationViewHelper validationViewHelper = ((ValidationViewHelper)(inventoryTag.getHelper()));
+            ValidationViewHelper validationViewHelper = ((ValidationViewHelper)(Object)(inventoryTag.getHelper()));
             TransformInterface viewObject = validationViewHelper.getViewObject();
             if (viewObject.getTypeId() != DownloadableInventoryItemView.TYPE_ID)
             {
@@ -73,7 +73,7 @@ namespace AllBinary
                 stringBuffer.append_(JR.getClass(inventoryTag.getHelper()));
                 { JR.Throw(new JException(JR.toString(stringBuffer))); return default; }
             }
-            return ((DownloadableInventoryItemView)(viewObject));
+            return ((DownloadableInventoryItemView)(Object)(viewObject));
         }
         else
         {
@@ -87,7 +87,7 @@ namespace AllBinary
         if (inventoryTag != null)
         {
             this.checkForValidationViewHelper(inventoryTag.getHelper());
-            ValidationViewHelper validationViewHelper = ((ValidationViewHelper)(inventoryTag.getHelper()));
+            ValidationViewHelper validationViewHelper = ((ValidationViewHelper)(Object)(inventoryTag.getHelper()));
             TransformInterface viewObject = validationViewHelper.getViewObject();
             if ((viewObject.getTypeId() != InventoryItemView.TYPE_ID) && (viewObject.getTypeId() != DownloadableInventoryItemView.TYPE_ID))
             {
@@ -97,7 +97,7 @@ namespace AllBinary
                 stringBuffer.append_(JR.getClass(inventoryTag.getHelper()));
                 { JR.Throw(new JException(JR.toString(stringBuffer))); return default; }
             }
-            return ((RequestMapInterface)(viewObject));
+            return ((RequestMapInterface)(Object)(viewObject));
         }
         else
         {

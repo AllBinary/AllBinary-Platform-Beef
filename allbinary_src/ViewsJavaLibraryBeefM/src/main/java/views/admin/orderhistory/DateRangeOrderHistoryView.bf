@@ -60,7 +60,7 @@ namespace AllBinary
         {
             this.jfields_DateRangeOrderHistoryView();
         
-        this.request = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        this.request = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         this.getFormData();
         }
     
@@ -87,7 +87,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 
@@ -133,7 +133,7 @@ namespace AllBinary
                 int32 size = orderHistoryVector.size();
                 for (int32 index = 0; index < size; index++)
                 {
-                    OrderHistory orderHistory = ((OrderHistory)(orderHistoryVector.get(index)));
+                    OrderHistory orderHistory = ((OrderHistory)(Object)(orderHistoryVector.get(index)));
                     node.appendChild(orderHistory.toXmlNode(document));
                 }
             }
@@ -147,7 +147,7 @@ namespace AllBinary
                 int32 size = orderHistoryVector.size();
                 for (int32 index = 0; index < size; index++)
                 {
-                    OrderHistory orderHistory = ((OrderHistory)(orderHistoryVector.get(index)));
+                    OrderHistory orderHistory = ((OrderHistory)(Object)(orderHistoryVector.get(index)));
                     node.appendChild(orderHistory.toXmlNode(document));
                 }
             }
@@ -161,7 +161,7 @@ namespace AllBinary
                 int32 size = orderHistoryVector.size();
                 for (int32 index = 0; index < size; index++)
                 {
-                    OrderHistory orderHistory = ((OrderHistory)(orderHistoryVector.get(index)));
+                    OrderHistory orderHistory = ((OrderHistory)(Object)(orderHistoryVector.get(index)));
                     node.appendChild(orderHistory.toXmlNode(document));
                 }
             }
@@ -175,7 +175,7 @@ namespace AllBinary
                 int32 size = orderHistoryVector.size();
                 for (int32 index = 0; index < size; index++)
                 {
-                    OrderHistory orderHistory = ((OrderHistory)(orderHistoryVector.get(index)));
+                    OrderHistory orderHistory = ((OrderHistory)(Object)(orderHistoryVector.get(index)));
                     node.appendChild(orderHistory.toXmlNode(document));
                 }
             }
@@ -189,7 +189,7 @@ namespace AllBinary
                 int32 size = orderHistoryVector.size();
                 for (int32 index = 0; index < size; index++)
                 {
-                    OrderHistory orderHistory = ((OrderHistory)(orderHistoryVector.get(index)));
+                    OrderHistory orderHistory = ((OrderHistory)(Object)(orderHistoryVector.get(index)));
                     node.appendChild(orderHistory.toXmlNode(document));
                 }
             }

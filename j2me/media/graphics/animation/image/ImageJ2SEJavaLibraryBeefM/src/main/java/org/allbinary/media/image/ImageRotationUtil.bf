@@ -46,18 +46,18 @@ namespace AllBinary
         {
         if (image.isMutable())
         {
-            J2SEMutableImage j2seImage = ((J2SEMutableImage)(image));
-            BufferedImage newBufferedImage = ((BufferedImage)(j2seImage.getImage()));
+            J2SEMutableImage j2seImage = ((J2SEMutableImage)(Object)(image));
+            BufferedImage newBufferedImage = ((BufferedImage)(Object)(j2seImage.getImage()));
             Image originalAwtImage = null;
             if (originalImage.isMutable())
             {
-                J2SEMutableImage originalJ2SEImage = ((J2SEMutableImage)(originalImage));
-                originalAwtImage = ((Image)(originalJ2SEImage.getImage()));
+                J2SEMutableImage originalJ2SEImage = ((J2SEMutableImage)(Object)(originalImage));
+                originalAwtImage = ((Image)(Object)(originalJ2SEImage.getImage()));
             }
             else
             {
-                J2SEImmutableImage originalJ2SEImage = ((J2SEImmutableImage)(originalImage));
-                originalAwtImage = ((Image)(originalJ2SEImage.getImage()));
+                J2SEImmutableImage originalJ2SEImage = ((J2SEImmutableImage)(Object)(originalImage));
+                originalAwtImage = ((Image)(Object)(originalJ2SEImage.getImage()));
             }
             this.imageJ2SERotationUtil.rotateImage(originalAwtImage, newBufferedImage, totalAngle);
         }
@@ -76,16 +76,16 @@ namespace AllBinary
             Image originalAwtImage = null;
             if (originalImage.isMutable())
             {
-                J2SEMutableImage originalJ2SEImage = ((J2SEMutableImage)(originalImage));
-                originalAwtImage = ((Image)(originalJ2SEImage.getImage()));
+                J2SEMutableImage originalJ2SEImage = ((J2SEMutableImage)(Object)(originalImage));
+                originalAwtImage = ((Image)(Object)(originalJ2SEImage.getImage()));
             }
             else
             {
-                J2SEImmutableImage originalJ2SEImage = ((J2SEImmutableImage)(originalImage));
-                originalAwtImage = ((Image)(originalJ2SEImage.getImage()));
+                J2SEImmutableImage originalJ2SEImage = ((J2SEImmutableImage)(Object)(originalImage));
+                originalAwtImage = ((Image)(Object)(originalJ2SEImage.getImage()));
             }
-            J2SEMutableImage j2seImage = ((J2SEMutableImage)(image));
-            BufferedImage newBufferedImage = ((BufferedImage)(j2seImage.getImage()));
+            J2SEMutableImage j2seImage = ((J2SEMutableImage)(Object)(image));
+            BufferedImage newBufferedImage = ((BufferedImage)(Object)(j2seImage.getImage()));
             BufferedImage bufferedImage = this.imageJ2SERotationUtil.createRotatedImage(originalAwtImage, newBufferedImage, rotationInDegrees);
             return image;
         }

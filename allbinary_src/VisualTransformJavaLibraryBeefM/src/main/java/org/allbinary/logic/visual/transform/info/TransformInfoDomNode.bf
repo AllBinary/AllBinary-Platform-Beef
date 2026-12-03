@@ -35,7 +35,7 @@ namespace AllBinary
         }
         TransformInfoData transformInfoData = TransformInfoData.getInstance();
         NamedNodeMap attributes = node.getAttributes();
-        Attr attrNode = ((Attr)(attributes.getNamedItem(transformInfoData.NAME)));
+        Attr attrNode = ((Attr)(Object)(attributes.getNamedItem(transformInfoData.NAME)));
         String name = attrNode.getValue();
         NodeList nodeList = node.getChildNodes();
         if (nodeList.getLength() > 1)
@@ -58,7 +58,7 @@ namespace AllBinary
             String templateFileName = DomNodeHelper.getTextNodeValue(templateFileNameNode);
             Node dataFileNameNode = DomSearchHelper.getNode(transformInfoData.DATAFILENAME, nodeList);
             String dataFileName = DomNodeHelper.getTextNodeValue(dataFileNameNode);
-            this.transformInfoInterface = ((TransformInfoInterface)(new TransformInfo(name, objectFileName, objectConfigFileName, templateFileName, dataFileName)));
+            this.transformInfoInterface = ((TransformInfoInterface)(Object)(new TransformInfo(name, objectFileName, objectConfigFileName, templateFileName, dataFileName)));
         }
         else
         {
@@ -72,9 +72,9 @@ namespace AllBinary
                 stringBuffer.append_(" children");
                 this.logUtil.putF(JR.toString(stringBuffer), this, "TransformInfoObjectConfigComponent(Node node)");
             }
-            this.transformInfoInterface = ((TransformInfoInterface)(new TransformInfo(name)));
+            this.transformInfoInterface = ((TransformInfoInterface)(Object)(new TransformInfo(name)));
         }
-        Attr templateAttrNode = ((Attr)(attributes.getNamedItem(transformInfoData.MAPPED)));
+        Attr templateAttrNode = ((Attr)(Object)(attributes.getNamedItem(transformInfoData.MAPPED)));
         if (templateAttrNode != null)
         {
             this.mappedName = templateAttrNode.getValue();

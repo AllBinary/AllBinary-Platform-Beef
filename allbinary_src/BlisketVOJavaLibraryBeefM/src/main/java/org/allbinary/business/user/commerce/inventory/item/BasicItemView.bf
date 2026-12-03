@@ -54,8 +54,8 @@ namespace AllBinary
         int32 size2 = ((int32)nameArray.Count);
         for (int32 index = 0; index < size2; index++)
         {
-            String name = ((String)(nameArray[index]));
-            String value = ((String)(hashMap.get(name)));
+            String name = ((String)(Object)(nameArray[index]));
+            String value = ((String)(Object)(hashMap.get(name)));
             value = stringUtil.getNonNull(value);
             node.appendChild(ModDomHelper.createNameValueNodes(document, name, value));
         }
@@ -64,7 +64,7 @@ namespace AllBinary
         int32 size = this.vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            DomNodeInterface domNodeInterface = ((DomNodeInterface)(this.vector.get(index)));
+            DomNodeInterface domNodeInterface = ((DomNodeInterface)(Object)(this.vector.get(index)));
             Node customNode = domNodeInterface.toXmlNode(document);
             node.appendChild(customNode);
         }

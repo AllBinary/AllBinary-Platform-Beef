@@ -53,7 +53,7 @@ namespace AllBinary
         {
             this.setSelectedRtsFormInput(this.rtsPlayerLayerInterface.getRTSFormInput());
         }
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.gameCanvas.getLayerManager()));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.gameCanvas.getLayerManager()));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         this.scrollPlayerGameInput = new ScrollMapPlayerGameInput(geographicMapInterface, this.inputList, playerInputId);
         this.layerPositionFinderInterface = layerPositionFinderInterface;
@@ -122,7 +122,7 @@ namespace AllBinary
             int32 key = 0;
             for (int32 index = 0; index < size; index++)
             {
-                GameKeyEvent gameKeyEvent = ((GameKeyEvent)(this.inputList.get(index)));
+                GameKeyEvent gameKeyEvent = ((GameKeyEvent)(Object)(this.inputList.get(index)));
                 key = gameKeyEvent.getKey();
                 this.getScrollPlayerGameInput().processInputKey(key);
                 this.getSelectedBuildingPlayerGameInput().processInputKey(key);
@@ -154,7 +154,7 @@ namespace AllBinary
         public virtual void select(MotionGestureEvent motionGestureEvent)
         {
         GPoint point = motionGestureEvent.getCurrentPoint();
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.gameCanvas.getLayerManager()));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.gameCanvas.getLayerManager()));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         AllBinaryTiledLayer allBinaryTiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
         int32 x = point.getX() + allBinaryTiledLayer.getXP();
@@ -172,7 +172,7 @@ namespace AllBinary
             {
                 geographicMapCellPosition = geographicMapInterface.getCellPositionAtXY(layer.getXP(), layer.getYP());
             }
-            CollidableDestroyableDamageableLayer foundRTSLayer = ((CollidableDestroyableDamageableLayer)(layer));
+            CollidableDestroyableDamageableLayer foundRTSLayer = ((CollidableDestroyableDamageableLayer)(Object)(layer));
             this.setSelectedRTSLayer(foundRTSLayer, geographicMapCellPosition);
         }
         else
@@ -192,7 +192,7 @@ namespace AllBinary
         public virtual void paint(Graphics graphics)
         {
         GeographicMapCellPosition geographicMapCellPosition = this.getSelectedRtsFormInput().getSelectedGeographicCellPosition();
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.gameCanvas.getLayerManager()));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.gameCanvas.getLayerManager()));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         AllBinaryTiledLayer allBinaryTiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
         graphics.setColor(BasicColorFactory.getInstance().GREEN.intValue());
@@ -203,7 +203,7 @@ namespace AllBinary
         {
             for (int32 index = list.size() - 1; index >= 0; index--)
             {
-                RTSLayer rtsLayer = ((RTSLayer)(list.get(index)));
+                RTSLayer rtsLayer = ((RTSLayer)(Object)(list.get(index)));
                 width = rtsLayer.getWidth();
                 height = rtsLayer.getHeight();
                 graphics.drawRect(rtsLayer.getXP() - allBinaryTiledLayer.getXP(), rtsLayer.getYP() - allBinaryTiledLayer.getYP(), width, height);

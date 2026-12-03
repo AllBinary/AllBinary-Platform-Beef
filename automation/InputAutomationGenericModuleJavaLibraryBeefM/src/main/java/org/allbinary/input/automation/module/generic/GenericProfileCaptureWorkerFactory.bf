@@ -29,14 +29,14 @@ namespace AllBinary
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
         {
-            GenericProfileDataWorkerType genericProfileDataWorkerType = ((GenericProfileDataWorkerType)(vector.get(index)));
+            GenericProfileDataWorkerType genericProfileDataWorkerType = ((GenericProfileDataWorkerType)(Object)(vector.get(index)));
             if (JR.same(genericProfileDataWorkerType, GenericProfileDataWorkerType.SCREEN_CAPTURE))
             {
                 return new ScreenCaptureImagesWorker();
             }
             else if (JR.same(genericProfileDataWorkerType, GenericProfileDataWorkerType.SAVED_CAPTURE))
             {
-                return new SavedCaptureImagesWorker(((SavedCaptureGenericProfileDataWorkerType)(genericProfileDataWorkerType)));
+                return new SavedCaptureImagesWorker(((SavedCaptureGenericProfileDataWorkerType)(Object)(genericProfileDataWorkerType)));
             }
         }
         { JR.Throw(new JException("No CaptureWorkerInterface specified in GenericProfile")); return default; }

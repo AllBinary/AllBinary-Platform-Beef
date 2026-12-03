@@ -49,7 +49,7 @@ namespace AllBinary
 
         public virtual String findLoadedClass1(String name)
         {
-        return ((String)(AbeClassLoader.classes.get(name)));
+        return ((String)(Object)(AbeClassLoader.classes.get(name)));
         }
     
 

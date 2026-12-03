@@ -64,7 +64,7 @@ namespace AllBinary
             }
             for (int32 styleNodesIndex = 0; styleNodesIndex < styleNodeList.size(); styleNodesIndex++)
             {
-                Node styleNode = ((Node)(styleNodeList.get(styleNodesIndex)));
+                Node styleNode = ((Node)(Object)(styleNodeList.get(styleNodesIndex)));
                 BasicArrayList cssElementStyleNodeList = DomSearchHelper.getAllNodes(CssElementData.getInstance().NAME, styleNode.getChildNodes());
                 if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
                 {
@@ -83,7 +83,7 @@ namespace AllBinary
 
         public static BasicArrayList getInstance(HashMap hashMap)
         {
-        Document stylesDocument = ((Document)(hashMap.get(NameSpaceRequestParamData.DOCUMENT)));
+        Document stylesDocument = ((Document)(Object)(hashMap.get(NameSpaceRequestParamData.DOCUMENT)));
         return StylesValidationFactory.getInstance().getInstance(stylesDocument);
         }
     }

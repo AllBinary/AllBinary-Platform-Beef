@@ -34,7 +34,7 @@ namespace AllBinary
         public override void visit(TiledMap lastMap, int32[][] mapData)
         {
         int32 layerIndex = 0;
-        TileLayer tileLayer = (((TileLayer)(lastMap.getLayer(layerIndex))));
+        TileLayer tileLayer = (((TileLayer)(Object)(lastMap.getLayer(layerIndex))));
         int32[][] mapArray = tileLayer.getMapArray();
         int32 size = ((int32)mapData.Count);
         int32 size2 = ((int32)mapData[0].Count);

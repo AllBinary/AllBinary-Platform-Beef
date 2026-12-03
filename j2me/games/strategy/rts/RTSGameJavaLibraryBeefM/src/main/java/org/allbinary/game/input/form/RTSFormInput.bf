@@ -78,7 +78,7 @@ namespace AllBinary
 
         public virtual void process(AllBinaryLayerManager layerManager)
         {
-        this.setAllBinaryGameLayerManager(((AllBinaryGameLayerManager)(layerManager)));
+        this.setAllBinaryGameLayerManager(((AllBinaryGameLayerManager)(Object)(layerManager)));
         }
     
 
@@ -128,13 +128,13 @@ namespace AllBinary
 
         public virtual CollidableDestroyableDamageableLayer getInstance(AllBinaryLayerManager layerManager, ABCustomItem aItem, GeographicMapCellPosition geographicMapCellPosition)
         {
-        LayerInterfaceFactoryImageItem item = ((LayerInterfaceFactoryImageItem)(aItem));
+        LayerInterfaceFactoryImageItem item = ((LayerInterfaceFactoryImageItem)(Object)(aItem));
         LayerInterfaceFactoryInterface layerInterfaceFactoryInterface = item.getLayerInterfaceFactoryInterface();
         GPoint cellPoint = geographicMapCellPosition.getPoint();
         if (layerInterfaceFactoryInterface != null)
         {
             this.hashtable.put(AllBinaryGameLayerManager.ID, layerManager);
-            return ((RTSLayer)(layerInterfaceFactoryInterface.getNextInstance(this.getHashtable(), cellPoint.getX(), cellPoint.getY(), cellPoint.getZ())));
+            return ((RTSLayer)(Object)(layerInterfaceFactoryInterface.getNextInstance(this.getHashtable(), cellPoint.getX(), cellPoint.getY(), cellPoint.getZ())));
         }
         return CollidableDestroyableDamageableLayer.getNullInstance();
         }

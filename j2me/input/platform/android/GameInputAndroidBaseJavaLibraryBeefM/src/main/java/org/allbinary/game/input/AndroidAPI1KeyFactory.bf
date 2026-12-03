@@ -18,7 +18,7 @@ namespace AllBinary
         {
             AndroidAPI1KeyFactory.instance = new AndroidAPI1KeyFactory();
         }
-        return ((AndroidAPI1KeyFactory)(AndroidAPI1KeyFactory.instance));
+        return ((AndroidAPI1KeyFactory)(Object)(AndroidAPI1KeyFactory.instance));
         }
     
 

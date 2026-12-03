@@ -27,7 +27,7 @@ namespace AllBinary
         public override void process(AllBinaryLayerManager allBinaryLayerManager)
         {
         LayerManager layerManager = this.getLayerManager();
-        this.processAt(allBinaryLayerManager, ((AllBinaryLayer)(layerManager.getLayerAt(0))), 0);
+        this.processAt(allBinaryLayerManager, ((AllBinaryLayer)(Object)(layerManager.getLayerAt(0))), 0);
         }
     }
 }

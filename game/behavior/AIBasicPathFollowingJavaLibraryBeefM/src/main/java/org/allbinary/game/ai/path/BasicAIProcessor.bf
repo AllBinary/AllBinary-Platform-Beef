@@ -53,8 +53,8 @@ namespace AllBinary
         public virtual void init()
         {
         this.geographicMapCellPathHistoryInfo = new GeographicMapCellPathHistoryInfo();
-        this.geographicMapCellPathHistoryInfo.setPreviousOnPathGeographicMapCellPosition(((GeographicMapCellPosition)(this.geographicMapCellPositionBasicArrayList.get(this.geographicMapCellPositionBasicArrayList.size() - 1))));
-        this.geographicMapCellPathHistoryInfo.setNextOnPathGeographicMapCellPosition(((GeographicMapCellPosition)(this.geographicMapCellPositionBasicArrayList.get(this.geographicMapCellPositionBasicArrayList.size() - 1))));
+        this.geographicMapCellPathHistoryInfo.setPreviousOnPathGeographicMapCellPosition(((GeographicMapCellPosition)(Object)(this.geographicMapCellPositionBasicArrayList.get(this.geographicMapCellPositionBasicArrayList.size() - 1))));
+        this.geographicMapCellPathHistoryInfo.setNextOnPathGeographicMapCellPosition(((GeographicMapCellPosition)(Object)(this.geographicMapCellPositionBasicArrayList.get(this.geographicMapCellPositionBasicArrayList.size() - 1))));
         this.update();
         }
     

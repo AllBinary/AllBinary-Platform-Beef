@@ -107,7 +107,7 @@ namespace AllBinary
         int32 size = stringVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            string_ = ((String)(stringVector.objectArray[index]));
+            string_ = ((String)(Object)(stringVector.objectArray[index]));
             end = JString.indexOf(string_, this.sep);
             if (end >= 0)
             {

@@ -36,9 +36,9 @@ namespace AllBinary
 
         public virtual void send()
         {
-        String adminEmailSubject = ((String)(this.hashMap.get("Subject")));
-        String adminEmailTextBody = ((String)(this.hashMap.get("Body")));
-        BasicEmailInfo adminBasicEmailInfo = ((BasicEmailInfo)(new AdminEmailInfo(adminEmailSubject, adminEmailTextBody)));
+        String adminEmailSubject = ((String)(Object)(this.hashMap.get("Subject")));
+        String adminEmailTextBody = ((String)(Object)(this.hashMap.get("Body")));
+        BasicEmailInfo adminBasicEmailInfo = ((BasicEmailInfo)(Object)(new AdminEmailInfo(adminEmailSubject, adminEmailTextBody)));
         EmailInfo adminEmailInfo = new EmailInfo(adminBasicEmailInfo);
         UserEmailEventHandler adminUserEmailEventHandler = AdminUserEmailEventHandlerSingletons.getInstance().getInstance(this.abeClientInformation, UserEmailEventNameData.INSTALLER);
         adminUserEmailEventHandler.receiveEmailInfo(UserEmailEventNameData.INSTALLER, adminEmailInfo);

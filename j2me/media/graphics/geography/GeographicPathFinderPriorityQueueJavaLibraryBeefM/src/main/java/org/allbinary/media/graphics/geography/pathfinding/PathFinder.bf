@@ -55,7 +55,7 @@ namespace AllBinary
             for (int32 row = 0; row < sizeY; row++)
             {
                 GeographicMapCellType geographicMapCellType = geographicMapInterface.getCellTypeAt(basicGeographicMapCellPositionFactory.getAt(column, row));
-                RaceTrackGeographicMapCellType raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(geographicMapCellType));
+                RaceTrackGeographicMapCellType raceTrackGeographicMapCellType = ((RaceTrackGeographicMapCellType)(Object)(geographicMapCellType));
                 node = new PathFindingNodeCost(NullUtil.getInstance().NULL_OBJECT, basicGeographicMapCellPositionFactory.getAt(column, row), new PathFindingNodeCostInfo(((int64)(raceTrackGeographicMapCellType.getTravelCost())), ((int64)(-1))));
                 this.costArray[column][row] = node;
             }
@@ -66,7 +66,7 @@ namespace AllBinary
         public override BasicArrayList searchTotalPath(BasicArrayList startPathFindingNodeList, BasicArrayList endPathFindingNodeList, int32 totalPaths)
         {
         {
-            return this.search(((PathFindingNode)(startPathFindingNodeList.get(0))), ((PathFindingNode)(endPathFindingNodeList.get(0))));
+            return this.search(((PathFindingNode)(Object)(startPathFindingNodeList.get(0))), ((PathFindingNode)(Object)(endPathFindingNodeList.get(0))));
         }
         if (JR.jcatching)
         {
@@ -86,11 +86,11 @@ namespace AllBinary
         }
         else if (multipassState.step == 1)
         {
-            this.searchStart(((PathFindingNode)(startPathFindingNodeList.get(0))), ((PathFindingNode)(endPathFindingNodeList.get(0))), multipassState);
+            this.searchStart(((PathFindingNode)(Object)(startPathFindingNodeList.get(0))), ((PathFindingNode)(Object)(endPathFindingNodeList.get(0))), multipassState);
         }
         else if (multipassState.step == 2)
         {
-            return this.searchN(((PathFindingNode)(startPathFindingNodeList.get(0))), ((PathFindingNode)(endPathFindingNodeList.get(0))), multipassState);
+            return this.searchN(((PathFindingNode)(Object)(startPathFindingNodeList.get(0))), ((PathFindingNode)(Object)(endPathFindingNodeList.get(0))), multipassState);
         }
         return this.basicArrayListUtil.getImmutableInstance();
         }
@@ -148,7 +148,7 @@ namespace AllBinary
         }
         PathFindingNodeCost startNode = this.costArray[start.getColumn()][start.getRow()];
         this.openPriorityQueue.add(startNode);
-        BasicGeographicMap geographicMapInterface = ((BasicGeographicMap)(this.geographicMapInterface));
+        BasicGeographicMap geographicMapInterface = ((BasicGeographicMap)(Object)(this.geographicMapInterface));
         BasicGeographicMapCellPositionFactory basicGeographicMapCellPositionFactory = geographicMapInterface.getGeographicMapCellPositionFactory();
         AllBinaryTiledLayer allBinaryTiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
         PathFindingNodeCost targetNode = this.costArray[target.getColumn()][target.getRow()];
@@ -225,7 +225,7 @@ namespace AllBinary
 
         public virtual BasicArrayList findPathEnd(GeographicMapCellPosition start, GeographicMapCellPosition target, MultipassState multipassState)
         {
-        BasicGeographicMap geographicMapInterface = ((BasicGeographicMap)(this.geographicMapInterface));
+        BasicGeographicMap geographicMapInterface = ((BasicGeographicMap)(Object)(this.geographicMapInterface));
         BasicGeographicMapCellPositionFactory basicGeographicMapCellPositionFactory = geographicMapInterface.getGeographicMapCellPositionFactory();
         AllBinaryTiledLayer allBinaryTiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
         PathFindingNodeCost targetNode = this.costArray[target.getColumn()][target.getRow()];
@@ -287,7 +287,7 @@ namespace AllBinary
         while (!JR.same(current.parent, NullUtil.getInstance().NULL_OBJECT))
         {
             path.add(current.geographicMapCellPosition);
-            current = ((PathFindingNodeCost)(current.parent));
+            current = ((PathFindingNodeCost)(Object)(current.parent));
         }
         path.add(start);
         this.basicArrayListUtil.reverse(path);

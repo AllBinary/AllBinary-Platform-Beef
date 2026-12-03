@@ -25,7 +25,7 @@ namespace AllBinary
 
         public static ValidationInterface getInstance(Node node)
         {
-        return ((ValidationInterface)(new CssElementValidation(node)));
+        return ((ValidationInterface)(Object)(new CssElementValidation(node)));
         }
     }
 }

@@ -51,7 +51,7 @@ namespace AllBinary
             }
             TransformInterface componentInterface = TransformFactory.getInstance().getInstance(abeClientInformation, transformInfoInterface.getName(), ownerTransformInfoInterface);
             String result = componentInterface.view();
-            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(componentInterface.getTransformInfoInterface()));
+            TransformInfoHttpInterface httpTransformInfoInterface = ((TransformInfoHttpInterface)(Object)(componentInterface.getTransformInfoInterface()));
             InputOutputTypeData inputOutputTypeData = InputOutputTypeData.getInstance();
             if (JString.indexOf(result, "<HTML>") >= 0)
             {

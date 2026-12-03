@@ -40,9 +40,9 @@ namespace AllBinary
         {
         {
             StringMaker stringBuffer = new StringMaker();
-            TransformInfoHttpStoreInterface transformInfoHttpStoreInterface = ((TransformInfoHttpStoreInterface)(this.parentTransformInfoInterface));
+            TransformInfoHttpStoreInterface transformInfoHttpStoreInterface = ((TransformInfoHttpStoreInterface)(Object)(this.parentTransformInfoInterface));
             stringBuffer.append_(URLGLOBALS.getMainPath()).append_(FREEBLISKET_PATH_GLOBALS.getInstance().XSLPATH).append_(transformInfoHttpStoreInterface.getStoreName()).append_(AbPathData.getInstance().SEPARATOR).append_(href);
-            AbPath fileAbPath = ((AbPath)(new AbFilePath(JR.toString(stringBuffer))));
+            AbPath fileAbPath = ((AbPath)(Object)(new AbFilePath(JR.toString(stringBuffer))));
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().XMLLOGGING))
             {
                 stringBuffer.delete_(0, stringBuffer.length());

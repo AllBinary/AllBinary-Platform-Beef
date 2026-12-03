@@ -36,7 +36,7 @@ namespace AllBinary
         {
             CancelTouchButtonInputFactory.instance = new CancelTouchButtonInputFactory();
         }
-        return ((CancelTouchButtonInputFactory)(CancelTouchButtonInputFactory.instance));
+        return ((CancelTouchButtonInputFactory)(Object)(CancelTouchButtonInputFactory.instance));
         }
     
 

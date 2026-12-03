@@ -45,7 +45,7 @@ namespace AllBinary
         public virtual WorkFlowInterface getInstance(AbeClientInformationInterface abeClientInformation, HashMap hashMap, PageContext pageContext)
         {
         {
-            String className = ((String)(hashMap.get(DynamicObjectData.NAME)));
+            String className = ((String)(Object)(hashMap.get(DynamicObjectData.NAME)));
             Object[] params_ = new Object[2];
             String[] classes = new String[2];
             classes[0] = JR.getClass(hashMap);
@@ -53,7 +53,7 @@ namespace AllBinary
             params_[0] = ((Object)(hashMap));
             params_[1] = ((Object)(pageContext));
             Object anyType = AbeFactory.getInstance().getInstance(abeClientInformation, className, classes, params_);
-            return ((WorkFlowInterface)(new WorkFlowWrapper(anyType)));
+            return ((WorkFlowInterface)(Object)(new WorkFlowWrapper(anyType)));
         }
         if (JR.jcatching)
         {
@@ -85,7 +85,7 @@ namespace AllBinary
             if ((className != null) && (JString.compareTo(className, stringUtil.EMPTY_STRING) != 0))
             {
                 Object anyType = AbeFactory.getInstance().getInstance(abeClientInformation, className, null, null);
-                return ((WorkFlowInterface)(new WorkFlowWrapper(anyType)));
+                return ((WorkFlowInterface)(Object)(new WorkFlowWrapper(anyType)));
             }
             else
             {

@@ -49,8 +49,8 @@ namespace AllBinary
         }
         if (image.isMutable())
         {
-            SwtMutableImage mutableImage = ((SwtMutableImage)(image));
-            this.disposeResource(((Resource)(mutableImage.getImage())));
+            SwtMutableImage mutableImage = ((SwtMutableImage)(Object)(image));
+            this.disposeResource(((Resource)(Object)(mutableImage.getImage())));
         }
         else
         {

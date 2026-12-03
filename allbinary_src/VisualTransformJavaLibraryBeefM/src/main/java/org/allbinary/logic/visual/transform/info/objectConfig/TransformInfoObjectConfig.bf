@@ -145,7 +145,7 @@ namespace AllBinary
         {
             Node viewNode = viewNodeList.item(index);
             NamedNodeMap viewAttributes = viewNode.getAttributes();
-            Attr attrNode = ((Attr)(viewAttributes.getNamedItem(TransformInfoData.getInstance().NAME)));
+            Attr attrNode = ((Attr)(Object)(viewAttributes.getNamedItem(TransformInfoData.getInstance().NAME)));
             if (JString.compareTo(transformInfoInterface.getName(), attrNode.getValue()) == 0)
             {
                 return true;
@@ -164,14 +164,14 @@ namespace AllBinary
 
         public virtual String getName()
         {
-        Attr attrNode = ((Attr)(this.getTemplateAttributes().getNamedItem(TransformInfoObjectConfigData.getInstance().NAME)));
+        Attr attrNode = ((Attr)(Object)(this.getTemplateAttributes().getNamedItem(TransformInfoObjectConfigData.getInstance().NAME)));
         return attrNode.getValue();
         }
     
 
         public virtual void setName(String name)
         {
-        Attr attrNode = ((Attr)(this.getTemplateAttributes().getNamedItem(TransformInfoObjectConfigData.getInstance().NAME)));
+        Attr attrNode = ((Attr)(Object)(this.getTemplateAttributes().getNamedItem(TransformInfoObjectConfigData.getInstance().NAME)));
         attrNode.setValue(name);
         }
     
@@ -205,7 +205,7 @@ namespace AllBinary
         int32 size = viewNodeVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            Node viewNode = ((Node)(viewNodeVector.get(index)));
+            Node viewNode = ((Node)(Object)(viewNodeVector.get(index)));
             viewVector.add(new TransformInfoDomNode(viewNode));
         }
         return viewVector;
@@ -219,7 +219,7 @@ namespace AllBinary
         int32 size = viewNodeVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            Node viewNode = ((Node)(viewNodeVector.get(index)));
+            Node viewNode = ((Node)(Object)(viewNodeVector.get(index)));
             viewVector.add(new TransformInfoDomNode(viewNode).getTransformInfoInterface());
         }
         return viewVector;
@@ -243,7 +243,7 @@ namespace AllBinary
             {
                 Node node = componentsNodeList.item(index);
                 NamedNodeMap attributes = node.getAttributes();
-                Attr attrNode = ((Attr)(attributes.getNamedItem(GROUP)));
+                Attr attrNode = ((Attr)(Object)(attributes.getNamedItem(GROUP)));
                 String value = attrNode.getValue();
                 if (JString.compareTo(value, group) == 0)
                 {
@@ -260,7 +260,7 @@ namespace AllBinary
             int32 size = viewNodeVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                Node viewNode = ((Node)(viewNodeVector.get(index)));
+                Node viewNode = ((Node)(Object)(viewNodeVector.get(index)));
                 viewVector.add(new TransformInfoDomNode(viewNode));
             }
         }

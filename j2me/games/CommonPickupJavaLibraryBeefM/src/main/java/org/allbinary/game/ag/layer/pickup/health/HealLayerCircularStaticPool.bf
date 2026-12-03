@@ -26,8 +26,8 @@ namespace AllBinary
 
         public virtual void visit(AllBinaryLayer sourceLayerInterface)
         {
-        HealLayer healLayer = ((HealLayer)(this.getNextInstance()));
-        HealthInterfaceCompositeInterface healthInterfaceCompositeInterface = ((HealthInterfaceCompositeInterface)(sourceLayerInterface));
+        HealLayer healLayer = ((HealLayer)(Object)(this.getNextInstance()));
+        HealthInterfaceCompositeInterface healthInterfaceCompositeInterface = ((HealthInterfaceCompositeInterface)(Object)(sourceLayerInterface));
         HealthInterface healthInterface = healthInterfaceCompositeInterface.getHealthInterface();
         healLayer.visit(healthInterface);
         }

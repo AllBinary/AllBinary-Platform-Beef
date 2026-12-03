@@ -96,12 +96,12 @@ namespace AllBinary
         Image image = null;
         if (originalImage2.isMutable())
         {
-            SwtMutableImage originalMutableImage = ((SwtMutableImage)(originalImage2));
+            SwtMutableImage originalMutableImage = ((SwtMutableImage)(Object)(originalImage2));
             image = new SwtMutableImage(SwtDeviceComponent.createImage(originalMutableImage.image.getImageData()));
         }
         else
         {
-            SwtImmutableImage originalImmutableImage = ((SwtImmutableImage)(originalImage2));
+            SwtImmutableImage originalImmutableImage = ((SwtImmutableImage)(Object)(originalImage2));
             image = new SwtMutableImage(SwtDeviceComponent.createImage(originalImmutableImage.image.getImageData()));
         }
         image = SwtOpenGLESImageBridge.addImage(this.openGLUtil, image);
@@ -132,7 +132,7 @@ namespace AllBinary
         Image image = null;
         if (originalImage2.isMutable() && mutable)
         {
-            SwtMutableImage originalMutableImage = ((SwtMutableImage)(originalImage2));
+            SwtMutableImage originalMutableImage = ((SwtMutableImage)(Object)(originalImage2));
             if (originalMutableImage.getImage() != null)
             {
                 ImageData imageData2 = originalMutableImage.image.getImageData();
@@ -146,7 +146,7 @@ namespace AllBinary
         }
         else
         {
-            SwtImmutableImage originalImmutableImage = ((SwtImmutableImage)(originalImage2));
+            SwtImmutableImage originalImmutableImage = ((SwtImmutableImage)(Object)(originalImage2));
             if (originalImmutableImage.getImage() != null)
             {
                 ImageData imageData2 = originalImmutableImage.image.getImageData();
@@ -214,7 +214,7 @@ namespace AllBinary
                 if (JString.startsWith(image.getName(), this.INFORMATION))
                 {
                     openGLESImage.openGLESImageTranslate = new OpenGLESDeviceImageTranslate();
-                    OpenGLESDeviceImageTranslate openGLESDeviceImageTranslate = ((OpenGLESDeviceImageTranslate)(openGLESImage.openGLESImageTranslate));
+                    OpenGLESDeviceImageTranslate openGLESDeviceImageTranslate = ((OpenGLESDeviceImageTranslate)(Object)(openGLESImage.openGLESImageTranslate));
                     openGLESDeviceImageTranslate.translateX = (displayInfoSingleton.getLastWidth() / 1.4f) / openGLESImageProperties.scaleX;
                     openGLESDeviceImageTranslate.translateY = (displayInfoSingleton.getLastHeight() / 4) / openGLESImageProperties.scaleY;
                     openGLESImageProperties.scaleX = openGLESImageProperties.scaleX * 0.25f;
@@ -227,8 +227,8 @@ namespace AllBinary
                     if (JString.startsWith(image.getName(), this.LEADERBOARD))
                     {
                         openGLESImage.openGLESImageTranslate = new OpenGLESDeviceImageTranslate();
-                        OpenGLESDeviceImageTranslate openGLESDeviceImageTranslate = ((OpenGLESDeviceImageTranslate)(openGLESImage.openGLESImageTranslate));
-                        openGLESDeviceImageTranslate.translateX = ((-(displayInfoSingleton.getLastWidth())) / 40) / openGLESImageProperties.scaleX;
+                        OpenGLESDeviceImageTranslate openGLESDeviceImageTranslate = ((OpenGLESDeviceImageTranslate)(Object)(openGLESImage.openGLESImageTranslate));
+                        openGLESDeviceImageTranslate.translateX = ((-((displayInfoSingleton.getLastWidth()))) / 40) / openGLESImageProperties.scaleX;
                     }
                     if (JString.startsWith(image.getName(), this.LEADERBOARD))
                     {
@@ -246,7 +246,7 @@ namespace AllBinary
         {
             if (originalImage2.isMutable() && mutable)
             {
-                SwtMutableImage originalMutableImage = ((SwtMutableImage)(originalImage2));
+                SwtMutableImage originalMutableImage = ((SwtMutableImage)(Object)(originalImage2));
                 if (originalMutableImage.getImage() != null)
                 {
                     ImageData imageData2 = originalMutableImage.image.getImageData();
@@ -260,7 +260,7 @@ namespace AllBinary
             }
             else
             {
-                SwtImmutableImage originalImmutableImage = ((SwtImmutableImage)(originalImage2));
+                SwtImmutableImage originalImmutableImage = ((SwtImmutableImage)(Object)(originalImage2));
                 if (originalImmutableImage.getImage() != null)
                 {
                     ImageData imageData2 = originalImmutableImage.image.getImageData();
@@ -301,8 +301,8 @@ namespace AllBinary
         Image image = this.createImageWH(originalImage, newWidth, newHeight, true);
         if (image.isMutable())
         {
-            ImageData originalImageData = (((Image)(originalImage.getImage()))).getImageData();
-            SwtMutableImage mutableImage2 = ((SwtMutableImage)(image));
+            ImageData originalImageData = (((Image)(Object)(originalImage.getImage()))).getImageData();
+            SwtMutableImage mutableImage2 = ((SwtMutableImage)(Object)(image));
             int32 halfWidthDelta = (newWidth - originalImage.getWidth()) / 2;
             int32 halfHeightDelta = (newHeight - originalImage.getHeight()) / 2;
             int32[] originalPixelArray = new int32[originalImage.getWidth() * originalImage.getHeight()];
@@ -320,13 +320,13 @@ namespace AllBinary
                     newPixelArray[index + (index2 * width)] = originalPixelArray[(index - halfWidthDelta) + ((index2 - halfHeightDelta) * width)];
                 }
             }
-            (((Image)(mutableImage2.getImage()))).getImageData().setPixels(0, 0, image.getWidth(), newPixelArray, 0);
+            (((Image)(Object)(mutableImage2.getImage()))).getImageData().setPixels(0, 0, image.getWidth(), newPixelArray, 0);
             return image;
         }
         else
         {
-            SwtImmutableImage originalImmutableImage = ((SwtImmutableImage)(image));
-            ImageData originalImageData = (((Image)(originalImage.getImage()))).getImageData();
+            SwtImmutableImage originalImmutableImage = ((SwtImmutableImage)(Object)(image));
+            ImageData originalImageData = (((Image)(Object)(originalImage.getImage()))).getImageData();
             int32 halfWidthDelta = (newWidth - originalImage.getWidth()) / 2;
             int32 halfHeightDelta = (newHeight - originalImage.getHeight()) / 2;
             int32[] originalPixelArray = new int32[originalImage.getWidth() * originalImage.getHeight()];
@@ -344,7 +344,7 @@ namespace AllBinary
                     newPixelArray[index + (index2 * width)] = originalPixelArray[(index - halfWidthDelta) + ((index2 - halfHeightDelta) * width)];
                 }
             }
-            (((Image)(originalImmutableImage.getImage()))).getImageData().setPixels(0, 0, image.getWidth(), newPixelArray, 0);
+            (((Image)(Object)(originalImmutableImage.getImage()))).getImageData().setPixels(0, 0, image.getWidth(), newPixelArray, 0);
             return image;
         }
         }

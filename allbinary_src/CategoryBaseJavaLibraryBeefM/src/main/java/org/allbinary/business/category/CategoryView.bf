@@ -53,11 +53,11 @@ namespace AllBinary
             CategoryPropertiesInterface categoryPropertiesInterface = null;
             if (InterfaceUtil.isImplemented("CategoryPropertiesInterface", anyType))
             {
-                categoryPropertiesInterface = ((CategoryPropertiesInterface)(anyType));
+                categoryPropertiesInterface = ((CategoryPropertiesInterface)(Object)(anyType));
             }
             else if (InterfaceUtil.isImplemented("CategoryInterface", anyType))
             {
-                CategoryInterface categoryInterface = ((CategoryInterface)(anyType));
+                CategoryInterface categoryInterface = ((CategoryInterface)(Object)(anyType));
                 categoryPropertiesInterface = categoryInterface.getProperties();
             }
             else

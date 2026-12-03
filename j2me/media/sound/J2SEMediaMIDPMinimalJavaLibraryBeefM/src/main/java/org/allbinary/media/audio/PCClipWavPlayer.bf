@@ -127,7 +127,7 @@ namespace AllBinary
 
         public float getVolume()
         {
-        FloatControl masterGainFloatControl = ((FloatControl)(this.clip.getControl(FloatControl.Type.MASTER_GAIN)));
+        FloatControl masterGainFloatControl = ((FloatControl)(Object)(this.clip.getControl(FloatControl.Type.MASTER_GAIN)));
         return ((float)(JMath.pow(10.0f, masterGainFloatControl.getValue() / 20.0f)));
         }
     
@@ -138,7 +138,7 @@ namespace AllBinary
         {
             { JR.Throw(new JIllegalArgumentException(JR.cat("Volume: ", JR.str(volume)))); return; }
         }
-        FloatControl masterGainFloatControl = ((FloatControl)(this.clip.getControl(FloatControl.Type.MASTER_GAIN)));
+        FloatControl masterGainFloatControl = ((FloatControl)(Object)(this.clip.getControl(FloatControl.Type.MASTER_GAIN)));
         masterGainFloatControl.setValue(20.0f * (((float)(JMath.log10(volume)))));
         }
     
@@ -156,7 +156,7 @@ namespace AllBinary
             int32 size = this.listenersList.size();
             for (int32 index = 0; index < size; index++)
             {
-                PlayerListener listener = ((PlayerListener)(this.listenersList.get(size)));
+                PlayerListener listener = ((PlayerListener)(Object)(this.listenersList.get(size)));
                 listener.playerUpdate(this, PlayerListener.JStatic.END_OF_MEDIA, null);
             }
         }

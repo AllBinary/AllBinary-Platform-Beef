@@ -46,7 +46,7 @@ namespace AllBinary
         public this(HashMap hashMap)
         {
             this.jfields_UserName();
-        this.userName = ((String)(hashMap.get(UserData.USERNAME)));
+        this.userName = ((String)(Object)(hashMap.get(UserData.USERNAME)));
         }
     
 

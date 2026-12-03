@@ -34,7 +34,7 @@ namespace AllBinary
         {
             this.logUtil.putF(JR.cat("View Name: ", JR.str(transformInfoInterface.getName())), this, this.commonStrings.CONSTRUCTOR);
         }
-        this.transformInfoInterface = ((TransformInfoHttpInterface)(transformInfoInterface));
+        this.transformInfoInterface = ((TransformInfoHttpInterface)(Object)(transformInfoInterface));
         }
     
 

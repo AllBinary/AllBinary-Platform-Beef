@@ -37,7 +37,7 @@ namespace AllBinary
 
         public virtual PickedUpLayerInterface getInstanceXYZ(PickedUpLayerInterfaceFactoryInterface pickedUpLayerInterfaceFactoryInterface, int32 x, int32 y, int32 z)
         {
-        PickupLayer pickupLayer = ((PickupLayer)(this.getNextInstance()));
+        PickupLayer pickupLayer = ((PickupLayer)(Object)(this.getNextInstance()));
         pickupLayer.initXYZ(x, y, z);
         pickupLayer.init(pickedUpLayerInterfaceFactoryInterface, pickedUpLayerInterfaceFactoryInterface.getAnimationInterface());
         return pickupLayer;

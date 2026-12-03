@@ -18,7 +18,7 @@ namespace AllBinary
     {
     
 
-        public this(StoreThemeCategoryInterface categoryInterface) : base(((StoreThemeCategoryInterface)(categoryInterface)))
+        public this(StoreThemeCategoryInterface categoryInterface) : base(((StoreThemeCategoryInterface)(Object)(categoryInterface)))
         {
         
         }

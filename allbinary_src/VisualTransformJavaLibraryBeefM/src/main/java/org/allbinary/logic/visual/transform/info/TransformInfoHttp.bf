@@ -47,7 +47,7 @@ namespace AllBinary
         {
             this.logUtil.putF(JR.cat("Properties HashMap: ", JR.str(JR.toString(propertiesHashMap))), this, "Constructor(HttpServletRequest, HashMap, PageContext)");
         }
-        this.set(new RequestParams(((HttpServletRequest)(request))).toHashMap());
+        this.set(new RequestParams(((HttpServletRequest)(Object)(request))).toHashMap());
         this.override_(propertiesHashMap);
         }
     
@@ -93,12 +93,12 @@ namespace AllBinary
             this.logUtil.putF(JR.cat("Properties HashMap: ", JR.str(JR.toString(hashMap))), this, "set()");
         }
         TransformInfoData transformInfoData = TransformInfoData.getInstance();
-        this.setName(((String)(hashMap.get(transformInfoData.NAME))));
-        this.setStoreName(((String)(hashMap.get(StoreFrontData.getInstance().NAME))));
-        this.setObjectFile(((String)(hashMap.get(transformInfoData.OBJECTFILENAME))));
-        this.setObject(((String)(hashMap.get(transformInfoData.OBJECT))));
+        this.setName(((String)(Object)(hashMap.get(transformInfoData.NAME))));
+        this.setStoreName(((String)(Object)(hashMap.get(StoreFrontData.getInstance().NAME))));
+        this.setObjectFile(((String)(Object)(hashMap.get(transformInfoData.OBJECTFILENAME))));
+        this.setObject(((String)(Object)(hashMap.get(transformInfoData.OBJECT))));
         StringValidationUtil stringValidationUtil = StringValidationUtil.getInstance();
-        String objectConfigString = ((String)(hashMap.get(transformInfoData.OBJECTCONFIG)));
+        String objectConfigString = ((String)(Object)(hashMap.get(transformInfoData.OBJECTCONFIG)));
         if (stringValidationUtil.isValidRequired(objectConfigString, 10, AbSqlData.MAXBLOB))
         {
             this.setObjectConfig(objectConfigString);
@@ -107,14 +107,14 @@ namespace AllBinary
         {
             this.setObjectConfig(JR.toString(new TransformInfoObjectConfig(this)));
         }
-        if (!(stringValidationUtil.isEmpty(((String)(hashMap.get(transformInfoData.OBJECTCONFIGFILENAME))))))
+        if (!(stringValidationUtil.isEmpty(((String)(Object)(hashMap.get(transformInfoData.OBJECTCONFIGFILENAME))))))
         {
-            this.setObjectConfigFile(((String)(hashMap.get(transformInfoData.OBJECTCONFIGFILENAME))));
+            this.setObjectConfigFile(((String)(Object)(hashMap.get(transformInfoData.OBJECTCONFIGFILENAME))));
         }
-        this.setTemplateFile(((String)(hashMap.get(transformInfoData.TEMPLATEFILENAME))));
-        this.setTemplate(((String)(hashMap.get(transformInfoData.TEMPLATE))));
-        this.setDataFile(((String)(hashMap.get(transformInfoData.DATAFILENAME))));
-        this.setData(((String)(hashMap.get(transformInfoData.DATA))));
+        this.setTemplateFile(((String)(Object)(hashMap.get(transformInfoData.TEMPLATEFILENAME))));
+        this.setTemplate(((String)(Object)(hashMap.get(transformInfoData.TEMPLATE))));
+        this.setDataFile(((String)(Object)(hashMap.get(transformInfoData.DATAFILENAME))));
+        this.setData(((String)(Object)(hashMap.get(transformInfoData.DATA))));
         if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPERFACTORY))
         {
             this.logUtil.putF(this.log(), this, "set()");

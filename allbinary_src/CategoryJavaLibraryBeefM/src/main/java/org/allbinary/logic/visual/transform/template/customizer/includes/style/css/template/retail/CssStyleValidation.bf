@@ -57,7 +57,7 @@ namespace AllBinary
             int32 size = this.cssStyleElementVector.size();
             for (int32 i = 0; i < size; i++)
             {
-                ValidationInterface styleValidationInterface = ((ValidationInterface)(this.cssStyleElementVector.get(i)));
+                ValidationInterface styleValidationInterface = ((ValidationInterface)(Object)(this.cssStyleElementVector.get(i)));
                 if (!(styleValidationInterface.isValid().booleanValue()))
                 {
                     isValid = false;
@@ -119,7 +119,7 @@ namespace AllBinary
         int32 size = this.cssStyleElementVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            DomNodeInterface styleDomNodeInterface = ((DomNodeInterface)(this.cssStyleElementVector.get(i)));
+            DomNodeInterface styleDomNodeInterface = ((DomNodeInterface)(Object)(this.cssStyleElementVector.get(i)));
             styleNode.appendChild(styleDomNodeInterface.toXmlNode(document));
         }
         return node;

@@ -120,8 +120,8 @@ namespace AllBinary
 
         public static void sendRedirect(PageContext pageContext, String page)
         {
-        HttpServletRequest request = ((HttpServletRequest)(pageContext.getRequest()));
-        HttpServletResponse response = ((HttpServletResponse)(pageContext.getResponse()));
+        HttpServletRequest request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
+        HttpServletResponse response = ((HttpServletResponse)(Object)(pageContext.getResponse()));
         RequestDispatcher requestDispatcher = request.getRequestDispatcher(page);
         if (response.isCommitted())
         {

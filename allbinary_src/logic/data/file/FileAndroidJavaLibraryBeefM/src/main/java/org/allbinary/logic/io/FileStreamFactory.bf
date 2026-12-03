@@ -31,7 +31,7 @@ namespace AllBinary
         {
             FileStreamFactory.SINGLETON = new FileStreamFactory(ResourceUtil.getInstance().getContext());
         }
-        return ((FileStreamFactory)(FileStreamFactory.SINGLETON));
+        return ((FileStreamFactory)(Object)(FileStreamFactory.SINGLETON));
         }
     
 
@@ -63,7 +63,7 @@ namespace AllBinary
 
         public Context getContext()
         {
-        return ((Context)(this.context));
+        return ((Context)(Object)(this.context));
         }
     }
 }

@@ -82,7 +82,7 @@ namespace AllBinary
         {
             return inputStream;
         }
-        ClassLoader classLoader = ((ClassLoader)(ResourceUtil.classLoader));
+        ClassLoader classLoader = ((ClassLoader)(Object)(ResourceUtil.classLoader));
         inputStream = classLoader.getResourceAsStream(resourcePath);
         if (inputStream != null)
         {

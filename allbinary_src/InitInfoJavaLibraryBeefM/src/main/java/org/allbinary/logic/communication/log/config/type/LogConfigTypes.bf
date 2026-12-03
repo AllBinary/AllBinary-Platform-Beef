@@ -68,7 +68,7 @@ namespace AllBinary
         LogConfigType logConfigType = null;
         for (int32 index = 0; index < size; index++)
         {
-            logConfigType = ((LogConfigType)(availableLogConfigTypes.get(index)));
+            logConfigType = ((LogConfigType)(Object)(availableLogConfigTypes.get(index)));
             if (JString.compareTo(logConfigType.getName(), name) == 0)
             {
                 return logConfigType;

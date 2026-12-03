@@ -36,7 +36,7 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        TechEventListenerInterface techEventListenerInterface = (((TechEventListenerInterface)(eventListenerInterface)));
+        TechEventListenerInterface techEventListenerInterface = (((TechEventListenerInterface)(Object)(eventListenerInterface)));
         techEventListenerInterface.onTechEvent(eventObject);
         }
     }

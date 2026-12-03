@@ -68,7 +68,7 @@ namespace AllBinary
             {
                 PreLogUtil.put(JR.toString(new StringMaker().append_(this.inputFactory.KEY_CODE_LABEL).appendint(keyCode).append_(CommonSeps.getInstance().SPACE).append_(this.inputFactory.DEVICE_ID_LABEL).appendint(deviceId)), this, this.gameInputStrings.KEY_RELEASED);
                 GameKey gameKey = GameKeyFactory.getInstance().KEY_NUM0;
-                GameKeyEventSourceInterface gameKeyEventSourceInterface = ((GameKeyEventSourceInterface)(canvas));
+                GameKeyEventSourceInterface gameKeyEventSourceInterface = ((GameKeyEventSourceInterface)(Object)(canvas));
                 GameKeyEvent gameKeyEvent = this.gameKeyEventFactory.getInstanceForInput(gameKeyEventSourceInterface, gameKey);
                 this.upGameKeyEventHandler.fireEvent(gameKeyEvent);
                 this.upGameKeyEventHandler.getInstanceForDevice(deviceId).fireEvent(gameKeyEvent);

@@ -67,7 +67,7 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                PlayerGameInput playerGameInput = ((PlayerGameInput)(this.list.objectArray[index]));
+                PlayerGameInput playerGameInput = ((PlayerGameInput)(Object)(this.list.objectArray[index]));
                 playerGameInput.onDownKey(eventObject);
             }
             if (JR.jcatching)
@@ -81,7 +81,7 @@ namespace AllBinary
         while (index < this.eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(this.eventListenerInterfaceList.get(index)));
+                eventListenerInterface = ((EventListenerInterface)(Object)(this.eventListenerInterfaceList.get(index)));
                 this.processI(eventObject, eventListenerInterface);
             }
             if (JR.jcatching)
@@ -100,7 +100,7 @@ namespace AllBinary
         for (int32 index = size; (--index) >= 0; )
         {
             {
-                PlayerGameInput playerGameInput = ((PlayerGameInput)(this.list.objectArray[index]));
+                PlayerGameInput playerGameInput = ((PlayerGameInput)(Object)(this.list.objectArray[index]));
                 playerGameInput.onDownKeyEvent(eventObject);
             }
             if (JR.jcatching)
@@ -114,7 +114,7 @@ namespace AllBinary
         while (index < this.eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(this.eventListenerInterfaceList.get(index)));
+                eventListenerInterface = ((EventListenerInterface)(Object)(this.eventListenerInterfaceList.get(index)));
                 this.processEvent(eventObject, eventListenerInterface);
             }
             if (JR.jcatching)
@@ -129,14 +129,14 @@ namespace AllBinary
 
         public virtual void processI(Object eventObject, EventListenerInterface eventListenerInterface)
         {
-        DownKeyEventListenerInterface downKeyEventListenerInterface = ((DownKeyEventListenerInterface)(eventListenerInterface));
+        DownKeyEventListenerInterface downKeyEventListenerInterface = ((DownKeyEventListenerInterface)(Object)(eventListenerInterface));
         downKeyEventListenerInterface.onDownKey(eventObject);
         }
     
 
         public virtual void processEvent(GameKeyEvent eventObject, EventListenerInterface eventListenerInterface)
         {
-        DownKeyEventListenerInterface downKeyEventListenerInterface = ((DownKeyEventListenerInterface)(eventListenerInterface));
+        DownKeyEventListenerInterface downKeyEventListenerInterface = ((DownKeyEventListenerInterface)(Object)(eventListenerInterface));
         downKeyEventListenerInterface.onDownKeyEvent(eventObject);
         }
     
@@ -151,7 +151,7 @@ namespace AllBinary
         for (int32 index = 0; index < this.list.size(); index++)
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(this.list.get(index)));
+                eventListenerInterface = ((EventListenerInterface)(Object)(this.list.get(index)));
                 stringBuffer.append_(DownKeyEventHandlerBase.LISTENER_LABEL);
                 stringBuffer.append_(JR.toString(eventListenerInterface));
             }

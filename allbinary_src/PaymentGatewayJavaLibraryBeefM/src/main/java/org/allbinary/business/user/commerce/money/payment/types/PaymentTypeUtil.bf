@@ -81,7 +81,7 @@ namespace AllBinary
         int32 size = this.paymentTypeVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            PaymentType paymentType = ((PaymentType)(this.paymentTypeVector.get(i)));
+            PaymentType paymentType = ((PaymentType)(Object)(this.paymentTypeVector.get(i)));
             if (JString.compareTo(paymentType.getBasicPaymentType().getName(), paymentTypeString) == 0)
             {
                 return paymentType;
@@ -105,7 +105,7 @@ namespace AllBinary
             stringBuffer.append_(storeName);
             stringBuffer.append_(AbPathData.getInstance().SEPARATOR);
             stringBuffer.append_(this.PAYMENTGATEWAYFILEPATHSTRING);
-            AbPath abPath = ((AbPath)(new AbPath(JR.toString(stringBuffer), this.SHIPPINGMETHODSFILENAME)));
+            AbPath abPath = ((AbPath)(Object)(new AbPath(JR.toString(stringBuffer), this.SHIPPINGMETHODSFILENAME)));
             String data = new CryptFileReader(TransformInfoObjectConfigData.getInstance().UNCRYPTED_EXTENSION, TransformInfoObjectConfigData.getInstance().ENCRYPTED_EXTENSION).get(abPath);
             Document document = DomDocumentHelper.create(data);
             NodeList nodeList = document.getElementsByTagName(PaymentGatewaysData.NAME);
@@ -154,7 +154,7 @@ namespace AllBinary
         int32 size = this.paymentTypeVector.size();
         for (int32 i = 0; i < size; i++)
         {
-            PaymentType paymentType = ((PaymentType)(this.paymentTypeVector.get(i)));
+            PaymentType paymentType = ((PaymentType)(Object)(this.paymentTypeVector.get(i)));
             if (!(a_PaymentTypeVector.contains(paymentType)))
             {
                 diff.add(paymentType);

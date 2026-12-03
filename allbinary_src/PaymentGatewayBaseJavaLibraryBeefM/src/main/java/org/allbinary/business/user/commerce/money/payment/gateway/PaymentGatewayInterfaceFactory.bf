@@ -64,7 +64,7 @@ namespace AllBinary
         {
         CommonStrings commonStrings = CommonStrings.getInstance();
         {
-            String gatewayName = ((String)(hashMap.get(JR.toString(PaymentGatewayData.NAME))));
+            String gatewayName = ((String)(Object)(hashMap.get(JR.toString(PaymentGatewayData.NAME))));
             BasicPaymentType paymentType = BasicPaymentTypeUtil.getInstance().get(gatewayName);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().PAYMENT))
             {

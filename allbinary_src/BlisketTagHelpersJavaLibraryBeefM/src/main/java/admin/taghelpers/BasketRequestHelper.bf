@@ -40,8 +40,8 @@ namespace AllBinary
             this.jfields_BasketRequestHelper();
         this.propertiesHashMap = propertiesHashMap;
         this.pageContext = pageContext;
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
-        String storeName = ((String)(propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
+        String storeName = ((String)(Object)(propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
         if (storeName != null)
         {
             this.storeFrontInterface = StoreFrontFactory.getInstance(storeName);

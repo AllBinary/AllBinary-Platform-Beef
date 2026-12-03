@@ -50,7 +50,7 @@ namespace AllBinary
                 this.logUtil.putF(JR.cat("View Name: ", JR.str(this.getTransformInfoInterface().getName())), this, this.commonStrings.IS_VALID);
             }
             {
-                CustomizerUtil.getInstance().insert(this.getTransformInfoInterface(), ((DomNodeInterface)(this.titleBody)));
+                CustomizerUtil.getInstance().insert(this.getTransformInfoInterface(), ((DomNodeInterface)(Object)(this.titleBody)));
             }
             return true;
         }

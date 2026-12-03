@@ -113,7 +113,7 @@ namespace AllBinary
             Object anyType = this.getTagHelperFactoryInterface().getInstance(this.getPropertiesHashMap(), this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("drop", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -135,7 +135,7 @@ namespace AllBinary
             Object anyType = this.getTagHelperFactoryInterface().getInstance(this.getPropertiesHashMap(), this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("create", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -157,7 +157,7 @@ namespace AllBinary
             Object anyType = this.getTagHelperFactoryInterface().getInstance(this.getPropertiesHashMap(), this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("restore", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -179,7 +179,7 @@ namespace AllBinary
             Object anyType = this.getTagHelperFactoryInterface().getInstance(this.getPropertiesHashMap(), this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("backup", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -200,7 +200,7 @@ namespace AllBinary
         {
             String helperClass = JR.getClass(this.requestObject);
             Method method = helperClass.getMethod("insert", null);
-            String result = ((String)(method.invoke(this.requestObject, null)));
+            String result = ((String)(Object)(method.invoke(this.requestObject, null)));
             return result;
         }
         if (JR.jcatching)
@@ -221,7 +221,7 @@ namespace AllBinary
         {
             String helperClass = JR.getClass(this.requestObject);
             Method method = helperClass.getMethod(this.commonStrings.delete_, null);
-            String result = ((String)(method.invoke(this.requestObject, null)));
+            String result = ((String)(Object)(method.invoke(this.requestObject, null)));
             return result;
         }
         if (JR.jcatching)
@@ -242,7 +242,7 @@ namespace AllBinary
         {
             String helperClass = JR.getClass(this.requestObject);
             Method method = helperClass.getMethod("update", null);
-            String result = ((String)(method.invoke(this.requestObject, null)));
+            String result = ((String)(Object)(method.invoke(this.requestObject, null)));
             return result;
         }
         if (JR.jcatching)
@@ -263,7 +263,7 @@ namespace AllBinary
         {
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().JSPTAG))
             {
-                HttpServletRequest request = ((HttpServletRequest)(this.pageContext.getRequest()));
+                HttpServletRequest request = ((HttpServletRequest)(Object)(this.pageContext.getRequest()));
                 StringMaker stringBuffer = new StringMaker();
                 stringBuffer.append_("TableTag Helper: ");
                 stringBuffer.append_(JR.getClass(this.getTagHelperFactoryInterface()));

@@ -26,8 +26,8 @@ namespace AllBinary
 
         public virtual void visit(AllBinaryLayer sourceLayerInterface)
         {
-        LifeLayer lifeLayer = ((LifeLayer)(this.getNextInstance()));
-        LifeInterfaceCompositeInterface lifeInterfaceCompositeInterface = ((LifeInterfaceCompositeInterface)(sourceLayerInterface));
+        LifeLayer lifeLayer = ((LifeLayer)(Object)(this.getNextInstance()));
+        LifeInterfaceCompositeInterface lifeInterfaceCompositeInterface = ((LifeInterfaceCompositeInterface)(Object)(sourceLayerInterface));
         Life lifeInterface = lifeInterfaceCompositeInterface.getLifeInterface();
         lifeLayer.visit(lifeInterface);
         }

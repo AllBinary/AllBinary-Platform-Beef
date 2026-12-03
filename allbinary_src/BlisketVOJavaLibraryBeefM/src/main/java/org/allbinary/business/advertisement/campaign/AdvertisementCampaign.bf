@@ -33,7 +33,7 @@ namespace AllBinary
 
         public virtual String getName()
         {
-        return ((String)(this.hashMap.get(AdvertisementCampaignData.getInstance().NAME)));
+        return ((String)(Object)(this.hashMap.get(AdvertisementCampaignData.getInstance().NAME)));
         }
     
 

@@ -26,7 +26,7 @@ namespace AllBinary
 
         public override void processAt(AllBinaryLayerManager allBinaryLayerManager, AllBinaryLayer layerInterface, int32 startIndex)
         {
-        CollidableCompositeLayer collidableInterfaceCompositeInterface = ((CollidableCompositeLayer)(layerInterface));
+        CollidableCompositeLayer collidableInterfaceCompositeInterface = ((CollidableCompositeLayer)(Object)(layerInterface));
         CollidableBaseBehavior collidableBase = collidableInterfaceCompositeInterface.getCollidableInferface();
         if (collidableBase.isCollidable(collidableInterfaceCompositeInterface))
         {
@@ -36,7 +36,7 @@ namespace AllBinary
             CollidableBaseBehavior collidableBase2 = null;
             for (int32 index = startIndex + 1; index < size; index++)
             {
-                collidableInterfaceCompositeInterface2 = ((CollidableCompositeLayer)(layerManager.getLayerAt(index)));
+                collidableInterfaceCompositeInterface2 = ((CollidableCompositeLayer)(Object)(layerManager.getLayerAt(index)));
                 collidableBase2 = collidableInterfaceCompositeInterface2.getCollidableInferface();
                 if (collidableBase2.isCollidable(collidableInterfaceCompositeInterface) && collidableBase.isCollision(collidableInterfaceCompositeInterface, collidableInterfaceCompositeInterface2))
                 {

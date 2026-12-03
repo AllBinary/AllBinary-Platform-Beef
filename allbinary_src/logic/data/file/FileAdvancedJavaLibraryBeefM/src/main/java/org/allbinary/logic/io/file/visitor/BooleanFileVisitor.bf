@@ -35,7 +35,7 @@ namespace AllBinary
 
         public virtual Object visit(Object anyType)
         {
-        return ((Object)(this.visit(((AbFile)(anyType)))));
+        return ((Object)(this.visit(((AbFile)(Object)(anyType)))));
         }
     
 
@@ -46,7 +46,7 @@ namespace AllBinary
         String nextFileFilterString = null;
         for (int32 index = 0; index < size; index++)
         {
-            nextFileFilterString = ((String)(list.get(index)));
+            nextFileFilterString = ((String)(Object)(list.get(index)));
             if (this.visit(file, nextFileFilterString).booleanValue())
             {
                 return true;

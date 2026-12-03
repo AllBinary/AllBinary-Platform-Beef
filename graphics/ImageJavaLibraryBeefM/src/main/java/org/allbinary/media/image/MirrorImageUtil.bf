@@ -53,14 +53,14 @@ namespace AllBinary
         if (verticle)
         {
             AffineTransform tx = AffineTransform.getScaleInstance(1, -1);
-            tx.translate(0, -(bufferedImage.getHeight(null)));
+            tx.translate(0, -((bufferedImage.getHeight(null))));
             AffineTransformOp op = new AffineTransformOp(tx, AffineTransformOp.TYPE_NEAREST_NEIGHBOR);
             bufferedImage = op.filter(bufferedImage, null);
         }
         if (horizontal)
         {
             AffineTransform tx = AffineTransform.getScaleInstance(-1, 1);
-            tx.translate(-(bufferedImage.getWidth(null)), 0);
+            tx.translate(-((bufferedImage.getWidth(null))), 0);
             AffineTransformOp op = new AffineTransformOp(tx, AffineTransformOp.TYPE_NEAREST_NEIGHBOR);
             bufferedImage = op.filter(bufferedImage, null);
         }

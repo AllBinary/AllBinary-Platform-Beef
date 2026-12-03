@@ -35,8 +35,8 @@ namespace AllBinary
                 this.hashtable.put(abeClientInformationData.KEY, keyValue);
             }
         }
-        this.id = ((String)(hashtable.get(abeClientInformationData.LICENSEID)));
-        BasicArrayList vector = ((BasicArrayList)(hashtable.get(abeClientInformationData.LICENSESERVERS)));
+        this.id = ((String)(Object)(hashtable.get(abeClientInformationData.LICENSEID)));
+        BasicArrayList vector = ((BasicArrayList)(Object)(hashtable.get(abeClientInformationData.LICENSESERVERS)));
         this.servers = new BasicArrayListD();
         int32 size = vector.size();
         for (int32 index = 0; index < size; index++)
@@ -44,8 +44,8 @@ namespace AllBinary
             this.servers.add(vector.get(index));
         }
         StringUtil stringUtil = StringUtil.getInstance();
-        this.setSpecial(stringUtil.getNonNull(((String)(hashtable.get(abeClientInformationData.SPECIAL)))));
-        String licenseTypeString = stringUtil.getNonNull(((String)(hashtable.get(abeClientInformationData.LICENSE_TYPE))));
+        this.setSpecial(stringUtil.getNonNull(((String)(Object)(hashtable.get(abeClientInformationData.SPECIAL)))));
+        String licenseTypeString = stringUtil.getNonNull(((String)(Object)(hashtable.get(abeClientInformationData.LICENSE_TYPE))));
         this.licenseType = LicenseTypeFactory.getInstance().getInstance(licenseTypeString);
         }
     
@@ -72,7 +72,7 @@ namespace AllBinary
 
         public virtual String getKey(String keyName)
         {
-        return ((String)(this.hashtable.get(keyName)));
+        return ((String)(Object)(this.hashtable.get(keyName)));
         }
     
 
@@ -116,7 +116,7 @@ namespace AllBinary
         int32 size = serverVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            String nextServerString = ((String)(serverVector.get(index)));
+            String nextServerString = ((String)(Object)(serverVector.get(index)));
             stringBuffer.append_("Server: ");
             stringBuffer.append_(nextServerString);
             stringBuffer.append_(BREAK);

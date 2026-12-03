@@ -48,8 +48,8 @@ namespace AllBinary
             for (int32 index = 0; index < size; index++)
             {
                 Node shippingMethodNode = document.createElement(ShippingMethodsData.SHIPPINGMETHODORDERSUMMARY);
-                ShippingInterface shipping = ((ShippingInterface)(shippingVector.get(index)));
-                DomNodeInterface shippingView = ((DomNodeInterface)(shipping));
+                ShippingInterface shipping = ((ShippingInterface)(Object)(shippingVector.get(index)));
+                DomNodeInterface shippingView = ((DomNodeInterface)(Object)(shipping));
                 shippingMethodNode.appendChild(shippingView.toXmlNode(document));
                 Money shippingCost = shipping.getCost(order);
                 Money subTotal = basket.getSubTotal();
@@ -85,7 +85,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

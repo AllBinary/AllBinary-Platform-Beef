@@ -42,7 +42,7 @@ namespace AllBinary
 
         public override void addListener(Object renderer)
         {
-        this.renderer = ((AllBinaryRendererBase3)(renderer));
+        this.renderer = ((AllBinaryRendererBase3)(Object)(renderer));
         }
     
 
@@ -52,7 +52,7 @@ namespace AllBinary
         {
             for (int32 index = this.list.size() - 1; index >= 0; index--)
             {
-                OpenGLESImage openGLESImage = (((OpenGLESImage)(this.list.objectArray[index])));
+                OpenGLESImage openGLESImage = (((OpenGLESImage)(Object)(this.list.objectArray[index])));
                 if (!JR.same(openGLESImage, OpenGLESImage.NULL_OPENGL_IMAGE))
                 {
                     openGLESImage.set(gl);

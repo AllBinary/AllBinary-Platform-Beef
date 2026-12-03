@@ -136,12 +136,12 @@ namespace AllBinary
         public Node getPointNode(GPoint point, String pointName)
         {
         Document document = WorkAreaJPanel.getDocument();
-        Node pointNode = ((Node)(document.createElement(pointName)));
-        Node xNode = ((Node)(document.createElement(CanvasDom.X)));
-        Node xTextNode = ((Node)(document.createTextNode(JInteger.toString(point.getX()))));
+        Node pointNode = ((Node)(Object)(document.createElement(pointName)));
+        Node xNode = ((Node)(Object)(document.createElement(CanvasDom.X)));
+        Node xTextNode = ((Node)(Object)(document.createTextNode(JInteger.toString(point.getX()))));
         xNode.appendChild(xTextNode);
-        Node yNode = ((Node)(document.createElement(CanvasDom.Y)));
-        Node yTextNode = ((Node)(document.createTextNode(JInteger.toString(point.getY()))));
+        Node yNode = ((Node)(Object)(document.createElement(CanvasDom.Y)));
+        Node yTextNode = ((Node)(Object)(document.createTextNode(JInteger.toString(point.getY()))));
         yNode.appendChild(yTextNode);
         pointNode.appendChild(xNode);
         pointNode.appendChild(yNode);
@@ -152,34 +152,34 @@ namespace AllBinary
         public virtual Node toDom()
         {
         Document document = WorkAreaJPanel.getDocument();
-        Node frameNode = ((Node)(document.createElement(CanvasDom.FRAME)));
-        Node angleNode = ((Node)(document.createElement(CanvasDom.ROTATE)));
-        Node angleTextNode = ((Node)(document.createTextNode(JR.toString(JR.boxDouble(this.getAngle())))));
+        Node frameNode = ((Node)(Object)(document.createElement(CanvasDom.FRAME)));
+        Node angleNode = ((Node)(Object)(document.createElement(CanvasDom.ROTATE)));
+        Node angleTextNode = ((Node)(Object)(document.createTextNode(JR.toString(JR.boxDouble(this.getAngle())))));
         angleNode.appendChild(angleTextNode);
-        Node sizeNode = ((Node)(this.getPointNode(PointFactory.getInstance().createXY(this.getDimension().getWidth(), this.getDimension().getHeight()), CanvasDom.SIZE)));
-        Node zoomNode = ((Node)(document.createElement(CanvasDom.ZOOM)));
-        Node zoomTextNode = ((Node)(document.createTextNode(JR.toString(JR.boxInteger(this.getGrid().getZoom())))));
+        Node sizeNode = ((Node)(Object)(this.getPointNode(PointFactory.getInstance().createXY(this.getDimension().getWidth(), this.getDimension().getHeight()), CanvasDom.SIZE)));
+        Node zoomNode = ((Node)(Object)(document.createElement(CanvasDom.ZOOM)));
+        Node zoomTextNode = ((Node)(Object)(document.createTextNode(JR.toString(JR.boxInteger(this.getGrid().getZoom())))));
         zoomNode.appendChild(zoomTextNode);
-        Node gridNode = ((Node)(document.createElement(CanvasDom.GRID)));
-        Node gridSizeNode = ((Node)(this.getPointNode(this.getGrid().grid, CanvasDom.SIZE)));
+        Node gridNode = ((Node)(Object)(document.createElement(CanvasDom.GRID)));
+        Node gridSizeNode = ((Node)(Object)(this.getPointNode(this.getGrid().grid, CanvasDom.SIZE)));
         gridNode.appendChild(gridSizeNode);
-        Node enableNode = ((Node)(document.createElement(CanvasDom.ENABLED)));
-        Node enableTextNode = ((Node)(document.createTextNode(JR.toString(JR.boxBoolean(this.getGrid().isGridOn())))));
+        Node enableNode = ((Node)(Object)(document.createElement(CanvasDom.ENABLED)));
+        Node enableTextNode = ((Node)(Object)(document.createTextNode(JR.toString(JR.boxBoolean(this.getGrid().isGridOn())))));
         enableNode.appendChild(enableTextNode);
         gridNode.appendChild(enableNode);
-        Node possibleNode = ((Node)(document.createElement(CanvasDom.POSSIBLE)));
-        Node possibleTextNode = ((Node)(document.createTextNode(JR.toString(JR.boxBoolean(this.getGrid().isGridPossible())))));
+        Node possibleNode = ((Node)(Object)(document.createElement(CanvasDom.POSSIBLE)));
+        Node possibleTextNode = ((Node)(Object)(document.createTextNode(JR.toString(JR.boxBoolean(this.getGrid().isGridPossible())))));
         possibleNode.appendChild(possibleTextNode);
         gridNode.appendChild(possibleNode);
-        Node realSizeNode = ((Node)(document.createElement(CanvasDom.REAL_SIZE)));
+        Node realSizeNode = ((Node)(Object)(document.createElement(CanvasDom.REAL_SIZE)));
         VectorCenterGenerator vectorCenterGenerator = new VectorCenterGenerator();
         vectorCenterGenerator.calculate(this.getGraphicItemHashMap());
-        Node widthNode = ((Node)(document.createElement(this.graphicsStrings.WIDTH)));
-        Node widthTextNode = ((Node)(document.createTextNode(JInteger.toString(vectorCenterGenerator.getWidth()))));
+        Node widthNode = ((Node)(Object)(document.createElement(this.graphicsStrings.WIDTH)));
+        Node widthTextNode = ((Node)(Object)(document.createTextNode(JInteger.toString(vectorCenterGenerator.getWidth()))));
         widthNode.appendChild(widthTextNode);
         realSizeNode.appendChild(widthNode);
-        Node heightNode = ((Node)(document.createElement(this.graphicsStrings.HEIGHT)));
-        Node heightTextNode = ((Node)(document.createTextNode(JInteger.toString(vectorCenterGenerator.getHeight()))));
+        Node heightNode = ((Node)(Object)(document.createElement(this.graphicsStrings.HEIGHT)));
+        Node heightTextNode = ((Node)(Object)(document.createTextNode(JInteger.toString(vectorCenterGenerator.getHeight()))));
         heightNode.appendChild(heightTextNode);
         realSizeNode.appendChild(heightNode);
         frameNode.appendChild(angleNode);
@@ -187,12 +187,12 @@ namespace AllBinary
         frameNode.appendChild(zoomNode);
         frameNode.appendChild(gridNode);
         frameNode.appendChild(realSizeNode);
-        Node graphicItemNode = ((Node)(document.createElement(CanvasDom.GRAPHICITEMS)));
+        Node graphicItemNode = ((Node)(Object)(document.createElement(CanvasDom.GRAPHICITEMS)));
         Object[] graphicItemArray = this.getGraphicItemHashMap().keySet().toArray();
         int32 size = ((int32)graphicItemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            GraphicItemInterface item = ((GraphicItemInterface)(this.graphicItemHashMap.get(graphicItemArray[index])));
+            GraphicItemInterface item = ((GraphicItemInterface)(Object)(this.graphicItemHashMap.get(graphicItemArray[index])));
             if (JR.sameString(item.getName(), LinesGraphicItem.getStaticName()))
             {
                 if (item.isValid())

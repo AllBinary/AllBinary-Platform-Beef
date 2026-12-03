@@ -63,7 +63,7 @@ namespace AllBinary
         {
             return NullImage.NULL_IMAGE;
         }
-        return ((Image)(imageCanBeNull));
+        return ((Image)(Object)(imageCanBeNull));
         }
     
 
@@ -101,7 +101,7 @@ namespace AllBinary
             if (this.availableListOfList[foundIndex].size() > 0)
             {
                 BasicArrayList list = this.availableListOfList[foundIndex];
-                return ((Image)(list.removeAt(list.size() - 1)));
+                return ((Image)(Object)(list.removeAt(list.size() - 1)));
             }
         }
         return NullImage.NULL_IMAGE;

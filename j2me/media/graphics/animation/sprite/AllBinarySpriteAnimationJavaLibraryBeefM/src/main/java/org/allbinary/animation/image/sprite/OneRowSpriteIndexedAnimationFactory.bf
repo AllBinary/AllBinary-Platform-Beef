@@ -69,7 +69,7 @@ namespace AllBinary
         public virtual void initW(int32 dx)
         {
         this.init(dx, 0);
-        this.animationFactoryInitializationVisitor.dx += (-((this.animationFactoryInitializationVisitor.width >> 2)));
+        this.animationFactoryInitializationVisitor.dx += (-(((this.animationFactoryInitializationVisitor.width >> 2))));
         }
     
 

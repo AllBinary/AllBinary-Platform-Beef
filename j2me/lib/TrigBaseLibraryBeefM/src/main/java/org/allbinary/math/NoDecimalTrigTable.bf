@@ -1238,10 +1238,10 @@ namespace AllBinary
         String TARGET_ANGLE = " Targeting angle: ";
         StringMaker stringMaker = new StringMaker();
         PreLogUtil.put(JR.toString(stringMaker.append_("screenX: ").appendint(screenX).append_(" screenY: ").appendint(screenY).append_(" targetX: ").appendint(targetX).append_(" targetY: ").appendint(targetY)), this, METHOD_NAME);
-        int32 targetX2 = -(targetX);
-        int32 targetY2 = -(targetY);
-        int32 screenX2 = -(screenX);
-        int32 screenY2 = -(screenY);
+        int32 targetX2 = -((targetX));
+        int32 targetY2 = -((targetY));
+        int32 screenX2 = -((screenX));
+        int32 screenY2 = -((screenY));
         int32[] dx = new int32[4];
         dx[0] = (screenX - targetX);
         dx[1] = (screenX - targetX2);

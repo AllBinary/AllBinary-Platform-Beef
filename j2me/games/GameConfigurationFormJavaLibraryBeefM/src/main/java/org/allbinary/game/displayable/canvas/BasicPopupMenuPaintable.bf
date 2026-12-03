@@ -102,7 +102,7 @@ namespace AllBinary
         }
         else
         {
-            RectangleFilledAnimation rectangleFilledAnimation = ((RectangleFilledAnimation)(this.animationInterface));
+            RectangleFilledAnimation rectangleFilledAnimation = ((RectangleFilledAnimation)(Object)(this.animationInterface));
             rectangleFilledAnimation.setWidth(width);
             rectangleFilledAnimation.setHeight(height);
         }

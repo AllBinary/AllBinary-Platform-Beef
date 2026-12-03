@@ -51,7 +51,7 @@ namespace AllBinary
 
         public virtual void onEvent(AllBinaryEventObject allBinaryEventObject)
         {
-        this.onMotionRectanglesImageComparisonResultsEvent(((MotionRectanglesResultsEvent)(allBinaryEventObject)));
+        this.onMotionRectanglesImageComparisonResultsEvent(((MotionRectanglesResultsEvent)(Object)(allBinaryEventObject)));
         }
     
 
@@ -74,18 +74,18 @@ namespace AllBinary
             this.setRunning(true);
             TimeDelayHelper timeHelper = new TimeDelayHelper(1000);
             timeHelper.setStartTimeTNT();
-            MotionRectangles motionRectangles = ((MotionRectangles)(this.getMotionRectanglesVector().get(0)));
+            MotionRectangles motionRectangles = ((MotionRectangles)(Object)(this.getMotionRectanglesVector().get(0)));
             BasicArrayList motionRectangleVector = motionRectangles.getVector();
             if (motionRectangleVector.size() > 0)
             {
-                Rectangle rectangle = ((Rectangle)(motionRectangleVector.get(0)));
+                Rectangle rectangle = ((Rectangle)(Object)(motionRectangleVector.get(0)));
                 ABHashtable robotHashtable = InputRobotFactory.getInstance().get();
                 Object[] inputTypeNameArray = robotHashtable.keySet().toArray();
                 int32 size = ((int32)inputTypeNameArray.Count);
                 for (int32 index = 0; index < size; index++)
                 {
-                    String inputTypeNameString = ((String)(inputTypeNameArray[index]));
-                    InputRobotInterface inputRobotInterface = ((InputRobotInterface)(robotHashtable.get(inputTypeNameString)));
+                    String inputTypeNameString = ((String)(Object)(inputTypeNameArray[index]));
+                    InputRobotInterface inputRobotInterface = ((InputRobotInterface)(Object)(robotHashtable.get(inputTypeNameString)));
                     inputRobotInterface.mouseMoveToTarget(rectangle);
                     if (JString.compareTo(inputRobotInterface.getName(), TempInputRobotNames.DX_NAME) == 0)
                     {

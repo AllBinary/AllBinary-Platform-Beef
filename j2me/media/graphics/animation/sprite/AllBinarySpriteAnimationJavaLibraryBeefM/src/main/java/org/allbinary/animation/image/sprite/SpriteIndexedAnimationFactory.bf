@@ -56,8 +56,8 @@ namespace AllBinary
 
         public void initHWH()
         {
-        this.animationFactoryInitializationVisitor.dx = -((this.animationFactoryInitializationVisitor.width >> 2));
-        this.animationFactoryInitializationVisitor.dy = -((this.animationFactoryInitializationVisitor.height >> 2));
+        this.animationFactoryInitializationVisitor.dx = -(((this.animationFactoryInitializationVisitor.width >> 2)));
+        this.animationFactoryInitializationVisitor.dy = -(((this.animationFactoryInitializationVisitor.height >> 2)));
         if (AndroidUtil.isAndroid())
         {
             this.animationFactoryInitializationVisitor.dx += 3;

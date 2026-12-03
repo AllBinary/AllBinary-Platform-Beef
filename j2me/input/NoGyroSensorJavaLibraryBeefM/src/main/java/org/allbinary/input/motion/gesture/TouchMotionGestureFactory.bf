@@ -44,7 +44,7 @@ namespace AllBinary
         {
             TouchMotionGestureFactory.instance = new TouchMotionGestureFactory();
         }
-        return ((TouchMotionGestureFactory)(TouchMotionGestureFactory.instance));
+        return ((TouchMotionGestureFactory)(Object)(TouchMotionGestureFactory.instance));
         }
     
 

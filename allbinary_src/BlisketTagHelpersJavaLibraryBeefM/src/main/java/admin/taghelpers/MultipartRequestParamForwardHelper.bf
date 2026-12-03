@@ -75,8 +75,8 @@ namespace AllBinary
         int32 size = this.paramVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            String key = ((String)(this.paramVector.get(index)));
-            String value = ((String)(hashMap.get(key)));
+            String key = ((String)(Object)(this.paramVector.get(index)));
+            String value = ((String)(Object)(hashMap.get(key)));
             if (index != 0)
             {
                 stringBuffer.append_(AMP);
@@ -96,7 +96,7 @@ namespace AllBinary
         public bool shouldForward()
         {
         HashMap hashMap = this.requestMapInterface.getRequestHashMap();
-        String requestCommand = ((String)(hashMap.get(GLOBALS2.ADMINCOMMAND)));
+        String requestCommand = ((String)(Object)(hashMap.get(GLOBALS2.ADMINCOMMAND)));
         if (StringValidationUtil.getInstance().isEmpty(this.command) || ((!(StringValidationUtil.getInstance().isEmpty(requestCommand))) && (JString.compareTo(this.command, requestCommand) == 0)))
         {
             return true;

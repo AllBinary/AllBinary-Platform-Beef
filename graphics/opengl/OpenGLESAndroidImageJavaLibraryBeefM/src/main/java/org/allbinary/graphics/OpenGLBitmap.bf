@@ -9,7 +9,7 @@ namespace AllBinary
 
         public this(Object bitmap)
         {
-        this.bitmap = ((Bitmap)(bitmap));
+        this.bitmap = ((Bitmap)(Object)(bitmap));
         }
     
 

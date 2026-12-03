@@ -43,7 +43,7 @@ namespace AllBinary
 
         public override void updateSelectionInfo()
         {
-        RTSLayer rtsLayer = ((RTSLayer)(this.rtsLayerP));
+        RTSLayer rtsLayer = ((RTSLayer)(Object)(this.rtsLayerP));
         this.setName(rtsLayer.getName());
         this.setAnimationInterface(rtsLayer.getVerticleBuildAnimationInterface());
         this.keyvalueDrawString.update(rtsLayer.getParentLayer().getName());

@@ -36,7 +36,7 @@ namespace AllBinary
         public virtual Object isValid()
         {
         {
-            String command = ((String)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
+            String command = ((String)(Object)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
             if (StringValidationUtil.getInstance().isEmpty(command) || (JString.compareTo(command, this.commonStrings.UPDATE) != 0))
             {
                 if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
@@ -87,7 +87,7 @@ namespace AllBinary
             Object downloadableFileObject = this.getRequestHashMap().get(DownloadItemData.FILE);
             if (HttpFileUploadUtil.getInstance().isValid(downloadableFileObject))
             {
-                FileItem fileItem = ((FileItem)(downloadableFileObject));
+                FileItem fileItem = ((FileItem)(Object)(downloadableFileObject));
                 String fileName = fileItem.getName();
                 int64 size = fileItem.getSize();
                 HttpFileUploadUtil.log(fileItem);
@@ -108,7 +108,7 @@ namespace AllBinary
             Object licenseFileObject = this.getRequestHashMap().get(DownloadItemData.LICENSE_FILE);
             if (HttpFileUploadUtil.getInstance().isValid(licenseFileObject))
             {
-                FileItem fileItem = ((FileItem)(licenseFileObject));
+                FileItem fileItem = ((FileItem)(Object)(licenseFileObject));
                 String fileName = fileItem.getName();
                 int64 size = fileItem.getSize();
                 HttpFileUploadUtil.log(fileItem);
@@ -127,7 +127,7 @@ namespace AllBinary
             Object extraFilesObject = this.getRequestHashMap().get(DownloadItemData.EXTRA_FILES);
             if (HttpFileUploadUtil.getInstance().isValid(extraFilesObject))
             {
-                FileItem fileItem = ((FileItem)(extraFilesObject));
+                FileItem fileItem = ((FileItem)(Object)(extraFilesObject));
                 String fileName = fileItem.getName();
                 int64 size = fileItem.getSize();
                 HttpFileUploadUtil.log(fileItem);
@@ -149,7 +149,7 @@ namespace AllBinary
             Object licenseObject = hashMap.get(DownloadItemData.LICENSE_FILE);
             if (licenseObject != null)
             {
-                hashMap.put(DownloadItemData.LICENSE_FILE, (((FileItem)(licenseObject))).getName());
+                hashMap.put(DownloadItemData.LICENSE_FILE, (((FileItem)(Object)(licenseObject))).getName());
             }
             else
             {
@@ -158,7 +158,7 @@ namespace AllBinary
             Object fileObject = hashMap.get(DownloadItemData.FILE);
             if (fileObject != null)
             {
-                hashMap.put(DownloadItemData.FILE, (((FileItem)(fileObject))).getName());
+                hashMap.put(DownloadItemData.FILE, (((FileItem)(Object)(fileObject))).getName());
             }
             else
             {
@@ -204,7 +204,7 @@ namespace AllBinary
         {
         {
             StringMaker stringBuffer = new StringMaker();
-            String command = ((String)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
+            String command = ((String)(Object)(this.getRequestHashMap().get(GLOBALS2.ADMINCOMMAND)));
             if (StringValidationUtil.getInstance().isEmpty(command) || (JString.compareTo(command, this.commonStrings.UPDATE) != 0))
             {
                 return StringUtil.getInstance().EMPTY_STRING;
@@ -241,7 +241,7 @@ namespace AllBinary
             Object downloadableFileObject = this.getRequestHashMap().get(DownloadItemData.FILE);
             if (HttpFileUploadUtil.getInstance().isValid(downloadableFileObject))
             {
-                FileItem fileItem = ((FileItem)(downloadableFileObject));
+                FileItem fileItem = ((FileItem)(Object)(downloadableFileObject));
                 String fileName = fileItem.getName();
                 int64 size = fileItem.getSize();
                 this.validationInfo(stringBuffer, fileName, size);
@@ -254,7 +254,7 @@ namespace AllBinary
             Object licenseFileObject = this.getRequestHashMap().get(DownloadItemData.LICENSE_FILE);
             if (HttpFileUploadUtil.getInstance().isValid(licenseFileObject))
             {
-                FileItem fileItem = ((FileItem)(licenseFileObject));
+                FileItem fileItem = ((FileItem)(Object)(licenseFileObject));
                 String fileName = fileItem.getName();
                 int64 size = fileItem.getSize();
                 this.validationInfo(stringBuffer, fileName, size);
@@ -265,7 +265,7 @@ namespace AllBinary
             Object extraFilesObject = this.getRequestHashMap().get(DownloadItemData.EXTRA_FILES);
             if (HttpFileUploadUtil.getInstance().isValid(extraFilesObject))
             {
-                FileItem fileItem = ((FileItem)(extraFilesObject));
+                FileItem fileItem = ((FileItem)(Object)(extraFilesObject));
                 String fileName = fileItem.getName();
                 int64 size = fileItem.getSize();
                 this.validationInfo(stringBuffer, fileName, size);

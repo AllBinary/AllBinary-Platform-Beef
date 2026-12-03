@@ -25,7 +25,7 @@ namespace AllBinary
 
         public static int32 getKey(Object anyType)
         {
-        GameKeyEvent gameKeyEvent = ((GameKeyEvent)(anyType));
+        GameKeyEvent gameKeyEvent = ((GameKeyEvent)(Object)(anyType));
         return gameKeyEvent.getKey();
         }
     }

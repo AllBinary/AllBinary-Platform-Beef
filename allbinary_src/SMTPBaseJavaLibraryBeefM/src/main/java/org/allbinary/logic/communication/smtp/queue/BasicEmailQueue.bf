@@ -82,7 +82,7 @@ namespace AllBinary
         int32 size = this.queueVector.size();
         for (int32 index = 0; index < size; index++)
         {
-            EmailInterface emailInterface = ((EmailInterface)(this.queueVector.get(index)));
+            EmailInterface emailInterface = ((EmailInterface)(Object)(this.queueVector.get(index)));
             if (this.send(emailInterface))
             {
                 this.remove(emailInterface);

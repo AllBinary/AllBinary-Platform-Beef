@@ -54,7 +54,7 @@ namespace AllBinary
             Object layerInterfaceCanBeNull = list.objectArray[index];
             if (layerInterfaceCanBeNull != null)
             {
-                layerInterface = ((AllBinaryLayer)(layerInterfaceCanBeNull));
+                layerInterface = ((AllBinaryLayer)(Object)(layerInterfaceCanBeNull));
                 allBinaryLayerManager.remove(layerInterface);
                 destroyedEvent = destroyEventCircularStaticPool.getInstanceForLayer(layerInterface);
                 destroyedEventHandler.fireEvent(destroyedEvent);

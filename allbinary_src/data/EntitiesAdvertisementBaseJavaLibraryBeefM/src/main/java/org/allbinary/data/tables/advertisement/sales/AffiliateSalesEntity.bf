@@ -75,7 +75,7 @@ namespace AllBinary
 
         public virtual void update(HashMap updatedValues)
         {
-        base.updateWhere(EntryData.getInstance().ID, ((String)(updatedValues.get(EntryData.getInstance().ID))), updatedValues);
+        base.updateWhere(EntryData.getInstance().ID, ((String)(Object)(updatedValues.get(EntryData.getInstance().ID))), updatedValues);
         }
     
 

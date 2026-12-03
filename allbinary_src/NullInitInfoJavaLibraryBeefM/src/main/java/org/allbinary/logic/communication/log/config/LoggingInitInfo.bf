@@ -109,7 +109,7 @@ namespace AllBinary
         int32 size = LoggingInitInfo.logConfigInfoList.size();
         for (int32 index = 0; index < size; index++)
         {
-            LogConfig logConfigInfo = ((LogConfig)(LoggingInitInfo.logConfigInfoList.objectArray[index]));
+            LogConfig logConfigInfo = ((LogConfig)(Object)(LoggingInitInfo.logConfigInfoList.objectArray[index]));
             BasicArrayList logTypeVector = logConfigInfo.getTypeVector();
             if (logConfigInfo.isEnabled())
             {

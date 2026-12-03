@@ -38,7 +38,7 @@ namespace AllBinary
         {
         {
             HashMap whereHashMap = StdUtil.getInstance().createHashMap();
-            whereHashMap.put(OrderData.ID, ((String)(orderNumber)));
+            whereHashMap.put(OrderData.ID, ((String)(Object)(orderNumber)));
             whereHashMap.put(UserData.USERNAME, userName);
             base.deleteWhere(whereHashMap);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().SQLLOGGING))
@@ -99,7 +99,7 @@ namespace AllBinary
                 {
                     this.logUtil.putF(this.commonStrings.SUCCESS, this, "getTransactionResultInterface");
                 }
-                return ((TransactionResultInterface)(transactionResult));
+                return ((TransactionResultInterface)(Object)(transactionResult));
             }
             else
             {

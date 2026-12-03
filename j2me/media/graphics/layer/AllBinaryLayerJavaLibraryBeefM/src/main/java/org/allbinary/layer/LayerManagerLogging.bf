@@ -124,7 +124,7 @@ namespace AllBinary
         AllBinaryLayer allBinaryLayer = null;
         for (int32 index = 0; index < size; index++)
         {
-            allBinaryLayer = (((AllBinaryLayer)(layerManager.getLayerAt(index))));
+            allBinaryLayer = (((AllBinaryLayer)(Object)(layerManager.getLayerAt(index))));
             this.stringBuilder.append_(allBinaryLayer.getName()).append_(commonSeps.COMMA);
         }
         this.logUtil.putF(JR.toString(this.stringBuilder), this, this.REMOVE);

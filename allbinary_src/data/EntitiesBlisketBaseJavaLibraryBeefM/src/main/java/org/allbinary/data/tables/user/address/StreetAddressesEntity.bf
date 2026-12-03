@@ -45,7 +45,7 @@ namespace AllBinary
         {
             HashMap whereHashMap = StdUtil.getInstance().createHashMap();
             whereHashMap.put(UserData.USERNAME, this.userName);
-            whereHashMap.put(StreetAddressData.ID, ((String)(JR.toString(index))));
+            whereHashMap.put(StreetAddressData.ID, ((String)(Object)(JR.toString(index))));
             base.deleteWhere(whereHashMap);
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().SQLLOGGING))
             {
@@ -144,7 +144,7 @@ namespace AllBinary
             int32 size = addressList.size();
             for (int32 index = 0; index < size; index++)
             {
-                HashMap addressHashMap = ((HashMap)(addressList.get(index)));
+                HashMap addressHashMap = ((HashMap)(Object)(addressList.get(index)));
                 StreetAddress streetAddress = new StreetAddress(addressHashMap);
                 if (streetAddress != null)
                 {

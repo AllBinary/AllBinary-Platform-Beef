@@ -27,7 +27,7 @@ namespace AllBinary
         public static UserConfigurationInterface getInstance(Document document)
         {
         Node configurationNode = DomSearchHelper.getNode(UserConfigurationData.NAME, document.getChildNodes());
-        return ((UserConfigurationInterface)(new UserConfigurationView(configurationNode).getUserConfigurationInterface()));
+        return ((UserConfigurationInterface)(Object)(new UserConfigurationView(configurationNode).getUserConfigurationInterface()));
         }
     
 

@@ -52,17 +52,17 @@ namespace AllBinary
 
         public this(HashMap hashMap)
         {
-        this.id = ((String)(hashMap.get(DownloadItemData.ID)));
-        this.basicItemId = ((String)(hashMap.get(BasicItemData.getInstance().ID)));
-        this.enabled = ((String)(hashMap.get(EntryData.getInstance().ENABLE)));
-        this.system = ((String)(hashMap.get(DownloadItemData.SYSTEM)));
-        this.platform = ((String)(hashMap.get(DownloadItemData.PLATFORM)));
-        this.specialName = ((String)(hashMap.get(DownloadItemData.SPECIAL_NAME)));
-        this.version = ((String)(hashMap.get(DownloadItemData.VERSION)));
-        this.changes = ((String)(hashMap.get(DownloadItemData.CHANGES)));
-        this.licenseFile = ((String)(hashMap.get(DownloadItemData.LICENSE_FILE)));
-        this.file = ((String)(hashMap.get(DownloadItemData.FILE)));
-        String value = ((String)(hashMap.get(DownloadItemData.SIZE)));
+        this.id = ((String)(Object)(hashMap.get(DownloadItemData.ID)));
+        this.basicItemId = ((String)(Object)(hashMap.get(BasicItemData.getInstance().ID)));
+        this.enabled = ((String)(Object)(hashMap.get(EntryData.getInstance().ENABLE)));
+        this.system = ((String)(Object)(hashMap.get(DownloadItemData.SYSTEM)));
+        this.platform = ((String)(Object)(hashMap.get(DownloadItemData.PLATFORM)));
+        this.specialName = ((String)(Object)(hashMap.get(DownloadItemData.SPECIAL_NAME)));
+        this.version = ((String)(Object)(hashMap.get(DownloadItemData.VERSION)));
+        this.changes = ((String)(Object)(hashMap.get(DownloadItemData.CHANGES)));
+        this.licenseFile = ((String)(Object)(hashMap.get(DownloadItemData.LICENSE_FILE)));
+        this.file = ((String)(Object)(hashMap.get(DownloadItemData.FILE)));
+        String value = ((String)(Object)(hashMap.get(DownloadItemData.SIZE)));
         if (!(StringValidationUtil.getInstance().isEmpty(value)))
         {
             this.size = JLong.valueOf(value);
@@ -71,23 +71,23 @@ namespace AllBinary
         {
             this.size = JR.boxLong(0);
         }
-        String validTime = ((String)(hashMap.get(DownloadItemData.VALID_TIME)));
+        String validTime = ((String)(Object)(hashMap.get(DownloadItemData.VALID_TIME)));
         if (!(StringValidationUtil.getInstance().isEmpty(validTime)))
         {
             this.validTime = JLong.valueOf(validTime);
         }
         else
         {
-            String totalYears = ((String)(hashMap.get(DownloadItemData.VALID_TIME_YEARS)));
-            String totalMonths = ((String)(hashMap.get(DownloadItemData.VALID_TIME_MONTHS)));
-            String totalDays = ((String)(hashMap.get(DownloadItemData.VALID_TIME_DAYS)));
-            String totalHours = ((String)(hashMap.get(DownloadItemData.VALID_TIME_HOURS)));
-            String totalMinutes = ((String)(hashMap.get(DownloadItemData.VALID_TIME_MINUTES)));
-            String totalSeconds = ((String)(hashMap.get(DownloadItemData.VALID_TIME_SECONDS)));
+            String totalYears = ((String)(Object)(hashMap.get(DownloadItemData.VALID_TIME_YEARS)));
+            String totalMonths = ((String)(Object)(hashMap.get(DownloadItemData.VALID_TIME_MONTHS)));
+            String totalDays = ((String)(Object)(hashMap.get(DownloadItemData.VALID_TIME_DAYS)));
+            String totalHours = ((String)(Object)(hashMap.get(DownloadItemData.VALID_TIME_HOURS)));
+            String totalMinutes = ((String)(Object)(hashMap.get(DownloadItemData.VALID_TIME_MINUTES)));
+            String totalSeconds = ((String)(Object)(hashMap.get(DownloadItemData.VALID_TIME_SECONDS)));
             int64 totalTime = TimeUtil.getInstance().getTotalTime(totalYears, totalMonths, totalDays, totalHours, totalMinutes, totalSeconds);
             this.validTime = JR.boxLong(totalTime);
         }
-        this.retries = ((String)(hashMap.get(DownloadItemData.RETRIES)));
+        this.retries = ((String)(Object)(hashMap.get(DownloadItemData.RETRIES)));
         }
     
 

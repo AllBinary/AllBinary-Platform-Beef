@@ -54,7 +54,7 @@ namespace AllBinary
             { JR.Throw(new JException("Help Paintable Exception")); return; }
         }
         this.abeClientInformation = abeClientInformation;
-        this.helpPaintable = ((InputMappingHelpPaintable)(helpPaintable));
+        this.helpPaintable = ((InputMappingHelpPaintable)(Object)(helpPaintable));
         this.inputMapping = PlatformInputMappingFactory.getInstance().getPersistentInputMappingInstance();
         this.paintable = new ProcessPaintable();
         this.colorFillPaintable = ColorFillPaintableFactory.getInstance().getInstance(allBinaryGameLayerManager.getBackgroundBasicColor(), false);

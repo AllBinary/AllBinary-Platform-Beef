@@ -34,7 +34,7 @@ namespace AllBinary
 
         public virtual Object visit(Object anyType)
         {
-        return this.visit(((OSGIServiceInterface)(anyType)));
+        return this.visit(((OSGIServiceInterface)(Object)(anyType)));
         }
     
 
@@ -42,7 +42,7 @@ namespace AllBinary
         {
         {
             this.logUtil.putF(this.commonStrings.START, this, "visit");
-            InputAutomationRobotServiceInterface inputAutomationRobotServiceInterface = ((InputAutomationRobotServiceInterface)(osgiServiceInterface));
+            InputAutomationRobotServiceInterface inputAutomationRobotServiceInterface = ((InputAutomationRobotServiceInterface)(Object)(osgiServiceInterface));
             InputRobotInterface[] inputRobotInterfaceArray = inputAutomationRobotServiceInterface.getInputRobotInterfaceArray();
             for (int32 index = 0; index < ((int32)inputRobotInterfaceArray.Count); index++)
             {

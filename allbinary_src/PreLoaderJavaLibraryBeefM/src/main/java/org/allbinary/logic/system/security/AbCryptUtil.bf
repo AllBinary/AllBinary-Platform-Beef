@@ -51,7 +51,7 @@ namespace AllBinary
             this.streamUtil.close(outputStream);
             this.streamUtil.close(inputStream);
             }
-            outputStream = ((ByteArrayOutputStream)(this.streamUtil.get(inputStream, new ByteArrayOutputStream(), new int8[16384])));
+            outputStream = ((ByteArrayOutputStream)(Object)(this.streamUtil.get(inputStream, new ByteArrayOutputStream(), new int8[16384])));
             AbCrypt abCrypt = new AbCrypt(KeySpecFactory.getInstance().DESEDE);
             abCrypt.init(key);
             return abCrypt.decrypt(outputStream.toByteArray());

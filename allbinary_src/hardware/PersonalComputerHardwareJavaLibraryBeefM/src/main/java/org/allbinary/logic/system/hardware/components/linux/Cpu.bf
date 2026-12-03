@@ -84,7 +84,7 @@ namespace AllBinary
                 }
                 if (!(fileVector.isEmpty()))
                 {
-                    AbFile file = ((AbFile)(fileVector.get(0)));
+                    AbFile file = ((AbFile)(Object)(fileVector.get(0)));
                     lineNumberReader = new LineNumberReader(new FileReader(file.getPath()));
                 }
             }
@@ -141,49 +141,49 @@ namespace AllBinary
 
         public virtual String getProcessor()
         {
-        return ((String)(this.cpuHashMap.get(CpuInfo.PROCESSOR)));
+        return ((String)(Object)(this.cpuHashMap.get(CpuInfo.PROCESSOR)));
         }
     
 
         public virtual String getVendorId()
         {
-        return ((String)(this.cpuHashMap.get(CpuInfo.VENDORID)));
+        return ((String)(Object)(this.cpuHashMap.get(CpuInfo.VENDORID)));
         }
     
 
         public virtual String getCpuFamily()
         {
-        return ((String)(this.cpuHashMap.get(CpuInfo.CPUFAMILY)));
+        return ((String)(Object)(this.cpuHashMap.get(CpuInfo.CPUFAMILY)));
         }
     
 
         public virtual String getModel()
         {
-        return ((String)(this.cpuHashMap.get(CpuInfo.MODEL)));
+        return ((String)(Object)(this.cpuHashMap.get(CpuInfo.MODEL)));
         }
     
 
         public virtual String getModelName()
         {
-        return ((String)(this.cpuHashMap.get(CpuInfo.MODELNAME)));
+        return ((String)(Object)(this.cpuHashMap.get(CpuInfo.MODELNAME)));
         }
     
 
         public virtual String getStepping()
         {
-        return ((String)(this.cpuHashMap.get(CpuInfo.STEPPING)));
+        return ((String)(Object)(this.cpuHashMap.get(CpuInfo.STEPPING)));
         }
     
 
         public virtual String getCpuSpeed()
         {
-        return ((String)(this.cpuHashMap.get(CpuInfo.CPUMHZ)));
+        return ((String)(Object)(this.cpuHashMap.get(CpuInfo.CPUMHZ)));
         }
     
 
         public virtual String getCacheSize()
         {
-        return ((String)(this.cpuHashMap.get(CpuInfo.CACHESIZE)));
+        return ((String)(Object)(this.cpuHashMap.get(CpuInfo.CACHESIZE)));
         }
     
 

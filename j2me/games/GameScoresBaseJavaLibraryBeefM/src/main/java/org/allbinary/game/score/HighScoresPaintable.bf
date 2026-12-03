@@ -49,7 +49,7 @@ namespace AllBinary
 
         public virtual void onEvent(AllBinaryEventObject eventObject)
         {
-        ColorChangeEvent colorChangeEvent = ((ColorChangeEvent)(eventObject));
+        ColorChangeEvent colorChangeEvent = ((ColorChangeEvent)(Object)(eventObject));
         this.basicColor = colorChangeEvent.getBasicColorP();
         }
     
@@ -76,7 +76,7 @@ namespace AllBinary
         HighScore highScore = null;
         while ((vectorIndex < size) && ((charHeight * index) < (height - (charHeight * 2))))
         {
-            highScore = ((HighScore)(list.objectArray[vectorIndex]));
+            highScore = ((HighScore)(Object)(list.objectArray[vectorIndex]));
             int32 nextScoreWidth = graphics.getFont().stringWidth(highScore.getScoreString());
             if (nextScoreWidth > largestSecondColumnWidth)
             {
@@ -87,7 +87,7 @@ namespace AllBinary
         vectorIndex = 0;
         while ((vectorIndex < size) && ((charHeight * index) < (height - (charHeight * 2))))
         {
-            highScore = ((HighScore)(list.objectArray[vectorIndex]));
+            highScore = ((HighScore)(Object)(list.objectArray[vectorIndex]));
             graphics.drawString(highScore.getName(), 10, charHeight * index, this.anchor);
             graphics.drawString(highScore.getScoreString(), (width - 10) - largestSecondColumnWidth, charHeight * index, this.anchor);
             index++;

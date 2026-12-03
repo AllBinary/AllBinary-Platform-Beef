@@ -29,7 +29,7 @@ namespace AllBinary
         GPoint point = null;
         for (int32 index = list.size(); (--index) >= 0; )
         {
-            point = ((GPoint)(list.objectArray[index]));
+            point = ((GPoint)(Object)(list.objectArray[index]));
             if (!(rectangleCollisionUtil.isInside(rectX1, rectY1, rectX2, rectY2, point.getX(), point.getY())))
             {
                 return false;
@@ -45,7 +45,7 @@ namespace AllBinary
         GPoint point = null;
         for (int32 index = list.size(); (--index) >= 0; )
         {
-            point = ((GPoint)(list.objectArray[index]));
+            point = ((GPoint)(Object)(list.objectArray[index]));
             if (!(rectangleCollisionUtil.isInside(rectX1, rectY1, rectX2, rectY2, point.getX() * xCellSize, point.getY() * yCellSize)))
             {
                 return false;

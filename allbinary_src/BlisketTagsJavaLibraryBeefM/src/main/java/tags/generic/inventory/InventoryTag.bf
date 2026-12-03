@@ -37,7 +37,7 @@ namespace AllBinary
             Object anyType = InventoryHelperFactory.getInstance(this.getPropertiesHashMap(), this.pageContext);
             String addressHelperClass = JR.getClass(anyType);
             Method method = addressHelperClass.getMethod("search", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             this.pageContext.getOut().print(result);
         }
         if (JR.jcatching)
@@ -75,7 +75,7 @@ namespace AllBinary
             Object anyType = InventoryHelperFactory.getInstance(this.getPropertiesHashMap(), this.pageContext);
             String helperClass = JR.getClass(anyType);
             Method method = helperClass.getMethod("viewSummary", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             this.pageContext.getOut().print(result);
         }
         if (JR.jcatching)

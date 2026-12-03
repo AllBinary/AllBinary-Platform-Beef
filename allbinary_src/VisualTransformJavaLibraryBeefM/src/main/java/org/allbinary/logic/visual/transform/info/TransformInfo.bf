@@ -69,7 +69,7 @@ namespace AllBinary
         {
         TransformInfoData transformInfoData = TransformInfoData.getInstance();
         StringValidationUtil stringValidationUtil = StringValidationUtil.getInstance();
-        String aName = ((String)(hashMap.get(transformInfoData.NAME)));
+        String aName = ((String)(Object)(hashMap.get(transformInfoData.NAME)));
         if (!(stringValidationUtil.isEmpty(aName)))
         {
             this.name = aName;
@@ -83,12 +83,12 @@ namespace AllBinary
             stringBuffer.append_(JR.toString(hashMap));
             this.logUtil.putF(JR.toString(stringBuffer), this, "override(HashMap hashMap)");
         }
-        String aStoreName = ((String)(hashMap.get(StoreFrontData.getInstance().NAME)));
+        String aStoreName = ((String)(Object)(hashMap.get(StoreFrontData.getInstance().NAME)));
         if (!(stringValidationUtil.isEmpty(aStoreName)))
         {
             this.storeName = aStoreName;
         }
-        String aObjectFileName = ((String)(hashMap.get(transformInfoData.OBJECTFILENAME)));
+        String aObjectFileName = ((String)(Object)(hashMap.get(transformInfoData.OBJECTFILENAME)));
         if (!(stringValidationUtil.isEmpty(aObjectFileName)))
         {
             this.objectFileName = aObjectFileName;
@@ -99,7 +99,7 @@ namespace AllBinary
         stringBuffer.append_(this.storeName);
         stringBuffer.append_(AbPathData.getInstance().SEPARATOR);
         AbPath fileAbPath = new AbPath(JR.toString(stringBuffer), StringUtil.getInstance().EMPTY_STRING);
-        String aObject = ((String)(hashMap.get(transformInfoData.OBJECT)));
+        String aObject = ((String)(Object)(hashMap.get(transformInfoData.OBJECT)));
         if (!(stringValidationUtil.isEmpty(aObject)))
         {
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
@@ -112,15 +112,15 @@ namespace AllBinary
                 this.anyType = fileDataString;
             }
         }
-        if (!(stringValidationUtil.isEmpty(((String)(hashMap.get(transformInfoData.OBJECTCONFIG))))))
+        if (!(stringValidationUtil.isEmpty(((String)(Object)(hashMap.get(transformInfoData.OBJECTCONFIG))))))
         {
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
             {
                 this.logUtil.putF(JR.cat("TransformInfo override ObjectConfig for: ", JR.str(this.getName())), this, "override(HashMap hashMap)");
             }
-            this.setObjectConfig(((String)(hashMap.get(transformInfoData.OBJECTCONFIG))));
+            this.setObjectConfig(((String)(Object)(hashMap.get(transformInfoData.OBJECTCONFIG))));
         }
-        String objectConfigFileName = ((String)(hashMap.get(transformInfoData.OBJECTCONFIGFILENAME)));
+        String objectConfigFileName = ((String)(Object)(hashMap.get(transformInfoData.OBJECTCONFIGFILENAME)));
         if (!(stringValidationUtil.isEmpty(objectConfigFileName)))
         {
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
@@ -129,7 +129,7 @@ namespace AllBinary
             }
             this.setObjectConfigFile(objectConfigFileName);
         }
-        String type = ((String)(hashMap.get(OutputTypeData.getInstance().NAME)));
+        String type = ((String)(Object)(hashMap.get(OutputTypeData.getInstance().NAME)));
         if (!(stringValidationUtil.isEmpty(type)))
         {
             if (this.getObjectConfigInterface() == null)
@@ -138,12 +138,12 @@ namespace AllBinary
             }
             this.getObjectConfigInterface().setOutputTypeName(type);
         }
-        String aTemplateFileName = ((String)(hashMap.get(transformInfoData.TEMPLATEFILENAME)));
+        String aTemplateFileName = ((String)(Object)(hashMap.get(transformInfoData.TEMPLATEFILENAME)));
         if (!(stringValidationUtil.isEmpty(aTemplateFileName)))
         {
             this.templateFileName = aTemplateFileName;
         }
-        String aTemplate = ((String)(hashMap.get(transformInfoData.TEMPLATE)));
+        String aTemplate = ((String)(Object)(hashMap.get(transformInfoData.TEMPLATE)));
         if (!(stringValidationUtil.isEmpty(aTemplate)))
         {
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))
@@ -156,12 +156,12 @@ namespace AllBinary
                 this.template = fileDataString;
             }
         }
-        String aDataFileName = ((String)(hashMap.get(transformInfoData.DATAFILENAME)));
+        String aDataFileName = ((String)(Object)(hashMap.get(transformInfoData.DATAFILENAME)));
         if (!(stringValidationUtil.isEmpty(aDataFileName)))
         {
             this.dataFileName = aDataFileName;
         }
-        String aData = ((String)(hashMap.get(transformInfoData.DATA)));
+        String aData = ((String)(Object)(hashMap.get(transformInfoData.DATA)));
         if (!(stringValidationUtil.isEmpty(aData)))
         {
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().VIEW))

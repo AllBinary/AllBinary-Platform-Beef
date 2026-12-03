@@ -26,7 +26,7 @@ namespace AllBinary
         public virtual void addCommands(Object anyType)
         {
         GameCommandsFactory gameCommandsFactory = GameCommandsFactory.getInstance();
-        Canvas canvas = ((Canvas)(anyType));
+        Canvas canvas = ((Canvas)(Object)(anyType));
         canvas.addCommand(gameCommandsFactory.QUIT_COMMAND);
         }
     }

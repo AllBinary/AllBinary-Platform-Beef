@@ -27,7 +27,7 @@ namespace AllBinary
 
         public virtual Node toXmlNode(Document document)
         {
-        TableMappingInterface tableMappingInterface = ((TableMappingInterface)(new FileTableMapping(this.file)));
+        TableMappingInterface tableMappingInterface = ((TableMappingInterface)(Object)(new FileTableMapping(this.file)));
         HashMap hashMap = tableMappingInterface.toHashMap();
         return ModDomHelper.createNodeWithValueNodes(document, "file", hashMap);
         }

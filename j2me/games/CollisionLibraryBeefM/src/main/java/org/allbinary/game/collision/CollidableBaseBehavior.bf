@@ -74,7 +74,7 @@ namespace AllBinary
 
         public virtual bool isCollisionInterface(CollidableCompositeLayer ownerLayer, CollidableInterfaceCompositeInterface collidableInterfaceCompositeInterface)
         {
-        return this.layerCollisionUtil.isCollision(ownerLayer, ((AllBinaryLayer)(collidableInterfaceCompositeInterface)));
+        return this.layerCollisionUtil.isCollision(ownerLayer, ((AllBinaryLayer)(Object)(collidableInterfaceCompositeInterface)));
         }
     
 

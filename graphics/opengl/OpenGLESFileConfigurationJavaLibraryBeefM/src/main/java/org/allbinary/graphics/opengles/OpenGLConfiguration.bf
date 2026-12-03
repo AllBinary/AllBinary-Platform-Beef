@@ -52,7 +52,7 @@ namespace AllBinary
         {
             OpenGLConfiguration.instance = new OpenGLConfiguration();
         }
-        return ((OpenGLConfiguration)(OpenGLConfiguration.instance));
+        return ((OpenGLConfiguration)(Object)(OpenGLConfiguration.instance));
         }
     
 
@@ -270,7 +270,7 @@ namespace AllBinary
             {
                 if (!JR.same(gameFeature, this.getType()))
                 {
-                    this.setType(((OpenGLFeature)(gameFeature)));
+                    this.setType(((OpenGLFeature)(Object)(gameFeature)));
                     modified = true;
                 }
             }
@@ -281,7 +281,7 @@ namespace AllBinary
             {
                 if (!JR.same(this.getImageColor(), gameFeature))
                 {
-                    this.setImageColor(((OpenGLFeature)(gameFeature)));
+                    this.setImageColor(((OpenGLFeature)(Object)(gameFeature)));
                     if (colorLocked)
                     {
                         if (JR.same(gameFeature, openGLFeatureFactory.IMAGE_COLOR_DEPTH_4444))
@@ -307,7 +307,7 @@ namespace AllBinary
             {
                 if (!JR.same(this.getColor(), gameFeature))
                 {
-                    this.setColor(((OpenGLFeature)(gameFeature)));
+                    this.setColor(((OpenGLFeature)(Object)(gameFeature)));
                     modified = true;
                 }
             }
@@ -316,7 +316,7 @@ namespace AllBinary
         {
             if (features.isFeature(gameFeature))
             {
-                this.setVersionSelector(((OpenGLFeature)(gameFeature)));
+                this.setVersionSelector(((OpenGLFeature)(Object)(gameFeature)));
             }
             modified = true;
         }

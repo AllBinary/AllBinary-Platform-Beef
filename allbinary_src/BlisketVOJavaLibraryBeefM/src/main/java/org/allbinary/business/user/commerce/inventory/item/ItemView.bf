@@ -39,8 +39,8 @@ namespace AllBinary
         int32 size = ((int32)nameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String name = ((String)(nameArray[index]));
-            String value = ((String)(hashMap.get(name)));
+            String name = ((String)(Object)(nameArray[index]));
+            String value = ((String)(Object)(hashMap.get(name)));
             value = stringUtil.getNonNull(value);
             node.appendChild(ModDomHelper.createNameValueNodes(document, name, value));
         }

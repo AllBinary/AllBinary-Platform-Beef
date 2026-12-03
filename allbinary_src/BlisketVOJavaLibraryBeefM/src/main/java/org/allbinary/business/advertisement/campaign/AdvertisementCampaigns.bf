@@ -33,7 +33,7 @@ namespace AllBinary
 
         public virtual AdvertisementInterface get(int32 index)
         {
-        return ((AdvertisementInterface)(this.advertisementsVector.get(index)));
+        return ((AdvertisementInterface)(Object)(this.advertisementsVector.get(index)));
         }
     
 

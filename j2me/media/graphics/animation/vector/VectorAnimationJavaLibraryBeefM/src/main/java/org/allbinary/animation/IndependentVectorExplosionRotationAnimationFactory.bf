@@ -50,7 +50,7 @@ namespace AllBinary
         int32 frame = 0;
         if (animationInterface != null)
         {
-            IndexedAnimation rotationAnimationInterface = ((IndexedAnimation)(animationInterface));
+            IndexedAnimation rotationAnimationInterface = ((IndexedAnimation)(Object)(animationInterface));
             frame = rotationAnimationInterface.getFrame();
         }
         int32[][][] points = this.vectorExplosionGenerator.getInstance(this.framePoints[frame], 6, this.vectorExplosionGenerator.ROTATION);

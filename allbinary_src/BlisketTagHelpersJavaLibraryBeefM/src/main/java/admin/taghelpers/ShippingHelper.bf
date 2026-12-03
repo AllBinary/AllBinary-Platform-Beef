@@ -34,8 +34,8 @@ namespace AllBinary
         {
             this.jfields_ShippingHelper();
         this.pageContext = pageContext;
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
-        String storeName = ((String)(hashMap.get(StoreFrontData.getInstance().NAME)));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
+        String storeName = ((String)(Object)(hashMap.get(StoreFrontData.getInstance().NAME)));
         if (storeName != null)
         {
             this.storeFrontInterface = StoreFrontFactory.getInstance(storeName);

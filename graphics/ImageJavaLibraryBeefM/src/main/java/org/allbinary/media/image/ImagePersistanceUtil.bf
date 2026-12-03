@@ -98,7 +98,7 @@ namespace AllBinary
                 this.logUtil.putF("Unable to save image to jpeg file type.", this, this.commonStrings.SAVE);
                 return;
             }
-            writer = ((ImageWriter)(iter.next()));
+            writer = ((ImageWriter)(Object)(iter.next()));
             ios = ImageIO.createImageOutputStream(file);
             writer.setOutput(ios);
             ImageWriteParam iwp = writer.getDefaultWriteParam();

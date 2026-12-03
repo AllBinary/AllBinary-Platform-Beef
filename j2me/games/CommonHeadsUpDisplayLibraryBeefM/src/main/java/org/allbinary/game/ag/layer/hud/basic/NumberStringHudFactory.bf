@@ -41,7 +41,7 @@ namespace AllBinary
         {
             NumberStringHudFactory.instance = new NumberStringHudFactory();
         }
-        return ((NumberStringHudFactory)(NumberStringHudFactory.instance));
+        return ((NumberStringHudFactory)(Object)(NumberStringHudFactory.instance));
         }
     
 

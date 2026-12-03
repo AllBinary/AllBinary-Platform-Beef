@@ -50,7 +50,7 @@ namespace AllBinary
         {
             Object anyType = new StoreFrontHelperFactory().getInstance(this.propertiesHashMap, this.pageContext);
             Method method = JR.getClass(anyType).getMethod("getCurrentLocation", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)
@@ -76,7 +76,7 @@ namespace AllBinary
         {
             Object anyType = new StoreFrontHelperFactory().getInstance(this.propertiesHashMap, this.pageContext);
             Method method = JR.getClass(anyType).getMethod("getCurrentHomeLocation", null);
-            String result = ((String)(method.invoke(anyType, null)));
+            String result = ((String)(Object)(method.invoke(anyType, null)));
             return result;
         }
         if (JR.jcatching)

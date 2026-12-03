@@ -38,21 +38,21 @@ namespace AllBinary
 
         public virtual String getCommand()
         {
-        MyCanvasEventSource myEventSource = ((MyCanvasEventSource)(this.getSource()));
+        MyCanvasEventSource myEventSource = ((MyCanvasEventSource)(Object)(this.getSource()));
         return myEventSource.getCommand();
         }
     
 
         public virtual MutableTreeNode getTreeNode()
         {
-        MyCanvasEventSource myEventSource = ((MyCanvasEventSource)(this.getSource()));
+        MyCanvasEventSource myEventSource = ((MyCanvasEventSource)(Object)(this.getSource()));
         return myEventSource.getTreeNode();
         }
     
 
         public virtual double getAngle()
         {
-        MyCanvasEventSource myEventSource = ((MyCanvasEventSource)(this.getSource()));
+        MyCanvasEventSource myEventSource = ((MyCanvasEventSource)(Object)(this.getSource()));
         return myEventSource.getAngle();
         }
     }

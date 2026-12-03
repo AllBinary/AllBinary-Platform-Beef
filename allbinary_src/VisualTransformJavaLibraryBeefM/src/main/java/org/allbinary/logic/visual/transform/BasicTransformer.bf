@@ -48,15 +48,15 @@ namespace AllBinary
             }
             outputStream = new ByteArrayOutputStream();
             inputStream = AbFileInputStream.createFromAbFile(file);
-            outputStream = ((ByteArrayOutputStream)(this.streamUtil.get(inputStream, outputStream, new int8[16384])));
+            outputStream = ((ByteArrayOutputStream)(Object)(this.streamUtil.get(inputStream, outputStream, new int8[16384])));
             AbCrypt abCrypt = new AbCrypt(KeySpecFactory.DESEDE, AbKeys.getInstance().getKey(this.abeClientInformation, file.getAbsolutePath()));
             int8[] decrypted = abCrypt.decrypt(outputStream.toByteArray());
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPERFACTORY))
             {
                 this.logUtil.putF(JR.cat("Decrypted Template: \n", JR.str(JString.newString(decrypted))), this, "setEncryptedTemplateFileAsInputStream(file)");
             }
-            this.setInputStream(((InputStream)(new ByteArrayInputStream(decrypted))));
-            this.setURIResolver(((URIResolver)(new BasicUriResolver(TransformInfoTemplateData.getInstance().ENCRYPTED_EXTENSION))));
+            this.setInputStream(((InputStream)(Object)(new ByteArrayInputStream(decrypted))));
+            this.setURIResolver(((URIResolver)(Object)(new BasicUriResolver(TransformInfoTemplateData.getInstance().ENCRYPTED_EXTENSION))));
         }
         if (JR.jcatching)
         {
@@ -87,15 +87,15 @@ namespace AllBinary
             }
             outputStream = new ByteArrayOutputStream();
             inputStream = new ByteArrayInputStream(JString.getBytes(this.getTransformInfoInterface().getTemplate()));
-            outputStream = ((ByteArrayOutputStream)(this.streamUtil.get(inputStream, outputStream, new int8[16384])));
+            outputStream = ((ByteArrayOutputStream)(Object)(this.streamUtil.get(inputStream, outputStream, new int8[16384])));
             AbCrypt abCrypt = new AbCrypt(KeySpecFactory.DESEDE, AbKeys.getInstance().getKey(this.abeClientInformation, this.getTransformInfoInterface().getName()));
             int8[] decrypted = abCrypt.decrypt(outputStream.toByteArray());
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPERFACTORY))
             {
                 this.logUtil.putF(JR.cat("Decrypted Template: \n", JR.str(JR.toString(decrypted))), this, "setEncryptedTemplateAsInputStream()");
             }
-            this.setInputStream(((InputStream)(new ByteArrayInputStream(decrypted))));
-            this.setURIResolver(((URIResolver)(new BasicUriResolver(TransformInfoTemplateData.getInstance().ENCRYPTED_EXTENSION))));
+            this.setInputStream(((InputStream)(Object)(new ByteArrayInputStream(decrypted))));
+            this.setURIResolver(((URIResolver)(Object)(new BasicUriResolver(TransformInfoTemplateData.getInstance().ENCRYPTED_EXTENSION))));
         }
         if (JR.jcatching)
         {
@@ -173,13 +173,13 @@ namespace AllBinary
                         {
                             inputStream = AbFileInputStream.createFromAbFile(file);
                             outputStream = new ByteArrayOutputStream();
-                            outputStream = ((ByteArrayOutputStream)(this.streamUtil.get(inputStream, outputStream, new int8[16384])));
+                            outputStream = ((ByteArrayOutputStream)(Object)(this.streamUtil.get(inputStream, outputStream, new int8[16384])));
                             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().TAGHELPERFACTORY))
                             {
                                 this.logUtil.putF(JR.cat("Template: ", JR.str(JR.toString(outputStream))), this, "getTemplateAsInputStream()");
                             }
-                            this.setInputStream(((InputStream)(new ByteArrayInputStream(outputStream.toByteArray()))));
-                            this.setURIResolver(((URIResolver)(new BasicUriResolver(transformInfoTemplateData.UNCRYPTED_EXTENSION))));
+                            this.setInputStream(((InputStream)(Object)(new ByteArrayInputStream(outputStream.toByteArray()))));
+                            this.setURIResolver(((URIResolver)(Object)(new BasicUriResolver(transformInfoTemplateData.UNCRYPTED_EXTENSION))));
                             return;
                         }
                     }

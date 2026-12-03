@@ -23,9 +23,9 @@ namespace AllBinary
 
         public this(Object[] advertIdArray)
         {
-        this.INNERACTIVE = ((String)(advertIdArray[0]));
-        this.ADMOB = ((String)(advertIdArray[1]));
-        this.LEADBOLT = ((String)(advertIdArray[2]));
+        this.INNERACTIVE = ((String)(Object)(advertIdArray[0]));
+        this.ADMOB = ((String)(Object)(advertIdArray[1]));
+        this.LEADBOLT = ((String)(Object)(advertIdArray[2]));
         }
     
 

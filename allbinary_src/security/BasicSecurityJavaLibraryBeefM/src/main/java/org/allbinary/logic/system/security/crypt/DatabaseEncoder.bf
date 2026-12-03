@@ -58,7 +58,7 @@ namespace AllBinary
             String byteOfData = null;
             for (int32 index = 0; index < size; index++)
             {
-                byteOfData = ((String)(vector.objectArray[index]));
+                byteOfData = ((String)(Object)(vector.objectArray[index]));
                 decode[index] = JByte.parseByte(byteOfData);
             }
             return decode;

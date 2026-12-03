@@ -39,7 +39,7 @@ namespace AllBinary
             int32 size = this.userVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                User userInterface = ((User)(this.userVector.get(index)));
+                User userInterface = ((User)(Object)(this.userVector.get(index)));
                 if (userInterface != null)
                 {
                     Node node = new UserDomNode(userInterface).toXmlNode(document);
@@ -66,7 +66,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

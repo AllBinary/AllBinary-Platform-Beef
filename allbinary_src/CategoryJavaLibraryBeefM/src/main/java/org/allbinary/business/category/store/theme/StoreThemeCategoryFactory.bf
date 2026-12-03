@@ -41,8 +41,8 @@ namespace AllBinary
         public virtual CategoryInterface getRootInstance()
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new RootStoreThemeCategoryPropertiesFactory(this.transformInfoInterface)));
-            return ((CategoryInterface)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, 0)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new RootStoreThemeCategoryPropertiesFactory(this.transformInfoInterface)));
+            return ((CategoryInterface)(Object)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, 0)));
         }
         if (JR.jcatching)
         {
@@ -60,8 +60,8 @@ namespace AllBinary
         {
         {
             int32 level = CategoryUtil.getPathLevel(categoryAbPath);
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new RootStoreThemeCategoryPropertiesFactory(this.transformInfoInterface, categoryAbPath)));
-            return ((CategoryInterface)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, level)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new RootStoreThemeCategoryPropertiesFactory(this.transformInfoInterface, categoryAbPath)));
+            return ((CategoryInterface)(Object)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, level)));
         }
         if (JR.jcatching)
         {
@@ -78,10 +78,10 @@ namespace AllBinary
         public virtual CategoryInterface getRootInstanceFromNode(Node node)
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new RootStoreThemeCategoryPropertiesFactory(this.transformInfoInterface, node)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new RootStoreThemeCategoryPropertiesFactory(this.transformInfoInterface, node)));
             AbPath categoryPath = new AbPath(CategoryUtil.getNameFromNode(node), StringUtil.getInstance().EMPTY_STRING);
             int32 level = CategoryUtil.getPathLevel(categoryPath);
-            return ((CategoryInterface)(new StoreThemeCategory(this.transformInfoInterface, node, categoryPropertiesFactoryInterface, level)));
+            return ((CategoryInterface)(Object)(new StoreThemeCategory(this.transformInfoInterface, node, categoryPropertiesFactoryInterface, level)));
         }
         if (JR.jcatching)
         {
@@ -98,8 +98,8 @@ namespace AllBinary
         public virtual CategoryInterface getInstance(String categoryPath, int32 level)
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(categoryPath)));
-            return ((CategoryInterface)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, level)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(categoryPath)));
+            return ((CategoryInterface)(Object)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, level)));
         }
         if (JR.jcatching)
         {
@@ -116,8 +116,8 @@ namespace AllBinary
         public virtual CategoryInterface getInstance(CategoryInterface rootCategoryInterface, CategoryInterface parentCategoryInterface, String categoryPath)
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(categoryPath)));
-            return ((CategoryInterface)(new StoreThemeCategory(this.transformInfoInterface, rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(categoryPath)));
+            return ((CategoryInterface)(Object)(new StoreThemeCategory(this.transformInfoInterface, rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
         }
         if (JR.jcatching)
         {
@@ -134,8 +134,8 @@ namespace AllBinary
         public virtual CategoryInterface getInstance(Node node, int32 level)
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(node)));
-            return ((CategoryInterface)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, level)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(node)));
+            return ((CategoryInterface)(Object)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, level)));
         }
         if (JR.jcatching)
         {
@@ -152,8 +152,8 @@ namespace AllBinary
         public virtual CategoryInterface getInstance(CategoryInterface rootCategoryInterface, CategoryInterface parentCategoryInterface, Node node)
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(node)));
-            return ((CategoryInterface)(new StoreThemeCategory(this.transformInfoInterface, rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(node)));
+            return ((CategoryInterface)(Object)(new StoreThemeCategory(this.transformInfoInterface, rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
         }
         if (JR.jcatching)
         {
@@ -170,8 +170,8 @@ namespace AllBinary
         public virtual CategoryInterface getInstance(HashMap categoryPropertiesHashMap, int32 level)
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(categoryPropertiesHashMap)));
-            return ((CategoryInterface)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, level)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(categoryPropertiesHashMap)));
+            return ((CategoryInterface)(Object)(new StoreThemeCategory(this.transformInfoInterface, categoryPropertiesFactoryInterface, level)));
         }
         if (JR.jcatching)
         {
@@ -188,8 +188,8 @@ namespace AllBinary
         public virtual CategoryInterface getInstance(CategoryInterface rootCategoryInterface, CategoryInterface parentCategoryInterface, HashMap categoryPropertiesHashMap)
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new CategoryPropertiesFactory(categoryPropertiesHashMap)));
-            return ((CategoryInterface)(new StoreThemeCategory(this.transformInfoInterface, rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new CategoryPropertiesFactory(categoryPropertiesHashMap)));
+            return ((CategoryInterface)(Object)(new StoreThemeCategory(this.transformInfoInterface, rootCategoryInterface, parentCategoryInterface, categoryPropertiesFactoryInterface)));
         }
         if (JR.jcatching)
         {

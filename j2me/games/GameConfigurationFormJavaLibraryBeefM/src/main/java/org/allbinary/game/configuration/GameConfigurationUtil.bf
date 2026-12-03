@@ -110,7 +110,7 @@ namespace AllBinary
                 LcduiItem item = gameOptionsForm.get(index);
                 if ((item is GameConfigurationGauge))
                 {
-                    GameConfigurationGauge gauge = ((GameConfigurationGauge)(item));
+                    GameConfigurationGauge gauge = ((GameConfigurationGauge)(Object)(item));
                     String name = item.getLabel();
                     GameConfiguration nextGameConfiguration = gameConfigurationSingleton.getInstanceByName(name);
                     if (JR.same(nextGameConfiguration, gameConfigurationCentral.COLLIDE_DAMAGE))

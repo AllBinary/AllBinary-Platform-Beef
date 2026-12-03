@@ -86,7 +86,7 @@ namespace AllBinary
         {
         {
             String success = "Delete Successfully";
-            TransformInfoEntityBuilder.getInstance().delete_(((String)(this.transformInfoInterface.getKey())));
+            TransformInfoEntityBuilder.getInstance().delete_(((String)(Object)(this.transformInfoInterface.getKey())));
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().SQLTAGS))
             {
                 this.logUtil.putF(success, this, "delete()");

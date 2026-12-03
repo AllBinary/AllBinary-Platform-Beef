@@ -28,7 +28,7 @@ namespace AllBinary
             AbFile[] abFileArray = new AbFile[((int32)files.Count)];
             for (int32 index = ((int32)files.Count) - 1; index >= 0; index--)
             {
-                abFileArray[index] = new AbFile(((File)(files[index])));
+                abFileArray[index] = new AbFile(((File)(Object)(files[index])));
             }
             return abFileArray;
         }

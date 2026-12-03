@@ -29,7 +29,7 @@ namespace AllBinary
         {
             this.jfields_EditValidationUserView();
         
-        HttpServletRequest httpServletRequest = ((HttpServletRequest)(this.getPageContext().getRequest()));
+        HttpServletRequest httpServletRequest = ((HttpServletRequest)(Object)(this.getPageContext().getRequest()));
         HashMap hashMap = new RequestParams(httpServletRequest).toHashMap();
         this.userName = new UserName(hashMap).get();
         }

@@ -203,7 +203,7 @@ namespace AllBinary
             filePath = JR.toString(new StringMaker().append_(JString.substring(filePath, 0, extensionIndex)).append_(this.commonSeps.UNDERSCORE).append_(name).append_(this.imageStrings.PNG_EXTENSION));
             file = new File(filePath);
         }
-        bool isWritten = ImageIO.write(((RenderedImage)(this.result)), this.imageStrings.PNG, file);
+        bool isWritten = ImageIO.write(((RenderedImage)(Object)(this.result)), this.imageStrings.PNG, file);
         this.logUtil.putF(JR.toString(new StringMaker().append_("File: ").append_(StringUtil.getInstance().toString(file)).append_(" Wrote: ").appendboolean(isWritten)), this, this.commonStrings.RUN);
         }
     }
@@ -222,9 +222,9 @@ namespace AllBinary
                 LogUtil logUtil = LogUtil.getInstance();
                 {
                     SpriteSplitterUtil spriteSplitterUtil = SpriteSplitterUtil.getInstance();
-                    String spriteType = ((String)(this.jouter.spriteTypeJComboBox.getSelectedItem()));
-                    Object totalFrames = JInteger.valueOf(((String)(this.jouter.totalFramesJComboBox.getSelectedItem())));
-                    Object totalAnimations = JInteger.valueOf(((String)(this.jouter.totalAnimationsJComboBox.getSelectedItem())));
+                    String spriteType = ((String)(Object)(this.jouter.spriteTypeJComboBox.getSelectedItem()));
+                    Object totalFrames = JInteger.valueOf(((String)(Object)(this.jouter.totalFramesJComboBox.getSelectedItem())));
+                    Object totalAnimations = JInteger.valueOf(((String)(Object)(this.jouter.totalAnimationsJComboBox.getSelectedItem())));
                     int32 widthReduction = JInteger.valueOf(this.jouter.widthReductionTextField.getText());
                     int32 heightReduction = JInteger.valueOf(this.jouter.heightReductionTextField.getText());
                     int32 increaseWidth = JInteger.valueOf(this.jouter.increaseWidthTextField.getText());

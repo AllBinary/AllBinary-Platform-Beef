@@ -36,7 +36,7 @@ namespace AllBinary
         {
             GameKeyMappingFactory.instance = new GameKeyMappingFactory();
         }
-        return ((GameKeyMappingFactory)(GameKeyMappingFactory.instance));
+        return ((GameKeyMappingFactory)(Object)(GameKeyMappingFactory.instance));
         }
     
 

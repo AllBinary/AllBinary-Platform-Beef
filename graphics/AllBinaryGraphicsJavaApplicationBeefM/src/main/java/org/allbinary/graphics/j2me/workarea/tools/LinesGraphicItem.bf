@@ -77,7 +77,7 @@ namespace AllBinary
         int32 numberOfLines = lineNodes.size();
         for (int32 index = 0; index < numberOfLines; index++)
         {
-            Node lineNode = ((Node)(lineNodes.get(index)));
+            Node lineNode = ((Node)(Object)(lineNodes.get(index)));
             BasicArrayList pointNodes = DomHelper.getInstance().getWithoutTextNodes(lineNode.getChildNodes());
             Node pointOneNode = DomHelper.getInstance().searchNodeList(PointsDomUtil.getInstance().POINTONE, pointNodes);
             this.addPoint(pointOneNode.getChildNodes());
@@ -149,7 +149,7 @@ namespace AllBinary
 
         public virtual MutableTreeNode getTreeNode()
         {
-        return ((MutableTreeNode)(this.treeNode));
+        return ((MutableTreeNode)(Object)(this.treeNode));
         }
     
 
@@ -184,7 +184,7 @@ namespace AllBinary
         this.points.getPoints().add(point);
         this.logUtil.putF(JR.toString(point), this, "addPoint");
         this.pointTreeNodeVector.add(new DefaultMutableTreeNode(JR.toString(point)));
-        this.treeNode.add(((DefaultMutableTreeNode)(this.pointTreeNodeVector.get(this.pointTreeNodeVector.size() - 1))));
+        this.treeNode.add(((DefaultMutableTreeNode)(Object)(this.pointTreeNodeVector.get(this.pointTreeNodeVector.size() - 1))));
         }
     
 
@@ -194,11 +194,11 @@ namespace AllBinary
         if (this.points.getSize() > 0)
         {
             int32 lastPoint = this.points.getSize() - 1;
-            point = ((GPoint)(this.points.getPoints().removeAt(lastPoint)));
+            point = ((GPoint)(Object)(this.points.getPoints().removeAt(lastPoint)));
             int32 index = this.pointTreeNodeVector.size() - 1;
             if (index > 0)
             {
-                this.treeNode.remove(((DefaultMutableTreeNode)(this.pointTreeNodeVector.get(index))));
+                this.treeNode.remove(((DefaultMutableTreeNode)(Object)(this.pointTreeNodeVector.get(index))));
                 this.pointTreeNodeVector.remove(index);
             }
         }
@@ -229,12 +229,12 @@ namespace AllBinary
         int32 size = list.size();
         for (int32 index = 0; index < size; index++)
         {
-            GPoint point = ((GPoint)(list.get(index)));
+            GPoint point = ((GPoint)(Object)(list.get(index)));
             if (point != null)
             {
                 this.points.getPoints().add(PointFactory.getInstance().createXY(point.getX(), point.getY()));
                 this.pointTreeNodeVector.add(new DefaultMutableTreeNode(JR.toString(point)));
-                this.treeNode.add(((DefaultMutableTreeNode)(this.pointTreeNodeVector.get(this.pointTreeNodeVector.size() - 1))));
+                this.treeNode.add(((DefaultMutableTreeNode)(Object)(this.pointTreeNodeVector.get(this.pointTreeNodeVector.size() - 1))));
             }
         }
         }
@@ -264,7 +264,7 @@ namespace AllBinary
         public virtual void paint(Graphics g, Object canvasAngle, IntegerDimension dimension, int32 x, int32 y)
         {
         {
-            Graphics2D graphics = ((Graphics2D)(g));
+            Graphics2D graphics = ((Graphics2D)(Object)(g));
             graphics.setColor(this.getColor());
             graphics.setStroke(new BasicStroke(x));
             if (this.isActive() && (this.currentMousePoint != null))
@@ -274,17 +274,17 @@ namespace AllBinary
             BasicArrayList tempPointVector = PointsUtil.getInstance().doTransforms(this.points.getPoints(), canvasAngle, PointFactory.getInstance().createXY(dimension.getWidth(), dimension.getHeight()));
             if (this.isActive() && (this.currentMousePoint != null))
             {
-                this.currentMousePoint = ((GPoint)(this.points.getPoints().removeAt(this.points.getSize() - 1)));
+                this.currentMousePoint = ((GPoint)(Object)(this.points.getPoints().removeAt(this.points.getSize() - 1)));
             }
             int32 size = tempPointVector.size();
             GPoint firstPoint = null;
             if (size > 0)
             {
-                firstPoint = ((GPoint)(tempPointVector.get(0)));
+                firstPoint = ((GPoint)(Object)(tempPointVector.get(0)));
             }
             for (int32 index = 1; index < size; index++)
             {
-                GPoint secondPoint = ((GPoint)(tempPointVector.get(index)));
+                GPoint secondPoint = ((GPoint)(Object)(tempPointVector.get(index)));
                 graphics.drawLine((firstPoint.getX() * x) - (x / 4), (firstPoint.getY() * y) - (y / 4), (secondPoint.getX() * x) - (x / 4), (secondPoint.getY() * y) - (y / 4));
                 firstPoint = secondPoint;
             }

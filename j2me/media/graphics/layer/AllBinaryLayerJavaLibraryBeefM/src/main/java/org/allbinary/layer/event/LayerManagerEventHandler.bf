@@ -74,8 +74,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                LayerManagerEventListener layerManagerEventListener = ((LayerManagerEventListener)(this.list.objectArray[index]));
-                layerManagerEventListener.onCreateLayerManagerEvent(((LayerManagerEvent)(eventObject)));
+                LayerManagerEventListener layerManagerEventListener = ((LayerManagerEventListener)(Object)(this.list.objectArray[index]));
+                layerManagerEventListener.onCreateLayerManagerEvent(((LayerManagerEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -92,8 +92,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                LayerManagerEventListener layerManagerEventListener = ((LayerManagerEventListener)(this.list.objectArray[index]));
-                layerManagerEventListener.onDeleteLayerManagerEvent(((LayerManagerEvent)(eventObject)));
+                LayerManagerEventListener layerManagerEventListener = ((LayerManagerEventListener)(Object)(this.list.objectArray[index]));
+                layerManagerEventListener.onDeleteLayerManagerEvent(((LayerManagerEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -108,9 +108,9 @@ namespace AllBinary
         while (listenerIndex < eventListenerInterfaceList.size())
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(eventListenerInterfaceList.objectArray[listenerIndex]));
-                layerManagerEventListenerInterface = (((LayerManagerEventListenerInterface)(eventListenerInterface)));
-                layerManagerEventListenerInterface.onDeleteLayerManagerEvent(((LayerManagerEvent)(eventObject)));
+                eventListenerInterface = ((EventListenerInterface)(Object)(eventListenerInterfaceList.objectArray[listenerIndex]));
+                layerManagerEventListenerInterface = (((LayerManagerEventListenerInterface)(Object)(eventListenerInterface)));
+                layerManagerEventListenerInterface.onDeleteLayerManagerEvent(((LayerManagerEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -124,8 +124,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        LayerManagerEventListenerInterface layerManagerEventListenerInterface = (((LayerManagerEventListenerInterface)(eventListenerInterface)));
-        layerManagerEventListenerInterface.onCreateLayerManagerEvent(((LayerManagerEvent)(eventObject)));
+        LayerManagerEventListenerInterface layerManagerEventListenerInterface = (((LayerManagerEventListenerInterface)(Object)(eventListenerInterface)));
+        layerManagerEventListenerInterface.onCreateLayerManagerEvent(((LayerManagerEvent)(Object)(eventObject)));
         }
     }
 }

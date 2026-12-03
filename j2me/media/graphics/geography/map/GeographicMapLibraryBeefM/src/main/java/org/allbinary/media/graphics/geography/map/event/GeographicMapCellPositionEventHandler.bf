@@ -70,8 +70,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                MiniMapLayer miniMapLayer = ((MiniMapLayer)(this.list.get(index)));
-                miniMapLayer.onGeographicMapCellPositionEvent(((GeographicMapCellPositionEvent)(eventObject)));
+                MiniMapLayer miniMapLayer = ((MiniMapLayer)(Object)(this.list.get(index)));
+                miniMapLayer.onGeographicMapCellPositionEvent(((GeographicMapCellPositionEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -89,8 +89,8 @@ namespace AllBinary
         for (int32 index = this.list.size(); (--index) >= 0; )
         {
             {
-                MiniMapLayer miniMapLayer = ((MiniMapLayer)(this.list.get(index)));
-                miniMapLayer.onRemoveGeographicMapCellPositionEvent(((GeographicMapCellPositionEvent)(eventObject)));
+                MiniMapLayer miniMapLayer = ((MiniMapLayer)(Object)(this.list.get(index)));
+                miniMapLayer.onRemoveGeographicMapCellPositionEvent(((GeographicMapCellPositionEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -104,9 +104,9 @@ namespace AllBinary
         for (int32 index = 0; index < size; index++)
         {
             {
-                eventListenerInterface = ((EventListenerInterface)(list.get(index)));
-                geographicMapCellPositionEventListenerInterface = (((GeographicMapCellPositionEventListenerInterface)(eventListenerInterface)));
-                geographicMapCellPositionEventListenerInterface.onRemoveGeographicMapCellPositionEvent(((GeographicMapCellPositionEvent)(eventObject)));
+                eventListenerInterface = ((EventListenerInterface)(Object)(list.get(index)));
+                geographicMapCellPositionEventListenerInterface = (((GeographicMapCellPositionEventListenerInterface)(Object)(eventListenerInterface)));
+                geographicMapCellPositionEventListenerInterface.onRemoveGeographicMapCellPositionEvent(((GeographicMapCellPositionEvent)(Object)(eventObject)));
             }
             if (JR.jcatching)
             {
@@ -119,8 +119,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        GeographicMapCellPositionEventListenerInterface geographicMapCellPositionEventListenerInterface = (((GeographicMapCellPositionEventListenerInterface)(eventListenerInterface)));
-        geographicMapCellPositionEventListenerInterface.onGeographicMapCellPositionEvent(((GeographicMapCellPositionEvent)(eventObject)));
+        GeographicMapCellPositionEventListenerInterface geographicMapCellPositionEventListenerInterface = (((GeographicMapCellPositionEventListenerInterface)(Object)(eventListenerInterface)));
+        geographicMapCellPositionEventListenerInterface.onGeographicMapCellPositionEvent(((GeographicMapCellPositionEvent)(Object)(eventObject)));
         }
     }
 }

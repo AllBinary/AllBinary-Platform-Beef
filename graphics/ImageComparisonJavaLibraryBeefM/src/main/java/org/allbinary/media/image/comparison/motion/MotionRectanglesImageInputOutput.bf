@@ -35,15 +35,15 @@ namespace AllBinary
         public virtual void save(Object frame)
         {
         CommonStrings commonStrings = CommonStrings.getInstance();
-        MotionRectanglesResultsFrameCacheable motionRectanglesResultsFrameCacheable = ((MotionRectanglesResultsFrameCacheable)((((AutomaticCacheInterface)(AllMotionRectanglesResultsCacheSingleton.getInstance()))).get(frame)));
+        MotionRectanglesResultsFrameCacheable motionRectanglesResultsFrameCacheable = ((MotionRectanglesResultsFrameCacheable)(Object)((((AutomaticCacheInterface)(Object)(AllMotionRectanglesResultsCacheSingleton.getInstance()))).get(frame)));
         if (motionRectanglesResultsFrameCacheable != null)
         {
             MotionRectangles motionRectangles = motionRectanglesResultsFrameCacheable.getMotionRectangles();
             this.save(motionRectangles, frame);
-            motionRectanglesResultsFrameCacheable = ((MotionRectanglesResultsFrameCacheable)((((AutomaticCacheInterface)(ConsolidatedMotionRectanglesResultsCacheSingleton.getInstance()))).get(frame)));
+            motionRectanglesResultsFrameCacheable = ((MotionRectanglesResultsFrameCacheable)(Object)((((AutomaticCacheInterface)(Object)(ConsolidatedMotionRectanglesResultsCacheSingleton.getInstance()))).get(frame)));
             motionRectangles = motionRectanglesResultsFrameCacheable.getMotionRectangles();
             this.save(motionRectangles, frame);
-            motionRectanglesResultsFrameCacheable = ((MotionRectanglesResultsFrameCacheable)((((AutomaticCacheInterface)(ConstrainedMotionRectanglesResultsCacheSingleton.getInstance()))).get(frame)));
+            motionRectanglesResultsFrameCacheable = ((MotionRectanglesResultsFrameCacheable)(Object)((((AutomaticCacheInterface)(Object)(ConstrainedMotionRectanglesResultsCacheSingleton.getInstance()))).get(frame)));
             motionRectangles = motionRectanglesResultsFrameCacheable.getMotionRectangles();
             this.save(motionRectangles, frame);
         }
@@ -83,7 +83,7 @@ namespace AllBinary
         PoolInterface poolInterface = BufferedImagePoolSingleton.getInstance();
         for (int32 index = 0; index < this.NUMBER_OF_IMAGES; index++)
         {
-            bufferedImageCacheables[index] = ((BufferedImageCacheable)(poolInterface.remove(bufferedImageInfo)));
+            bufferedImageCacheables[index] = ((BufferedImageCacheable)(Object)(poolInterface.remove(bufferedImageInfo)));
         }
         bufferedImageCacheables[0].getBufferedImage().setData(imageComparisonInfo.getBufferedImages()[1].getData());
         if (this.NUMBER_OF_IMAGES > 1)
@@ -100,7 +100,7 @@ namespace AllBinary
         int32 size = rectangelList.size();
         for (int32 index2 = 0; index2 < size; index2++)
         {
-            MotionRectangle motionRectangle = ((MotionRectangle)(rectangelList.get(index2)));
+            MotionRectangle motionRectangle = ((MotionRectangle)(Object)(rectangelList.get(index2)));
             Rectangle rectangle = motionRectangle.getRectangle();
             for (int32 index = 0; index < this.NUMBER_OF_IMAGES; index++)
             {

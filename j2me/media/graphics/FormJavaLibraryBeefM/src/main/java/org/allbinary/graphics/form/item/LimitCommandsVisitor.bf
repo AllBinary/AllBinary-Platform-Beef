@@ -28,7 +28,7 @@ namespace AllBinary
 
         public override Object visit(Object anyType)
         {
-        Command command = ((Command)(anyType));
+        Command command = ((Command)(Object)(anyType));
         BooleanFactory booleanFactory = BooleanFactory.getInstance();
         if (((this.isNotSmallDisplay || (command.getPriority() == 1)) || (JR.same(command, GameCommandsFactory.getInstance().EXIT_COMMAND))) || (JR.same(command, GameCommandsFactory.getInstance().EXIT_WITHOUT_PROGRESS_COMMAND)))
         {

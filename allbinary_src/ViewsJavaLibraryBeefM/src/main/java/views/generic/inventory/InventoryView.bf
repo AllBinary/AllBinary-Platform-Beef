@@ -45,7 +45,7 @@ namespace AllBinary
             int32 size = itemVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                ItemInterface itemInterface = ((ItemInterface)(itemVector.get(index)));
+                ItemInterface itemInterface = ((ItemInterface)(Object)(itemVector.get(index)));
                 if (itemInterface != null)
                 {
                     Node node = new BasicItemView(itemInterface, new BasicArrayListD()).toXmlNode(document);
@@ -72,7 +72,7 @@ namespace AllBinary
 
         public virtual void addDomNodeInterfaces()
         {
-        this.addDomNodeInterface(((DomNodeInterface)(this)));
+        this.addDomNodeInterface(((DomNodeInterface)(Object)(this)));
         }
     
 

@@ -18,7 +18,7 @@ namespace AllBinary
         {
             ABCustomItem.NULL_CUSTOM_ITEM = new ABCustomItem(StringUtil.getInstance().EMPTY_STRING, BasicColorFactory.getInstance().BLACK, BasicColorFactory.getInstance().WHITE);
         }
-        return ((ABCustomItem)(ABCustomItem.NULL_CUSTOM_ITEM));
+        return ((ABCustomItem)(Object)(ABCustomItem.NULL_CUSTOM_ITEM));
         }
     
 

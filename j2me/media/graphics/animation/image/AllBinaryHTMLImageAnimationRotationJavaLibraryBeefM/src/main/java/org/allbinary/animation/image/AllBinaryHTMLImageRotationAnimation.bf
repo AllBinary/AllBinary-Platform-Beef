@@ -50,8 +50,8 @@ namespace AllBinary
 
         public virtual CanvasSurface getCanvasSurface(Image image)
         {
-        PlaynMutableImage htmlImage = ((PlaynMutableImage)(image));
-        CanvasImage canvasImage = ((CanvasImage)(htmlImage.getImage()));
+        PlaynMutableImage htmlImage = ((PlaynMutableImage)(Object)(image));
+        CanvasImage canvasImage = ((CanvasImage)(Object)(htmlImage.getImage()));
         CanvasSurface canvasSurface = htmlImage.getCanvasSurface(canvasImage);
         canvasSurface.translate(this.originalImage.getWidth() / 2, this.originalImage.getHeight() / 2);
         return canvasSurface;

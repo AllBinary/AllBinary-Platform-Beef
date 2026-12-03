@@ -35,7 +35,7 @@ namespace AllBinary
             this.jfields_BasketHelper();
         this.propertiesHashMap = hashMap;
         this.pageContext = pageContext;
-        String storeName = ((String)(this.propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
+        String storeName = ((String)(Object)(this.propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
         if (storeName != null)
         {
             this.storeFrontInterface = StoreFrontFactory.getInstance(storeName);

@@ -75,7 +75,7 @@ namespace AllBinary
 
         public override void setAllbinaryLayer(Object allbinaryLayer)
         {
-        this.allbinaryLayer = ((AllBinaryLayer)(allbinaryLayer));
+        this.allbinaryLayer = ((AllBinaryLayer)(Object)(allbinaryLayer));
         }
     }
 }

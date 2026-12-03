@@ -35,7 +35,7 @@ namespace AllBinary
                 this.logUtil.putF(JR.cat("Using Session StoreName: ", JR.str(storeName)), this, this.commonStrings.CONSTRUCTOR);
             }
             this.getBaseNode().appendChild(StoreFrontViewFactory.getInstance(storeName).toXmlNode(this.getDoc()));
-            this.getBaseNode().appendChild(new RequestParams(((HttpServletRequest)(pageContext.getRequest()))).toXmlNode(this.getDoc()));
+            this.getBaseNode().appendChild(new RequestParams(((HttpServletRequest)(Object)(pageContext.getRequest()))).toXmlNode(this.getDoc()));
         }
         if (JR.jcatching)
         {

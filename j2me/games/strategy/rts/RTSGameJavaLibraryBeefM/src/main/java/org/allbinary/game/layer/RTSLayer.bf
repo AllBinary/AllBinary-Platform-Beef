@@ -98,13 +98,13 @@ namespace AllBinary
         this.healthInterface = healthInterface;
         this.rtsFormInput = rtsFormInput;
         this.setPosition(x, y, this.z);
-        this.verticleBuildAnimationInterface = ((IndexedAnimation)(verticleBuildAnimationInterfaceFactoryInterface.getInstance(0)));
+        this.verticleBuildAnimationInterface = ((IndexedAnimation)(Object)(verticleBuildAnimationInterfaceFactoryInterface.getInstance(0)));
         this.buildAnimationInterface = buildAnimationInterfaceFactoryInterface.getInstance(0);
         this.baseAnimationInterface = baseAnimationInterfaceFactoryInterface.getInstance(0);
-        this.emptyAnimationInterface = ((IndexedAnimation)(emptyAnimationInterfaceFactoryInterface.getInstance(0)));
-        this.indexedButShouldBeRotationAnimationInterface = ((IndexedAnimation)(animationInterfaceFactoryInterface.getInstance(0)));
+        this.emptyAnimationInterface = ((IndexedAnimation)(Object)(emptyAnimationInterfaceFactoryInterface.getInstance(0)));
+        this.indexedButShouldBeRotationAnimationInterface = ((IndexedAnimation)(Object)(animationInterfaceFactoryInterface.getInstance(0)));
         this.initAnimationInterface = this.indexedButShouldBeRotationAnimationInterface;
-        this.destroyAnimationInterface = ((IndexedAnimation)(proceduralAnimationInterfaceFactoryInterface.getInstanceAnimation(this.indexedButShouldBeRotationAnimationInterface)));
+        this.destroyAnimationInterface = ((IndexedAnimation)(Object)(proceduralAnimationInterfaceFactoryInterface.getInstanceAnimation(this.indexedButShouldBeRotationAnimationInterface)));
         Animation animation = NullAnimationFactory.getFactoryInstance().getInstance(0);
         this.rangeAnimation = animation;
         this.initRangeAnimation = animation;
@@ -118,10 +118,10 @@ namespace AllBinary
         public override void setAllBinaryGameLayerManager(AllBinaryGameLayerManager allBinaryGameLayerManager)
         {
         base.setAllBinaryGameLayerManager(allBinaryGameLayerManager);
-        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(this.allBinaryGameLayerManagerP));
+        GeographicMapCompositeInterface geographicMapCompositeInterface = ((GeographicMapCompositeInterface)(Object)(this.allBinaryGameLayerManagerP));
         BasicGeographicMap geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
         AllBinaryTiledLayer tiledLayer = geographicMapInterface.getAllBinaryTiledLayer();
-        TileLayerPositionIntoViewPosition viewPosition2 = ((TileLayerPositionIntoViewPosition)(this.getViewPosition()));
+        TileLayerPositionIntoViewPosition viewPosition2 = ((TileLayerPositionIntoViewPosition)(Object)(this.getViewPosition()));
         viewPosition2.setTiledLayer(tiledLayer);
         this.updateWaypointBehavior(geographicMapInterface);
         }
@@ -135,7 +135,7 @@ namespace AllBinary
 
         public virtual void construct(RTSPlayerLayerInterface rtsPlayerLayerInterface)
         {
-        ViewPositionEventHandler.getInstance().addListener(((AllBinaryLayer)(this)));
+        ViewPositionEventHandler.getInstance().addListener(((AllBinaryLayer)(Object)(this)));
         this.animationInterface = this.buildAnimationInterface;
         this.hackVerticleBuild = 0;
         }
@@ -375,9 +375,9 @@ namespace AllBinary
 
         public virtual void setTarget(PathFindingLayerInterface targetGameLayer)
         {
-        int32 anotherTargetDistance = this.layerDistanceUtil.getDistance(((AllBinaryLayer)(this)), ((AllBinaryLayer)(targetGameLayer)));
+        int32 anotherTargetDistance = this.layerDistanceUtil.getDistance(((AllBinaryLayer)(Object)(this)), ((AllBinaryLayer)(Object)(targetGameLayer)));
         WaypointBehaviorBase waypointBehaviorBase = this.getWaypointBehavior();
-        waypointBehaviorBase.setTargetWithDistance(((PathFindingLayerInterface)(targetGameLayer)), anotherTargetDistance);
+        waypointBehaviorBase.setTargetWithDistance(((PathFindingLayerInterface)(Object)(targetGameLayer)), anotherTargetDistance);
         }
     
 
@@ -636,7 +636,7 @@ namespace AllBinary
 
         public virtual RotationAnimation getRotationAnimationInterface()
         {
-        return ((RotationAnimation)(this.indexedButShouldBeRotationAnimationInterface));
+        return ((RotationAnimation)(Object)(this.indexedButShouldBeRotationAnimationInterface));
         }
     
 

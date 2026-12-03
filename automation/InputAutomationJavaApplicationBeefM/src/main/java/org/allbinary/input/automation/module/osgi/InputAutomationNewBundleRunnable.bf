@@ -66,7 +66,7 @@ namespace AllBinary
         Bundle bundle = null;
         for (int32 index = 0; index < size; index++)
         {
-            bundle = this.install(((URL)(list.get(index))));
+            bundle = this.install(((URL)(Object)(list.get(index))));
             if (bundle != null)
             {
                 bundle.start(InputAutomationNewBundleRunnable.MODULES_START_LEVEL);
@@ -85,7 +85,7 @@ namespace AllBinary
         File file = null;
         for (int32 index = 0; index < size; index++)
         {
-            file = ((File)(jarFileBasicArrayList.get(index)));
+            file = ((File)(Object)(jarFileBasicArrayList.get(index)));
             if (!(file.isDirectory()))
             {
                 FileInputStream fileInputStream = new FileInputStream(file);
@@ -152,7 +152,7 @@ namespace AllBinary
         String nextSymbolicName = null;
         for (int32 index = 0; index < size; index++)
         {
-            nextSymbolicName = ((String)(list.get(index)));
+            nextSymbolicName = ((String)(Object)(list.get(index)));
             if (JString.compareTo(nextSymbolicName, symbolicName) == 0)
             {
                 return true;
@@ -173,7 +173,7 @@ namespace AllBinary
         int32 size = ((int32)symbolicNameArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            String symbolicName = ((String)(symbolicNameArray[index]));
+            String symbolicName = ((String)(Object)(symbolicNameArray[index]));
             if (!(this.isInstalled(symbolicName)))
             {
                 vector.add(hashMap.get(symbolicName));

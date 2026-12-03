@@ -44,7 +44,7 @@ namespace AllBinary
         int32 size = vector2.size();
         for (int32 index = 0; index < size; index++)
         {
-            MotionRectangle motionRectangle = ((MotionRectangle)(vector2.get(index)));
+            MotionRectangle motionRectangle = ((MotionRectangle)(Object)(vector2.get(index)));
             Rectangle rectangle = motionRectangle.getRectangle();
             bool isTooSmall = this.getMotionRectangleConstraintsInterface().isTooSmall(rectangle);
             if (isTooSmall)

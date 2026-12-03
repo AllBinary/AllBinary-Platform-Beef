@@ -37,8 +37,8 @@ namespace AllBinary
 
         public override void process(AllBinaryEventObject eventObject, EventListenerInterface eventListenerInterface)
         {
-        ScrollMapEventListenerInterface scrollMapEventListenerInterface = (((ScrollMapEventListenerInterface)(eventListenerInterface)));
-        scrollMapEventListenerInterface.onMoveEvent(((ScrollMapEvent)(eventObject)));
+        ScrollMapEventListenerInterface scrollMapEventListenerInterface = (((ScrollMapEventListenerInterface)(Object)(eventListenerInterface)));
+        scrollMapEventListenerInterface.onMoveEvent(((ScrollMapEvent)(Object)(eventObject)));
         }
     }
 }

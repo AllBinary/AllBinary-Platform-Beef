@@ -85,12 +85,12 @@ namespace AllBinary
 
         public override void paintThreedXYZ(Graphics graphics, int32 x, int32 y, int32 z)
         {
-        OpenGLESGraphics openGLESGraphics = ((OpenGLESGraphics)(graphics));
+        OpenGLESGraphics openGLESGraphics = ((OpenGLESGraphics)(Object)(graphics));
         GL10 gl = openGLESGraphics.getGl10();
         ViewPositionBase viewPosition = this.allbinaryLayer.getViewPosition();
         Number3d positionNumber3d = this.rectangle.getPosition();
-        positionNumber3d.x = -((((float)(viewPosition.getX()))));
-        positionNumber3d.z = -((((float)(viewPosition.getY()))));
+        positionNumber3d.x = -(((((float)(viewPosition.getX())))));
+        positionNumber3d.z = -(((((float)(viewPosition.getY())))));
         positionNumber3d.y = viewPosition.getZ() + this.allbinaryLayer.getHeight();
         this.object3dProcessor.drawObject(gl, this.rectangle);
         }

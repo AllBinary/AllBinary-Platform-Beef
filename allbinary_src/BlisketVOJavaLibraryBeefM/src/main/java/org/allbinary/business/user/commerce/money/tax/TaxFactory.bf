@@ -72,7 +72,7 @@ namespace AllBinary
                 if (classNameNode != null)
                 {
                     String className = DomNodeHelper.getTextNodeValue(classNameNode);
-                    return ((TaxModuleInterface)(AbeFactory.getInstance().getInstance(abeClientInformation, className)));
+                    return ((TaxModuleInterface)(Object)(AbeFactory.getInstance().getInstance(abeClientInformation, className)));
                 }
                 else
                 {
@@ -90,7 +90,7 @@ namespace AllBinary
                 }
             }
         }
-        return ((TaxModuleInterface)(new SimpleStateTaxModule()));
+        return ((TaxModuleInterface)(Object)(new SimpleStateTaxModule()));
         }
     }
 }

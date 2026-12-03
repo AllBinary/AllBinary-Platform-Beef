@@ -49,7 +49,7 @@ namespace AllBinary
         OSGIServiceInterface osgiServiceInterface = null;
         for (int32 index = 0; index < size; index++)
         {
-            osgiServiceInterface = ((OSGIServiceInterface)(vector.get(index)));
+            osgiServiceInterface = ((OSGIServiceInterface)(Object)(vector.get(index)));
             if (!(this.getOsgiServiceVisitorInterface().visit(osgiServiceInterface)))
             {
                 { JR.Throw(new JException(JR.cat("Unable to process service: ", JR.str(osgiServiceInterface)))); return; }

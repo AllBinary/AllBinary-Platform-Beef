@@ -25,13 +25,13 @@ namespace AllBinary
 
         public this(HashMap hashMap)
         {
-        this.name = ((String)(hashMap.get(AdvertisementAreaData.getInstance().NAME)));
-        this.storeName = ((String)(hashMap.get(StoreFrontData.getInstance().NAME)));
-        this.description = ((String)(hashMap.get(AdvertisementAreaData.getInstance().DESCRIPTION)));
-        String constraintsDomString = ((String)(hashMap.get(AdvertisementAreaData.getInstance().CONSTRAINTS)));
+        this.name = ((String)(Object)(hashMap.get(AdvertisementAreaData.getInstance().NAME)));
+        this.storeName = ((String)(Object)(hashMap.get(StoreFrontData.getInstance().NAME)));
+        this.description = ((String)(Object)(hashMap.get(AdvertisementAreaData.getInstance().DESCRIPTION)));
+        String constraintsDomString = ((String)(Object)(hashMap.get(AdvertisementAreaData.getInstance().CONSTRAINTS)));
         Document document = DomDocumentHelper.create(constraintsDomString);
         this.advertisementAreaConstraintsInterface = new AdvertisementAreaConstraints(document);
-        this.campaign = ((String)(hashMap.get(AdvertisementCampaignData.getInstance().NAME)));
+        this.campaign = ((String)(Object)(hashMap.get(AdvertisementCampaignData.getInstance().NAME)));
         }
     
 

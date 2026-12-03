@@ -39,7 +39,7 @@ namespace AllBinary
         {
         ContextConfigurationData contextConfigurationData = ContextConfigurationData.getInstance();
         Node contextConfigurationNode = DomSearchHelper.getNode(contextConfigurationData.NAME, document.getChildNodes());
-        return ((ContextConfigurationInterface)(new ContextConfigurationView(contextConfigurationNode).getContextConfigurationInterface()));
+        return ((ContextConfigurationInterface)(Object)(new ContextConfigurationView(contextConfigurationNode).getContextConfigurationInterface()));
         }
     
 

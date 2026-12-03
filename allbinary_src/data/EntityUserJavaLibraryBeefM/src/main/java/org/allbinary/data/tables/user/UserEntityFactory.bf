@@ -27,7 +27,7 @@ namespace AllBinary
         {
         LogUtil logUtil = LogUtil.getInstance();
         {
-            return ((UserEntity)(new UserEntity()));
+            return ((UserEntity)(Object)(new UserEntity()));
         }
         if (JR.jcatching)
         {

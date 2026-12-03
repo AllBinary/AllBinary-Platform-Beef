@@ -27,7 +27,7 @@ namespace AllBinary
         {
         LogUtil logUtil = LogUtil.getInstance();
         {
-            return ((ProductListingInterface)(new ProductListing(searchRequest)));
+            return ((ProductListingInterface)(Object)(new ProductListing(searchRequest)));
         }
         if (JR.jcatching)
         {

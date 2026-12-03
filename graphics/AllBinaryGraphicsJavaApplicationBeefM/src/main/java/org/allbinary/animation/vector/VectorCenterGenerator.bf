@@ -52,7 +52,7 @@ namespace AllBinary
         int32 size = ((int32)graphicItemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            GraphicItemInterface item = ((GraphicItemInterface)(hashMap.get(graphicItemArray[index])));
+            GraphicItemInterface item = ((GraphicItemInterface)(Object)(hashMap.get(graphicItemArray[index])));
             if (JR.sameString(item.getName(), LinesGraphicItem.getStaticName()))
             {
                 this.getInstance(item.getPointsInterface().getPoints());
@@ -85,7 +85,7 @@ namespace AllBinary
         int32 size = ((int32)graphicItemArray.Count);
         for (int32 index = 0; index < size; index++)
         {
-            GraphicItemInterface item = ((GraphicItemInterface)(hashMap.get(graphicItemArray[index])));
+            GraphicItemInterface item = ((GraphicItemInterface)(Object)(hashMap.get(graphicItemArray[index])));
             BasicArrayList list = VectorCenterGenerator.translate(item.getPointsInterface().getPoints(), this.dx, this.dy);
             Points newPoints = new Points();
             newPoints.addPoints(list);
@@ -100,7 +100,7 @@ namespace AllBinary
             int32 size = pointVector.size();
             for (int32 index = 0; index < size; index++)
             {
-                GPoint point = ((GPoint)(pointVector.get(index)));
+                GPoint point = ((GPoint)(Object)(pointVector.get(index)));
                 if (point.getX() < this.minX)
                 {
                     this.minX = point.getX();

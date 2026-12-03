@@ -35,7 +35,7 @@ namespace AllBinary
 
         public static Feature getInstance(String name)
         {
-        return ((Feature)(Feature.hashtable.get(name)));
+        return ((Feature)(Object)(Feature.hashtable.get(name)));
         }
     
 

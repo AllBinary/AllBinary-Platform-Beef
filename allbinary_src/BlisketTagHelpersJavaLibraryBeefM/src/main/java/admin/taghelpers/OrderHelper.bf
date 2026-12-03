@@ -34,8 +34,8 @@ namespace AllBinary
             this.jfields_OrderHelper();
         this.propertiesHashMap = propertiesHashMap;
         this.pageContext = pageContext;
-        this.request = ((HttpServletRequest)(pageContext.getRequest()));
-        String storeName = ((String)(propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
+        this.request = ((HttpServletRequest)(Object)(pageContext.getRequest()));
+        String storeName = ((String)(Object)(propertiesHashMap.get(StoreFrontData.getInstance().NAME)));
         if (!(StringValidationUtil.getInstance().isEmpty(storeName)))
         {
             this.storeFrontInterface = StoreFrontFactory.getInstance(storeName);
@@ -49,19 +49,19 @@ namespace AllBinary
         {
             Object paymentGatewayBoolean = false;
             OrderInterface orderInterface = this.weblisketSession.getOrder();
-            String requestPaymentGateway = ((String)(this.request.getParameter(JR.toString(PaymentGatewayData.NAME))));
+            String requestPaymentGateway = ((String)(Object)(this.request.getParameter(JR.toString(PaymentGatewayData.NAME))));
             if (!(StringValidationUtil.getInstance().isEmpty(requestPaymentGateway)))
             {
                 this.weblisketSession.setPaymentMethod(requestPaymentGateway);
                 orderInterface.setPaymentMethod(requestPaymentGateway);
                 paymentGatewayBoolean = true;
             }
-            PaymentGatewayEntity paymentGatewayEntityInterface = ((PaymentGatewayEntity)(PaymentGatewayEntityFactory.getInstance()));
+            PaymentGatewayEntity paymentGatewayEntityInterface = ((PaymentGatewayEntity)(Object)(PaymentGatewayEntityFactory.getInstance()));
             BasicArrayList paymentTypeVector = paymentGatewayEntityInterface.findPaymentTypeVectorByStore(this.weblisketSession.getStoreName());
             if (paymentTypeVector.size() == 1)
             {
-                BasicPaymentType paymentType = ((BasicPaymentType)(paymentTypeVector.get(0)));
-                PaymentGatewayInterface paymentGatewayInterface = ((PaymentGatewayInterface)(paymentGatewayEntityInterface.getPaymentGatewayInterface(this.weblisketSession.getStoreName(), paymentType)));
+                BasicPaymentType paymentType = ((BasicPaymentType)(Object)(paymentTypeVector.get(0)));
+                PaymentGatewayInterface paymentGatewayInterface = ((PaymentGatewayInterface)(Object)(paymentGatewayEntityInterface.getPaymentGatewayInterface(this.weblisketSession.getStoreName(), paymentType)));
                 String paymentGateway = paymentGatewayInterface.getName();
                 this.weblisketSession.setPaymentMethod(paymentGateway);
                 orderInterface.setPaymentMethod(paymentGateway);
@@ -111,7 +111,7 @@ namespace AllBinary
         {
             OrderInterface order = this.weblisketSession.getOrder();
             order.setStoreName(this.storeFrontInterface.getName());
-            String result = OrderProcessorUtil.getInstance().process(this.weblisketSession.getUserName(), ((Order)(order)));
+            String result = OrderProcessorUtil.getInstance().process(this.weblisketSession.getUserName(), ((Order)(Object)(order)));
             if (LogConfigTypes.LOGGING.contains(LogConfigTypeFactory.getInstance().SQLTAGS))
             {
                 this.logUtil.putF(JR.cat("Successfully Processed Order: ", JR.str(result)), this, "processOrder()");

@@ -39,8 +39,8 @@ namespace AllBinary
         public override CategoryInterface getRootInstance()
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new RootStoreCategoryPropertiesFactory(this.transformInfoInterface)));
-            return ((CategoryInterface)(new Category(categoryPropertiesFactoryInterface)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new RootStoreCategoryPropertiesFactory(this.transformInfoInterface)));
+            return ((CategoryInterface)(Object)(new Category(categoryPropertiesFactoryInterface)));
         }
         if (JR.jcatching)
         {
@@ -58,8 +58,8 @@ namespace AllBinary
         {
         {
             int32 level = CategoryUtil.getPathLevel(categoryPath);
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new RootStoreCategoryPropertiesFactory(this.transformInfoInterface, categoryPath)));
-            return ((CategoryInterface)(new Category(categoryPropertiesFactoryInterface, level)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new RootStoreCategoryPropertiesFactory(this.transformInfoInterface, categoryPath)));
+            return ((CategoryInterface)(Object)(new Category(categoryPropertiesFactoryInterface, level)));
         }
         if (JR.jcatching)
         {
@@ -76,10 +76,10 @@ namespace AllBinary
         public override CategoryInterface getRootInstanceFromNode(Node node)
         {
         {
-            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(new RootStoreCategoryPropertiesFactory(this.transformInfoInterface, node)));
+            CategoryPropertiesFactoryInterface categoryPropertiesFactoryInterface = ((CategoryPropertiesFactoryInterface)(Object)(new RootStoreCategoryPropertiesFactory(this.transformInfoInterface, node)));
             AbPath categoryPath = new AbPath(CategoryUtil.getNameFromNode(node), StringUtil.getInstance().EMPTY_STRING);
             int32 level = CategoryUtil.getPathLevel(categoryPath);
-            return ((CategoryInterface)(new Category(categoryPropertiesFactoryInterface, level)));
+            return ((CategoryInterface)(Object)(new Category(categoryPropertiesFactoryInterface, level)));
         }
         if (JR.jcatching)
         {

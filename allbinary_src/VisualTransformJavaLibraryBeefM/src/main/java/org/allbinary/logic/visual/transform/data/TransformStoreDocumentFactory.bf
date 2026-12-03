@@ -25,13 +25,13 @@ namespace AllBinary
 
         public static TransformDocumentInterface getInstance(PageContext pageContext, WeblisketSession weblisketSession)
         {
-        return ((TransformDocumentInterface)(new TransformStoreDocument(pageContext, weblisketSession)));
+        return ((TransformDocumentInterface)(Object)(new TransformStoreDocument(pageContext, weblisketSession)));
         }
     
 
         public static TransformDocumentInterface getInstance(SearchRequest searchRequest)
         {
-        return ((TransformDocumentInterface)(new TransformStoreDocument(searchRequest)));
+        return ((TransformDocumentInterface)(Object)(new TransformStoreDocument(searchRequest)));
         }
     }
 }
